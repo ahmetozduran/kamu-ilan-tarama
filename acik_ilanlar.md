@@ -1,6 +1,6 @@
 # Açık ilanlar — 2026-11-28
 
-## Son başvurusu geçmemiş (223)
+## Son başvurusu geçmemiş (229)
 
 - 2026-11-28 · Aydın · akademik · Fenerbahçe Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · ocr:orta · https://ilan.memurlar.net/ilan/86976/ (`ilanlar/2026-11/memurlar-86976.md`)
 - 2026-11-29 · - · akademik · Üniversitemize Öğretim Üyesi Alınacaktır (15.11.2026 Tarihli) · ocr:dusuk · https://www.beykent.edu.tr/duyurular/detay/universitemize-ogretim-uyesi-alinacaktir-15112026-tarihli (`ilanlar/2026-11/uni-beykent.edu.tr-179fec93c3772624.md`)
@@ -196,6 +196,12 @@
 - 2026-12-14 · - · akademik · Akademik İlan · ocr:dusuk · https://www.usak.edu.tr/Home/Duyuru/1/17043 (`ilanlar/2026-11/uni-usak.edu.tr-38e83eae90b82a7f.md`)
 - 2026-12-14 · - · kamu · Ulusal Staj Programı Duyuru · ocr:dusuk · https://www.usak.edu.tr/Home/Duyuru/1/17042 (`ilanlar/2026-11/uni-usak.edu.tr-1d4515b7786f7adf.md`)
 - 2026-12-14 · - · kamu · Dışişleri Bakanlığı Mülakatsız 5 Şoför Alımı Yapacak · ocr:- · https://kariyerbankasi.net/disisleri-bakanligi-mulakatsiz-5-sofor-alimi-yapacak/ (`ilanlar/2026-11/kariyerbankasi-da1cdf2398ba1879.md`)
+- 2026-12-14 · - · kamu · 16 Kasım 2026 2026-YKS Kapsamında Spor Bilimleri İçin Özel Yetenek Sınavı (ÖZYES) Ek Yerleştirme Kayıt Duyurusu · ocr:dusuk · https://www.erciyes.edu.tr/tr/duyuru-detay/34311/2026-yks-kapsaminda-spor-bilimleri-icin-ozel-yetenek-sinavi-ozyes-ek-yerlestirme-kayit-duyurusu (`ilanlar/2026-11/uni-erciyes.edu.tr-4edc31039fe9dc47.md`)
+- 2026-12-14 · - · kamu · 16 Kasım 2026 İŞKUR Gençlik Programı Kapsamında Eğitim Duyurusu · ocr:dusuk · https://www.erciyes.edu.tr/tr/duyuru-detay/34310/iskur-genclik-programi-kapsaminda-egitim-duyurusu (`ilanlar/2026-11/uni-erciyes.edu.tr-3e549cce9ee8e241.md`)
+- 2026-12-14 · - · kamu · 22 Ekim 2026 İŞKUR Gençlik Programı Uygulama Planı ve Duyuru Metni · ocr:dusuk · https://www.erciyes.edu.tr/tr/duyuru-detay/34289/iskur-genclik-programi-uygulama-plani-ve-duyuru-metni (`ilanlar/2026-11/uni-erciyes.edu.tr-8643640be10d0149.md`)
+- 2026-12-14 · - · kamu · 19 Ekim 2026 1416 Bursları Duyurusu · ocr:dusuk · https://www.erciyes.edu.tr/tr/duyuru-detay/34302/1416-burslari-duyurusu (`ilanlar/2026-11/uni-erciyes.edu.tr-6ac705988686e094.md`)
+- 2026-12-14 · - · kamu · 09 Ekim 2026 İran Uyruklu Öğrencilerimizin Öğrenim Ücretleri İle İlgili Duyuru · ocr:dusuk · https://www.erciyes.edu.tr/tr/duyuru-detay/34280/iran-uyruklu-ogrencilerimizin-ogrenim-ucretleri-ile-ilgili-duyuru (`ilanlar/2026-11/uni-erciyes.edu.tr-1a2a506b933fa1fc.md`)
+- 2026-12-14 · - · kamu · 07 Ekim 2026 2026-YKS Kapsamında Spor Bilimleri İçin Özel Yetenek Sınavı (ÖZYES) ile Üniversitemize Yerleşen Öğrenciler İçin Kayıt Duyurusu · ocr:dusuk · https://www.erciyes.edu.tr/tr/duyuru-detay/34276/2026-yks-kapsaminda-spor-bilimleri-icin-ozel-yetenek-sinavi-ozyes-ile-universitemize-yerlesen-ogrenciler-icin-kayit-duyurusu (`ilanlar/2026-11/uni-erciyes.edu.tr-c0e5d8c9f2443c18.md`)
 - 2026-12-15 · - · kamu · MEB 15 Bin Öğretmen Alımı Branş Dağılımı Açıklandı · ocr:iyi · https://kariyerbankasi.net/meb-15-bin-ogretmen-alimi-brans-dagilimi-aciklandi/ (`ilanlar/2026-11/kariyerbankasi-b4d937c4f9b5a212.md`)
 - 2026-12-17 · Ankara · kamu · Sosyal Güvenlik Kurumu Personel Alımı 2026 : İş İlanları ve Memur Alımı · ocr:- · https://www.memurjet.com/kurumlar/sosyal-guvenlik-kurumu (`ilanlar/2026-11/memurjet-e8d24d7deb54e012.md`)
 - 2026-12-18 · Ordu · kamu · Karatay Belediyesi 9 Memur Alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86821/ (`ilanlar/2026-11/memurlar-86821.md`)
@@ -226,7 +232,7 @@
 - 2027-01-22 · - · kamu · Erasmus+ KA171 (ICM) Programla İlişkili Olmayan Üçüncü Ülkeler ile Doktora Öğrenim Hareketliliği 2026 Projesi İlanı · ocr:dusuk · https://gsu.edu.tr/tr/guncel/duyuru/erasmus-ka171-icm-programla-iliskili-olmayan-ucuncu-ulkeler-ile-doktora-ogrenim-hareketliligi-2026/75786970 (`ilanlar/2026-11/uni-gsu.edu.tr-b0071bacf6434b3d.md`)
 - 2027-12-11 · - · kamu · Erasmus+ Öğrenci Staj Hareketliliği Ek Başvuru İlanı (2025 Kmü Projesi) · ocr:iyi · https://kmu.edu.tr/erasmus/duyuru/49835/erasmus+-ogrenci-staj-hareketliligi-ek-basvuru-ilani-(2025-kmu-projesi)/tr (`ilanlar/2026-11/uni-kmu.edu.tr-78c71e425c991578.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1661)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1679)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · Kastamonu · akademik · Kastamonu Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · https://ilan.memurlar.net/ilan/86343/ (`ilanlar/2026-11/memurlar-86343.md`)
@@ -2102,3 +2108,22 @@ Temin İlanı · https://www.munzur.edu.tr/duyurular/sosyal-tesisler-i-sletme-mu
 - 2026-11-28 · - · akademik · Mayıs 14 Üniversitemiz Öğretim Elemanı Alım İlanı_14.05.2026 14 Mayıs 2026 Perşembe · https://pdb.bingol.edu.tr/media/54120/b-u-ogretim-elemani-mayis-2026.pdf (`ilanlar/2026-11/uni-bingol.edu.tr-60b97682baa37ca0.md`)
 - 2026-11-28 · Bingöl · kamu · BİNGÖL ÜNİVERSİTESİ · https://pdb.bingol.edu.tr/duyurular/universitemiz-sozlesmeli-personel-alim-ilani-hakkinda-duyuru/ (`ilanlar/2026-11/uni-bingol.edu.tr-444a4ea3381bad72.md`)
 - 2026-11-28 · Samsun · kamu · Şubat 25 Üniversitemiz Sözleşmeli Personel Alım İlanı_25.02.2026 25 Şubat 2026 Çarşamba · https://pdb.bingol.edu.tr/media/52052/bingol-cb-son-duzeltilmis-sozlesmeli-personel-alim-ilani-subat-2026-1.pdf (`ilanlar/2026-11/uni-bingol.edu.tr-51f7e8dc6a0da587.md`)
+- 2026-11-28 · - · kamu · 04 Haziran 2026 2828 Sayılı Kanun Kapsamında Üniversitemiz Kadrosuna Yerleşen Adaylardan İstenilen Belgeler · https://www.erciyes.edu.tr/tr/duyuru-detay/34145/2828-sayili-kanun-kapsaminda-universitemiz-kadrosuna-yerlesen-adaylardan-istenilen-belgeler (`ilanlar/2026-11/uni-erciyes.edu.tr-789df54213c5c7f1.md`)
+- 2026-11-28 · - · kamu · 20 Mayıs 2026 Sürekli Eğitim Merkezi (ERSEM) Kurs Duyurusu · https://www.erciyes.edu.tr/tr/duyuru-detay/34138/surekli-egitim-merkezi-ersem-kurs-duyurusu (`ilanlar/2026-11/uni-erciyes.edu.tr-e728260c91998fcc.md`)
+- 2026-11-28 · - · kamu · 12 Mayıs 2026 Sürekli Eğitim Merkezi (ERSEM) Kurs Duyurusu · https://www.erciyes.edu.tr/tr/duyuru-detay/34135/surekli-egitim-merkezi-ersem-kurs-duyurusu (`ilanlar/2026-11/uni-erciyes.edu.tr-a89c207e313dd48f.md`)
+- 2026-11-28 · - · kamu · 05 Mayıs 2026 Sürekli Eğitim Merkezi (ERSEM) Kurs Duyurusu · https://www.erciyes.edu.tr/tr/duyuru-detay/34132/surekli-egitim-merkezi-ersem-kurs-duyurusu (`ilanlar/2026-11/uni-erciyes.edu.tr-4dd52369c3e8ed4c.md`)
+- 2026-11-28 · - · kamu · 20 Nisan 2026 Proje Başvuru Süreçlerinde Üretken Yapay Zekâ Kullanımı ve Etik Hususlar Hakkında Önemli Duyuru · https://www.erciyes.edu.tr/tr/duyuru-detay/34121/proje-basvuru-sureclerinde-uretken-yapay-zek-kullanimi-ve-etik-hususlar-hakkinda-onemli-duyuru (`ilanlar/2026-11/uni-erciyes.edu.tr-0244a1f8d5f3f17f.md`)
+- 2026-11-28 · - · kamu · Tüm Duyurular · https://www.erciyes.edu.tr/tr/1/duyurular/genel-duyurular (`ilanlar/2026-11/uni-erciyes.edu.tr-2cdc6d6a0617ef83.md`)
+- 2026-11-28 · - · kamu · Tüm Duyurular
+                                        » · https://kafkas.edu.tr/kau/tr/tumduyurular2 (`ilanlar/2026-11/uni-kafkas.edu.tr-1db3a6d0d1925083.md`)
+- 2026-11-28 · - · kamu · 23 Kasım Pazartesi Lojman Tahsis Komisyon Başkanlığından Duyuru 5 Gün Önce 02 · https://kafkas.edu.tr/kau/tr/duyuru2/Lojman-Tahsis-Komisyon-Baskanligindan-Duyuru-29230 (`ilanlar/2026-11/uni-kafkas.edu.tr-1c5264ad76a3510b.md`)
+- 2026-11-28 · - · kamu · 20 Kasım Cuma KADIN SERBEST YÜZME SEANSLARI HAKKINDA DUYURU 1 Hafta Önce 03 · https://kafkas.edu.tr/kau/tr/duyuru2/KADiN-SERBEST-YuZME--29225 (`ilanlar/2026-11/uni-kafkas.edu.tr-90a94154cd4360c9.md`)
+- 2026-11-28 · - · kamu · 20 Kasım Cuma Taziye Duyurusu 1 Hafta Önce 04 · https://kafkas.edu.tr/kau/tr/duyuru2/Taziye-Duyurusu--29220 (`ilanlar/2026-11/uni-kafkas.edu.tr-259fafbe169f7e13.md`)
+- 2026-11-28 · - · kamu · 17 Kasım Salı 92 ADET SÖZLEŞMELİ PERSONEL ALIMI YEDEK ADAYLARA İLİŞKİN DUYURU 1 Hafta Önce 05 · https://kafkas.edu.tr/kau/tr/duyuru2/SoZLEsMELi-PERSONEL-ALiMi-SONUcLARi-HAKKiNDA-DUYURU-29204 (`ilanlar/2026-11/uni-kafkas.edu.tr-770d2f568a4dab2b.md`)
+- 2026-11-28 · - · kamu · 12 Kasım Perşembe 2026 ÖZYES EK YERLEŞTİRME İLE ÜNİVERSİTEMİZE YERLEŞEN ÖĞRENCİLER İÇİN KAYIT DUYURUSU 2 Hafta Önce 07 · https://kafkas.edu.tr/kau/tr/duyuru2/2026-oZYES-EK-YERLEsTiRME-iLE-uNiVERSiTEMiZE-YERLEsEN-ogRENCiLER-iciN-KAYiT-DUYURUSU-29159 (`ilanlar/2026-11/uni-kafkas.edu.tr-96455dc066c49c82.md`)
+- 2026-11-28 · Samsun · kamu · 11 Kasım Çarşamba 16 Ekim 2026 Tarihli BAP Komisyonu Toplantı Kararlarına İlişkin Güncellenmiş Duyuru 2 Hafta Önce 08 · https://kafkas.edu.tr/kau/tr/duyuru2/16-Ekim-2026-Tarihli-BAP-Komisyonu-Toplanti-Kararlarina-iliskin-Guncellenmis-Duyuru-29147 (`ilanlar/2026-11/uni-kafkas.edu.tr-34b8921313253e33.md`)
+- 2026-11-28 · - · kamu · 09 Kasım Pazartesi "10 Kasım Atatürk’ü Anma Töreni" Duyurusu 2 Hafta Önce 13 · https://kafkas.edu.tr/kau/tr/duyuru2/10-Kasim-Ataturk-u-Anma-Toreni-Duyurusu-29127 (`ilanlar/2026-11/uni-kafkas.edu.tr-7c749aeca19d9040.md`)
+- 2026-11-28 · Samsun · kamu · 28 Şubat Çarşamba Vefat ve Taziye Duyurusu 2 Yıl Önce 01 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-22657 (`ilanlar/2026-11/uni-kafkas.edu.tr-5a874ccb35553741.md`)
+- 2026-11-28 · Samsun · kamu · 20 Aralık Çarşamba Vefat ve Taziye Duyurusu 3 Yıl Önce 02 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-22139 (`ilanlar/2026-11/uni-kafkas.edu.tr-58e01d4893c426d1.md`)
+- 2026-11-28 · - · kamu · 27 Kasım Pazartesi Vefat ve Taziye Duyurusu 3 Yıl Önce 03 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21996 (`ilanlar/2026-11/uni-kafkas.edu.tr-4d66f5fa69a648ef.md`)
+- 2026-11-28 · - · kamu · 27 Kasım Pazartesi Vefat ve Taziye Duyurusu 3 Yıl Önce 04 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21995 (`ilanlar/2026-11/uni-kafkas.edu.tr-5493a7464ab8e5bd.md`)
