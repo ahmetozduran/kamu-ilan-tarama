@@ -105,6 +105,24 @@ Kurum siteleri ilk kez tarandığında sayfadaki eski duyurular da depoya düşe
   "tarih yok, güncel olup olmadığı bilinmiyor".
 - Başvurusu açık bir ilanın yedek çağrısı, sonuç, mülakat ya da sınav listesi duyuruları başvuru ilanı değildir.
 
+## Doğrulama (29 Kasım 2026, iki yanlış alarmdan sonra)
+
+28 Kasım alarmı iki ilanı yanlış bildirdi:
+- İçişleri 1170'deki Büro Personeli (lisans) için "bölüm şartı yok" dendi. Oysa resmî metin bölüm sayıyor
+  (Hukuk, Kamu Yönetimi, Maliye, İktisat, İşletme, ..., İstatistik, İİBF) ve listede Matematik yok.
+- Bartın Üniversitesi 2026-04 ilanı ön lisans (KPSSP93) içindi.
+
+Bu yüzden:
+
+- Bölüm şartını **yalnızca resmî ilan metninden** oku: "ÖZEL ŞARTLAR" bölümü, pozisyon tablosu ya da kurumun PDF'i.
+  Haber ya da toplayıcı sitelerin özetine (ör. "lisans mezunları alınacak", "yapay zekâ ile özetlenmiştir") dayanma.
+- "Mezuniyet ayrımına bakılmaksızın" ifadesi bölüm şartı yok demek değildir. Hemen altındaki
+  "Lisans Mezunları İçin:" listesine bak.
+- Öğrenim düzeyi ön lisans ya da lise olan, ya da KPSSP93/P94 isteyen pozisyonlar uygun değildir.
+- Bir ilanı "başvurabilir" diye bildirmeden önce, ilan metninden şu cümleyi alıntılayabilmelisin:
+  bölüm şartı ve Matematik'in (ya da "herhangi bir lisans"ın) geçtiği satır. Alıntılayamıyorsan
+  ilan en fazla "emin olamadım" satırına girer.
+
 ## Bildirim biçimi
 
 - **Uygun ilan:** Kurum — unvan · il · tür; etiket ([KPSS'siz], [KPSS ile: P3, taban X], [MEB Akademi],
