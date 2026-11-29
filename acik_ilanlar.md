@@ -1,6 +1,6 @@
 # Açık ilanlar — 2026-11-29
 
-## Son başvurusu geçmemiş (249)
+## Son başvurusu geçmemiş (250)
 
 - 2026-11-29 · - · akademik · Üniversitemize Öğretim Üyesi Alınacaktır (15.11.2026 Tarihli) · ocr:dusuk · https://www.beykent.edu.tr/duyurular/detay/universitemize-ogretim-uyesi-alinacaktir-15112026-tarihli (`ilanlar/2026-11/uni-beykent.edu.tr-179fec93c3772624.md`)
 - 2026-11-30 · - · kamu · Milli Saraylar İdaresi Başkanlığı 38 sözleşmeli personel alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86915/ (`ilanlar/2026-11/memurlar-86915.md`)
@@ -229,6 +229,7 @@
 - 2026-12-18 · Tokat · kamu · Tanoba Belediyesi 1 Memur Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/tanoba-belediyesi-1-memur-alimi-2026 (`ilanlar/2026-11/memuralimilanlari-44ae1cda102d3c98.md`)
 - 2026-12-18 · Ankara · kamu · Hâkimler ve Savcılar Kurulu 8 Memur Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/hakimler-ve-savcilar-kurulu-8-memur-alimi (`ilanlar/2026-11/memurjet-1b2121d99734d38e.md`)
 - 2026-12-18 · Ordu · kamu · HSK 8 Memur Alacak! Lise, Ön Lisans ve Lisans Mezunları Başvurabilecek · ocr:- · https://kariyerbankasi.net/hsk-8-memur-alacak-lise-on-lisans-ve-lisans-mezunlari-basvurabilecek/ (`ilanlar/2026-11/kariyerbankasi-51537613cd86ba0b.md`)
+- 2026-12-18 · Ordu · kamu · Hâkimler ve Savcılar Kurulu 8 Personel Alımı 2026 · ocr:- · https://memuralimilanlari.com/ilan/hakimler-ve-savcilar-kurulu-8-personel-alimi-2026 (`ilanlar/2026-11/memuralimilanlari-a4e5ec1bab6485f0.md`)
 - 2026-12-21 · Ordu · kamu · Savunma Sanayii Başkanlığı 26 sözleşmeli personel alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86963/ (`ilanlar/2026-11/memurlar-86963.md`)
 - 2026-12-21 · - · kamu · Rekabet Kurumu 55 Memur Alımı Yapacak · ocr:- · https://kariyerbankasi.net/rekabet-kurumu-55-memur-alimi-yapacak/ (`ilanlar/2026-11/kariyerbankasi-1a80387fca6a5198.md`)
 - 2026-12-21 · - · kamu · Rekabet Kurumu 55 Rekabet Uzman Yardımcısı Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/rekabet-kurumu-55-rekabet-uzman-yardimcisi-alimi-2026 (`ilanlar/2026-11/memuralimilanlari-5da6897b4d94af13.md`)
@@ -252,7 +253,7 @@
 - 2027-01-22 · - · kamu · Erasmus+ KA171 (ICM) Programla İlişkili Olmayan Üçüncü Ülkeler ile Doktora Öğrenim Hareketliliği 2026 Projesi İlanı · ocr:dusuk · https://gsu.edu.tr/tr/guncel/duyuru/erasmus-ka171-icm-programla-iliskili-olmayan-ucuncu-ulkeler-ile-doktora-ogrenim-hareketliligi-2026/75786970 (`ilanlar/2026-11/uni-gsu.edu.tr-b0071bacf6434b3d.md`)
 - 2027-12-11 · - · kamu · Erasmus+ Öğrenci Staj Hareketliliği Ek Başvuru İlanı (2025 Kmü Projesi) · ocr:iyi · https://kmu.edu.tr/erasmus/duyuru/49835/erasmus+-ogrenci-staj-hareketliligi-ek-basvuru-ilani-(2025-kmu-projesi)/tr (`ilanlar/2026-11/uni-kmu.edu.tr-78c71e425c991578.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1728)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1742)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · Kastamonu · akademik · Kastamonu Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · https://ilan.memurlar.net/ilan/86343/ (`ilanlar/2026-11/memurlar-86343.md`)
@@ -2196,3 +2197,17 @@ Temin İlanı · https://www.munzur.edu.tr/duyurular/sosyal-tesisler-i-sletme-mu
 - 2026-11-29 · Çankırı · kamu · Çankırı Karatekin Üniversitesi Kurs Duyurusu · https://bilecik.edu.tr/main/Icerik/cankiri-karatekin-universitesi-kurs-duyurusu (`ilanlar/2026-11/uni-bilecik.edu.tr-68d2572a63e760b5.md`)
 - 2026-11-29 · Bilecik · kamu · Batı Ermenicesi Kursu (Hibrit) Duyurusu · https://bilecik.edu.tr/main/Icerik/Bat%C4%B1_Ermenicesi_Kursu_(Hibrit)_Duyurusu_fd612 (`ilanlar/2026-11/uni-bilecik.edu.tr-6fba2f0028273a5c.md`)
 - 2026-11-29 · Bilecik · kamu · İklim Değişikliği İçin Sürdürülebilir Kalkınma Sertifika Programı Duyurusu · https://bilecik.edu.tr/main/Icerik/klim-degisikligi-cin-surdurulebilir-kalkinma-sertifika-programi-duyurusu (`ilanlar/2026-11/uni-bilecik.edu.tr-7ab1672504fc3ef6.md`)
+- 2026-11-29 · İstanbul · kamu · T.C. İstanbul Kültür Üniversitesi · https://www.iku.edu.tr/index.php/tr/haberler (`ilanlar/2026-11/uni-iku.edu.tr-2858fa5a9edfc5bb.md`)
+- 2026-11-29 · İstanbul · kamu · T.C. İstanbul Kültür Üniversitesi · https://iku.edu.tr/index.php/tr/haberler (`ilanlar/2026-11/uni-iku.edu.tr-c01c6a90f1bd68df.md`)
+- 2026-11-29 · - · kamu · 23 Kasım Perşembe Vefat ve Taziye Duyurusu 3 Yıl Önce 05 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21979 (`ilanlar/2026-11/uni-kafkas.edu.tr-657305d04ffe016d.md`)
+- 2026-11-29 · - · kamu · 20 Kasım Pazartesi Vefat ve Taziye Duyurusu 3 Yıl Önce 06 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21954 (`ilanlar/2026-11/uni-kafkas.edu.tr-cdcccb04818715f7.md`)
+- 2026-11-29 · - · kamu · 22 Ekim Pazar Vefat ve Taziye Duyurusu 3 Yıl Önce 07 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21758 (`ilanlar/2026-11/uni-kafkas.edu.tr-c8f20ab7f13245f8.md`)
+- 2026-11-29 · - · kamu · 22 Ekim Pazar Vefat ve Taziye Duyurusu 3 Yıl Önce 08 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21757 (`ilanlar/2026-11/uni-kafkas.edu.tr-33d6a0e4df07b45b.md`)
+- 2026-11-29 · Samsun · kamu · 18 Ekim Çarşamba Vefat ve Taziye Duyurusu 3 Yıl Önce 09 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21725 (`ilanlar/2026-11/uni-kafkas.edu.tr-a549a91ecdeee3b4.md`)
+- 2026-11-29 · - · kamu · 13 Ekim Cuma Vefat ve Taziye Duyurusu 3 Yıl Önce 10 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21680 (`ilanlar/2026-11/uni-kafkas.edu.tr-e4adc273947a4821.md`)
+- 2026-11-29 · - · kamu · 21 Eylül Perşembe Vefat ve Taziye Duyurusu 3 Yıl Önce 11 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21456 (`ilanlar/2026-11/uni-kafkas.edu.tr-e70e66cd75dbc544.md`)
+- 2026-11-29 · - · kamu · 03 Eylül Pazar Vefat ve Taziye Duyurusu 3 Yıl Önce 12 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21307 (`ilanlar/2026-11/uni-kafkas.edu.tr-6867518b39178a47.md`)
+- 2026-11-29 · Samsun · kamu · 23 Ağustos Çarşamba Vefat ve Taziye Duyurusu 3 Yıl Önce 13 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21245 (`ilanlar/2026-11/uni-kafkas.edu.tr-91a5d9cf2b620e05.md`)
+- 2026-11-29 · - · kamu · 26 Haziran Pazartesi Vefat ve Taziye Duyurusu 3 Yıl Önce 14 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21038 (`ilanlar/2026-11/uni-kafkas.edu.tr-65823c6c6f5778f1.md`)
+- 2026-11-29 · Samsun · kamu · 14 Haziran Çarşamba Vefat ve Taziye Duyurusu 3 Yıl Önce 15 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-20985 (`ilanlar/2026-11/uni-kafkas.edu.tr-79986574b3b708d0.md`)
+- 2026-11-29 · - · kamu · 12 Haziran Pazartesi Vefat ve Taziye Duyurusu 3 Yıl Önce 16 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-20963 (`ilanlar/2026-11/uni-kafkas.edu.tr-5ee8c1bd646d7a46.md`)
