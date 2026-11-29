@@ -2,7 +2,7 @@
 
 Bu dosya günlük ilan alarmının okuduğu kurallardır. Haftalık Pazartesi (akademik) ve Cuma (memurluk)
 görevleri aynı kuralları kendi metinlerinde taşır; biri değişirse diğeri de güncellenmelidir.
-Son güncelleme: 27 Kasım 2026.
+Son güncelleme: 29 Kasım 2026.
 
 ## Profil
 
@@ -91,6 +91,19 @@ Bunlardan biri varsa ilan bildirilmez:
 - **Dışarıda bırakan şartlar:**
   - Yabancı dil puanı isteniyor.
   - Yükseköğretimde ders verme, sektör, proje, yayın ya da sertifika şartı var.
+
+## Güncellik (29 Kasım 2026)
+
+Kurum siteleri ilk kez tarandığında sayfadaki eski duyurular da depoya düşer (ör. 2021 memur ilanı,
+2023 SYDV ilanı, yedek/sonuç/sözlü sınav listeleri). Bu yüzden:
+
+- index.jsonl'da `elendi` alanı dolu olan kayıtlar eski ya da süreç duyurusudur: **değerlendirme, bildirme.**
+- Bir ilanı bildirmeden önce ilan metninde **bugün ya da sonrasına ait bir başvuru tarihi** gör
+  (ya da başvurunun ileri bir tarihte açılacağını). Metinde güncel tarih yoksa ve en yeni tarih
+  30 günden eskiyse ilanı bildirme.
+- Tarih hiç yoksa ve başka her şey uyuyorsa yalnızca "emin olamadım" satırına girer; neden:
+  "tarih yok, güncel olup olmadığı bilinmiyor".
+- Başvurusu açık bir ilanın yedek çağrısı, sonuç, mülakat ya da sınav listesi duyuruları başvuru ilanı değildir.
 
 ## Bildirim biçimi
 

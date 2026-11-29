@@ -964,7 +964,7 @@ def acik_ilanlari_yaz():
                 k = json.loads(satir)
             except ValueError:
                 continue
-            if k.get("tur") == "isci":
+            if k.get("tur") == "isci" or k.get("elendi"):
                 continue
             sb = k.get("son_basvuru_iso", "")
             if sb and sb >= bugun_s:
@@ -983,6 +983,68 @@ def acik_ilanlari_yaz():
             f.write(f"- {k.get('tarih')} · {k.get('il') or '-'} · {k.get('tur')} · {k['baslik']} · "
                     f"{k['adres']} (`{k['dosya']}`)\n")
     return len(acik)
+
+
+ESKI_GUN = 30  # metindeki en yeni tarih bundan eskiyse sayfa eski bir duyurudur
+# Başvuru ilanı değil, süreç duyurusu (yedek/sonuç/sınav listesi vb.) olan başlıklar
+SUREC_DESENI = (r"(yedek|sonu[çc]|liste|s[öo]zl[üu] s[ıi]nav(?:[ıi]n?a)? (?:duyuru|sonu|kat[ıi]l|giri[şs]|tarih|yer)|giri[şs] belgesi|m[üu]lakat|nihai|"
+                r"kesinle[şs]en|de[ğg]erlendirme|hak kazanan|kat[ıi]laca|iptal|norm kadro|"
+                r"g[öo]revde y[üu]kselme|[öo]zl[üu]k|naklen|yerle[şs]en|atanan)")
+_TUM_TARIH = re.compile(r"\b(\d{1,2})[./](\d{1,2})[./](20\d\d)\b|\b(\d{1,2})\s+([a-zçğıöşü]+)\s+(20\d\d)\b")
+
+
+def en_yeni_tarih(metin):
+    """Metindeki tüm tarihlerin en yenisi (ISO) ya da ''."""
+    en = ""
+    for m in _TUM_TARIH.finditer(kucuk(metin or "")):
+        if m.group(1):
+            t = _gun_yap(int(m.group(3)), int(m.group(2)), int(m.group(1)))
+        else:
+            ay = AYLAR.get(m.group(5))
+            t = _gun_yap(int(m.group(6)), ay, int(m.group(4))) if ay else ""
+        if t and t <= (bugun() + dt.timedelta(days=400)).isoformat() and t > en:
+            en = t
+    return en
+
+
+def eskileri_isaretle():
+    """Son başvuru tarihi olmayan kayıtları ayıklar: kurum sitelerinin ilk taranışında eski duyurular
+    (ör. 2021 memur ilanı, 2023 SYDV ilanı) ve yedek/sonuç/sınav listeleri 'yeni ilan' gibi görünmesin.
+    Kayda 'elendi' alanı yazılır; açık ilan listesi ve alarm bu kayıtları atlar."""
+    if not os.path.exists(INDEX_DOSYASI):
+        return
+    with open(INDEX_DOSYASI, encoding="utf-8") as f:
+        satirlar = [json.loads(x) for x in f if x.strip()]
+    sinir = (bugun() - dt.timedelta(days=ESKI_GUN)).isoformat()
+    bugun_s = bugun().isoformat()
+    degisen = 0
+    for k in satirlar:
+        if k.get("son_basvuru_iso") or k.get("elendi"):
+            continue
+        neden = ""
+        if re.search(SUREC_DESENI, kucuk(k.get("baslik", ""))):
+            neden = "süreç duyurusu (yedek/sonuç/sınav listesi), başvuru ilanı değil"
+        else:
+            metin = ""
+            yol = k.get("dosya") and (k["dosya"] if os.path.isabs(k["dosya"]) else os.path.join(KOK, k["dosya"]))
+            if yol and os.path.exists(yol):
+                with open(yol, encoding="utf-8") as f:
+                    metin = f.read()
+                metin = re.sub(r"^- alındı:.*$", "", metin, flags=re.M)  # tarama zamanı sayılmasın
+            tahmin = k.get("son_basvuru_tahmini") or ""
+            en = en_yeni_tarih(k.get("baslik", "") + "\n" + metin)
+            if tahmin and tahmin < bugun_s:
+                neden = f"son başvuru (metinden) {tahmin}, geçmiş"
+            elif not tahmin and en and en < sinir:
+                neden = f"eski duyuru (metindeki en yeni tarih {en})"
+        if neden:
+            k["elendi"] = neden
+            degisen += 1
+    if degisen:
+        with open(INDEX_DOSYASI, "w", encoding="utf-8") as f:
+            for k in satirlar:
+                f.write(json.dumps(k, ensure_ascii=False) + "\n")
+        log(f"[eleme] {degisen} kayıt eski/süreç duyurusu olarak işaretlendi")
 
 
 def tarih_tamamla():
@@ -1125,6 +1187,10 @@ def main():
         durumu_yaz(durum)
 
     pc_gorevlerini_yaz()
+    try:
+        eskileri_isaretle()
+    except Exception as e:
+        log(f"[eleme] beklenmeyen hata: {e!r}")
     acik_sayi = acik_ilanlari_yaz()
     gun = bugun().isoformat()
     ozet_kaynak = {}
