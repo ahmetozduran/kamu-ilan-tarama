@@ -13,6 +13,7 @@ Her gün otomatik çalışan kamu ilanı toplayıcısı (GitHub Actions, 06:17 T
 - **Çıktılar:**
   - `ilanlar/`: her ilanın tam metni.
   - `index.jsonl`: her ilan için tek satır özet. Alanlar: `son_basvuru_iso`, `son_basvuru_tahmini` (başlıkta tarih yoksa metinden çıkarılan tahmin; doğrulanmalı, `son_basvuru_iso` boş kalır), `ilan_giris_iso`, `il`, `tur` (kamu/akademik/isci), `ocr_kalite`.
+  - `elenenler.jsonl`: son başvuru tarihi olmayan ve eski olduğu (metindeki en yeni tarih 30 günden eski) ya da süreç duyurusu olduğu (yedek, sonuç, sözlü sınav listesi vb.) anlaşılan kayıtlar. Kurum siteleri ilk tarandığında eski duyurular da düştüğü için bunlar `index.jsonl`'dan buraya taşınır; `elendi` alanı nedeni yazar.
   - `acik_ilanlar.md`: son başvurusu geçmemiş ilanlar ile tarihi okunamamış ilanlar.
   - `ozet/AAAA-AA-GG.md`: o gün yeni bulunanlar ve her kaynağın durumu.
   - `kaynak_durumu.json`: son çalışmada her kaynak açıldı mı, kaç istek atıldı, hangi HTTP kodları döndü.

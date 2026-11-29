@@ -52,6 +52,7 @@ except ImportError:  # Pillow yoksa OCR ön işleme atlanır
 KOK = os.path.dirname(os.path.abspath(__file__))
 DURUM_DOSYASI = os.path.join(KOK, "durum.json")
 INDEX_DOSYASI = os.path.join(KOK, "index.jsonl")
+ELENEN_DOSYASI = os.path.join(KOK, "elenenler.jsonl")  # eski/süreç duyuruları (index dışı)
 KAYNAK_DOSYASI = os.path.join(KOK, "kaynak_durumu.json")
 ACIK_DOSYASI = os.path.join(KOK, "acik_ilanlar.md")
 
@@ -1010,7 +1011,7 @@ def en_yeni_tarih(metin):
 def eskileri_isaretle():
     """Son başvuru tarihi olmayan kayıtları ayıklar: kurum sitelerinin ilk taranışında eski duyurular
     (ör. 2021 memur ilanı, 2023 SYDV ilanı) ve yedek/sonuç/sınav listeleri 'yeni ilan' gibi görünmesin.
-    Kayda 'elendi' alanı yazılır; açık ilan listesi ve alarm bu kayıtları atlar."""
+    Kayda 'elendi' alanı yazılır ve kayıt index'ten elenenler.jsonl'a taşınır."""
     if not os.path.exists(INDEX_DOSYASI):
         return
     with open(INDEX_DOSYASI, encoding="utf-8") as f:
@@ -1041,10 +1042,17 @@ def eskileri_isaretle():
             k["elendi"] = neden
             degisen += 1
     if degisen:
+        # Elenenler index'ten çıkarılıp elenenler.jsonl'a taşınır: haftalık görevler ve alarm index'i
+        # okuduğu için onları hiç görmez; kayıtlar silinmez, gerekirse geri alınabilir.
+        with open(ELENEN_DOSYASI, "a", encoding="utf-8") as f:
+            for k in satirlar:
+                if k.get("elendi"):
+                    f.write(json.dumps(k, ensure_ascii=False) + "\n")
         with open(INDEX_DOSYASI, "w", encoding="utf-8") as f:
             for k in satirlar:
-                f.write(json.dumps(k, ensure_ascii=False) + "\n")
-        log(f"[eleme] {degisen} kayıt eski/süreç duyurusu olarak işaretlendi")
+                if not k.get("elendi"):
+                    f.write(json.dumps(k, ensure_ascii=False) + "\n")
+        log(f"[eleme] {degisen} kayıt eski/süreç duyurusu olarak elenenler.jsonl'a taşındı")
 
 
 def tarih_tamamla():
