@@ -1,5 +1,5 @@
 {
-    "zaman":  "2026-11-27T22:55:34",
+    "zaman":  "2026-11-29T18:21:52",
     "bilgisayar":  "LOGIX",
     "surum":  2,
     "kaynaklar":  {
@@ -10,23 +10,6 @@
                                         }
                   },
     "kariyerkapisi_ilanlar":  [
-                                  {
-                                      "guid":  "224db1dc-e78f-47df-809c-61ede62b9c36",
-                                      "kurumAdi":  "DEVLET TİYATROLARI GENEL MÜDÜRLÜĞÜ",
-                                      "birimAdi":  "PERSONEL VE EĞİTİM DAİRESİ",
-                                      "ilanBaslik":  "DEVLET TİYATROLARI GENEL MÜDÜRLÜĞÜ - GÖREVDE YÜKSELME SINAVI",
-                                      "ilanTipi":  1,
-                                      "ilanTuru":  "Görevde Yükselme ve Unvan Değişikliği İlanları",
-                                      "sonDurumu":  "Aktif",
-                                      "basTarih":  "2026-11-23T00:01:00",
-                                      "bitTarih":  "2026-11-27T23:59:00",
-                                      "onay":  1,
-                                      "onayAciklama":  null,
-                                      "onayDate":  "2026-11-21T21:42:37.61",
-                                      "logo_Path":  "c549128e-91aa-4d30-b1b4-d680d6f06336.png",
-                                      "basvuruLinki":  "",
-                                      "closestIlanStartDate":  "2026-11-30T08:00:00"
-                                  },
                                   {
                                       "guid":  "31b4b404-05cb-4298-9460-1ab3b13b33e8",
                                       "kurumAdi":  "ANADOLU ÜNİVERSİTESİ REKTÖRLÜĞÜ",
@@ -432,6 +415,23 @@
                                       "onayAciklama":  "",
                                       "onayDate":  "2026-11-27T14:28:41.72",
                                       "logo_Path":  "696aa654-bbc6-4c51-9370-987ef5b9f152.png",
+                                      "basvuruLinki":  "",
+                                      "closestIlanStartDate":  "2026-11-30T08:00:00"
+                                  },
+                                  {
+                                      "guid":  "23e7a18e-d4dc-4da0-b402-5048c419dd4f",
+                                      "kurumAdi":  "HAKİMLER VE SAVCILAR KURULU BAŞKANLIĞI",
+                                      "birimAdi":  "GENEL SEKRETERLİK",
+                                      "ilanBaslik":  "HAKİMLER VE SAVCILAR KURULU BAŞKANLIĞI - 8 PERSONEL ALIMI",
+                                      "ilanTipi":  1,
+                                      "ilanTuru":  "B Grubu Memur",
+                                      "sonDurumu":  "Aktif",
+                                      "basTarih":  "2026-12-14T09:00:00",
+                                      "bitTarih":  "2026-12-18T17:00:00",
+                                      "onay":  1,
+                                      "onayAciklama":  "ç",
+                                      "onayDate":  "2026-11-26T11:16:31.513",
+                                      "logo_Path":  "24605582-3f6a-4f6d-b4bc-a12a2182a49c.png",
                                       "basvuruLinki":  "",
                                       "closestIlanStartDate":  "2026-11-30T08:00:00"
                                   },
