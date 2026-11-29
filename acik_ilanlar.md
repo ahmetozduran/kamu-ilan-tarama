@@ -1,8 +1,7 @@
-# Açık ilanlar — 2026-11-28
+# Açık ilanlar — 2026-11-29
 
-## Son başvurusu geçmemiş (229)
+## Son başvurusu geçmemiş (232)
 
-- 2026-11-28 · Aydın · akademik · Fenerbahçe Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · ocr:orta · https://ilan.memurlar.net/ilan/86976/ (`ilanlar/2026-11/memurlar-86976.md`)
 - 2026-11-29 · - · akademik · Üniversitemize Öğretim Üyesi Alınacaktır (15.11.2026 Tarihli) · ocr:dusuk · https://www.beykent.edu.tr/duyurular/detay/universitemize-ogretim-uyesi-alinacaktir-15112026-tarihli (`ilanlar/2026-11/uni-beykent.edu.tr-179fec93c3772624.md`)
 - 2026-11-30 · - · kamu · Milli Saraylar İdaresi Başkanlığı 38 sözleşmeli personel alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86915/ (`ilanlar/2026-11/memurlar-86915.md`)
 - 2026-11-30 · - · kamu · AFAD 20 uzman yardımcısı alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86998/ (`ilanlar/2026-11/memurlar-86998.md`)
@@ -202,6 +201,7 @@
 - 2026-12-14 · - · kamu · 19 Ekim 2026 1416 Bursları Duyurusu · ocr:dusuk · https://www.erciyes.edu.tr/tr/duyuru-detay/34302/1416-burslari-duyurusu (`ilanlar/2026-11/uni-erciyes.edu.tr-6ac705988686e094.md`)
 - 2026-12-14 · - · kamu · 09 Ekim 2026 İran Uyruklu Öğrencilerimizin Öğrenim Ücretleri İle İlgili Duyuru · ocr:dusuk · https://www.erciyes.edu.tr/tr/duyuru-detay/34280/iran-uyruklu-ogrencilerimizin-ogrenim-ucretleri-ile-ilgili-duyuru (`ilanlar/2026-11/uni-erciyes.edu.tr-1a2a506b933fa1fc.md`)
 - 2026-12-14 · - · kamu · 07 Ekim 2026 2026-YKS Kapsamında Spor Bilimleri İçin Özel Yetenek Sınavı (ÖZYES) ile Üniversitemize Yerleşen Öğrenciler İçin Kayıt Duyurusu · ocr:dusuk · https://www.erciyes.edu.tr/tr/duyuru-detay/34276/2026-yks-kapsaminda-spor-bilimleri-icin-ozel-yetenek-sinavi-ozyes-ile-universitemize-yerlesen-ogrenciler-icin-kayit-duyurusu (`ilanlar/2026-11/uni-erciyes.edu.tr-c0e5d8c9f2443c18.md`)
+- 2026-12-14 · İstanbul · akademik · İstanbul Teknik Üniversitesi 54 Öğretim Üyesi Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/istanbul-teknik-universitesi-54-ogretim-uyesi-alimi (`ilanlar/2026-11/memurjet-711a637030704ac3.md`)
 - 2026-12-15 · - · kamu · MEB 15 Bin Öğretmen Alımı Branş Dağılımı Açıklandı · ocr:iyi · https://kariyerbankasi.net/meb-15-bin-ogretmen-alimi-brans-dagilimi-aciklandi/ (`ilanlar/2026-11/kariyerbankasi-b4d937c4f9b5a212.md`)
 - 2026-12-17 · Ankara · kamu · Sosyal Güvenlik Kurumu Personel Alımı 2026 : İş İlanları ve Memur Alımı · ocr:- · https://www.memurjet.com/kurumlar/sosyal-guvenlik-kurumu (`ilanlar/2026-11/memurjet-e8d24d7deb54e012.md`)
 - 2026-12-18 · Ordu · kamu · Karatay Belediyesi 9 Memur Alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86821/ (`ilanlar/2026-11/memurlar-86821.md`)
@@ -212,6 +212,7 @@
 - 2026-12-18 · Ordu · kamu · SGK 50 Memur Alımı Yapacak! Başvuru Şartları ve Sınav Tarihleri · ocr:- · https://kariyerbankasi.net/sgk-50-memur-alimi-yapacak-basvuru-sartlari-ve-sinav-tarihleri/ (`ilanlar/2026-11/kariyerbankasi-1ec1a588ec01949b.md`)
 - 2026-12-18 · - · kamu · SOSYAL GÜVENLİK KURUMU BAŞKANLIĞI - MÜFETTİŞ YARDIMCILIĞI GİRİŞ SINAVI DUYURUSU 2026 · ocr:- · https://kariyerkapisi.gov.tr/isealim (`ilanlar/2026-11/kariyerkapisi-pc-6a34cb10-0ac0-41e0-a094-3ec83e29a644.md`)
 - 2026-12-18 · Tokat · kamu · Tanoba Belediyesi 1 Memur Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/tanoba-belediyesi-1-memur-alimi-2026 (`ilanlar/2026-11/memuralimilanlari-44ae1cda102d3c98.md`)
+- 2026-12-18 · Ankara · kamu · Hâkimler ve Savcılar Kurulu 8 Memur Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/hakimler-ve-savcilar-kurulu-8-memur-alimi (`ilanlar/2026-11/memurjet-1b2121d99734d38e.md`)
 - 2026-12-21 · Ordu · kamu · Savunma Sanayii Başkanlığı 26 sözleşmeli personel alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86963/ (`ilanlar/2026-11/memurlar-86963.md`)
 - 2026-12-21 · - · kamu · Rekabet Kurumu 55 Memur Alımı Yapacak · ocr:- · https://kariyerbankasi.net/rekabet-kurumu-55-memur-alimi-yapacak/ (`ilanlar/2026-11/kariyerbankasi-1a80387fca6a5198.md`)
 - 2026-12-21 · - · kamu · Rekabet Kurumu 55 Rekabet Uzman Yardımcısı Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/rekabet-kurumu-55-rekabet-uzman-yardimcisi-alimi-2026 (`ilanlar/2026-11/memuralimilanlari-5da6897b4d94af13.md`)
@@ -229,10 +230,12 @@
 - 2026-12-30 · Ankara · akademik · Ankara Akademik Kadro İlanları · ocr:- · https://akademiktr.com/ilan/ankara (`ilanlar/2026-11/akademiktr-bdc2956e0c886fdc.md`)
 - 2026-12-31 · Ankara · kamu · Milli Savunma Bakanlığı Personel Alımı 2026 : İş İlanları ve Memur Alımı · ocr:- · https://www.memurjet.com/kurumlar/milli-savunma-bakanligi (`ilanlar/2026-11/memurjet-b5cd30f6ec646d37.md`)
 - 2026-12-31 · - · kamu · Sağlık Bakanlığı 35 Personel Alacak! Başvuru Şartları Açıklandı · ocr:- · https://kariyerbankasi.net/saglik-bakanligi-35-personel-alacak-basvuru-sartlari-aciklandi/ (`ilanlar/2026-11/kariyerbankasi-bf01f0baad85c7e5.md`)
+- 2027-01-08 · Bursa · kamu · Bursa Büyükşehir Belediyesi 90 Zabıta Memuru Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/bursa-buyuksehir-belediyesi-90-zabita-memuru-alimi (`ilanlar/2026-11/memurjet-a7dfacd602a43024.md`)
+- 2027-01-08 · Karaman · kamu · Başyayla Belediye 1 Mühendis Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/basyayla-belediye-1-muhendis-alimi (`ilanlar/2026-11/memurjet-455abf970a8d1ffc.md`)
 - 2027-01-22 · - · kamu · Erasmus+ KA171 (ICM) Programla İlişkili Olmayan Üçüncü Ülkeler ile Doktora Öğrenim Hareketliliği 2026 Projesi İlanı · ocr:dusuk · https://gsu.edu.tr/tr/guncel/duyuru/erasmus-ka171-icm-programla-iliskili-olmayan-ucuncu-ulkeler-ile-doktora-ogrenim-hareketliligi-2026/75786970 (`ilanlar/2026-11/uni-gsu.edu.tr-b0071bacf6434b3d.md`)
 - 2027-12-11 · - · kamu · Erasmus+ Öğrenci Staj Hareketliliği Ek Başvuru İlanı (2025 Kmü Projesi) · ocr:iyi · https://kmu.edu.tr/erasmus/duyuru/49835/erasmus+-ogrenci-staj-hareketliligi-ek-basvuru-ilani-(2025-kmu-projesi)/tr (`ilanlar/2026-11/uni-kmu.edu.tr-78c71e425c991578.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1679)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1692)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · Kastamonu · akademik · Kastamonu Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · https://ilan.memurlar.net/ilan/86343/ (`ilanlar/2026-11/memurlar-86343.md`)
@@ -2127,3 +2130,16 @@ Temin İlanı · https://www.munzur.edu.tr/duyurular/sosyal-tesisler-i-sletme-mu
 - 2026-11-28 · Samsun · kamu · 20 Aralık Çarşamba Vefat ve Taziye Duyurusu 3 Yıl Önce 02 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-22139 (`ilanlar/2026-11/uni-kafkas.edu.tr-58e01d4893c426d1.md`)
 - 2026-11-28 · - · kamu · 27 Kasım Pazartesi Vefat ve Taziye Duyurusu 3 Yıl Önce 03 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21996 (`ilanlar/2026-11/uni-kafkas.edu.tr-4d66f5fa69a648ef.md`)
 - 2026-11-28 · - · kamu · 27 Kasım Pazartesi Vefat ve Taziye Duyurusu 3 Yıl Önce 04 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21995 (`ilanlar/2026-11/uni-kafkas.edu.tr-5493a7464ab8e5bd.md`)
+- 2026-11-29 · - · kamu · kpss ortaöğretim 66 puan aldım · https://www.memurjet.com/forum/b/zx7hm-kpss-ortaogretim-66-puan-aldim (`ilanlar/2026-11/memurjet-33c2adfda3b5435a.md`)
+- 2026-11-29 · Samsun · kamu · Tüm Duyurular > · https://ogu.edu.tr/Web/DuyuruDetay (`ilanlar/2026-11/uni-ogu.edu.tr-964b45a53ca0dffd.md`)
+- 2026-11-29 · - · kamu · Gözden Beyne Açılan Pencere: Alzheimer Hastalığı ve Vasküler Demans Göz Muayenesinden Anlaşılabilir mi? · https://ogu.edu.tr/Web/HaberDetay/2026?tur=AkademikMakale (`ilanlar/2026-11/uni-ogu.edu.tr-eae366f14f7136bd.md`)
+- 2026-11-29 · - · kamu · Sözleşmeli Personel Şube Müdürlüğü · https://personel.ogu.edu.tr/Sayfa/Index/179/sozlesmeli-personel-sube-mudurlugu (`ilanlar/2026-11/uni-ogu.edu.tr-58a05ed13b6b2041.md`)
+- 2026-11-29 · - · akademik · Akademik Personel Şube Müdürlüğü · https://personel.ogu.edu.tr/Icerik/Detay/3 (`ilanlar/2026-11/uni-ogu.edu.tr-b58922b41fa4a2da.md`)
+- 2026-11-29 · - · akademik · Akademik Personel Pasaport Talep Formları · https://personel.ogu.edu.tr/Sayfa/Index/192/akademik-personel-pasaport-talep-formlari (`ilanlar/2026-11/uni-ogu.edu.tr-c02ad09860a6bd70.md`)
+- 2026-11-29 · - · kamu · Sözleşmeliden Kadroya Geçiş Belgeleri · https://personel.ogu.edu.tr/Sayfa/Index/210/sozlesmeliden-kadroya-gecis-belgeleri (`ilanlar/2026-11/uni-ogu.edu.tr-6ca2f277770a9e99.md`)
+- 2026-11-29 · - · akademik · Akademik İlanlar · https://personel.ogu.edu.tr/Sayfa/Index/171/akademik-ilanlar (`ilanlar/2026-11/uni-ogu.edu.tr-bd1feff954513f62.md`)
+- 2026-11-29 · - · kamu · Sözleşmeli Personel İlanları · https://personel.ogu.edu.tr/Sayfa/Index/173/sozlesmeli-personel-ilanlari (`ilanlar/2026-11/uni-ogu.edu.tr-8d261304ed6d75cf.md`)
+- 2026-11-29 · Samsun · kamu · Teslim Edilmesi Gereken Belgeler · https://personel.ogu.edu.tr/Duyuru/Detay/1374/4b-sozlesmeli-personel-4yedek-aday-cagri-duyurusu (`ilanlar/2026-11/uni-ogu.edu.tr-ec29360172056185.md`)
+- 2026-11-29 · - · kamu · 17 Kasım 2026, Salı 2. Grup Arşiv Araştırması Tamamlanan Sözleşmeli Personel Hakkında Duyuru · https://personel.ogu.edu.tr/Duyuru/Detay/1372/2-grup-arsiv-arastirmasi-tamamlanan-sozlesmeli-personel-hakkinda-duyuru (`ilanlar/2026-11/uni-ogu.edu.tr-dd4a90436fb8abdb.md`)
+- 2026-11-29 · - · kamu · Teslim Edilmesi Gereken Belgeler · https://personel.ogu.edu.tr/Duyuru/Detay/1371/4b-sozlesmeli-personel-3-yedek-aday-cagri-duyurusu (`ilanlar/2026-11/uni-ogu.edu.tr-8f24da4bcb2b6f0d.md`)
+- 2026-11-29 · - · akademik · ÖĞRETİM ÜYESİ ATAMA JÜRİLERİNDE GÖREV ALAN ÖĞRETİM ÜYELERİ İÇİN BİLGİ FORMU · https://personel.ogu.edu.tr/Haber/Detay/5/ogretim-uyesi-atama-jurilerinde-gorev-alan-ogretim-uyeleri-icin-bilgi-formu (`ilanlar/2026-11/uni-ogu.edu.tr-0348920bff8f0bf8.md`)
