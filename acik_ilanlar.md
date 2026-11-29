@@ -1,6 +1,6 @@
 # Açık ilanlar — 2026-11-29
 
-## Son başvurusu geçmemiş (250)
+## Son başvurusu geçmemiş (251)
 
 - 2026-11-29 · - · akademik · Üniversitemize Öğretim Üyesi Alınacaktır (15.11.2026 Tarihli) · ocr:dusuk · https://www.beykent.edu.tr/duyurular/detay/universitemize-ogretim-uyesi-alinacaktir-15112026-tarihli (`ilanlar/2026-11/uni-beykent.edu.tr-179fec93c3772624.md`)
 - 2026-11-30 · - · kamu · Milli Saraylar İdaresi Başkanlığı 38 sözleşmeli personel alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86915/ (`ilanlar/2026-11/memurlar-86915.md`)
@@ -79,6 +79,7 @@
 - 2026-12-06 · Trabzon · kamu · DOĞU KARADENİZ KALKINMA AJANSI - PERSONEL ALIM İLANI-2026 · ocr:- · https://kariyerkapisi.gov.tr/isealim (`ilanlar/2026-11/kariyerkapisi-pc-35749108-46fb-4b62-bc89-3700f1525802.md`)
 - 2026-12-06 · - · kamu · ADLİ TIP KURUMU BAŞKANLIĞI - 2026/2 SÖZLEŞMELİ PERSONEL ALIM İLANI · ocr:- · https://kariyerkapisi.gov.tr/isealim (`ilanlar/2026-11/kariyerkapisi-pc-dc97ce1e-dce0-408a-a785-682c4656435e.md`)
 - 2026-12-06 · Ordu · kamu · Adli Tıp Kurumu 181 Sözleşmeli Personel Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/adli-tip-kurumu-181-sozlesmeli-personel-alimi-2026 (`ilanlar/2026-11/memuralimilanlari-d5c68bdee06691db.md`)
+- 2026-12-06 · - · kamu · Adli Tıp Kurumu 181 Personel Alımı Başvuruları Başlıyor · ocr:- · https://kariyerbankasi.net/adli-tip-kurumu-181-personel-alimi-basvurulari-basliyor/ (`ilanlar/2026-11/kariyerbankasi-393b59b7343abc4f.md`)
 - 2026-12-07 · - · kamu · Jandarma Genel Komutanlığı 9000 Uzman Erbaş Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/jandarma-genel-komutanligi-9000-uzman-erbas-alimi (`ilanlar/2026-11/memurjet-2588009225a9f8a9.md`)
 - 2026-12-07 · Ankara · kamu · Jandarma Genel Komutanlığı Personel Alımı 2026 : İş İlanları ve Memur Alımı · ocr:- · https://www.memurjet.com/kurumlar/jandarma-genel-komutanligi (`ilanlar/2026-11/memurjet-cad5857fa31ca4fd.md`)
 - 2026-12-07 · Antalya · akademik · Antalya Akademik Kadro İlanları · ocr:- · https://akademiktr.com/ilan/antalya (`ilanlar/2026-11/akademiktr-e8b457a556e0cd70.md`)
@@ -253,7 +254,7 @@
 - 2027-01-22 · - · kamu · Erasmus+ KA171 (ICM) Programla İlişkili Olmayan Üçüncü Ülkeler ile Doktora Öğrenim Hareketliliği 2026 Projesi İlanı · ocr:dusuk · https://gsu.edu.tr/tr/guncel/duyuru/erasmus-ka171-icm-programla-iliskili-olmayan-ucuncu-ulkeler-ile-doktora-ogrenim-hareketliligi-2026/75786970 (`ilanlar/2026-11/uni-gsu.edu.tr-b0071bacf6434b3d.md`)
 - 2027-12-11 · - · kamu · Erasmus+ Öğrenci Staj Hareketliliği Ek Başvuru İlanı (2025 Kmü Projesi) · ocr:iyi · https://kmu.edu.tr/erasmus/duyuru/49835/erasmus+-ogrenci-staj-hareketliligi-ek-basvuru-ilani-(2025-kmu-projesi)/tr (`ilanlar/2026-11/uni-kmu.edu.tr-78c71e425c991578.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1742)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1749)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · Kastamonu · akademik · Kastamonu Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · https://ilan.memurlar.net/ilan/86343/ (`ilanlar/2026-11/memurlar-86343.md`)
@@ -2211,3 +2212,10 @@ Temin İlanı · https://www.munzur.edu.tr/duyurular/sosyal-tesisler-i-sletme-mu
 - 2026-11-29 · - · kamu · 26 Haziran Pazartesi Vefat ve Taziye Duyurusu 3 Yıl Önce 14 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21038 (`ilanlar/2026-11/uni-kafkas.edu.tr-65823c6c6f5778f1.md`)
 - 2026-11-29 · Samsun · kamu · 14 Haziran Çarşamba Vefat ve Taziye Duyurusu 3 Yıl Önce 15 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-20985 (`ilanlar/2026-11/uni-kafkas.edu.tr-79986574b3b708d0.md`)
 - 2026-11-29 · - · kamu · 12 Haziran Pazartesi Vefat ve Taziye Duyurusu 3 Yıl Önce 16 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-20963 (`ilanlar/2026-11/uni-kafkas.edu.tr-5ee8c1bd646d7a46.md`)
+- 2026-11-29 · - · kamu · Gelir İdaresi Başkanlığı 138 sözleşmeli personel alacak · https://uzmanpara.milliyet.com.tr/uzmanpara/gelir-idaresi-baskanligi-138-sozlesmeli-personel-alacak-7710213 (`ilanlar/2026-11/milliyet-59613da2d0652234.md`)
+- 2026-11-29 · - · akademik · SİVRİHİSAR MESLEK YÜKSEKOKULU/MAKİNE VE METAL TEKNOLOJİLERİ/MAKİNE PR.  ÖĞRETİM GÖREVLİSİ · https://personel.ogu.edu.tr/Storage/PersonelDaireBaskanligi/Uploads/S%C4%B0VR%C4%B0H%C4%B0SAR-MAK%C4%B0NE.pdf (`ilanlar/2026-11/uni-ogu.edu.tr-cd423708595843ef.md`)
+- 2026-11-29 · - · akademik · SİVRİHİSAR MESLEK YÜKSEKOKULU/BİLGİSAYAR TEKNOLOJİLERİ/BİLGİSAYAR PROGRAMCILIĞI PR. ÖĞRETİM GÖREVLİSİ · https://personel.ogu.edu.tr/Storage/PersonelDaireBaskanligi/Uploads/Svr_bilgisayar(1).pdf (`ilanlar/2026-11/uni-ogu.edu.tr-44e7acfa12492e73.md`)
+- 2026-11-29 · - · akademik · TIP FAKÜLTESİ/CERRAHİ TIP BİLİMLERİ/KALP VE DAMAR CERRAHİSİ ABD ÖĞRETİM GÖREVLİSİ · https://personel.ogu.edu.tr/Storage/PersonelDaireBaskanligi/Uploads/kalpdamar.pdf (`ilanlar/2026-11/uni-ogu.edu.tr-12830bbbf5d75dda.md`)
+- 2026-11-29 · - · akademik · TIP FAKÜLTESİ/DAHİLİ TIP BİLİMLERİ/ADLİ TIP ABD ÖĞRETİM GÖREVLİSİ · https://personel.ogu.edu.tr/Storage/PersonelDaireBaskanligi/Uploads/Adli-t%C4%B1p.pdf (`ilanlar/2026-11/uni-ogu.edu.tr-c83c213a53af42d8.md`)
+- 2026-11-29 · - · akademik · TIP FAKÜLTESİ/DAHİLİ TIP BİLİMLERİ/RUH SAĞLIĞI VE HASTALIKLARI ABD ÖĞRETİM GÖREVLİSİ · https://personel.ogu.edu.tr/Storage/PersonelDaireBaskanligi/Uploads/ruh_sagligi.pdf (`ilanlar/2026-11/uni-ogu.edu.tr-63eec7cc829b8f1e.md`)
+- 2026-11-29 · - · akademik · TIP FAKÜLTESİ/CERRAHİ TIP BİLİMLERİ/ÇOCUK CERRAHİSİ ABD ÖĞRETİM GÖREVLİSİ · https://personel.ogu.edu.tr/Storage/PersonelDaireBaskanligi/Uploads/cocuk(1).pdf (`ilanlar/2026-11/uni-ogu.edu.tr-8ace323daf129101.md`)
