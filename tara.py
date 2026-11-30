@@ -81,7 +81,12 @@ ENGELLI_ALANLAR = [
     "turkiye.gov.tr",
 ]
 
-# Liste sayfaları: (kaynak adı, adres, bağlantı süzgeci)
+MEB_DUYURU_DESENI = (r"(akademi|haz[ıi]rl[ıi]k e[ğg]itimi|s[öo]zle[şs]meli [öo]ğretmen|[öo]ğretmen ata|ags|"
+                     r"kontenjan|[üu]cretli [öo]ğretmen|personel al[ıi]m|s[öo]zle[şs]meli personel|uzman yard[ıi]mc|"
+                     r"s[ıi]nav duyuru|ba[şs]vuru)")
+MEB_HARIC = (r"(yer de[ğg]i[şs]tir|il i[çc]i|iller aras[ıi]|mazeret|norm kadro|y[öo]netici g[öo]revlendir|bilsem|"
+             r"[öo]ğrenci|lgs|bursluluk|ders kitab|sonu[çc]lar[ıi] a[çc][ıi]kland|tebrik|ziyaret)")
+# Liste sayfaları: (kaynak adı, adres, bağlantı süzgeci[, hariç deseni])
 # Süzgeç: bağlantı metninde ya da adresinde geçmesi gereken desen.
 ILAN_DESENI = (r"(al[ıi]m|alacak|al[ıi]nacak|personel|memur|s[öo]zle[şs]meli|uzman|kadro|"
                r"ilan|[öo]ğretim|ara[şs]t[ıi]rma g[öo]revlisi|bili[şs]im|m[üu]fetti[şs]|denetç)")
@@ -92,6 +97,13 @@ LISTE_SAYFALARI = [
     ("bigpara", "https://bigpara.hurriyet.com.tr/haberleri/kamu-personeli", ILAN_DESENI),
     # resmî: Cumhurbaşkanlığı SBB kamu personeli alım ilanları (LogiX 30.11.2026; GitHub'dan açılmazsa PC okur)
     ("kamuilan-sbb", "https://kamuilan.sbb.gov.tr/", ILAN_DESENI),
+    # MEB: Millî Eğitim Akademisi hazırlık eğitimi, sözleşmeli öğretmen ve personel alım duyuruları
+    # (30.11.2026 denetimi: LogiX'in MEB-AGS puanı var; duyurular personel.meb.gov.tr ve akademi.meb.gov.tr'de)
+    ("meb-personel", "https://personel.meb.gov.tr/", MEB_DUYURU_DESENI, MEB_HARIC),
+    ("meb-akademi", "https://akademi.meb.gov.tr/", MEB_DUYURU_DESENI, MEB_HARIC),
+    ("meb-haber", "https://www.meb.gov.tr/", MEB_DUYURU_DESENI, MEB_HARIC),
+    # Türkiye Maarif Vakfı: yurt içi/dışı öğretmen havuzu ilanları
+    ("maarif", "https://turkiyemaarif.org/", r"([öo]ğretmen|e[ğg]itimci|istihdam|ilan|ba[şs]vuru|havuz|kariyer)", None),
     # ilan toplayıcı siteler (ana sayfa)
     ("memurjet", "https://www.memurjet.com/", ILAN_DESENI),
     ("kariyerbankasi", "https://kariyerbankasi.net/", ILAN_DESENI),
@@ -188,6 +200,7 @@ KARADENIZ_ILLER = [("Giresun", "giresun"), ("Samsun", "samsun"), ("Trabzon", "tr
                    ("Amasya", "amasya"), ("Tokat", "tokat"), ("Rize", "rize"),
                    ("Gümüşhane", "gumushane"), ("Sinop", "sinop"), ("Sivas", "sivas"),
                    ("Bayburt", "bayburt"), ("Çorum", "corum")]
+KARADENIZ_IL_ADLARI = {il for il, _ in KARADENIZ_ILLER}
 OZEL_IDARELI = ["giresun", "amasya", "tokat", "rize", "gumushane", "sinop", "sivas", "bayburt", "corum"]
 BUYUK_ILCELER = {
     "Samsun": ["atakum", "ilkadim", "canik", "tekkekoy", "bafra", "carsamba", "terme", "vezirkopru", "havza"],
@@ -217,6 +230,10 @@ YEREL_HARIC = (r"(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis kara
                r"e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|"
                r"sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)")
 YEREL_LINK_LIMIT = 8
+# Halk Eğitim Merkezi duyuruları (30.11.2026 denetimi): ücretli usta öğretici başvuruları her yıl Ağustos'ta
+# e-Yaygın'dan alınır, dönem dışı ihtiyaç ilanları HEM sitelerinde yayımlanır.
+HEM_DESENI = (r"(usta [öo]ğretici|[üu]cretli [öo]ğretmen|kurs [öo]ğretmen|e[ğg]itici ihtiya|e-yayg[ıi]n|"
+              rf"^(?=.*(matematik|[öo]ğretmen|e[ğg]itmen|e[ğg]itici|usta))(?=.*{YEREL_EYLEM}))")
 
 
 def _yerel_listesi():
@@ -228,7 +245,9 @@ def _yerel_listesi():
         k.append(("Ordu", "belediye", f"{d}.bel.tr", PERSONEL_DESENI))
         k.append(("Ordu", "kaymakamlik", f"{d}.gov.tr", PERSONEL_DESENI))
         k.append(("Ordu", "mem", f"{d}.meb.gov.tr", MEM_DESENI))
+        k.append(("Ordu", "hem", f"{d}hem.meb.k12.tr", HEM_DESENI))
     for il, d in KARADENIZ_ILLER:
+        k.append((il, "hem", f"{d}hem.meb.k12.tr", HEM_DESENI))
         k.append((il, "belediye", f"{d}.bel.tr", PERSONEL_DESENI))
         k.append((il, "valilik", f"{d}.gov.tr", PERSONEL_DESENI))
         k.append((il, "mem", f"{d}.meb.gov.tr", MEM_DESENI))
@@ -299,15 +318,35 @@ PC_GOREVLERI = [{
     **_ILANGOV_ARAMA("Matematik", "matematik", 20)}, {
     **_ILANGOV_ARAMA("%C3%B6%C4%9Fretim%20g%C3%B6revlisi", "ogretim-gorevlisi", 15)}, {
     **_ILANGOV_ARAMA("%C3%B6%C4%9Fretmen", "ogretmen", 15)}]
+for _g in PC_GOREVLERI:
+    _g.setdefault("oncelik", 1)
+
+# Ordu Üniversitesi (LogiX'e en yakın üniversite) GitHub'dan (yurt dışı) hiç açılmıyor: 30.11.2026 denetimi.
+# Personel Daire Başkanlığı (tüm ilanlar ve sonuçlar), Fatsa MYO, Ünye MYO ve ana sayfa bilgisayardan okunur.
+ODU_BIRIMLERI = [("odu-pdb", "https://pdb.odu.edu.tr/"), ("odu-fatsa-myo", "https://fmyo.odu.edu.tr/"),
+                 ("odu-unye-myo", "https://umyo.odu.edu.tr/"), ("odu-ana", "https://www.odu.edu.tr/")]
+for _ad, _url in ODU_BIRIMLERI:
+    PC_GOREVLERI.append({"anahtar": _ad, "url": [_url], "href_deseni": "", "haric": "",
+                         "baglanti_deseni": r"(ilan|al[ıi]m|[öo]ğretim (g[öo]revlisi|eleman|[üu]yesi)|akademik personel|"
+                                            r"s[öo]zle[şs]meli|personel al|kadro|ders [üu]cret|2547|31\. madde|50/d)",
+                         "limit": 10, "ek": {"il": "Ordu"}, "oncelik": 1})
+# Kariyer Kapısı ilan ayrıntıları (liste API'si yalnızca başlık ve tarih veriyor): ana sayfadaki "İlana Git"
+# bağlantıları Edge ile açılır. Bağlantı biçimi bilinmediği için GUID içeren her bağlantı denenir.
+PC_GOREVLERI.append({"anahtar": "kariyerkapisi-detay", "url": ["https://isealimkariyerkapisi.cbiko.gov.tr/"],
+                     "href_deseni": r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}",
+                     "baglanti_deseni": "", "haric": "", "limit": 15, "ek": {}, "oncelik": 1})
 
 
-def pc_gorev_ekle(anahtar, urller, desen, haric, limit, ek=None):
+def pc_gorev_ekle(anahtar, urller, desen, haric, limit, ek=None, tum_url=False):
     if kaynak[anahtar]["robots"]:
-        return   # robots.txt yasaklıyorsa bilgisayardan da açılmaz
+        return   # robots.txt gerçekten yasaklıyorsa bilgisayardan da açılmaz
     if any(g["anahtar"] == anahtar for g in PC_GOREVLERI):
         return
+    il = (ek or {}).get("il", "")
+    oncelik = 2 if il == "Ordu" else (3 if il in KARADENIZ_IL_ADLARI else 5)
     PC_GOREVLERI.append({"anahtar": anahtar, "url": urller, "href_deseni": "", "baglanti_deseni": desen,
-                         "haric": haric or "", "limit": limit, "ek": ek or {}})
+                         "haric": haric or "", "limit": limit, "ek": ek or {}, "tum_url": tum_url,
+                         "oncelik": oncelik})
 
 ILLER = ["Adana", "Adıyaman", "Afyonkarahisar", "Ağrı", "Aksaray", "Amasya", "Ankara", "Antalya",
          "Ardahan", "Artvin", "Aydın", "Balıkesir", "Bartın", "Batman", "Bayburt", "Bilecik",
@@ -363,6 +402,9 @@ def engelli_mi(url):
     return any(host == d or host.endswith("." + d) for d in ENGELLI_ALANLAR)
 
 
+ROBOTS_ULASILAMADI = object()
+
+
 def robots_izin(url):
     p = urlparse(url)
     kok = f"{p.scheme}://{p.netloc}"
@@ -371,16 +413,27 @@ def robots_izin(url):
         try:
             r = oturum.get(kok + "/robots.txt", timeout=ZAMAN_ASIMI)
             if r.status_code >= 500:
-                rp = None                      # okunamadı -> girme
+                rp = ROBOTS_ULASILAMADI        # okunamadı -> girme (ama yasak sayma)
             elif r.status_code >= 400:
                 rp.parse([])                   # robots yok -> serbest (RFC 9309)
             else:
                 rp.parse(r.text.splitlines())
         except requests.RequestException:
-            rp = None
+            rp = ROBOTS_ULASILAMADI
         _robots[kok] = rp
     rp = _robots[kok]
+    if rp is ROBOTS_ULASILAMADI:
+        return False
     return bool(rp and rp.can_fetch(UA, url))
+
+
+def robots_ulasilamadi(url):
+    """robots.txt'ye hiç ulaşılamadıysa (yurt dışı engeli, zaman aşımı, 5xx) True.
+    Bu durum 'yasak' değildir: site GitHub'dan açılmıyor demektir; bilgisayar okuyucusu Türkiye'den
+    robots.txt'yi kendisi okuyup karar verir (30.11.2026 denetimi: odu.edu.tr, ulubey.meb.gov.tr vb.
+    bu yüzden hiç taranmıyordu)."""
+    p = urlparse(url)
+    return _robots.get(f"{p.scheme}://{p.netloc}") is ROBOTS_ULASILAMADI
 
 
 def getir(url, kaynak_adi=None):
@@ -391,9 +444,15 @@ def getir(url, kaynak_adi=None):
         log("  atlandı (engelli alan):", url)
         return None
     if not robots_izin(url):
-        log("  atlandı (robots):", url)
-        if k is not None:
-            k["robots"] += 1
+        if robots_ulasilamadi(url):
+            log("  atlandı (robots.txt'ye ulaşılamadı, site erişilemez):", url)
+            if k is not None:
+                k["hata"] += 1
+                k["ulasilamadi"] = k.get("ulasilamadi", 0) + 1
+        else:
+            log("  atlandı (robots):", url)
+            if k is not None:
+                k["robots"] += 1
         return None
     host = urlparse(url).hostname or ""
     gecen = time.time() - _son_istek.get(host, 0)
@@ -544,6 +603,7 @@ def son_tarihleri_duzelt(durum=None):
         if adaylar:
             k["son_basvuru_kaynak_tarihi"] = sb
             k["son_basvuru_iso"] = adaylar[-1]
+            k["guncellendi"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
             degisen += 1
             # Kapanmış sanıldığı için tablo OCR'ı atlanmışsa yeniden okunsun
             if (durum is not None and k.get("kaynak") == "memurlar" and k.get("ocr_kalite") == "atlandi"
@@ -819,6 +879,48 @@ def memurlar(durum):
         f"{len(durum['memurlar_tekrar'])} numara sonraki tura kaldı")
 
 
+MEMURLAR_BOSLUK_PENCERE = 600   # son N numara içindeki boşluklar
+MEMURLAR_BOSLUK_LIMIT = 40      # bir çalışmada en fazla kaç boşluk denensin
+
+
+def memurlar_bosluklar(durum):
+    """Taranırken 404 dönen numaralar daha sonra yayımlanabiliyor (30.11.2026 denetimi: 86301-87120 arasında
+    13 boşluk vardı). Son MEMURLAR_BOSLUK_PENCERE numaradaki boşluklar günde bir kez yeniden denenir."""
+    ad = "memurlar"
+    son = durum.get("memurlar_son")
+    if not son:
+        return
+    bilinen = set()
+    for dosya in (INDEX_DOSYASI, ELENEN_DOSYASI):
+        if os.path.exists(dosya):
+            with open(dosya, encoding="utf-8") as f:
+                for x in f:
+                    try:
+                        k = json.loads(x)
+                    except ValueError:
+                        continue
+                    if k.get("kaynak") == ad and k.get("ilan_no"):
+                        bilinen.add(int(k["ilan_no"]))
+    bugun_s = bugun().isoformat()
+    kontrol = durum.get("memurlar_bosluk_kontrol", {})
+    alt = max(MEMURLAR_BASLANGIC + 1, son - MEMURLAR_BOSLUK_PENCERE)
+    adaylar = [n for n in range(alt, son) if n not in bilinen and kontrol.get(str(n)) != bugun_s]
+    yeni = 0
+    for n in adaylar[-MEMURLAR_BOSLUK_LIMIT:]:
+        if sure_bitti(MEMURLAR_PAY + 0.08):
+            break
+        sonuc = memurlar_tek(n)
+        if sonuc is None:
+            continue           # erişim hatası: yarın değil, sonraki çalışmada yeniden
+        kontrol[str(n)] = bugun_s
+        if sonuc is True:
+            yeni += 1
+            log(f"[memurlar] boşluk {n}: geç yayımlanmış ilan bulundu ve kaydedildi")
+    durum["memurlar_bosluk_kontrol"] = {a: v for a, v in kontrol.items() if int(a) >= alt}
+    if adaylar:
+        log(f"[memurlar] boşluk denetimi: {len(adaylar)} boş numara, {yeni} geç yayımlanan ilan")
+
+
 def memurlar_tek(n):
     """True: kaydedildi, False: ilan yok, None: hata (sonra tekrar denenmeli)."""
     ad = "memurlar"
@@ -901,6 +1003,7 @@ def memurlar_yeniden_ocr(durum):
         for k in satirlar:
             if k.get("kaynak") == ad and str(k.get("ilan_no")) == str(n):
                 k["ocr_kalite"] = etiket
+                k["guncellendi"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
                 yol = os.path.join(KOK, k["dosya"])
                 if os.path.exists(yol):
                     with open(yol, encoding="utf-8") as f:
@@ -921,24 +1024,30 @@ def memurlar_yeniden_ocr(durum):
 # ---------------------------------------------------------------- 2) liste sayfaları
 def liste_sayfalari(durum):
     gorulen = set(durum.get("gorulen", []))
-    for ad, ana, desen in LISTE_SAYFALARI:
+    for oge in LISTE_SAYFALARI:
+        ad, ana, desen = oge[:3]
+        haric = oge[3] if len(oge) > 3 else None
         if sure_bitti(0.60):
             kaynak[ad]["not"] = "süre bütçesi doldu, atlandı"
             continue
         r = getir(ana, ad)
         if r is None or r.status_code != 200:
             kaynak[ad]["not"] = kaynak[ad]["not"] or "liste sayfası açılmadı"
-            pc_gorev_ekle(ad, [ana], desen, None, 20)
+            pc_gorev_ekle(ad, [ana], desen, haric, 20)
             continue
         soup = BeautifulSoup(r.text, "html.parser")
-        host = urlparse(r.url).hostname
+        kok_alan = kurum_alani(urlparse(r.url).hostname or "")
         adaylar = []
         for a in soup.find_all("a", href=True):
             u = urljoin(r.url, a["href"]).split("#")[0]
             yazi = a.get_text(" ", strip=True)
-            if urlparse(u).hostname != host or u.rstrip("/") == ana.rstrip("/"):
+            uh = urlparse(u).hostname or ""
+            if not (uh == kok_alan or uh.endswith("." + kok_alan)) or u.rstrip("/") == ana.rstrip("/"):
                 continue
-            if len(yazi) < 15 or not (re.search(desen, yazi, re.I) or re.search(desen, u, re.I)):
+            yk = kucuk(yazi)   # Türkçe 'İ/I' büyük harfleri için önce küçült
+            if len(yazi) < 15 or not (re.search(desen, yk, re.I) or re.search(desen, kucuk(u), re.I)):
+                continue
+            if haric and re.search(haric, yk, re.I):
                 continue
             h = hashlib.sha1(u.encode()).hexdigest()[:16]
             if h in gorulen or any(h == x[2] for x in adaylar):
@@ -970,6 +1079,16 @@ def liste_sayfalari(durum):
 
 
 # ---------------------------------------------------------------- 3) kurum sayfaları (üniversite + yerel)
+def kurum_alani(host):
+    """'personel.meb.gov.tr' -> 'meb.gov.tr', 'www.memurjet.com' -> 'memurjet.com' (aynı kurumun alt alanları)."""
+    parca = host.lower().split(".")
+    if len(parca) >= 3 and ".".join(parca[-2:]) in ("gov.tr", "edu.tr", "org.tr", "bel.tr", "k12.tr", "com.tr",
+                                                    "net.tr", "av.tr", "pol.tr", "tsk.tr"):
+        return ".".join(parca[-3:]) if not (len(parca) >= 4 and parca[-3] == "meb" and parca[-2] == "k12") \
+            else ".".join(parca[-4:])
+    return ".".join(parca[-2:])
+
+
 def _baglanti_topla(r, alan, desen, haric, gorulen, adaylar):
     soup = BeautifulSoup(r.text, "html.parser")
     for a in soup.find_all("a", href=True):
@@ -1037,8 +1156,8 @@ def universiteler(durum):
             _baglanti_topla(r, alan, UNI_DESENI, UNI_HARIC, gorulen, adaylar)
         if not acilan:
             kaynak[ad]["not"] = "ana/personel sayfası açılmadı"
-            pc_gorev_ekle(ad, ["https://" + k.format(d=alan) for k in UNI_ALT_ALANLAR],
-                          UNI_DESENI, UNI_HARIC, UNI_LINK_LIMIT, {"il": il} if il else {})
+            pc_gorev_ekle(ad, ["https://" + k.format(d=alan) for k in UNI_ALT_ALANLAR if not k.endswith("/tr")],
+                          UNI_DESENI, UNI_HARIC, UNI_LINK_LIMIT, {"il": il} if il else {}, tum_url=True)
             continue
         log(f"[{ad}] {len(adaylar)} yeni bağlantı")
         if not adaylar:
@@ -1089,7 +1208,21 @@ def yerel_kurumlar(durum):
 _MATEMATIK = re.compile(r"matemati[kğ]")
 _DUZ_LISANS = re.compile(r"herhangi bir (?:lisans|bölüm|alan|fakülte|yükseköğretim)|"
                          r"bölüm (?:ayrımı|şartı) (?:yapılmaksızın|gözetilmeksizin|aranmaksızın|aranmamaktadır|yoktur)|"
-                         r"tüm lisans (?:programlarından|bölümlerinden)|her lisans programından|\b4001\b")
+                         r"(?:tüm|bütün) lisans (?:programlarından|bölümlerinden)|her lisans programından|"
+                         r"(?:en az )?(?:4|dört) yıllık (?:lisans|fakülte|yüksekokul)|\b4001\b")
+# Öğretmen / eğitmen / usta öğretici / SYDV (belediye kursları, HEM, ücretli öğretmenlik, SYDV personeli);
+# işçi statüsündeki ilanlar da dahil (belediye şirketi öğretmenleri İŞKUR'dan 'işçi' olarak ilan ediliyor)
+_OGRETMEN = re.compile(r"[öo]ğretmen(?!evi|ler g[üu]n)|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğretici|"
+                       r"e[ğg]itici (?:personel|al[ıi]m)|sosyal yard[ıi]m ve inceleme|sydv|"
+                       r"sosyal yard[ıi]mla[şs]ma ve dayan[ıi][şs]ma vakf")
+_OGRETMEN_EYLEM = re.compile(r"al[ıi]m|al[ıi]nacak|alacak|ba[şs]vuru|istihdam|aran[ıi]yor|ihtiya[çc]|"
+                             r"g[öo]revlendirilmek|i[şs]e al|kurs a[çc]")
+_OGRETMEN_HARIC = re.compile(r"kutlama|mesaj|anma|ziyaret|jest|tebrik|[öo]ğretmenler g[üu]n|program[ıi] d[üu]zenlen")
+_GUCLU_BAGLAM = ("lisans", "mezun", "öğretim görevlisi", "öğr. gör", "kadro", "şart", "unvan", "pozisyon", "branş")
+_KURUM_SON = {"üniversitesi", "belediyesi", "bakanlığı", "başkanlığı", "müdürlüğü", "kurumu", "ajansı",
+              "valiliği", "kaymakamlığı", "vakfı", "idaresi", "komutanlığı", "kurulu", "enstitüsü", "birliği",
+              "akademisi", "rektörlüğü", "şirketi", "a.ş", "aş"}
+_KAYNAK_ONCELIK = ["memurlar", "akademiktr", "memuralimilanlari", "kariyerbankasi", "memurjet", "ilangovtr-pc"]
 
 
 def _alinti(metin, bas, son, pay=90):
@@ -1097,64 +1230,131 @@ def _alinti(metin, bas, son, pay=90):
     return " ".join(metin[max(0, bas - pay):son + pay].split())
 
 
+def ilan_anahtari(k):
+    """Aynı ilanın farklı sitelerdeki kopyalarını gruplamak için (kurum adı, son başvuru) anahtarı.
+    Tarihsiz kayıtlar gruplanmaz."""
+    sb = k.get("son_basvuru_iso") or ""
+    if not sb:
+        return None
+    kel = re.sub(r"[^a-zçğıöşü0-9 ]", " ", kucuk(k.get("baslik", ""))).split()
+    kurum = []
+    for w in kel:
+        if w.isdigit():
+            break
+        kurum.append(w)
+        if w in _KURUM_SON or len(kurum) >= 4:
+            break
+    return (" ".join(kurum), sb) if kurum else None
+
+
+def _grupla(liste):
+    """[(kayıt, alıntı)] -> [(temsilci, alıntı, [kopyalar])]; temsilci resmî metni en iyi veren kaynaktan seçilir."""
+    gruplar, sira = {}, []
+    for k, alinti in liste:
+        a = ilan_anahtari(k) or ("#", k.get("adres"))
+        if a not in gruplar:
+            gruplar[a] = []
+            sira.append(a)
+        gruplar[a].append((k, alinti))
+    sonuc = []
+    for a in sira:
+        uyeler = sorted(gruplar[a], key=lambda x: _KAYNAK_ONCELIK.index(x[0].get("kaynak"))
+                        if x[0].get("kaynak") in _KAYNAK_ONCELIK else len(_KAYNAK_ONCELIK))
+        sonuc.append((uyeler[0][0], uyeler[0][1], [u[0] for u in uyeler[1:]]))
+    return sonuc
+
+
+def _ag_yaz(f, baslik, aciklama, ogeler):
+    f.write(f"## {baslik} ({len(ogeler)} ilan)\n\n{aciklama}\n\n")
+    for k, alinti, kopyalar in ogeler:
+        isaret = " · GÜNCELLENDİ " + k["guncellendi"][:16] if k.get("guncellendi") else ""
+        f.write(f"- {k.get('son_basvuru_iso') or 'tarih yok'} · {k.get('il') or '-'} · {k.get('tur')} · "
+                f"{k['baslik']} · {k['adres']} (`{k['dosya']}`){isaret}\n  > {alinti}\n")
+        if kopyalar:
+            f.write("  kopyalar: " + "; ".join(f"{c.get('kaynak')} `{c['dosya']}`" for c in kopyalar[:6]) + "\n")
+    f.write("\n")
+
+
 def acik_ilanlari_yaz():
-    """index.jsonl'dan son başvurusu geçmemiş ya da tarihi okunamamış (son 60 gün) kayıtlar."""
+    """index.jsonl'dan son başvurusu geçmemiş ya da tarihi okunamamış (son 60 gün) kayıtlar.
+    En üstte üç 'ağ': metninde Matematik, bölüm şartsız lisans ya da öğretmen/eğitmen/SYDV geçen ilanlar
+    (aynı ilanın farklı sitelerdeki kopyaları tek satırda gruplanır)."""
     if not os.path.exists(INDEX_DOSYASI):
         return 0
     bugun_s = bugun().isoformat()
     sinir = (bugun() - dt.timedelta(days=60)).isoformat()
-    acik, belirsiz = [], []
+    acik, belirsiz, isci = [], [], []
     with open(INDEX_DOSYASI, encoding="utf-8") as f:
         for satir in f:
             try:
                 k = json.loads(satir)
             except ValueError:
                 continue
-            if k.get("tur") == "isci" or k.get("elendi"):
+            if k.get("elendi"):
                 continue
             sb = k.get("son_basvuru_iso", "")
-            if sb and sb >= bugun_s:
+            guncel = (sb and sb >= bugun_s) or (not sb and k.get("tarih", "") >= sinir)
+            if not guncel:
+                continue
+            if k.get("tur") == "isci":
+                isci.append(k)
+            elif sb:
                 acik.append(k)
-            elif not sb and k.get("tarih", "") >= sinir:
+            else:
                 belirsiz.append(k)
     acik.sort(key=lambda k: k["son_basvuru_iso"])
-    # LogiX 30.11.2026: "Matematik" kelime araması asıl yöntem. Açık/belirsiz her ilanın tam metninde
-    # (OCR ve PDF dahil) Matematik ve bölüm şartsız lisans ifadeleri aranır; bulunanlar dosyanın en üstüne.
-    matematik, duz_lisans = [], []
-    for k in acik + belirsiz:
+    matematik, duz_lisans, ogretmen = [], [], []
+    for k in acik + belirsiz + isci:
         yol = os.path.join(KOK, k.get("dosya", ""))
         if not os.path.exists(yol):
             continue
         with open(yol, encoding="utf-8") as f:
             metin = f.read()
         km = kucuk(metin)
-        m = _MATEMATIK.search(km)
-        if m:
-            matematik.append((k, _alinti(km, m.start(), m.end())))
-        m = _DUZ_LISANS.search(km)
-        if m:
-            duz_lisans.append((k, _alinti(km, m.start(), m.end())))
+        # İlk eşleşme menü/kenar çubuğu olabilir: şart bağlamındaki (lisans, mezun, kadro...) ilk eşleşme tercih edilir
+        ilk, guclu = None, None
+        for m in _MATEMATIK.finditer(km):
+            ilk = ilk or m
+            cevre = km[max(0, m.start() - 150):m.end() + 150]
+            if any(b in cevre for b in _GUCLU_BAGLAM):
+                guclu = m
+                break
+        if ilk:
+            m = guclu or ilk
+            matematik.append((k, ("[şart bağlamında] " if guclu else "") + _alinti(km, m.start(), m.end())))
+        if k.get("tur") != "isci":
+            m = _DUZ_LISANS.search(km)
+            if m:
+                duz_lisans.append((k, _alinti(km, m.start(), m.end())))
+        if k.get("tur") != "akademik":
+            bas_kisim = kucuk(k.get("baslik", "")) + "\n" + km.split("## metin", 1)[-1][:2500]
+            m = _OGRETMEN.search(bas_kisim)
+            if (m and _OGRETMEN_EYLEM.search(bas_kisim)
+                    and not _OGRETMEN_HARIC.search(kucuk(k.get("baslik", "")))):
+                ogretmen.append((k, _alinti(bas_kisim, m.start(), m.end())))
+    matematik.sort(key=lambda x: (not x[1].startswith("[şart bağlamında]"), x[0].get("son_basvuru_iso") or "9"))
+    ag_m, ag_d, ag_o = _grupla(matematik), _grupla(duz_lisans), _grupla(ogretmen)
     with open(ACIK_DOSYASI, "w", encoding="utf-8") as f:
         f.write(f"# Açık ilanlar — {bugun_s}\n\n")
-        f.write("**Raporu hazırlayan görevler için:** önce `kurallar.md` dosyasındaki 'Matematik kelime araması', "
-                "'Güncellik' ve 'Doğrulama' bölümlerini oku ve uygula (görev talimatından sonra eklendi; "
-                "çelişirse kurallar.md geçerlidir).\n\n")
-        f.write("Her taramada önce aşağıdaki iki bölüme bak: metninde (OCR/PDF dahil) 'Matematik' ya da bölüm "
-                "şartsız lisans ifadesi geçen açık/tarihsiz ilanlar. Alıntı yalnızca ipucudur; kararı ilan "
-                "metninden ver.\n\n")
-        f.write(f"## Metninde 'Matematik' geçenler ({len(matematik)})\n\n")
-        for k, alinti in matematik:
-            f.write(f"- {k.get('son_basvuru_iso') or 'tarih yok'} · {k.get('il') or '-'} · {k.get('tur')} · "
-                    f"{k['baslik']} · {k['adres']} (`{k['dosya']}`)\n  > {alinti}\n")
-        f.write(f"\n## Metninde bölüm şartsız lisans ifadesi geçenler ({len(duz_lisans)})\n\n")
-        for k, alinti in duz_lisans:
-            f.write(f"- {k.get('son_basvuru_iso') or 'tarih yok'} · {k.get('il') or '-'} · {k.get('tur')} · "
-                    f"{k['baslik']} · {k['adres']} (`{k['dosya']}`)\n  > {alinti}\n")
-        f.write("\n")
+        f.write("**Raporu hazırlayan görevler için:** önce `kurallar.md` dosyasını oku ve uygula "
+                "(çelişirse kurallar.md geçerlidir). Sağlık uyarıları `saglik.json` dosyasında.\n\n")
+        f.write("Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF dahil) yapılan kelime "
+                "taramasıdır; başlığa bakılmaz. Her taramada üç ağdaki ilanların HEPSİ tek tek değerlendirilir. "
+                "Alıntı yalnızca ipucudur (menü/kenar çubuğundan gelebilir); kararı ilan metninden ver. Aynı ilanın "
+                "başka sitelerdeki kopyaları 'kopyalar' satırında; ilk satır resmî metni en iyi veren kopyadır.\n\n")
+        _ag_yaz(f, "AĞ 1 — Metninde 'Matematik' geçenler",
+                "İşçi statüsündekiler dahil (belediye şirketi/İŞKUR öğretmen talepleri). '[şart bağlamında]' "
+                "işaretliler (Matematik, lisans/mezun/kadro/şart sözcüklerinin yanında geçiyor) en üstte.", ag_m)
+        _ag_yaz(f, "AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler",
+                "'herhangi bir lisans', 'bölüm ayrımı yapılmaksızın', '4 yıllık lisans', 4001 vb.", ag_d)
+        _ag_yaz(f, "AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler",
+                "Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücretli öğretmenlik, SYDV).",
+                ag_o)
         f.write(f"## Son başvurusu geçmemiş ({len(acik)})\n\n")
         for k in acik:
+            isaret = " · GÜNCELLENDİ" if k.get("guncellendi") else ""
             f.write(f"- {k['son_basvuru_iso']} · {k.get('il') or '-'} · {k.get('tur')} · "
-                    f"{k['baslik']} · ocr:{k.get('ocr_kalite') or '-'} · {k['adres']} (`{k['dosya']}`)\n")
+                    f"{k['baslik']} · ocr:{k.get('ocr_kalite') or '-'} · {k['adres']} (`{k['dosya']}`){isaret}\n")
         f.write(f"\n## Son başvuru tarihi okunamadı, son 60 günde alınmış ({len(belirsiz)})\n\n")
         for k in belirsiz:
             f.write(f"- {k.get('tarih')} · {k.get('il') or '-'} · {k.get('tur')} · {k['baslik']} · "
@@ -1345,7 +1545,71 @@ def pc_sonuclari(durum):
     log(f"[{ad}] {kaynak[ad]['not']}")
 
 
+SAGLIK_DOSYASI = os.path.join(KOK, "saglik.json")
+
+
+def saglik_yaz(acik_sayi):
+    """Sistemin kendi sağlık raporu (30.11.2026 denetimi). Günlük alarm bu dosyayı okur:
+    'bildir': true olan uyarıları LogiX'e iletir; dosyanın 'zaman'ı 12 saatten eskiyse GitHub taraması
+    durmuş demektir. Aynı uyarının her gün tekrarlanmaması için 'bildir' yalnızca eşik günlerinde açılır."""
+    simdi = dt.datetime.now(dt.timezone.utc)
+    uyarilar = []
+
+    def uyar(kod, seviye, mesaj, bildir):
+        uyarilar.append({"kod": kod, "seviye": seviye, "mesaj": mesaj, "bildir": bool(bildir)})
+
+    # memurlar.net (Resmî Gazete ilanlarının ana kaynağı)
+    mn = kaynak["memurlar"]["not"] if "memurlar" in kaynak else ""
+    if not kaynak["memurlar"]["ok"]:
+        uyar("memurlar", "yuksek", f"memurlar.net bu taramada okunamadı ({mn or 'erişim yok'}).", True)
+    elif "kalındı" in mn:
+        uyar("memurlar-gecikme", "orta", f"memurlar.net taraması güne yetişemedi: {mn}.", False)
+    # Bilgisayar okuyucusu (Kariyer Kapısı ve ilan.gov.tr yalnızca bilgisayardan okunuyor)
+    pc_gun, token_bitis = None, ""
+    yol = os.path.join(KOK, "pc", "kariyerkapisi.json")
+    if os.path.exists(yol):
+        try:
+            with open(yol, encoding="utf-8-sig") as f:
+                pcv = json.load(f)
+            z = dt.datetime.fromisoformat(str(pcv.get("zaman", ""))[:19])   # bilgisayarın yerel (TR) saati
+            pc_gun = (simdi.replace(tzinfo=None) + dt.timedelta(hours=3) - z).days
+            token_bitis = str(pcv.get("token_bitis") or "")
+        except (ValueError, OSError):
+            pass
+    if pc_gun is not None and pc_gun >= 3:
+        uyar("pc-okuma", "orta" if pc_gun < 7 else "yuksek",
+             f"Bilgisayar okuyucusu {pc_gun} gündür veri göndermedi. Kariyer Kapısı ve ilan.gov.tr yalnızca bilgisayar "
+             "açıkken okunuyor; bilgisayarı açman yeterli (açıksa token süresi dolmuş olabilir).",
+             pc_gun in (3, 7, 14, 21, 30))
+    if token_bitis:
+        try:
+            kalan = (dt.datetime.fromisoformat(token_bitis[:19]) - simdi.replace(tzinfo=None)).days
+            if kalan <= 14:
+                uyar("token", "yuksek" if kalan <= 3 else "orta",
+                     f"Bilgisayar okuyucusunun GitHub anahtarının (token) süresi {kalan} gün sonra doluyor "
+                     f"({token_bitis[:10]}). Dolarsa bilgisayar veri gönderemez; yeni token alıp kur.ps1 yeniden çalıştırılmalı.",
+                     kalan in (14, 7, 3, 1, 0) or kalan < 0)
+        except ValueError:
+            pass
+    # Ordu kaynakları
+    ordu_acilmayan = [ad.split(":")[-1] for ad, k in kaynak.items()
+                      if ad.startswith("yerel:") and not k["ok"] and k["istek"] + k.get("ulasilamadi", 0) > 0
+                      and any(ad.endswith(x) for x in [f"{d}.bel.tr" for d in ORDU_ILCELER + ["ordu"]] +
+                              [f"{d}.gov.tr" for d in ORDU_ILCELER + ["ordu"]] +
+                              [f"{d}.meb.gov.tr" for d in ORDU_ILCELER + ["ordu"]])]
+    if ordu_acilmayan:
+        uyar("ordu-siteler", "bilgi", "GitHub'dan açılmayan Ordu siteleri (bilgisayar okuyucusuna devredildi): "
+             + ", ".join(sorted(ordu_acilmayan)[:15]), False)
+    with open(SAGLIK_DOSYASI, "w", encoding="utf-8") as f:
+        json.dump({"zaman": simdi.isoformat(timespec="seconds"), "sure_dk": round(gecen_dk(), 1),
+                   "acik_ilan": acik_sayi, "memurlar": mn, "pc_son_okuma_gun": pc_gun,
+                   "token_bitis": token_bitis, "uyarilar": uyarilar}, f, ensure_ascii=False, indent=1)
+    for u in uyarilar:
+        log(f"[sağlık] {u['seviye']}: {u['mesaj']}" + (" (bildirilecek)" if u["bildir"] else ""))
+
+
 def pc_gorevlerini_yaz():
+    PC_GOREVLERI.sort(key=lambda g: g.get("oncelik", 5))   # Ordu ve sabit kaynaklar önce okunur
     os.makedirs(os.path.join(KOK, "pc"), exist_ok=True)
     with open(os.path.join(KOK, "pc", "pc_gorevleri.json"), "w", encoding="utf-8") as f:
         json.dump({"zaman": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
@@ -1365,7 +1629,7 @@ def main():
         log(f"[tarih] beklenmeyen hata: {e!r}")
     # Yerel kurumlar üniversitelerden önce: kısa süreli belediye/SYDV ilanları önceliklidir (28.11.2026:
     # üniversitelerin ilk tur birikimi süreyi doldurup yerel siteleri tümden atlatmıştı)
-    adimlar = [kariyerkapisi_pc, memurlar, memurlar_yeniden_ocr, liste_sayfalari, yerel_kurumlar, universiteler, pc_sonuclari]
+    adimlar = [kariyerkapisi_pc, memurlar, memurlar_bosluklar, memurlar_yeniden_ocr, liste_sayfalari, yerel_kurumlar, universiteler, pc_sonuclari]
     for adim in adimlar:
         try:
             adim(durum)
@@ -1385,6 +1649,10 @@ def main():
     except Exception as e:
         log(f"[eleme] beklenmeyen hata: {e!r}")
     acik_sayi = acik_ilanlari_yaz()
+    try:
+        saglik_yaz(acik_sayi)
+    except Exception as e:
+        log(f"[sağlık] beklenmeyen hata: {e!r}")
     gun = bugun().isoformat()
     ozet_kaynak = {}
     for ad, k in sorted(kaynak.items()):

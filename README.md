@@ -33,3 +33,27 @@ ekran açmadan kullanarak okur ve `pc/pc_sonuclar.json`'a yükler; `tara.py` bun
 adlarıyla index'e ekler. Betik her çalışmada GitHub'daki en yeni sürüme kendini günceller.
 Kurulum: `irm https://raw.githubusercontent.com/ahmetozduran/kamu-ilan-tarama/main/pc/kur.ps1 | iex`
 Kaldırma: `irm https://raw.githubusercontent.com/ahmetozduran/kamu-ilan-tarama/main/pc/kaldir.ps1 | iex`
+
+## Denetim (1 Aralık 2026) ile gelenler
+
+- **Talimatlar depoda:** üç zamanlanmış görevin (alarm, Pazartesi akademik, Cuma memurluk) tam talimatı
+  `gorevler/*.md`, ortak kurallar `kurallar.md`. Görevlerin kendi metni yalnızca depoyu klonlayıp bu dosyaları
+  okumalarını söyler; kural değişikliği için görevleri yeniden yazmak gerekmez.
+- **Kelime ağları:** `acik_ilanlar.md` en üstte üç ağ: metninde Matematik geçenler, bölüm şartsız lisans
+  ifadesi geçenler, öğretmen/eğitmen/usta öğretici/SYDV geçenler (işçi statüsündekiler dahil). Aynı ilanın
+  farklı sitelerdeki kopyaları tek satırda gruplanır.
+- **Sağlık raporu:** `saglik.json` (memurlar.net okunamadı, bilgisayar okuyucusu N gündür veri göndermedi,
+  token süresi doluyor). Günlük alarm `bildir: true` uyarıları ve 12 saatten eski taramayı LogiX'e bildirir.
+- **robots.txt'ye ulaşılamaması artık "yasak" sayılmıyor:** yurt dışından açılmayan siteler (Ordu Üniversitesi,
+  bazı MEM ve özel idareler) bilgisayar okuyucusuna devrediliyor; okuyucu robots.txt'yi Türkiye'den okur.
+- **Yeni kaynaklar:** MEB (personel, Akademi, haberler), Türkiye Maarif Vakfı, kamuilan.sbb.gov.tr, 30 Halk
+  Eğitim Merkezi (Ordu'nun 19 ilçesi + 11 Karadeniz ili), Ordu Üniversitesi PDB/Fatsa MYO/Ünye MYO (PC),
+  Kariyer Kapısı ilan ayrıntıları (PC), ilan.gov.tr kelime aramaları (PC).
+- **memurlar.net boşluk denetimi:** taranırken 404 dönüp sonradan yayımlanan numaralar günde bir yeniden denenir.
+- **Tarih düzeltme:** kaynağın son başvuru tarihi ilan metnindeki başvuru bitişinden erkense metindeki esas
+  alınır; kapanmış sanılıp tablosu okunmamış ilanların tabloları yeniden OCR'lanır. Değişen kayıtlar
+  `guncellendi` alanı alır ve alarm onları yeni gibi değerlendirir.
+- **Bilgisayar okuyucusu (sürüm 3):** token süresini GitHub'a bildirir (süresi dolarsa masaüstüne uyarı dosyası
+  bırakır), üniversite görevlerinde ana sayfa + personel sayfalarının hepsini okur, çalışma başına 100 sayfa /
+  20 dakika, zamanlanmış görev süre sınırı 30 dakika. `ps-denetim` iş akışı her değişiklikte betiği Windows
+  PowerShell 5.1 ile sözdizimi denetiminden geçirir.

@@ -1,8 +1,8 @@
 # LogiX için uygunluk kuralları (tek kaynak)
 
-Bu dosya günlük ilan alarmının okuduğu kurallardır. Haftalık Pazartesi (akademik) ve Cuma (memurluk)
-görevleri aynı kuralları kendi metinlerinde taşır; biri değişirse diğeri de güncellenmelidir.
-Son güncelleme: 29 Kasım 2026.
+Bu dosya üç zamanlanmış görevin (günlük alarm, Pazartesi akademik, Cuma memurluk) ortak kural kaynağıdır.
+Görevlerin çalışma adımları `gorevler/` klasöründedir. Bir görev talimatıyla bu dosya çelişirse bu dosya geçerlidir.
+Son güncelleme: 1 Aralık 2026 (sistem denetimi).
 
 ## Profil
 
@@ -13,10 +13,12 @@ Son güncelleme: 29 Kasım 2026.
 - **Doğum tarihi:** 10.07.1991 (35 yaşında; 10.07.2027'de 36).
   - Yaş sınırının hangi tarihe göre hesaplanacağını ilandan oku.
   - "35 yaşını doldurmamış" gibi bir şart onu dışarıda bırakır.
-- **Askerlik:** yapıldı.
+- **Cinsiyet / askerlik:** erkek; askerliğini yaptı (askerlik şartını karşılar).
 - **Ehliyet:** B sınıfı var. Daha üst bir sınıf isteniyorsa yok sayılır.
 - **KPSS 2026 Lisans (B grubu):** P1 72,01 · P2 70,56 · P3 68,92.
   - A grubu (P4 ve üstü) puanı yok. KPSS Eğitim Bilimleri ve ÖABT puanı da yok.
+  - Sonuç 7 Ekim 2026. Haberlere göre puanlar 2 yıl geçerli; yeni sınav yapılmazsa bir sonraki sınavın sonucuna
+    kadar geçerli kalır (2027'de yalnızca A grubu oturumu var, Lisans B grubu 2028'de).
 - **MEB-AGS 2026** (ÖABT alanı Matematik):
   - P1 66,36 (sıra 158.756 / 368.355)
   - P2-08 (Matematik) 67,68 (sıra 3.934 / 10.575)
@@ -27,6 +29,7 @@ Son güncelleme: 29 Kasım 2026.
   - 6 yıldır özel okulda ortaokul matematik öğretmeni (Fatsa/Ordu), matematik zümre başkanı.
   - Yükseköğretimde ders verme, sektör, proje ya da SGK'lı bilişim deneyimi yok. Sertifikası yok.
 - **Bölge:** Türkiye'nin tamamı taranır. Merkez Fatsa/Ordu; Karadeniz yalnızca sıralamada öne alınır.
+- **Hedef:** devlet kadrosuna (memur/sözleşmeli) ya da üniversitede öğretim görevliliğine geçiş.
 
 ## Memurluk ve kamu (akademik olmayan)
 
@@ -41,7 +44,12 @@ Son güncelleme: 29 Kasım 2026.
 İşçi kadrosu bile olsa şunlar değerlendirilir:
 
 - **SYDV:** Lisans mezunu personel alımları (sosyal yardım ve inceleme görevlisi, büro görevlisi, koordinatör).
+  SYDV personeli İŞKUR üzerinden "... SYDV 1 İşçi Alacak" başlığıyla ilan edilebilir: başlıkta "işçi" yazıyor diye
+  eleme, pozisyonun ve öğrenim şartının ne olduğunu ilan metninden oku.
 - **MEM ücretli öğretmen:** Matematik branşında ücretli öğretmen duyuruları. Bunlar kadro değildir.
+- **Halk Eğitim Merkezi (HEM):** Ücretli usta öğretici / kurs öğretmeni ihtiyaç ilanları (matematik, LGS/YKS
+  hazırlık, branşsız). Genel başvurular her yıl 1-31 Ağustos'ta e-Yaygın'dan alınır; dönem dışı ilanlar HEM
+  sitelerinde çıkar. Etiket: [ücretli, kadro değil].
 - **Belediye öğretmen/eğitmen:** Belediyeler, il özel idareleri, bunların şirketleri, kurs ve etüt merkezleri
   için matematik ya da branşı belirtilmemiş öğretmen, eğitmen ve usta öğretici alımları. Kadro türü ne olursa olsun.
 - **MEB Akademi:** Millî Eğitim Akademisi hazırlık eğitimi alımları (MEB-AGS ile).
@@ -92,15 +100,42 @@ Bunlardan biri varsa ilan bildirilmez:
   - Yabancı dil puanı isteniyor.
   - Yükseköğretimde ders verme, sektör, proje, yayın ya da sertifika şartı var.
 
-## Matematik kelime araması (30 Kasım 2026, LogiX: "asıl tarz bunlar")
+## Kelime ağları (30 Kasım 2026, LogiX: "Matematik araması asıl tarz")
 
-- `acik_ilanlar.md` dosyasının EN ÜSTÜNDE iki bölüm var: metninde (OCR/PDF dahil) "Matematik" geçen ve
-  bölüm şartsız lisans ifadesi ("herhangi bir lisans", "bölüm ayrımı yapılmaksızın", 4001 vb.) geçen açık ya da
-  tarihsiz ilanlar, her birinin yanında kısa alıntıyla. Her çalışmada bu iki bölümdeki ilanların HEPSİNİ
-  tek tek değerlendir; başlığa bakıp eleme. Alıntı menü/kenar çubuğu gibi ilgisiz bir yerden geliyorsa geç.
+- `acik_ilanlar.md` dosyasının EN ÜSTÜNDE üç AĞ var; her biri açık ya da tarihsiz her ilanın tam metninde
+  (OCR/PDF dahil) yapılan kelime taramasıdır, başlığa bakılmaz:
+  - **AĞ 1:** metninde "Matematik" geçenler (işçi statüsündekiler dahil). "[şart bağlamında]" işaretliler önce.
+  - **AĞ 2:** bölüm şartsız lisans ifadesi geçenler ("herhangi bir lisans", "bölüm ayrımı yapılmaksızın",
+    "4 yıllık lisans", 4001 vb.).
+  - **AĞ 3:** başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçen ve alım/başvuru sözcüğü
+    içeren akademik olmayan ilanlar (işçi statüsündekiler dahil).
+- Her çalışmada üç ağdaki ilanların HEPSİNİ tek tek değerlendir; başlığa bakıp eleme. Alıntı menü/kenar
+  çubuğu gibi ilgisiz bir yerden geliyorsa geç. Aynı ilanın başka sitelerdeki kopyaları "kopyalar" satırında
+  gruplanmıştır; ilk satır resmî metni en iyi veren kopyadır, kopyaları ayrı ilan sayma.
 - Ayrıca her çalışmada WebSearch'ü allowed_domains=['ilan.gov.tr'] ile "Matematik" sorgusuyla da çalıştır.
   LogiX'in bilgisayar okuyucusu da ilan.gov.tr'de "Matematik", "öğretim görevlisi" ve "öğretmen"
   aramalarını yapıyor (kaynak adı `ilangovtr-matematik-pc` vb.).
+
+## Kaynaklar (1 Aralık 2026 denetimi sonrası)
+
+GitHub taraması (6 saatte bir): memurlar.net (Resmî Gazete ilanları; geç yayımlanan numaralar günde bir
+yeniden denenir), kamuilan.sbb.gov.tr, MEB (personel.meb.gov.tr, akademi.meb.gov.tr, meb.gov.tr),
+Türkiye Maarif Vakfı, haber/toplayıcı siteler, akademiktr, ~200 üniversite, 12 Karadeniz ilinde ~170 yerel
+kurum (belediye, valilik/kaymakamlık, MEM, özel idare, Halk Eğitim Merkezi), diğer 69 ilde il kurumları.
+Bilgisayar okuyucusu (yalnızca PC açıkken): Kariyer Kapısı listesi ve ilan ayrıntıları, ilan.gov.tr
+(personel kategorisi + "Matematik", "öğretim görevlisi", "öğretmen" aramaları), Ordu Üniversitesi
+(Personel Daire Başkanlığı, Fatsa MYO, Ünye MYO, ana sayfa; GitHub'dan açılmıyor) ve GitHub'dan açılmayan
+diğer siteler. Kaynak adı `-pc` ile biten kayıtlar bilgisayardan gelir.
+
+## Sağlık uyarıları ve güncellenen kayıtlar (1 Aralık 2026)
+
+- Depodaki `saglik.json` sistemin kendi sağlık raporudur. `zaman` alanı 12 saatten eskiyse GitHub taraması
+  durmuştur: bunu LogiX'e bildir ("GitHub taraması N saattir çalışmıyor"). `uyarilar` içinde `"bildir": true`
+  olanları da kısa bir satırla bildir (token süresi, bilgisayar okuyucusu günlerdir veri göndermiyor,
+  memurlar.net okunamıyor). `bildir: false` olanları yalnızca haftalık raporların KAYNAK SATIRI'nda an.
+- Yeni ilan yalnızca son 24 saatte `alındı` olan kayıt değildir: index.jsonl'da `guncellendi` zamanı son
+  24 saatte olan kayıtlar da yeniymiş gibi değerlendirilir (tarihi metinden düzeltilen ya da kadro tablosu
+  sonradan okunan ilanlar; acik_ilanlar.md'de "GÜNCELLENDİ" işaretli).
 
 ## Güncellik (29 Kasım 2026)
 

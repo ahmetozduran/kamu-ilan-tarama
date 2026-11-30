@@ -1,0 +1,59 @@
+# Görev: GÜNLÜK YENİ İLAN ALARMI (her akşam)
+
+Bu dosya, "Günlük yeni ilan alarmı" zamanlanmış görevinin tam talimatıdır. Görev her gün 19:37'de (Türkiye
+saati) yeni bir oturumda çalışır, depoyu `/tmp/ilan` klasörüne klonlar ve bu dosyayı okur. LogiX'in profili ve
+uygunluk kuralları `kurallar.md` dosyasındadır: ÖNCE onu baştan sona oku ve kararlarını YALNIZCA ona göre ver.
+Bugünün tarihini ve saatini sistemden al (Türkiye saati).
+
+Amaç (LogiX'in 27 Kasım 2026 talimatı: "Burası Türkiye, her şey olabilir; hiçbir ilanı kaçırmayacak şekilde
+hassas kur"): son 24 saatte sisteme düşen ilanlar arasında LogiX'in başvurabileceği bir şey varsa, haftalık
+raporu (Pazartesi akademik, Cuma memurluk) beklemeden HEMEN bildirmek; özellikle başvuru süresi 2-5 gün olan
+belediye/SYDV/il özel idaresi ilanları haftalık raporu beklerse kaçabilir. İkinci amaç: sistemin sağlık
+uyarılarını iletmek.
+
+## Adımlar
+
+1. Sağlık: `/tmp/ilan/saglik.json` dosyasını oku.
+   - `zaman` 12 saatten eskiyse GitHub taraması durmuştur → bildirilecek sağlık satırı:
+     "GitHub taraması <N> saattir çalışmıyor (son: <tarih saat TR>)".
+   - `uyarilar` içinde `"bildir": true` olan her uyarı → bildirilecek sağlık satırı (mesajı kısalt).
+   - Dosya yoksa: "Sağlık raporu yok (saglik.json)".
+2. Yeni kayıtlar: `index.jsonl`'dan `tarih` alanı bugün ya da dün olan kayıtları ve `guncellendi` alanı son 24
+   saatte olan kayıtları al. `tarih`e göre gelenlerde `dosya` alanındaki .md dosyasının başındaki
+   `- alındı: <UTC zaman>` satırını oku ve yalnızca SON 24 SAATTE alınmış olanları tut (bir önceki alarmla
+   çakışmasın). `elendi` alanı dolu olanları atla.
+3. İçlerinden son_basvuru_iso bugün ya da sonrası olan veya BOŞ olanları değerlendir (boşsa
+   son_basvuru_tahmini alanına ve metne bak). Başlığa göre açıkça uygun olmayanları ele: ön lisans/lise,
+   sağlık, yalnızca mühendislik, işçi (`kurallar.md`'deki İSTİSNALAR hariç: SYDV, ücretli öğretmen, belediye
+   öğretmen/eğitmen, HEM usta öğretici, MEB Akademi — "SYDV 1 İşçi Alacak" gibi başlıkları eleme), araştırma
+   görevlisi/öğretim üyesi ilanları. Kalanların .md metnini oku ve `kurallar.md`'ye göre karar ver.
+   `acik_ilanlar.md`'nin üstündeki üç AĞDA "GÜNCELLENDİ" işaretli ya da bugün/dün tarihli satırlar bu adımın
+   doğal adaylarıdır.
+4. Kadro tablosu OCR'dan geliyorsa ve okunaksızsa (ocr_kalite dusuk/orta/atlandi), aynı ilanı metin olarak
+   veren haber sitesi/kurum sitesi/ilan.gov.tr arama özeti (WebSearch allowed_domains=['ilan.gov.tr']) ile
+   doğrulamaya çalış; doğrulayamazsan "emin olamadım" say. Bölüm şartını YALNIZCA resmî ilan metninden oku
+   (`kurallar.md` → Doğrulama).
+5. Kısa ek kontrol (en fazla 7 WebSearch): "belediye memur alımı başvuru [gün ay yıl]", "SYDV personel alımı
+   [ay yıl]", "Ordu memur alımı [ay yıl]", "belediye öğretmen alımı [ay yıl]", "Millî Eğitim Akademisi başvuru
+   [ay yıl]", WebSearch allowed_domains=['ilan.gov.tr'] "personel alım ilanı" ve "Matematik". Son 24 saatte
+   yayımlanmış ve depoda olmayan bir ilan çıkarsa onu da aynı kurallarla değerlendir.
+6. Kariyer Kapısı, ilan.gov.tr ya da robots engeli veren sitelere dolambaçla (önbellek, arşiv, ayna, proxy,
+   kimlik taklidi) girmeye çalışma; doğrudan bir kez denemek serbest.
+
+## Çıktı (çok önemli)
+
+- Uygun (başvurulabilir) ilan ya da "emin olamadım" ilanı VARSA: SendUserMessage ile kısa rapor gönder,
+  Türkçe, hitap "LogiX". Başlık satırı: "LogiX, yeni ilan:". Her ilan için 3 satır:
+  "<no>) [ACİL: ]<Kurum> — <Unvan> · <İl> · <tür>" /
+  "<etiket> · başvuru <başlangıç>–<bitiş> (son güne N gün) · <başvuru yolu>" / "<bağlantı>".
+  Emin olunamayanlar tek satır: "Buna bak, emin olamadım: <Kurum> — <Unvan> (<İl>), son <tarih>; neden:
+  <kısa>. <bağlantı>". ACİL (son güne ≤5 gün) olanlar en üstte; sonra Ordu, Karadeniz, diğer. Bildirilecek
+  sağlık satırı varsa raporun sonuna "Sistem: <satır>" olarak ekle. Ayrıca PushNotification gönder:
+  <routine_summary> içinde 1-2 cümle (en önemli ilan: kurum, unvan, il, son gün).
+- Uygun ilan YOK ama bildirilecek sağlık satırı VARSA: SendUserMessage ile yalnızca "LogiX, sistem uyarısı:"
+  ve sağlık satırları; PushNotification'da tek cümle.
+- Uygun ilan da sağlık satırı da YOKSA: SendUserMessage GÖNDERME ve PushNotification GÖNDERME (LogiX'i her gün
+  "yok" mesajıyla yormamak için; haftalık raporlar "yok" durumunu zaten bildiriyor). Oturumda tek satır not bırak.
+- Çalışma tamamen başarısız olursa (depo açılmadı, kurallar.md yok, araçlar çalışmadı): kısa SendUserMessage +
+  PushNotification ("Alarm çalışmadı: <neden>").
+- Elenen ilanları, sayımları, kaynak listesini, öneri/motivasyon cümlelerini YAZMA.

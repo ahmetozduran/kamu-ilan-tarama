@@ -1,0 +1,25 @@
+name: ps-denetim
+# Bilgisayar okuyucusu betiklerinin (pc/*.ps1) Windows PowerShell 5.1 ile sözdizimi denetimi.
+# LogiX'in bilgisayarına bozuk betik gitmesin diye her değişiklikte çalışır (30.11.2026).
+on:
+  push:
+    branches: [main]
+    paths: ["pc/*.ps1", ".github/workflows/ps-denetim.yml"]
+  workflow_dispatch:
+jobs:
+  denetle:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sözdizimi (Windows PowerShell 5.1)
+        shell: powershell
+        run: |
+          $hata = 0
+          foreach ($f in Get-ChildItem pc -Filter *.ps1) {
+            $tokens = $null; $errs = $null
+            [void][System.Management.Automation.Language.Parser]::ParseFile($f.FullName, [ref]$tokens, [ref]$errs)
+            if ($errs.Count) { $hata++; $errs | ForEach-Object { Write-Host "$($f.Name):$($_.Extent.StartLineNumber): $($_.Message)" } }
+            else { Write-Host "$($f.Name): sözdizimi temiz" }
+          }
+          if ($hata) { exit 1 }
