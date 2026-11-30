@@ -1,6 +1,6 @@
 # Açık ilanlar — 2026-11-30
 
-## Son başvurusu geçmemiş (317)
+## Son başvurusu geçmemiş (329)
 
 - 2026-11-30 · - · kamu · Milli Saraylar İdaresi Başkanlığı 38 sözleşmeli personel alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86915/ (`ilanlar/2026-11/memurlar-86915.md`)
 - 2026-11-30 · - · kamu · AFAD 20 uzman yardımcısı alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86998/ (`ilanlar/2026-11/memurlar-86998.md`)
@@ -278,6 +278,18 @@
 - 2026-12-14 · Ordu · akademik · Ordu Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87117/ (`ilanlar/2026-11/memurlar-87117.md`)
 - 2026-12-14 · Kütahya · akademik · Kütahya Sağlık Bilimleri Üniversitesi Öğretim Üyesi Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87118/ (`ilanlar/2026-11/memurlar-87118.md`)
 - 2026-12-14 · Burdur · akademik · Burdur Mehmet Akif Ersoy Üniversitesi Öğretim Elemanı Alım İlanı · ocr:orta · https://ilan.memurlar.net/ilan/87119/ (`ilanlar/2026-11/memurlar-87119.md`)
+- 2026-12-14 · - · kamu · 31 Temmuz 2026 Eğitim Bilimleri Enstitüsü 2026-2027 Eğitim-Öğretim Yılı Güz Dönemi Lisansüstü Yatay Geçiş Öğrenci Kontenjan İlanı · ocr:dusuk · https://www.erciyes.edu.tr/tr/duyuru-detay/34193/egitim-bilimleri-enstitusu-2026-2027-egitim-ogretim-yili-guz-donemi-lisansustu-yatay-gecis-ogrenci-kontenjan-ilani (`ilanlar/2026-11/uni-erciyes.edu.tr-4e49125ac20bbdb2.md`)
+- 2026-12-14 · - · kamu · 31 Temmuz 2026 Eğitim Bilimleri Enstitüsü 2026-2027 Eğitim-Öğretim Yılı Güz Dönemi Lisansüstü Yabancı Uyruklu Öğrenci Kontenjan İlanı · ocr:dusuk · https://www.erciyes.edu.tr/tr/duyuru-detay/34192/egitim-bilimleri-enstitusu-2026-2027-egitim-ogretim-yili-guz-donemi-lisansustu-yabanci-uyruklu-ogrenci-kontenjan-ilani (`ilanlar/2026-11/uni-erciyes.edu.tr-5ddf7e72f7b99a3d.md`)
+- 2026-12-14 · - · kamu · 31 Temmuz 2026 Eğitim Bilimleri Enstitüsü 2026-2027 Eğitim-Öğretim Yılı Güz Dönemi Lisansüstü Bütünleşik Yüksek Lisans Öğrenci Kontenjan İlanı · ocr:dusuk · https://www.erciyes.edu.tr/tr/duyuru-detay/34191/egitim-bilimleri-enstitusu-2026-2027-egitim-ogretim-yili-guz-donemi-lisansustu-butunlesik-yuksek-lisans-ogrenci-kontenjan-ilani (`ilanlar/2026-11/uni-erciyes.edu.tr-1d0170d925f8885c.md`)
+- 2026-12-14 · - · kamu · 31 Temmuz 2026 Eğitim Bilimleri Enstitüsü 2026-2027 Eğitim Öğretim Yılı Güz Dönemi Lisansüstü Öğrenci Kontenjan İlanı · ocr:dusuk · https://www.erciyes.edu.tr/tr/duyuru-detay/34190/egitim-bilimleri-enstitusu-2026-2027-egitim-ogretim-yili-guz-donemi-lisansustu-ogrenci-kontenjan-ilani (`ilanlar/2026-11/uni-erciyes.edu.tr-0b88db82940b8937.md`)
+- 2026-12-14 · - · kamu · 30 Temmuz 2026 Güzel Sanatlar Fakültesi 2026-2027 Eğitim-Öğretim Yılı Özel Yetenek Sınavı İlan Metni · ocr:dusuk · https://www.erciyes.edu.tr/tr/duyuru-detay/34188/guzel-sanatlar-fakultesi-2026-2027-egitim-ogretim-yili-ozel-yetenek-sinavi-ilan-metni (`ilanlar/2026-11/uni-erciyes.edu.tr-da094205fe1c4f1f.md`)
+- 2026-12-14 · - · kamu · 28 Temmuz 2026 2026-2027 Öğretim Yılı Güz Yarıyılı Merkezi Yerleştirme Puanı (Ek-Madde 1) İle Yatay Geçiş Başvuru Duyurusu · ocr:dusuk · https://www.erciyes.edu.tr/tr/duyuru-detay/34186/2026-2027-ogretim-yili-guz-yariyili-merkezi-yerlestirme-puani-ek-madde-1-ile-yatay-gecis-basvuru-duyurusu (`ilanlar/2026-11/uni-erciyes.edu.tr-ad39868b4cc100c0.md`)
+- 2026-12-14 · - · kamu · 08 Temmuz 2026 2026-2027 Eğitim - Öğretim Yılı Ön Lisans ve Lisans Programlarına Yurtdışından Öğrenci Kabulü Başvuru Duyurusu · ocr:dusuk · https://www.erciyes.edu.tr/tr/duyuru-detay/34164/2026-2027-egitim-ogretim-yili-on-lisans-ve-lisans-programlarina-yurtdisindan-ogrenci-kabulu-basvuru-duyurusu (`ilanlar/2026-11/uni-erciyes.edu.tr-b2f059b83d640a56.md`)
+- 2026-12-14 · - · kamu · 08 Haziran 2026 İran Uyruklu Öğrencilerimizin Öğrenim Ücretleri İle İlgili Duyuru · ocr:dusuk · https://www.erciyes.edu.tr/tr/duyuru-detay/34151/iran-uyruklu-ogrencilerimizin-ogrenim-ucretleri-ile-ilgili-duyuru (`ilanlar/2026-11/uni-erciyes.edu.tr-66fb9672171c8b07.md`)
+- 2026-12-14 · - · kamu · 04 Haziran 2026 Sosyal Bilimleri Enstitüsü 2026-2027 Güz Genel İlan Metni TC Uyruklu · ocr:dusuk · https://www.erciyes.edu.tr/tr/duyuru-detay/34148/sosyal-bilimleri-enstitusu-2026-2027-guz-genel-ilan-metni-tc-uyruklu (`ilanlar/2026-11/uni-erciyes.edu.tr-93264a71fc4a2dfb.md`)
+- 2026-12-14 · - · kamu · 04 Haziran 2026 Sosyal Bilimleri Enstitüsü 2026-2027 Güz Yabancı Uyruklu İlan Metni · ocr:dusuk · https://www.erciyes.edu.tr/tr/duyuru-detay/34147/sosyal-bilimleri-enstitusu-2026-2027-guz-yabanci-uyruklu-ilan-metni (`ilanlar/2026-11/uni-erciyes.edu.tr-f49db1b63f009efe.md`)
+- 2026-12-14 · - · kamu · 04 Haziran 2026 Sosyal Bilimleri Enstitüsü 2026-2027 Güz Yatay Geçiş İlan Metni · ocr:dusuk · https://www.erciyes.edu.tr/tr/duyuru-detay/34146/sosyal-bilimleri-enstitusu-2026-2027-guz-yatay-gecis-ilan-metni (`ilanlar/2026-11/uni-erciyes.edu.tr-adf6d92a1b903692.md`)
+- 2026-12-14 · - · kamu · 22 Mayıs 2026 Fen Bilimleri Enstitüsü 2026-2027 Eğitim Öğretim Yılı Güz Dönemi Lisansüstü Programlara T.C. Uyruklu Öğrenci I.Alım Başvuru Şartları Ve Kontenjanları · ocr:dusuk · https://www.erciyes.edu.tr/tr/duyuru-detay/34144/fen-bilimleri-enstitusu-2026-2027-egitim-ogretim-yili-guz-donemi-lisansustu-programlara-tc-uyruklu-ogrenci-ialim-basvuru-sartlari-ve-kontenjanlari (`ilanlar/2026-11/uni-erciyes.edu.tr-557da07f88a118c8.md`)
 - 2026-12-15 · - · kamu · MEB 15 Bin Öğretmen Alımı Branş Dağılımı Açıklandı · ocr:iyi · https://kariyerbankasi.net/meb-15-bin-ogretmen-alimi-brans-dagilimi-aciklandi/ (`ilanlar/2026-11/kariyerbankasi-b4d937c4f9b5a212.md`)
 - 2026-12-15 · Balıkesir · kamu · Bandırma Onyedi Eylül Üni. 7 Destek Personeli Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/bandirma-onyedi-eylul-uni-7-destek-personeli-alimi (`ilanlar/2026-11/memurjet-7e115097b0d2a264.md`)
 - 2026-12-15 · - · kamu · Bandırma Onyedi Eylül Üniversitesi 7 Destek Personeli Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/bandirma-onyedi-eylul-universitesi-7-destek-personeli-alimi-2026 (`ilanlar/2026-11/memuralimilanlari-928a03a336c7c74e.md`)
@@ -320,7 +332,7 @@
 - 2027-01-22 · - · kamu · Erasmus+ KA171 (ICM) Programla İlişkili Olmayan Üçüncü Ülkeler ile Doktora Öğrenim Hareketliliği 2026 Projesi İlanı · ocr:dusuk · https://gsu.edu.tr/tr/guncel/duyuru/erasmus-ka171-icm-programla-iliskili-olmayan-ucuncu-ulkeler-ile-doktora-ogrenim-hareketliligi-2026/75786970 (`ilanlar/2026-11/uni-gsu.edu.tr-b0071bacf6434b3d.md`)
 - 2027-12-11 · - · kamu · Erasmus+ Öğrenci Staj Hareketliliği Ek Başvuru İlanı (2025 Kmü Projesi) · ocr:iyi · https://kmu.edu.tr/erasmus/duyuru/49835/erasmus+-ogrenci-staj-hareketliligi-ek-basvuru-ilani-(2025-kmu-projesi)/tr (`ilanlar/2026-11/uni-kmu.edu.tr-78c71e425c991578.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (995)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (996)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · Merkez Bankası 9 Bilişim Uzman Yardımcısı alacak · https://ilan.memurlar.net/ilan/86490/ (`ilanlar/2026-11/memurlar-86490.md`)
@@ -1338,3 +1350,4 @@ Temin İlanı · https://www.munzur.edu.tr/duyurular/sosyal-tesisler-i-sletme-mu
 - 2026-11-29 · - · kamu · Duyurular · https://www.ksbu.edu.tr/defaultx/duyuru/10750/ogretim-uyesi-alim-ilani-hk (`ilanlar/2026-11/uni-ksbu.edu.tr-301b9a0d3d2284e3.md`)
 - 2026-11-29 · - · kamu · Duyurular · https://ksbu.edu.tr/defaultx/duyuru/10750/ogretim-uyesi-alim-ilani-hk (`ilanlar/2026-11/uni-ksbu.edu.tr-f525b01b65df19e7.md`)
 - 2026-11-29 · Kütahya · kamu · Personel Daire Başkanlığı · https://pdb.ksbu.edu.tr/defaultx/duyuru/10749/ogretim-uyesi-alim-ilani-hk (`ilanlar/2026-11/uni-ksbu.edu.tr-977af01da3019ee7.md`)
+- 2026-11-30 · - · kamu · Necmettin Erbakan Üniversitesi Haber Merkezi · https://erbakan.edu.tr/tr/haberler (`ilanlar/2026-11/uni-erbakan.edu.tr-8fdc18e6f2114b79.md`)
