@@ -5,7 +5,7 @@
 #     dahil) bilgisayardaki Edge tarayıcısıyla, ekran açmadan, normal bir ziyaretçi gibi açar; ilan
 #     bağlantılarını ve metinlerini toplar (pc/pc_sonuclar.json).
 # Kurallar: robots.txt'nin yasakladığı sayfalara girmez; giriş yapmaz; site başına istekler arasında bekler;
-# çalışma başına en fazla 60 sayfa açar. Her çalışmada GitHub'daki en yeni sürüme kendini günceller.
+# çalışma başına en fazla 100 sayfa / 20 dakika. Her çalışmada GitHub'daki en yeni sürüme kendini günceller.
 # Kurulum: pc/kur.ps1. Kaldırma: pc/kaldir.ps1.
 
 $ErrorActionPreference = "Stop"
@@ -20,8 +20,8 @@ $Depo    = "ahmetozduran/kamu-ilan-tarama"
 $UA      = "kamu-ilan-tarama/2.0 (kisisel ilan takibi; github.com/ahmetozduran/kamu-ilan-tarama)"
 $TR      = [Globalization.CultureInfo]::GetCultureInfo("tr-TR")
 $Basla   = Get-Date
-$SayfaSiniri = 60
-$SureSiniriDk = 11
+$SayfaSiniri = 100
+$SureSiniriDk = 20
 New-Item -ItemType Directory -Force -Path $Klasor | Out-Null
 
 function Yaz($m) {
@@ -66,6 +66,13 @@ try {
         Set-ScheduledTask -TaskName "Kamu ilan okuyucu" -Trigger $tetik | Out-Null
         Yaz "Zamanlanmış görev saatleri güncellendi: açılış + $($istenen -join ', ')"
     }
+    $sinir = [string]$gorev.Settings.ExecutionTimeLimit
+    if ($sinir -and $sinir -ne "PT30M" -and $sinir -ne "PT0S") {
+        $ayar = $gorev.Settings
+        $ayar.ExecutionTimeLimit = "PT30M"
+        Set-ScheduledTask -TaskName "Kamu ilan okuyucu" -Settings $ayar | Out-Null
+        Yaz "Zamanlanmış görevin süre sınırı 30 dakikaya çıkarıldı (önceki: $sinir)."
+    }
 } catch { Yaz "Zamanlanmış görev saatleri denetlenemedi: $($_.Exception.Message)" }
 
 # ---------------------------------------------------------------- GitHub
@@ -73,6 +80,30 @@ if (-not (Test-Path $TokenDosyasi)) { Yaz "Token yok; kur.ps1'i çalıştır."; 
 $guvenli = Get-Content $TokenDosyasi | ConvertTo-SecureString
 $token = [Runtime.InteropServices.Marshal]::PtrToStringAuto([Runtime.InteropServices.Marshal]::SecureStringToBSTR($guvenli))
 $GH = @{ "Authorization" = "Bearer $token"; "User-Agent" = $UA }
+
+# Token geçerli mi, süresi ne zaman doluyor? (30.11.2026 denetimi: süresi dolarsa okuyucu sessizce dururdu)
+$TokenBitis = ""
+try {
+    $rl = Invoke-WebRequest -Uri "https://api.github.com/rate_limit" -Headers $GH -UseBasicParsing -TimeoutSec 30
+    $baslikAdi = $rl.Headers.Keys | Where-Object { $_ -ieq "github-authentication-token-expiration" } | Select-Object -First 1
+    if ($baslikAdi) {
+        $TokenBitis = ([datetime]::Parse(($rl.Headers[$baslikAdi] -replace "\s*UTC\s*$", "").Trim())).ToString("s")
+        Yaz "GitHub token geçerli; süresi $TokenBitis (UTC) tarihinde doluyor."
+    } else { Yaz "GitHub token geçerli (süresiz)." }
+} catch {
+    $kod = 0; if ($_.Exception.Response) { $kod = [int]$_.Exception.Response.StatusCode }
+    if ($kod -eq 401) {
+        Yaz "GitHub token geçersiz ya da süresi dolmuş (401); veri gönderilemiyor."
+        $not = Join-Path ([Environment]::GetFolderPath("Desktop")) "KAMU ILAN OKUYUCU - TOKEN YENILE.txt"
+        ("Kamu ilan okuyucusu GitHub'a veri gonderemiyor: token gecersiz ya da suresi dolmus.`r`n" +
+         "github.com > Settings > Developer settings > Personal access tokens bolumunden yeni token al,`r`n" +
+         "sonra PowerShell'de su komutu calistir ve yeni tokeni yapistir:`r`n" +
+         "irm https://raw.githubusercontent.com/ahmetozduran/kamu-ilan-tarama/main/pc/kur.ps1 | iex") |
+            Set-Content -Path $not -Encoding UTF8
+        exit 1
+    }
+    Yaz "Token denetimi yapılamadı: $($_.Exception.Message)"
+}
 
 # Kendini güncelle (GitHub'daki pc/kk_tara.ps1 farklıysa onu alıp yeniden başlar)
 if (-not ($args -contains "-guncellendi")) {
@@ -230,6 +261,16 @@ function Baslik($html) {
     return ""
 }
 
+function KurumAlani($h) {
+    $p = $h.ToLower().Split(".")
+    $n = $p.Count
+    if ($n -ge 4 -and $p[$n-3] -eq "meb" -and $p[$n-2] -eq "k12") { return ($p[($n-4)..($n-1)] -join ".") }
+    if ($n -ge 3 -and @("gov.tr","edu.tr","org.tr","bel.tr","k12.tr","com.tr","net.tr","av.tr","pol.tr","tsk.tr") -contains ($p[($n-2)..($n-1)] -join ".")) {
+        return ($p[($n-3)..($n-1)] -join ".")
+    }
+    return ($p[($n-2)..($n-1)] -join ".")
+}
+
 function Baglantilar($html, $taban) {
     $sonuc = @()
     foreach ($m in [regex]::Matches($html, "(?is)<a\b[^>]*?href\s*=\s*[""']([^""'#]+)[""'][^>]*>(.*?)</a>")) {
@@ -243,7 +284,8 @@ function Baglantilar($html, $taban) {
 $Gorulen = New-Object 'System.Collections.Generic.HashSet[string]'
 if (Test-Path $GorulenDosya) { Get-Content $GorulenDosya -Encoding UTF8 | ForEach-Object { [void]$Gorulen.Add($_) } }
 
-$kayit = [ordered]@{ zaman = (Get-Date).ToString("s"); bilgisayar = $env:COMPUTERNAME; surum = 2; kaynaklar = [ordered]@{} }
+$kayit = [ordered]@{ zaman = (Get-Date).ToString("s"); bilgisayar = $env:COMPUTERNAME; surum = 3
+                     token_bitis = $TokenBitis; kaynaklar = [ordered]@{} }
 
 # ---------------------------------------------------------------- 1) Kariyer Kapısı
 $kk = Getir "POST" "https://api.kariyerkapisi.gov.tr/api/ilan/GetIseAlimPage" @{ krM_ID = 0; searchText = ""; il = "0"; ilanTuru = "0" }
@@ -277,15 +319,21 @@ foreach ($gv in $gorevler) {
     if ($AcilanSayfa -ge $SayfaSiniri -or ((Get-Date) - $Basla).TotalMinutes -gt $SureSiniriDk) {
         $gorevDurumu[$gv.anahtar] = "süre/sayfa sınırı doldu, atlandı"; continue
     }
-    $listeHtml = ""; $listeUrl = ""
+    # 'tum_url' işaretli görevlerde (üniversiteler: ana sayfa + personel + pdb) bütün adresler okunur;
+    # diğerlerinde adresler yedektir, ilk açılan yeter.
+    $listeler = @()
     foreach ($u in @($gv.url)) {
-        if (-not (RobotsIzin $u)) { $gorevDurumu[$gv.anahtar] = "robots.txt izin vermiyor"; continue }
+        if (-not (RobotsIzin $u)) { if (-not $gorevDurumu.Contains($gv.anahtar)) { $gorevDurumu[$gv.anahtar] = "robots.txt izin vermiyor" }; continue }
         $html = EdgeDom $u
         Yaz "[$($gv.anahtar)] liste sayfası: $($html.Length) karakter ($u)"
-        if ($html.Length -gt 500) { $listeHtml = $html; $listeUrl = $u; break }
+        if ($html.Length -gt 500) {
+            $listeler += [pscustomobject]@{ html = $html; url = $u }
+            if (-not $gv.tum_url) { break }
+        }
     }
-    if (-not $listeHtml) { if (-not $gorevDurumu.Contains($gv.anahtar)) { $gorevDurumu[$gv.anahtar] = "sayfa açılmadı" }; continue }
-    $alan = ([Uri]$listeUrl).Host -replace "^www\.", ""
+    if (-not $listeler) { if (-not $gorevDurumu.Contains($gv.anahtar)) { $gorevDurumu[$gv.anahtar] = "sayfa açılmadı" }; continue }
+    $listeHtml = $listeler[0].html; $listeUrl = $listeler[0].url
+    $alan = KurumAlani ([Uri]$listeUrl).Host
     # Listenin sonraki sayfaları (görevde 'liste_sayfa_deseni' varsa; ör. ilan.gov.tr ilk sayfada ~13 ilan gösteriyor)
     if ($gv.liste_sayfa_deseni) {
         $ekSayfa = @()
@@ -299,11 +347,13 @@ foreach ($gv in $gorevler) {
             if (-not (RobotsIzin $su)) { continue }
             $h2 = EdgeDom $su
             Yaz "[$($gv.anahtar)] ek liste sayfası: $($h2.Length) karakter ($su)"
-            if ($h2.Length -gt 500) { $listeHtml += "`n" + $h2 }
+            if ($h2.Length -gt 500) { $listeler += [pscustomobject]@{ html = $h2; url = $su } }
         }
     }
     $adaylar = @()
-    foreach ($b in (Baglantilar $listeHtml $listeUrl)) {
+    $tumBaglantilar = @()
+    foreach ($l in $listeler) { $tumBaglantilar += Baglantilar $l.html $l.url }
+    foreach ($b in $tumBaglantilar) {
         $bh = ([Uri]$b.url).Host
         if (-not ($bh -eq $alan -or $bh.EndsWith("." + $alan))) { continue }
         if ($Gorulen.Contains($b.url) -or ($adaylar | Where-Object { $_.url -eq $b.url })) { continue }
@@ -338,7 +388,7 @@ if ($s) { try { $eski = @(($s.metin | ConvertFrom-Json).kayitlar) } catch { } }
 $sinir = (Get-Date).AddDays(-14).ToString("s")
 $hepsi = @($eski | Where-Object { $_.zaman -ge $sinir }) + $yeniKayitlar
 if ($hepsi.Count -gt 300) { $hepsi = $hepsi | Select-Object -Last 300 }
-$sonucJson = [ordered]@{ zaman = (Get-Date).ToString("s"); surum = 2; edge = [bool]$Edge; acilan_sayfa = $AcilanSayfa
+$sonucJson = [ordered]@{ zaman = (Get-Date).ToString("s"); surum = 3; edge = [bool]$Edge; acilan_sayfa = $AcilanSayfa
                          gorevler = $gorevDurumu; kayitlar = @($hepsi) } | ConvertTo-Json -Depth 8
 if (GhYaz "pc/pc_sonuclar.json" $sonucJson "pc: sayfa okuması $(Get-Date -Format 'yyyy-MM-dd HH:mm') ($(@($yeniKayitlar).Count) yeni)") {
     foreach ($k in $yeniKayitlar) { Add-Content -Path $GorulenDosya -Value $k.url -Encoding UTF8 }
