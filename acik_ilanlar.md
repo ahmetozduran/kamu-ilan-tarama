@@ -1,6 +1,6 @@
 # Açık ilanlar — 2026-11-30
 
-## Son başvurusu geçmemiş (347)
+## Son başvurusu geçmemiş (348)
 
 - 2026-11-30 · - · kamu · Milli Saraylar İdaresi Başkanlığı 38 sözleşmeli personel alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86915/ (`ilanlar/2026-11/memurlar-86915.md`)
 - 2026-11-30 · - · kamu · AFAD 20 uzman yardımcısı alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86998/ (`ilanlar/2026-11/memurlar-86998.md`)
@@ -348,9 +348,10 @@
 - 2027-01-08 · Bursa · kamu · Bursa Büyükşehir Belediyesi 90 Memur Alımı Yapacak · ocr:- · https://kariyerbankasi.net/bursa-buyuksehir-belediyesi-90-memur-alimi-yapacak/ (`ilanlar/2026-11/kariyerbankasi-5a4af100d902afbe.md`)
 - 2027-01-20 · Ankara · kamu · Gelir İdaresi 40 Devlet Gelir Uzman Yardımcısı Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/gelir-idaresi-40-devlet-gelir-uzman-yardimcisi-alimi (`ilanlar/2026-11/memurjet-e226da1a162df404.md`)
 - 2027-01-22 · - · kamu · Erasmus+ KA171 (ICM) Programla İlişkili Olmayan Üçüncü Ülkeler ile Doktora Öğrenim Hareketliliği 2026 Projesi İlanı · ocr:dusuk · https://gsu.edu.tr/tr/guncel/duyuru/erasmus-ka171-icm-programla-iliskili-olmayan-ucuncu-ulkeler-ile-doktora-ogrenim-hareketliligi-2026/75786970 (`ilanlar/2026-11/uni-gsu.edu.tr-b0071bacf6434b3d.md`)
+- 2027-05-14 · - · kamu · Sermaye Piyasası Kurulu Yurt Dışına Gönderilecek Personel Duyurusu 2027 · ocr:- · https://memuralimilanlari.com/ilan/sermaye-piyasasi-kurulu-yurt-disina-gonderilecek-personel-duyurusu-2027 (`ilanlar/2026-11/memuralimilanlari-99bbbd7994ab8873.md`)
 - 2027-12-11 · - · kamu · Erasmus+ Öğrenci Staj Hareketliliği Ek Başvuru İlanı (2025 Kmü Projesi) · ocr:iyi · https://kmu.edu.tr/erasmus/duyuru/49835/erasmus+-ogrenci-staj-hareketliligi-ek-basvuru-ilani-(2025-kmu-projesi)/tr (`ilanlar/2026-11/uni-kmu.edu.tr-78c71e425c991578.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1011)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1028)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · Merkez Bankası 9 Bilişim Uzman Yardımcısı alacak · https://ilan.memurlar.net/ilan/86490/ (`ilanlar/2026-11/memurlar-86490.md`)
@@ -1384,3 +1385,20 @@ Temin İlanı · https://www.munzur.edu.tr/duyurular/sosyal-tesisler-i-sletme-mu
 - 2026-11-30 · Tekirdağ · kamu · ÖNEMLİ DUYURU! · https://bhi.nku.edu.tr/haberler/onemli-duyuru/s/72590 (`ilanlar/2026-11/uni-nku.edu.tr-2286a17127bce281.md`)
 - 2026-11-30 · - · akademik · Öğretim Üyesi İlanları · https://nny.edu.tr/duyuru/ogretim-uyesi-ilanlari/2430 (`ilanlar/2026-11/uni-nny.edu.tr-97c929c9ebb6665b.md`)
 - 2026-11-30 · - · akademik · Öğretim Üyesi İlanı · https://nny.edu.tr/duyuru/ogretim-uyesi-ilani/2429 (`ilanlar/2026-11/uni-nny.edu.tr-9df624f9ae821c67.md`)
+- 2026-11-30 · Ankara · kamu · gib personel alımı · https://www.memurjet.com/forum/b/wvjzc-gib-personel-alimi (`ilanlar/2026-11/memurjet-b63cab806f012f80.md`)
+- 2026-11-30 · Kırklareli · kamu · T.C. KIRKLARELİ (SULH HUKUK MAH.) SATIŞ MEMURLUĞU 2026/29 SATIŞ TAŞINMAZIN ELEKTRONİK SATIŞ ORTAMINDA AÇIK ARTIRMA İLANI · https://www.kirklareli.bel.tr/duyurular/tc-kirklareli-sulh-hukuk-mah-satis-memurlugu-202629-satis-tasinmazin-elektronik-satis-ortaminda-acik-artirma-ilani (`ilanlar/2026-11/yerel-belediye-kirklareli.bel.tr-c639bd07fabe5d86.md`)
+- 2026-11-30 · Kırklareli · kamu · T.C. KIRKLARELİ (SULH HUKUK MAH.) SATIŞ MEMURLUĞU 2026/125 SATIŞ TAŞINMAZIN ELEKTRONİK SATIŞ ORTAMINDA AÇIK ARTIRMA İLANI · https://www.kirklareli.bel.tr/duyurular/tc-kirklareli-sulh-hukuk-mah-satis-memurlugu-2026125-satis-tasinmazin-elektronik-satis-ortaminda-acik-artirma-ilani (`ilanlar/2026-11/yerel-belediye-kirklareli.bel.tr-58bf5fb92600657b.md`)
+- 2026-11-30 · Giresun · kamu · İŞKUR Gençlik Programı Kapsamında Eğitim Duyurusu · https://www.giresun.edu.tr/tr/announcement-detail/iskur-genclik-programi-kapsaminda-egitim-duyurusu/7969 (`ilanlar/2026-11/uni-giresun.edu.tr-d27f2ed42baba999.md`)
+- 2026-11-30 · Giresun · kamu · İŞKUR Gençlik Programı Kapsamında Eğitim Duyurusu · https://giresun.edu.tr/tr/announcement-detail/iskur-genclik-programi-kapsaminda-egitim-duyurusu/7969 (`ilanlar/2026-11/uni-giresun.edu.tr-d0dbf6f5e5e5f0c6.md`)
+- 2026-11-30 · - · kamu · 2026-2027 KIŞ DÖNEMİ GENEL İNGİLİZCE KURSLARI DUYURUSU · https://www.trakya.edu.tr/haber/2026-2027-kis-donemi-genel-ingilizce-kurslari-duyurusu (`ilanlar/2026-11/uni-trakya.edu.tr-83098d4c0ac8c277.md`)
+- 2026-11-30 · - · akademik · 31.12.2025 TARİHLİ ÖĞRETİM ÜYESİ İLANI · https://pdb.trakya.edu.tr/news/31-12-2025-tarihli-ogretim-uyesi-ilani (`ilanlar/2026-11/uni-trakya.edu.tr-753aeb5c49b76dc2.md`)
+- 2026-11-30 · - · akademik · 31.12.2025 TARİHLİ ÖĞRETİM ELEMANI İLANI · https://pdb.trakya.edu.tr/news/31-12-2025-tarihli-ogretim-elemani-ilani (`ilanlar/2026-11/uni-trakya.edu.tr-4ffd83d3afd59b7e.md`)
+- 2026-11-30 · - · kamu · Sopalı Branda Afiş Basım Hizmet Alımı · https://www.usak.edu.tr/Home/Duyuru/3/17051 (`ilanlar/2026-11/uni-usak.edu.tr-a2f59c2004010fa6.md`)
+- 2026-11-30 · - · kamu · 4 Kalem Malzeme Alımı · https://www.usak.edu.tr/Home/Duyuru/3/17050 (`ilanlar/2026-11/uni-usak.edu.tr-36c88c6eb9fb4d16.md`)
+- 2026-11-30 · - · kamu · TURNİKE ANAKARTI ALIMI · https://www.usak.edu.tr/Home/Duyuru/3/17049 (`ilanlar/2026-11/uni-usak.edu.tr-0d8c8811792f3161.md`)
+- 2026-11-30 · - · kamu · Sopalı Branda Afiş Basım Hizmet Alımı · https://usak.edu.tr/Home/Duyuru/3/17051 (`ilanlar/2026-11/uni-usak.edu.tr-bd72c7631a1be684.md`)
+- 2026-11-30 · - · kamu · 4 Kalem Malzeme Alımı · https://usak.edu.tr/Home/Duyuru/3/17050 (`ilanlar/2026-11/uni-usak.edu.tr-c177a0c957915ac0.md`)
+- 2026-11-30 · - · kamu · TURNİKE ANAKARTI ALIMI · https://usak.edu.tr/Home/Duyuru/3/17049 (`ilanlar/2026-11/uni-usak.edu.tr-f3cc9575700c6973.md`)
+- 2026-11-30 · - · kamu · 2025 Proje Dönemi Erasmus+ Öğrenci Staj Hareketliliği Başvuru İlanı · https://www.29mayis.edu.tr/tr/duyuru/2025-proje-donemi-erasmus-ogrenci-staj-hareketliligi-basvuru-ilani-1 (`ilanlar/2026-11/uni-29mayis.edu.tr-be48d66abff94435.md`)
+- 2026-11-30 · - · kamu · Duyurular · https://personel.akdeniz.edu.tr/tr/duyurular (`ilanlar/2026-11/uni-akdeniz.edu.tr-49ba70b2e85eb9e0.md`)
+- 2026-11-30 · İstanbul · akademik · 2026-2027 Akademik Yılı Erasmus+ Öğrenci Staj Hareketliliği Başvuru İlanı · https://arel.edu.tr/2026-2027-akademik-yili-erasmus-ogrenci-staj-hareketliligi-basvuru-ilani/ (`ilanlar/2026-11/uni-arel.edu.tr-0c113d6df87f3913.md`)
