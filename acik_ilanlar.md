@@ -4,7 +4,7 @@
 
 Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF dahil) yapılan kelime taramasıdır; başlığa bakılmaz. Her taramada üç ağdaki ilanların HEPSİ tek tek değerlendirilir. Alıntı yalnızca ipucudur (menü/kenar çubuğundan gelebilir); kararı ilan metninden ver. Aynı ilanın başka sitelerdeki kopyaları 'kopyalar' satırında; ilk satır resmî metni en iyi veren kopyadır.
 
-## AĞ 1 — Metninde 'Matematik' geçenler (255 ilan)
+## AĞ 1 — Metninde 'Matematik' geçenler (104 ilan)
 
 İşçi statüsündekiler dahil (belediye şirketi/İŞKUR öğretmen talepleri). '[şart bağlamında]' işaretliler (Matematik, lisans/mezun/kadro/şart sözcüklerinin yanında geçiyor) en üstte.
 
@@ -14,9 +14,6 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
 - 2026-11-30 · - · akademik · Süleyman Demirel Üniversitesi Öğretim Üyesi Alım İlanı · https://ilan.memurlar.net/ilan/87006/ (`ilanlar/2026-11/memurlar-87006.md`)
   > [şart bağlamında] yesi olmak. . a, fen bilgisi öğretmenliği alanında lisans, tezli yüksek lisans ve doktora matematik ve fen doktor öğretim 4431 eğitim fakültesi il oo fen bilgisi egitimi an 1 1 jeğitimini
   kopyalar: memuralimilanlari `ilanlar/2026-11/memuralimilanlari-37218397e9dbbe62.md`
-- 2026-11-30 · Erzurum · akademik · Atatürk Üniversitesi Öğretim Üyesi Alım İlanı · https://ilan.memurlar.net/ilan/87000/ (`ilanlar/2026-11/memurlar-87000.md`)
-  > ya organik kimya profesör 1 olmak, izosiyanat bileşikleri konusunda çalışma yapmış olmak. matematik bilim alanında doçent ünvanı 14 | fen fakültesi matematik geometri profesör 1 1 almış gim
-  kopyalar: memuralimilanlari `ilanlar/2026-11/memuralimilanlari-b4fa78fd01f231dd.md`; uni-atauni.edu.tr `ilanlar/2026-11/uni-atauni.edu.tr-a12a2fa08973b209.md`
 - 2026-12-01 · - · kamu · Yıldız Teknik Üniversitesi 2 sözleşmeli personel alacak · https://ilan.memurlar.net/ilan/86854/ (`ilanlar/2026-11/memurlar-86854.md`)
   > [şart bağlamında] ri fakültelerinin, bilgisayar ve teknoloji üzerine eğitim veren bölümleri ile istatistik, matematik ve fizik bölümlerinden ya da bunlara denkliği yükseköğretim kurulunca kabul edilmiş yurt
 - 2026-12-02 · Bayburt · akademik · Bayburt Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · https://ilan.memurlar.net/ilan/87019/ (`ilanlar/2026-11/memurlar-87019.md`)
@@ -33,12 +30,6 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
 - 2026-12-04 · Mardin · akademik · Mardin Artuklu Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · https://ilan.memurlar.net/ilan/87033/ (`ilanlar/2026-11/memurlar-87033.md`)
   > [şart bağlamında] mlarında en az 10 (on) yıl görev yapmış olmak, * doktorasını bilgisayar mühendisliği veya matematik eğitimi alanında yapmış olmak. yükseköğretim kurumlarında en az 4 (dört) yıl görev yapmış
   kopyalar: akademiktr `ilanlar/2026-11/akademiktr-dc7192f88c644368.md`
-- 2026-12-04 · Erzurum · akademik · Atatürk Üniversitesi Öğretim Üyesi Alım İlanı 20.11.2026 · https://atauni.edu.tr/ataturk-universitesi-ogretim-uyesi-alim-ilani-20-11-2026/ (`ilanlar/2026-11/uni-atauni.edu.tr-ca7834696f5d62da.md`)
-  > [şart bağlamında] tüm akademik birimler, yazılım ile ilgili projelerde: bilgisayar-matematik-elektrik ve iş birliği yapılacak birim(ler) elektronik mühendisliği bölümleri, baum, öğ
-- 2026-12-04 · Mardin · akademik · 20.11.2026 Tarihli ve 33436 Sayılı Resmi Gazete Öğretim Elemanı Alı... 20 Kasım 2026 · https://www.artuklu.edu.tr/tr/duyurular/20112026-tarihli-ve-33436-sayili-resmi-gazete-ogretim-elemani-alim-ilani-ogrgor-2011202604122026 (`ilanlar/2026-11/uni-artuklu.edu.tr-ed49a7b26b24e51b.md`)
-  > [şart bağlamında] (on) yıl görev yapmış olmak. 2 doktorasını bilgisayar mühendisliği veya matematik eğitimi alanında yapmış olmak. yükseköğretim kurumlarında en az 4 (dört) yıl görev y
-- 2026-12-04 · Mardin · akademik · 20.11.2026 Tarihli ve 33436 Sayılı Resmi Gazete Öğretim Elemanı Alı... 20 Kasım 2026 · https://artuklu.edu.tr/tr/duyurular/20112026-tarihli-ve-33436-sayili-resmi-gazete-ogretim-elemani-alim-ilani-ogrgor-2011202604122026 (`ilanlar/2026-11/uni-artuklu.edu.tr-15e0a37bc36171c7.md`)
-  > [şart bağlamında] (on) yıl görev yapmış olmak. 2 doktorasını bilgisayar mühendisliği veya matematik eğitimi alanında yapmış olmak. yükseköğretim kurumlarında en az 4 (dört) yıl görev y
 - 2026-12-04 · Aydın · akademik · 20.11.2026 Tarihli Öğretim Üyesi İlanımız · https://personel.balikesir.edu.tr/duyurular/20-11-2026-tarihli-ogretim-uyesi-ilanimiz-202611201405 (`ilanlar/2026-11/uni-balikesir.edu.tr-2b21e57b72d2b3b0.md`)
   > [şart bağlamında] lisansını ve doçentliğini fen bilgisi eğitimi matematik ve fen bilimleri eğitimi böl. alanında almış olup teknolojik p
 - 2026-12-07 · - · kamu · Jandarma Genel Komutanlığı 9000 Uzman Erbaş Alımı 2027 · https://memuralimilanlari.com/ilan/jandarma-genel-komutanligi-9000-uzman-erbas-alimi-2027 (`ilanlar/2026-11/memuralimilanlari-d92c55d57a7eea45.md`)
@@ -49,9 +40,6 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
 - 2026-12-08 · Çanakkale · akademik · Çanakkale Onsekiz Mart Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · https://ilan.memurlar.net/ilan/87067/ (`ilanlar/2026-11/memurlar-87067.md`)
   > erosismoloji ve spektroskopik kimyasal bolluk analizleri üzerine çalışmalar yapmış olmak. matematiğin esnek analiz, esnek topoloji, esnek ölçüm 7 matematik temelleri ve 1 teorisi ve bilgisa
   kopyalar: akademiktr `ilanlar/2026-11/akademiktr-d4ae7c52e93006c8.md`
-- 2026-12-09 · - · kamu · Ön lisans ve Lisans Düzeyi-7592 Sayılı Kanun Kapsamında Öğrenci Affı Duyurusu · https://www.maltepe.edu.tr/tr/on-lisans-ve-lisans-duzeyi-2026-ogrenci-affi-hakkinda-duyuru (`ilanlar/2026-11/uni-maltepe.edu.tr-db84ad8e0ab46e6a.md`)
-  > [şart bağlamında] rkçe ve ingilizce programların- dan 472 öğrenci mezun eder. 28 mö t y matematik ve fen bilimleri bölümü özel eğitim bölüm
-  kopyalar: uni-maltepe.edu.tr `ilanlar/2026-11/uni-maltepe.edu.tr-26b90136d4ef0c6f.md`
 - 2026-12-11 · - · kamu · İçişleri Bakanlığı 1170 Sözleşmeli Personel Alımı 2026 · https://memuralimilanlari.com/ilan/icisleri-bakanligi-1170-sozlesmeli-personel-alimi-2026 (`ilanlar/2026-11/memuralimilanlari-4fd37a984c9a61bd.md`)
   > [şart bağlamında] si ve bilişim sistemleri, bilişim sistemleri ve teknolojileri, enformasyon teknolojileri, matematik-bilgisayar, bilgisayar ve öğretim teknolojileri öğretmenliği bölümlerinden mezun olmak ve
 - 2026-12-12 · Aydın · akademik · Fenerbahçe Üniversitesi Öğretim Üyesi Alım İlanı · https://ilan.memurlar.net/ilan/87104/ (`ilanlar/2026-11/memurlar-87104.md`)
@@ -94,19 +82,9 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > [şart bağlamında] -2026/1 · lisans kimyager, tekniker kimyager, tekniker kpss-2026/1 lisans 4 80,750 83,619 matematik kpss-2026/1 · lisans hareket memuru, istatistikçi, sürveyan +3 hareket memuru, istatistik
 - tarih yok · Samsun · kamu · Haberler · https://www.isbilgileri.com/haber/rekabet-kurumu-rekabet-uzman-yardimcisi-giris-sinavi-ilani-1960.html (`ilanlar/2026-11/isbilgileri-8e24fcfed6608e0d.md`)
   > [şart bağlamında] - iktisat (15 kişi): iktisat, işletme, ekonometri, istatistik, istatistik ve bilgisayar, matematik ve bilgisayar veya matematik mühendisliği mezunları; p1, p12, p13, p14, p15 veya p16 puan
-- tarih yok · Erzurum · akademik · Atatürk Üniversitesi Öğretim Üyesi Düzeltme İlanı · https://atauni.edu.tr/ataturk-universitesi-ogretim-uyesi-duzeltme-ilani/ (`ilanlar/2026-11/uni-atauni.edu.tr-416c01cfae38959b.md`)
-  > [şart bağlamında] tüm akademik birimler, yazılım ile ilgili projelerde: bilgisayar-matematik-elektrik ve iş birliği yapılacak birim(ler) elektronik mühendisliği bölümleri, baum, öğ
-- tarih yok · Erzurum · kamu · Konukevi-1 Restoran Tadilat Duyurusu · https://atauni.edu.tr/konukevi-1-restoran-tadilat-duyurusu/ (`ilanlar/2026-11/uni-atauni.edu.tr-d277a49b904a28f9.md`)
-  > [şart bağlamında] tüm akademik birimler, yazılım ile ilgili projelerde: bilgisayar-matematik-elektrik ve iş birliği yapılacak birim(ler) elektronik mühendisliği bölümleri, baum, öğ
-- tarih yok · Erzurum · kamu · ATA-AÖF 2026-2027 Güz Dönemi Vize Kurum Temsilcisi Görev Talebi Duyurusu · https://atauni.edu.tr/ata-aof-2026-2027-guz-donemi-vize-kurum-temsilcisi-gorev-talebi-duyurusu/ (`ilanlar/2026-11/uni-atauni.edu.tr-2cc3525dbbd3e79e.md`)
-  > [şart bağlamında] tüm akademik birimler, yazılım ile ilgili projelerde: bilgisayar-matematik-elektrik ve iş birliği yapılacak birim(ler) elektronik mühendisliği bölümleri, baum, öğ
-- tarih yok · Erzurum · kamu · Açılan Dersler · https://atauni.edu.tr/ (`ilanlar/2026-11/uni-atauni.edu.tr-e9748328a338076e.md`)
-  > [şart bağlamında] tüm akademik birimler, yazılım ile ilgili projelerde: bilgisayar-matematik-elektrik ve iş birliği yapılacak birim(ler) elektronik mühendisliği bölümleri, baum, öğ
 - tarih yok · Yalova · akademik · Akademik Kadro · https://www.29mayis.edu.tr/tr/akademik-kadro (`ilanlar/2026-11/uni-29mayis.edu.tr-f9ce3834bc288d1e.md`)
   > [şart bağlamında] yunus emre ömür doktora: ankara üniversitesi yeomur@29mayis.edu.tr d306 eğitim fakültesi matematik ve fen bilimleri eğitimi bölümü ilköğretim matematik öğretmenliği lisans programı ilköğre
 - tarih yok · Ağrı · kamu · Ağrı İbrahim Çeçen Üniversitesi Tüm Duyurular · https://www.agri.edu.tr/haberduyuru.aspx?bid=1&tid=2 (`ilanlar/2026-11/uni-agri.edu.tr-0b65015203d18942.md`)
-  > [şart bağlamında] nsüstü eğitim enstitüsü bünyesinde bulunan beden eğitimi ve spor, coğrafya, fizik, kimya, matematik, matematik ve fen bilimleri, temel islam bilimleri, türk dili ve edebiyatı ile türkçe ve
-- tarih yok · - · kamu · Erasmus+ Programı Personel Hareketliliği İlanı (2026-1-TR01-KA131-HED-000410325 Numaralı Proje) · https://www.agri.edu.tr/detail.aspx?id=66875&bid=1&tid=17 (`ilanlar/2026-11/uni-agri.edu.tr-9dc1f66a2abd42bb.md`)
   > [şart bağlamında] nsüstü eğitim enstitüsü bünyesinde bulunan beden eğitimi ve spor, coğrafya, fizik, kimya, matematik, matematik ve fen bilimleri, temel islam bilimleri, türk dili ve edebiyatı ile türkçe ve
 - tarih yok · - · kamu · Açılan Dersler · https://www.cankaya.edu.tr/dersler/index.php (`ilanlar/2026-11/uni-cankaya.edu.tr-d5bfee1f09ffa34c.md`)
   > [şart bağlamında] s programı math 451 topoloji 4 5.00 ingilizce haftalık ders programı sayfa linki math 475 matematik tarihi 2 5.00 ingilizce haftalık ders programı sayfa linki math 490 mezuniyet projesi 2 5
@@ -114,51 +92,15 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > [şart bağlamında] s programı math 451 topoloji 4 5.00 ingilizce haftalık ders programı sayfa linki math 475 matematik tarihi 2 5.00 ingilizce haftalık ders programı sayfa linki math 490 mezuniyet projesi 2 5
 - tarih yok · - · kamu · Enstitümüz Tezsiz Yüksek Lisans Programları 2026-2027 Öğretim Yılı II. Dönem Ön Kayıt Duyurusu · https://gsu.edu.tr/tr/guncel/duyuru/enstitumuz-tezsiz-yuksek-lisans-programlari-2026-2027-ogretim-yili-ii-donem-on-kayit-duyurusu/87f0623c (`ilanlar/2026-11/uni-gsu.edu.tr-7c332e7cc933028c.md`)
   > [şart bağlamında] olan ingilizce seviye tespit lisans programı - matematik - uzay bilimleri ve teknolojileri sınavından en az 50 puan almış
-- tarih yok · - · kamu · Tüm Duyurular · https://kku.edu.tr/Anasayfa/Duyuru/Tumu (`ilanlar/2026-11/uni-kku.edu.tr-a08abe2f1ec80d16.md`)
-  > [şart bağlamında] social researches, 11(58), 17– 32. gümüş , f., & toptaş, p. d. v. (2025). ilkokul matematik dersi bölme işlemi alt öğrenme alanına yönelik yapılmış lisansüstü tezlerin incelen
 - tarih yok · İstanbul · kamu · Duyurular · https://msgsu.edu.tr/genel-duyurular/iskur-genclik-programi-basvuru-duyurusu/ (`ilanlar/2026-11/uni-msgsu.edu.tr-c510e04804d8e6fd.md`)
   > [şart bağlamında] isans 439 matematik
-- tarih yok · - · kamu · Üniversitemize Kazandırılan Tesisler · https://www.mu.edu.tr/tr/genel-bilgiler/sitki-kocman-vakfi/universitemize-kazandirilan-tesisler (`ilanlar/2026-11/uni-mu.edu.tr-d443e1afce0f1fbf.md`)
-  > [şart bağlamında] 1 matematik (tezli yl)
-- tarih yok · - · kamu · 17 Kasım Yeni Yapı İşleri ve Teknik Daire Başkanlığından Duyurulur · https://www.mu.edu.tr/tr/duyuru/yapi-isleri-ve-teknik-daire-baskanligindan-duyurulur-78692 (`ilanlar/2026-11/uni-mu.edu.tr-7c50689f32fe726c.md`)
-  > [şart bağlamında] 1 matematik (tezli yl)
-- tarih yok · Muğla · kamu · MUĞLA SITKI KOÇMAN ÜNİVERSİTESİ · https://www.mu.edu.tr/tr/duyuru/fen-bilimleri-enstitusu-20262027-bahar-yariyili-uluslararasi-ogrenci-alim-ilani-78394 (`ilanlar/2026-11/uni-mu.edu.tr-9bc492db4bf57b5a.md`)
-  > [şart bağlamında] 1 matematik (tezli yl)
-- tarih yok · - · kamu · 23 Eylül Yeni Öğretim Elemanlarımızın TÜSEB Proje Başarısı · https://www.mu.edu.tr/tr/duyuru/ogretim-elemanlarimizin-tuseb-proje-basarisi-77627 (`ilanlar/2026-11/uni-mu.edu.tr-2dfe37c1e38eb42f.md`)
-  > [şart bağlamında] 1 matematik (tezli yl)
-- tarih yok · - · kamu · 22 Eylül Yeni Öğretim Elemanlarımızın TÜSEB Proje Başarısı · https://www.mu.edu.tr/tr/duyuru/ogretim-elemanlarimizin-tuseb-proje-basarisi-77596 (`ilanlar/2026-11/uni-mu.edu.tr-a62b847e9fd13ab7.md`)
-  > [şart bağlamında] 1 matematik (tezli yl)
-- tarih yok · - · kamu · 21 Ağustos Yeni 7592 Sayılı Kanun İle 2547 Sayılı Kanuna Eklenen Geçici 85. Madde'ye Göre Başvuru Ve Kayıt Duyurusu · https://www.mu.edu.tr/tr/duyuru/7592-sayili-kanun-ile-2547-sayili-kanuna-eklenen-gecici-85_-maddeye-gore-basvuru-ve-kayit-duyurusu-76949 (`ilanlar/2026-11/uni-mu.edu.tr-7c3446c909cd1aec.md`)
-  > [şart bağlamında] 1 matematik (tezli yl)
-- tarih yok · - · akademik · DEVAMINI OKU MSKÜ’lü Prof. Dr. Ali Akar’a Semerkant’tan Fahri Profesörlük Ünvanı MSKÜ Edebiyat Fakültesi öğretim üyesi Prof. Dr. Ali Akar, Semerkant Devlet Pedagoji Enstitüsü tarafından “Fahri Profesör” ünvanına layık görüldü. · https://www.mu.edu.tr/tr/haber/msku%E2%80%99lu-prof_-dr_-ali-akar%E2%80%99a-semerkant%E2%80%99tan-fahri-profesorluk-unvani-1930 (`ilanlar/2026-11/uni-mu.edu.tr-847653587065bee0.md`)
-  > [şart bağlamında] 1 matematik (tezli yl)
-- tarih yok · - · kamu · DEVAMINI OKU MSKÜ’den Havacılık Eğitiminde Sektör İş Birliği MSKÜ, Çelebi Ground Handling Türkiye ve YDA Havalimanı Yatırım ve İşletme A.Ş. ile imzaladığı iş birliği protokolleriyle öğrencilerine uygulamalı eğitim, staj ve mesleki deneyim imkânı sunacak. · https://www.mu.edu.tr/tr/haber/msku%E2%80%99den-havacilik-egitiminde-sektor-is-birligi-1927 (`ilanlar/2026-11/uni-mu.edu.tr-45020ab572613bc2.md`)
-  > [şart bağlamında] 1 matematik (tezli yl)
 - tarih yok · - · akademik · Akademik Kadro · https://ticaret.edu.tr/genel-akademik-kadro/ (`ilanlar/2026-11/uni-ticaret.edu.tr-570b15071ba40d33.md`)
   > [şart bağlamında] r bölüm başkanı doç. dr. abdullah yener bölüm başkanı insan ve toplum bilimleri fakültesi matematik avesis >>> öğr. gör. ibrahim gündüzgil program başkanı öğr. gör. ibrahim gündüzgil progra
-- tarih yok · - · kamu · Önemli Duyuru – Sınav Yeri Bilgilendirmesi · https://www.yalova.edu.tr/Page/Duyuru/onemli-duyuru-sinav-yeri-bilgilendirmesi (`ilanlar/2026-11/uni-yalova.edu.tr-ffada0e83f544858.md`)
-  > [şart bağlamında] ıdır inşaat mühendisliği bölümü bölümümüz öğrencileri eğitim sürecinde, temel matematik ve fizik derslerinin yanı sıra birçok alan dersi, mesleki ders ve seçmeli dersin bul
-- tarih yok · - · kamu · Önemli Duyuru – Sınavı Yeri Değişikliği · https://www.yalova.edu.tr/Page/Duyuru/onemli-duyuru-sinavi-yeri-degisikligi (`ilanlar/2026-11/uni-yalova.edu.tr-7359a579173d3906.md`)
-  > [şart bağlamında] ıdır inşaat mühendisliği bölümü bölümümüz öğrencileri eğitim sürecinde, temel matematik ve fizik derslerinin yanı sıra birçok alan dersi, mesleki ders ve seçmeli dersin bul
 - tarih yok · Samsun · kamu · Duyurular · https://www.yalova.edu.tr/tr/Duyuru (`ilanlar/2026-11/uni-yalova.edu.tr-1dd5fea6b628dd4a.md`)
-  > [şart bağlamında] ıdır inşaat mühendisliği bölümü bölümümüz öğrencileri eğitim sürecinde, temel matematik ve fizik derslerinin yanı sıra birçok alan dersi, mesleki ders ve seçmeli dersin bul
-- tarih yok · - · kamu · Önemli Duyuru – Sınav Yeri Bilgilendirmesi · https://yalova.edu.tr/Page/Duyuru/onemli-duyuru-sinav-yeri-bilgilendirmesi (`ilanlar/2026-11/uni-yalova.edu.tr-1528412ed696d9a3.md`)
-  > [şart bağlamında] ıdır inşaat mühendisliği bölümü bölümümüz öğrencileri eğitim sürecinde, temel matematik ve fizik derslerinin yanı sıra birçok alan dersi, mesleki ders ve seçmeli dersin bul
-- tarih yok · - · kamu · Önemli Duyuru – Sınavı Yeri Değişikliği · https://yalova.edu.tr/Page/Duyuru/onemli-duyuru-sinavi-yeri-degisikligi (`ilanlar/2026-11/uni-yalova.edu.tr-84106c92fcd0ba11.md`)
   > [şart bağlamında] ıdır inşaat mühendisliği bölümü bölümümüz öğrencileri eğitim sürecinde, temel matematik ve fizik derslerinin yanı sıra birçok alan dersi, mesleki ders ve seçmeli dersin bul
 - tarih yok · Samsun · kamu · Duyurular · https://yalova.edu.tr/tr/Duyuru (`ilanlar/2026-11/uni-yalova.edu.tr-beba5896ee14450b.md`)
   > [şart bağlamında] ıdır inşaat mühendisliği bölümü bölümümüz öğrencileri eğitim sürecinde, temel matematik ve fizik derslerinin yanı sıra birçok alan dersi, mesleki ders ve seçmeli dersin bul
 - tarih yok · Yalova · akademik · Akademik Personel Şube Müdürlüğü Görev Tanımı · https://personel.yalova.edu.tr/tr/Icerik/Detay/Akademik%20Personel%20%C5%9Eube%20M%C3%BCd%C3%BCrl%C3%BC%C4%9F%C3%BC%20G%C3%B6rev%20Tan%C4%B1m%C4%B1 (`ilanlar/2026-11/uni-yalova.edu.tr-e90bf677ea9345a0.md`)
-  > [şart bağlamında] endis, yüksek mimar, mimar, jeolog, hidrojeolog, hidrolog, jeofizikçi, fizikçi, kimyager, matematikçi, istatistikçi, yöneylemci (hareket araştırmacısı), matematiksel iktisatcı, ekonomici ve
-- tarih yok · Yalova · akademik · Akademik Personel Şube Müdürlüğü · https://personel.yalova.edu.tr/tr/Personeller/Index/akademik-personel-sube-mudurlugu (`ilanlar/2026-11/uni-yalova.edu.tr-a72c751a91e5f954.md`)
-  > [şart bağlamında] endis, yüksek mimar, mimar, jeolog, hidrojeolog, hidrolog, jeofizikçi, fizikçi, kimyager, matematikçi, istatistikçi, yöneylemci (hareket araştırmacısı), matematiksel iktisatcı, ekonomici ve
-- tarih yok · - · akademik · Akademik Personel Şube Müdürlüğü İş Akışı Şemaları · https://personel.yalova.edu.tr/tr/Icerik/Detay/akademik-personel-sube-mudurlugu-is-akisi-semalari (`ilanlar/2026-11/uni-yalova.edu.tr-1034d8baf31dbc4d.md`)
-  > [şart bağlamında] endis, yüksek mimar, mimar, jeolog, hidrojeolog, hidrolog, jeofizikçi, fizikçi, kimyager, matematikçi, istatistikçi, yöneylemci (hareket araştırmacısı), matematiksel iktisatcı, ekonomici ve
-- tarih yok · Yalova · kamu · İLK DEFA ÇALIŞTIRILACAK YABANCI UYRUKLU ÖĞRETİM ELEMANLARINA İLİŞKİN BİLGİLERİ GÖSTERİR TABLO · https://personel.yalova.edu.tr/tr/Icerik/Detay/ilk-defa-calistirilacak-yabanci-uyruklu-ogretim-elemanlarina-iliskin-bilgileri-gosterir-tablo-2 (`ilanlar/2026-11/uni-yalova.edu.tr-9137e365e89ee55c.md`)
-  > [şart bağlamında] endis, yüksek mimar, mimar, jeolog, hidrojeolog, hidrolog, jeofizikçi, fizikçi, kimyager, matematikçi, istatistikçi, yöneylemci (hareket araştırmacısı), matematiksel iktisatcı, ekonomici ve
-- tarih yok · Yalova · akademik · Yabancı Uyruklu Öğretim Elemanı İstihdamıyla İlgili Usul ve Esaslar · https://personel.yalova.edu.tr/tr/Icerik/Detay/yabanci-uyruklu-ogretim-elemani-istihdamiyla-ilgili-usul-ve-esaslar (`ilanlar/2026-11/uni-yalova.edu.tr-3532b9c0645bb5f2.md`)
-  > [şart bağlamında] endis, yüksek mimar, mimar, jeolog, hidrojeolog, hidrolog, jeofizikçi, fizikçi, kimyager, matematikçi, istatistikçi, yöneylemci (hareket araştırmacısı), matematiksel iktisatcı, ekonomici ve
-- tarih yok · Yalova · akademik · Öğretim Üyesi Başvuru Formu · https://personel.yalova.edu.tr/tr/Icerik/Detay/ogretim-uyesi-basvuru-formu (`ilanlar/2026-11/uni-yalova.edu.tr-66c8d4d4f03c2052.md`)
   > [şart bağlamında] endis, yüksek mimar, mimar, jeolog, hidrojeolog, hidrolog, jeofizikçi, fizikçi, kimyager, matematikçi, istatistikçi, yöneylemci (hareket araştırmacısı), matematiksel iktisatcı, ekonomici ve
 - tarih yok · - · kamu · 2026-2027 Eğitim-Öğretim Yılı Güz Yarıyılı Lisansüstü Programlara Başvuru İlanı (II. Alım) · https://www.bilecik.edu.tr/lisansustu/Icerik/2026_2027_E%C4%9Fitim_%C3%96%C4%9Fretim_Y%C4%B1l%C4%B1_G%C3%BCz_Yar%C4%B1y%C4%B1l%C4%B1_Lisans%C3%BCst%C3%BC_Programlara_Ba%C5%9Fvuru_%C4%B0lan%C4%B1_(II_Al%C4%B1m)_8cc9a (`ilanlar/2026-11/uni-bilecik.edu.tr-f56b3989b909a5e1.md`)
   > [şart bağlamında] yüksek lisans yapıyor olmak. matematik ana bilim dalı tezli yüksek lisans
@@ -166,42 +108,23 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > [şart bağlamında] issediyoruz unutmadık, unutmayacağız! detaylar 📢 5 şubat 2025 eğitim fakültesi ilköğretim matematik öğretmenliği araştırma görevlisi alım sonuçları / 05.02.2025 detaylar 📢 5 şubat 2025 mesl
 - tarih yok · - · kamu · Personel Daire Başkanlığı · https://personel.medeniyet.edu.tr/tr/akademik-ilanlar (`ilanlar/2026-11/uni-medeniyet.edu.tr-ed143fbb926bdf30.md`)
   > [şart bağlamında] lar yapmış olmak. yurt dışında araştırma deneyimine sahip olmak. matematik ve fen eğitim bilimleri matematik eğitimi
-- tarih yok · Yalova · akademik · Öğretim Elemanı Başvuru Formu · https://personel.yalova.edu.tr/tr/Icerik/Detay/ogretim-elemani-basvuru-formu (`ilanlar/2026-11/uni-yalova.edu.tr-297e7aadb89829e6.md`)
-  > [şart bağlamında] endis, yüksek mimar, mimar, jeolog, hidrojeolog, hidrolog, jeofizikçi, fizikçi, kimyager, matematikçi, istatistikçi, yöneylemci (hareket araştırmacısı), matematiksel iktisatcı, ekonomici ve
-- tarih yok · Yalova · kamu · Sözleşmeli Personelden Kadroya Geçişte Gerekli Belgeler · https://personel.yalova.edu.tr/tr/Icerik/Detay/sozlesmeli-personelden-kadroya-geciste-gerekli-belgeler (`ilanlar/2026-11/uni-yalova.edu.tr-59a5be61f96a892c.md`)
-  > [şart bağlamında] endis, yüksek mimar, mimar, jeolog, hidrojeolog, hidrolog, jeofizikçi, fizikçi, kimyager, matematikçi, istatistikçi, yöneylemci (hareket araştırmacısı), matematiksel iktisatcı, ekonomici ve
-- tarih yok · Yalova · kamu · Genel Kadro ve Usulü Hakkında Kanun Hükmünde Kararname · https://personel.yalova.edu.tr/tr/Icerik/Detay/genel-kadro-ve-usulu-hakkinda-kanun-hukmunde-kararname (`ilanlar/2026-11/uni-yalova.edu.tr-71d51c8572e67604.md`)
-  > [şart bağlamında] endis, yüksek mimar, mimar, jeolog, hidrojeolog, hidrolog, jeofizikçi, fizikçi, kimyager, matematikçi, istatistikçi, yöneylemci (hareket araştırmacısı), matematiksel iktisatcı, ekonomici ve
-- tarih yok · Yalova · kamu · Oğretim Üyesi Atama Formları ve Ölçütleri · https://personel.yalova.edu.tr/tr/Icerik/Detay/ogretim-uyesi-alim-ilani (`ilanlar/2026-11/uni-yalova.edu.tr-fcd6468dbad58e2e.md`)
-  > [şart bağlamında] endis, yüksek mimar, mimar, jeolog, hidrojeolog, hidrolog, jeofizikçi, fizikçi, kimyager, matematikçi, istatistikçi, yöneylemci (hareket araştırmacısı), matematiksel iktisatcı, ekonomici ve
-- tarih yok · - · kamu · Duyurular · https://personel.yalova.edu.tr/tr/Duyuru (`ilanlar/2026-11/uni-yalova.edu.tr-d68788cfeca85db2.md`)
-  > [şart bağlamında] endis, yüksek mimar, mimar, jeolog, hidrojeolog, hidrolog, jeofizikçi, fizikçi, kimyager, matematikçi, istatistikçi, yöneylemci (hareket araştırmacısı), matematiksel iktisatcı, ekonomici ve
-- tarih yok · Yalova · akademik · 28.08.2026 24.08.2026 Tarihli ve 33350 sayılı Resmi Gazete'de Aslına uygun olarak yayımlanan Öğretim Üyesi ilanımız 28.08.2026 tarihli ve 33354 sayılı Resmi Gazate'de yayımlanarak aşağıdaki şekilde düzeltilmiştir. · https://personel.yalova.edu.tr/Page/Duyuru/24082026-tarihli-ve-33350-sayili-resmi-gazetede-aslina-uygun-olarak-yayimlanan-ogretim-uyesi-ilanimiz-28082026-tarihli-ve-33354-sayili-resmi-gazatede-yayimlanarak-asagidaki-sekilde-duzeltilmistir (`ilanlar/2026-11/uni-yalova.edu.tr-f9e6a0542de0647f.md`)
-  > [şart bağlamında] endis, yüksek mimar, mimar, jeolog, hidrojeolog, hidrolog, jeofizikçi, fizikçi, kimyager, matematikçi, istatistikçi, yöneylemci (hareket araştırmacısı), matematiksel iktisatcı, ekonomici ve
-- tarih yok · Yalova · akademik · 24.08.2026 24.08.2026 Tarihli ve 33350 sayılı Resmi Gazete'de Yayımlanan Öğretim Üyesi İlanı · https://personel.yalova.edu.tr/Page/Duyuru/24082026-tarihli-ve-33350-sayili-resmi-gazetede-yayimlanan-ogretim-uyesi-ilani (`ilanlar/2026-11/uni-yalova.edu.tr-bdbbfca8c64717f2.md`)
-  > [şart bağlamında] endis, yüksek mimar, mimar, jeolog, hidrojeolog, hidrolog, jeofizikçi, fizikçi, kimyager, matematikçi, istatistikçi, yöneylemci (hareket araştırmacısı), matematiksel iktisatcı, ekonomici ve
 - tarih yok · - · kamu · Rekabet Kurumu Başkanlığından Uzman Yardımcısı Alım İlanı · https://www.ilan.gov.tr/ilan/2302683/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-rekabet-kurumu-baskanligindan-uzman-yardimcisi-alim-ilani (`ilanlar/2026-11/ilangovtr-pc-28b4cf8d4b418f2d.md`)
   > [şart bağlamında] ktisat) kadrosu için; iktisat, işletme, ekonometri, istatistik, istatistik ve bilgisayar, matematik ve bilgisayar, matematik mühendisliği bölümlerinden ya da bunlara denkliği yükseköğretim
 - tarih yok · - · akademik · 29.11.2026 Tarihli ve 33445 Sayılı Resmi Gazete'de Yayımlanan Öğretim Üyesi Alımı İlanı (?) · https://pdb.itu.edu.tr/haberler/2026/11/30/31.12.2025-tarihli-ve-33124-say%C4%B1l%C4%B1-resmi-gazetede-yay%C4%B1mlanan-ogretim-%C3%BCyesi-al%C4%B1m%C4%B1-i-lan%C4%B1 (`ilanlar/2026-11/uni-itu.edu.tr-56cffbc1fb6a77ed.md`)
   > [şart bağlamında] i fakültesii, fen edebiyat fakültesi sağlayan yayınlanmış eserdir: matematik temel alanı, işletme fakültesi, sosyoloji böl
-- tarih yok · - · kamu · 30 Kasım Yeni B Kapısı Araç Trafiği Düzenlemesi Hakkında Duyuru · https://www.mu.edu.tr/tr/duyuru/b-kapisi-arac-trafigi-duzenlemesi-hakkinda-duyuru-78951 (`ilanlar/2026-11/uni-mu.edu.tr-4203a408379f8c9e.md`)
-  > [şart bağlamında] 1 matematik (tezli yl)
-- tarih yok · - · kamu · 2026-2027 Kış Dönemi Genel İngilizce Kursları Duyurusu · https://kku.edu.tr/Anasayfa/Duyuru/Index/40179 (`ilanlar/2026-11/uni-kku.edu.tr-d713b16208d7606a.md`)
-  > [şart bağlamında] social researches, 11(58), 17– 32. gümüş , f., & toptaş, p. d. v. (2025). ilkokul matematik dersi bölme işlemi alt öğrenme alanına yönelik yapılmış lisansüstü tezlerin incelen
 - tarih yok · - · isci · Kamuya 1632 personel alımı yapılacak! Yazılı ve sözlü sınav olmaksızın işçi alımı... · https://uzmanpara.milliyet.com.tr/uzmanpara/galeri/kamuya-1632-personel-alimi-yapilacak-yazili-ve-sozlu-sinav-olmaksizin-isci-alimi-da-yapilacak-7670815 (`ilanlar/2026-11/milliyet-a5576365cb45ad81.md`)
   > [şart bağlamında] emur alımı 3 itfaiye eri alımı yapacak. adayların lisans düzeyinde istatistik, ilköğretim matematik öğretmenliği veya işletme programlarının birinden mezun olması gerekiyor. kpss p3 puan tü
-- tarih yok · - · isci · Tahakkuk, Sözleşmeli Personel ve İşçi Şube Müdürlüğü · https://personel.tarsus.edu.tr/tr/page/tahakkuk-sozlesmeli-personel-ve-isci-sube-mudurlugu-islemleri/11782 (`ilanlar/2026-11/uni-tarsus.edu.tr-1bad40a904c36926.md`)
-  > [şart bağlamında] endis, yüksek mimar, mimar, jeolog, hidrojeolog, hidrolog, jeofizikçi, fizikçi, kimyager, matematikçi, istatistikçi, yöneylemci (hareket araştırmacısı), matematiksel iktisatcı, ekonomici ve
-- 2026-12-09 · - · kamu · 7592 Sayılı Af Kanunu Hakkında Duyuru · https://www.sabanciuniv.edu/tr/7592-sayili-af-kanunu-hakkinda-duyuru (`ilanlar/2026-11/uni-sabanciuniv.edu-c4b423f794b0bddf.md`)
+- 2026-11-30 · Erzurum · akademik · Atatürk Üniversitesi Öğretim Üyesi Alım İlanı · https://ilan.memurlar.net/ilan/87000/ (`ilanlar/2026-11/memurlar-87000.md`)
+  > ya organik kimya profesör 1 olmak, izosiyanat bileşikleri konusunda çalışma yapmış olmak. matematik bilim alanında doçent ünvanı 14 | fen fakültesi matematik geometri profesör 1 1 almış gim
+  kopyalar: memuralimilanlari `ilanlar/2026-11/memuralimilanlari-b4fa78fd01f231dd.md`; uni-atauni.edu.tr `ilanlar/2026-11/uni-atauni.edu.tr-a12a2fa08973b209.md`
+- 2026-12-09 · - · kamu · Ön lisans ve Lisans Düzeyi-7592 Sayılı Kanun Kapsamında Öğrenci Affı Duyurusu · https://www.maltepe.edu.tr/tr/on-lisans-ve-lisans-duzeyi-2026-ogrenci-affi-hakkinda-duyuru (`ilanlar/2026-11/uni-maltepe.edu.tr-db84ad8e0ab46e6a.md`)
   > akültelerinde ortaöğretime öğretmen yetiştiren biyoloji, coğrafya, felsefe, fizik, kimya, matematik, tarih, türk dili ve edebiyatı öğretmenliği programlarının öğretim süresi 4 yıl (8 yarıyı
+  kopyalar: uni-maltepe.edu.tr `ilanlar/2026-11/uni-maltepe.edu.tr-26b90136d4ef0c6f.md`
 - 2026-12-14 · - · akademik · Akademik İlan · https://www.usak.edu.tr/Home/Duyuru/1/17043 (`ilanlar/2026-11/uni-usak.edu.tr-38e83eae90b82a7f.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
+  > çalışmaları bulunmak. matematik ve fen doçentliğini temel eğitim (fen bilgisi eğitimi)
   kopyalar: uni-usak.edu.tr `ilanlar/2026-11/uni-usak.edu.tr-0f9834295f40cd71.md`
-- 2026-12-14 · - · kamu · Ulusal Staj Programı Duyuru · https://www.usak.edu.tr/Home/Duyuru/1/17042 (`ilanlar/2026-11/uni-usak.edu.tr-1d4515b7786f7adf.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-  kopyalar: uni-usak.edu.tr `ilanlar/2026-11/uni-usak.edu.tr-3fc360c71b1ca90b.md`
 - 2026-12-14 · Bartın · akademik · 30 kas Öğretim Üyesi (2026-04) ve Öğretim Elemanı (2026-04) Alım İlanı · https://www.bartin.edu.tr/duyurular/ogretimuyesi202604veogretimelemani202604alimilani.html (`ilanlar/2026-11/uni-bartin.edu.tr-b10516b477f47259.md`)
-  > 10 42 ilköğretim matematik öğretmenliği 89 39
+  > ilimleri bölümü 156 52 208 matematik ve fen bilimleri 115
 - 2026-12-14 · - · akademik · Öğretim Görevlisi İlanı · https://nny.edu.tr/duyuru/ogretim-gorevlisi-ilani/2428 (`ilanlar/2026-11/uni-nny.edu.tr-b383958ffaa7f4d8.md`)
   > yıl adı ve soyadı matematiksel model ve stokastik çok kriterli kabul edilebilirlik selahattin
 - 2026-12-15 · - · kamu · MEB 15 Bin Öğretmen Alımı Branş Dağılımı Açıklandı · https://kariyerbankasi.net/meb-15-bin-ogretmen-alimi-brans-dagilimi-aciklandi/ (`ilanlar/2026-11/kariyerbankasi-b4d937c4f9b5a212.md`)
@@ -214,30 +137,22 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > 1 iktisat, işletme, matematik, bilgisayar mühendisliği *ders verm
 - 2027-01-22 · - · kamu · Erasmus+ KA171 (ICM) Programla İlişkili Olmayan Üçüncü Ülkeler ile Doktora Öğrenim Hareketliliği 2026 Projesi İlanı · https://gsu.edu.tr/tr/guncel/duyuru/erasmus-ka171-icm-programla-iliskili-olmayan-ucuncu-ulkeler-ile-doktora-ogrenim-hareketliligi-2026/75786970 (`ilanlar/2026-11/uni-gsu.edu.tr-b0071bacf6434b3d.md`)
   > iversitesi 1 işletme, matematik, bilgisayar bölgesi (azerbaycan)
-- tarih yok · Trabzon · kamu · 14 Ekim 265.Dönem Konut Dağıtım İlanı İdari ve Mali İşler Daire Başkanlığı · https://www.ktu.edu.tr/idarimali/duyuru/265donem-konut-dagitim-ilani (`ilanlar/2026-11/uni-ktu.edu.tr-f146af8a2bff8ab3.md`)
-  > er kitle iletişim proses kimyası bilgi güvenliği matematik elektrokimya nesnelerin interneti üroloji
 - tarih yok · Manisa · akademik · Manisa Celal Bayar Üniversitesi Öğretim Üyesi Alım İlanı · https://ilan.memurlar.net/ilan/86796/ (`ilanlar/2026-11/memurlar-86796.md`)
   > stemleri mühendisliği, bilgisayar ve pa sey: il ii en kontrol ve bilgisayar mühendisliği, matematik ve bilişim veri bilimi ve doktor ae a . ee 19 nn n oe ay m n 5 2 bilgisayar bilimleri, ya
-- tarih yok · Trabzon · kamu · Tüm Duyurular · https://www.ktu.edu.tr/tr/duyurular (`ilanlar/2026-11/uni-ktu.edu.tr-32a62c8399b1be25.md`)
-  > er kitle iletişim proses kimyası bilgi güvenliği matematik elektrokimya nesnelerin interneti üroloji
 - tarih yok · Tokat · kamu · 2026-YKS Ek Yerleştirme Duyurusu · https://ogr.gop.edu.tr/duyuruDetay.aspx?d=tr-TR&m=duyuru_detay&mk=36044&id=53008 (`ilanlar/2026-11/uni-gop.edu.tr-2d69018bf2aafc22.md`)
   > 0 1 0 1 1 0 1 3-matematik 3 0 3 18 20 38 10 19 29 9
 - tarih yok · Tokat · kamu · 2026 YKS Yeni Kayıt Duyurusu · https://ogr.gop.edu.tr/duyuruDetay.aspx?d=tr-TR&m=duyuru_detay&mk=36044&id=51840 (`ilanlar/2026-11/uni-gop.edu.tr-cc72799885a08666.md`)
   > 0 1 0 1 1 0 1 3-matematik 3 0 3 18 20 38 10 19 29 9
 - tarih yok · - · kamu · Bölümlere Göre Kamu Personel Alım İlanları · https://memuralimilanlari.com/bolum (`ilanlar/2026-11/memuralimilanlari-501008e47d539c7e.md`)
   > ojisi gıda teknolojisi / gıda kalite kontrol çevre koruma / çevre sağlığı 🔬 fen bilimleri matematik 7 istatistik 8 fizik 4 kimya 2 biyoloji / moleküler biyoloji 2 biyokimya 1 🍎 eğitim ve sp
-- tarih yok · Trabzon · kamu · 14 Ekim 265.Dönem Konut Dağıtım İlanı İdari ve Mali İşler Daire Başkanlığı · https://ktu.edu.tr/idarimali/duyuru/265donem-konut-dagitim-ilani (`ilanlar/2026-11/uni-ktu.edu.tr-4ea6080c9dc7b433.md`)
-  > er kitle iletişim proses kimyası bilgi güvenliği matematik elektrokimya nesnelerin interneti üroloji
 - tarih yok · Bartın · kamu · Tüm Duyurular · https://www.bartin.edu.tr/arsiv/duyuru-arsiv.html (`ilanlar/2026-11/uni-bartin.edu.tr-542801cf42fef887.md`)
-  > 10 42 ilköğretim matematik öğretmenliği 89 39
+  > ilimleri bölümü 156 52 208 matematik ve fen bilimleri 115
 - tarih yok · - · kamu · Başarı Duyuruları · https://www.akdeniz.edu.tr/tr/duyuru/basari_duyurulari-5646 (`ilanlar/2026-11/uni-akdeniz.edu.tr-f855c90779f6dc6e.md`)
   > amı kapsamında desteklenmeye hak kazanmıştır. proje bütçesi: 2.993.959 tl. fen fakültesi, matematik bölümü öğretim üyesi doç. dr. ahmet sınak ’ın yürütücülüğünü yaptığı, fen fakültesi, mate
 - tarih yok · - · kamu · Başarı Duyuruları · https://akdeniz.edu.tr/tr/duyuru/basari_duyurulari-5646 (`ilanlar/2026-11/uni-akdeniz.edu.tr-5334d7e5a0b4324e.md`)
   > amı kapsamında desteklenmeye hak kazanmıştır. proje bütçesi: 2.993.959 tl. fen fakültesi, matematik bölümü öğretim üyesi doç. dr. ahmet sınak ’ın yürütücülüğünü yaptığı, fen fakültesi, mate
 - tarih yok · Aksaray · kamu · 2026-2027 EĞİTİM ÖĞRETİM YILI YKS EK YERLEŞTİRME KAYIT İŞLEMLERİ DUYURUSU · https://ogris.aksaray.edu.tr/2026-2027-egitim-ogretim-yili-yks-ek-yerlestirme-kayit-islemleri-duyurusu (`ilanlar/2026-11/uni-aksaray.edu.tr-48bcd9bebbe002cb.md`)
   > moleküler biyoloji ve genetik fen bilgisi öğretmenliği matematik ilköğretim matematik öğretmenliği sosyoloji okul öncesi öğretmen
-- tarih yok · Trabzon · kamu · Tüm Duyurular · https://ktu.edu.tr/tr/duyurular (`ilanlar/2026-11/uni-ktu.edu.tr-c74c79aebff3ca67.md`)
-  > er kitle iletişim proses kimyası bilgi güvenliği matematik elektrokimya nesnelerin interneti üroloji
 - tarih yok · Çanakkale · akademik · Akademik Kadro Atama Kriterleri · https://personel.comu.edu.tr/mevzuatlar/akademik-kadro-atama-kriterleri-r7.html (`ilanlar/2026-11/uni-comu.edu.tr-bd06f85dabc04148.md`)
   > lmak. 2. grup temel alanlar 1. fen bilimleri ve matematik temel alanı 2. mühendislik temel alanı 3. mimarlık, planlama, tasarım temel ala
 - tarih yok · - · kamu · 2026 YKS Ek Yerleştirme Kayıt Duyurusu · https://oidb.ege.edu.tr/h-28428/2026_yks_ek_yerlestirme_kayit_duyurusu.html (`ilanlar/2026-11/uni-ege.edu.tr-c37710b2208fc386.md`)
@@ -248,10 +163,6 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > mleri 149 eğitim bilimleri enstitüsü güzel sanatlar eğitimi 12 eğitim bilimleri enstitüsü matematik ve fen bilimleri eğitimi 35 eğitim bilimleri enstitüsü özel eğitim 15 eğitim bilimleri en
 - tarih yok · - · kamu · 26 Kasım Doç. Kadrosu Aday Semineri (Makine Mühendisliği Bölümü) · https://takvim.gtu.edu.tr/?etkinlikID=3804&languageID=1 (`ilanlar/2026-11/uni-gtu.edu.tr-1b940c55657547ec.md`)
   > 2) sorumlu birim diğer (550) endüstri mühendisliği bölümü (6) biyomühendislik bölümü (10) matematik bölümü (22) yabancı diller bölümü (2) endüstriyel tasarım bölümü (17) iktisat bölümü (12)
-- tarih yok · - · kamu · Duyuru Arşivi · https://www.isparta.edu.tr/duyuru-arsivi (`ilanlar/2026-11/uni-isparta.edu.tr-5be1629fa757d340.md`)
-  > ültesi 23.01.2023 25.01.2023 matematik kursu programı topluluğu 52
-- tarih yok · - · kamu · Duyuru Arşivi · https://isparta.edu.tr/duyuru-arsivi (`ilanlar/2026-11/uni-isparta.edu.tr-a45fffdc66f86cfc.md`)
-  > ültesi 23.01.2023 25.01.2023 matematik kursu programı topluluğu 52
 - tarih yok · Ordu · kamu · Öğrenci İşleri Daire Başkanlığı · https://www.iste.edu.tr/duyuru-merkezi/oidb/2026/08/14/6854 (`ilanlar/2026-11/uni-iste.edu.tr-230a8c6cbde54e5e.md`)
   > akültelerinde ortaöğretime öğretmen yetiştiren biyoloji, coğrafya, felsefe, fizik, kimya, matematik, tarih, türk dili ve edebiyatı öğretmenliği programlarının öğretim süresi 4 yıl (8 yarıyı
 - tarih yok · İzmir · kamu · Duyurular · https://iyte.edu.tr/duyuru/ (`ilanlar/2026-11/uni-iyte.edu.tr-1944b2c3d22c899c.md`)
@@ -259,30 +170,8 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
 - tarih yok · - · kamu · Tüm Duyurular
                                         » · https://www.kafkas.edu.tr/kau/tr/tumduyurular2 (`ilanlar/2026-11/uni-kafkas.edu.tr-b9c5546708c8274f.md`)
   > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · - · kamu · 23 Kasım Pazartesi Lojman Tahsis Komisyon Başkanlığından Duyuru 4 Gün Önce 02 · https://www.kafkas.edu.tr/kau/tr/duyuru2/Lojman-Tahsis-Komisyon-Baskanligindan-Duyuru-29230 (`ilanlar/2026-11/uni-kafkas.edu.tr-df798183e8290ec0.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · - · kamu · 20 Kasım Cuma KADIN SERBEST YÜZME SEANSLARI HAKKINDA DUYURU 1 Hafta Önce 03 · https://www.kafkas.edu.tr/kau/tr/duyuru2/KADiN-SERBEST-YuZME--29225 (`ilanlar/2026-11/uni-kafkas.edu.tr-617b1991b03b977c.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · - · kamu · 20 Kasım Cuma Taziye Duyurusu 1 Hafta Önce 04 · https://www.kafkas.edu.tr/kau/tr/duyuru2/Taziye-Duyurusu--29220 (`ilanlar/2026-11/uni-kafkas.edu.tr-ab6e5c29375903d9.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · Samsun · kamu · 11 Kasım Çarşamba 16 Ekim 2026 Tarihli BAP Komisyonu Toplantı Kararlarına İlişkin Güncellenmiş Duyuru 2 Hafta Önce 08 · https://www.kafkas.edu.tr/kau/tr/duyuru2/16-Ekim-2026-Tarihli-BAP-Komisyonu-Toplanti-Kararlarina-iliskin-Guncellenmis-Duyuru-29147 (`ilanlar/2026-11/uni-kafkas.edu.tr-3df4dcd38c13b5b6.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · - · kamu · 09 Kasım Pazartesi "10 Kasım Atatürk’ü Anma Töreni" Duyurusu 2 Hafta Önce 13 · https://www.kafkas.edu.tr/kau/tr/duyuru2/10-Kasim-Ataturk-u-Anma-Toreni-Duyurusu-29127 (`ilanlar/2026-11/uni-kafkas.edu.tr-d610d48f87f6fd29.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · Samsun · kamu · 28 Şubat Çarşamba Vefat ve Taziye Duyurusu 2 Yıl Önce 01 · https://www.kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-22657 (`ilanlar/2026-11/uni-kafkas.edu.tr-f7f112a9c3a99388.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · Samsun · kamu · 20 Aralık Çarşamba Vefat ve Taziye Duyurusu 3 Yıl Önce 02 · https://www.kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-22139 (`ilanlar/2026-11/uni-kafkas.edu.tr-7004f5234879c8ab.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · - · kamu · 27 Kasım Pazartesi Vefat ve Taziye Duyurusu 3 Yıl Önce 03 · https://www.kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21996 (`ilanlar/2026-11/uni-kafkas.edu.tr-bb3a7df1f0730d78.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · - · kamu · 27 Kasım Pazartesi Vefat ve Taziye Duyurusu 3 Yıl Önce 04 · https://www.kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21995 (`ilanlar/2026-11/uni-kafkas.edu.tr-63c61d85956f7046.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · - · kamu · Duyurular · https://www.ksbu.edu.tr/defaultx/duyuru/10470/7592-sayili-kanun-kapsaminda-ogrenci-affi-basvuru-duyurusu (`ilanlar/2026-11/uni-ksbu.edu.tr-92291a8e8a114921.md`)
-  > akültelerinde ortaöğretime öğretmen yetiştiren biyoloji, coğrafya, felsefe, fizik, kimya, matematik, tarih, türk dili ve edebiyatı öğretmenliği programlarının öğretim süresi 4 yıl (8 yarıyı
-- tarih yok · - · kamu · Duyurular · https://ksbu.edu.tr/defaultx/duyuru/10470/7592-sayili-kanun-kapsaminda-ogrenci-affi-basvuru-duyurusu (`ilanlar/2026-11/uni-ksbu.edu.tr-5f4341fc4eef8f37.md`)
-  > akültelerinde ortaöğretime öğretmen yetiştiren biyoloji, coğrafya, felsefe, fizik, kimya, matematik, tarih, türk dili ve edebiyatı öğretmenliği programlarının öğretim süresi 4 yıl (8 yarıyı
-- tarih yok · - · kamu · Marmara Üniversitesi · https://www.marmara.edu.tr/allnotices (`ilanlar/2026-11/uni-marmara.edu.tr-55a8676b245d4cf6.md`)
-  > ülü engelsiz program nişanları: nişan başvurularıatatürk eğitim fakültesi 1-ilköğretim matematik programı- 2-müzik eğitimi programı 3-psikolojik rehberlik ve danışmanlık programı 4-tü
+- tarih yok · - · kamu · Tüm Duyurular · https://kku.edu.tr/Anasayfa/Duyuru/Tumu (`ilanlar/2026-11/uni-kku.edu.tr-a08abe2f1ec80d16.md`)
+  > öncesi eğitimi fen bilgisi eğitimi matematik ve fen bilimleri eğitimi matematik eği
 - tarih yok · - · akademik · Akademik Personel Alım İlanı · https://w3.sdu.edu.tr/duyuru/14206/akademik-personel-alim-ilani (`ilanlar/2026-11/uni-sdu.edu.tr-48172428dbacb5c4.md`)
   > ve otomasyon topluluğu 127. üniversiteli aktif gençlik topluluğu 82. matematik topluluğu 128. üniversiteli fenerbahçeliler topluluğu 83.
 - tarih yok · - · akademik · SDÜ Öğretim Üyesi Prof. Dr. Mehmet Gürdal, TÜBA Asosye Üyeliğine Seçildi Kurumsal İletişim Merkezi 230 · https://w3.sdu.edu.tr/haber/14243/sdu-ogretim-uyesi-prof-dr-mehmet-gurdal-tuba-asosye-uyeligine-secildi (`ilanlar/2026-11/uni-sdu.edu.tr-95c8e7a34940cfb2.md`)
@@ -299,32 +188,8 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > 122 8 alanı 2 fen bilimleri ve matematik temel alanı 1952 4 108 7 3 meslek
 - tarih yok · Uşak · akademik · Kampüste Yaşam Uşak Üniversitesi'nde yer alan fakülteler, yüksekokullar, enstitüler eğitim ve etkinliklerin sürdürülmesini ve bilimsel araştırmaların yapılmasını sağlayacak etkin bir akademik yapılanmaya sahiptir. · https://www.usak.edu.tr/Home/KampusteYasam (`ilanlar/2026-11/uni-usak.edu.tr-f35114b04af374b8.md`)
   > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · Öğrencilerimizin Dikkatine- İŞKUR Gençlik Programı Duyurusu · https://www.usak.edu.tr/Home/Duyuru/1/17026 (`ilanlar/2026-11/uni-usak.edu.tr-04cf4612e3e37ab7.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · Erasmus+ KA131 Programı Personel Eğitim Alma/Ders Verme Hareketliliği Ön İlanı (Güncellenmiş) · https://www.usak.edu.tr/Home/Duyuru/1/17014 (`ilanlar/2026-11/uni-usak.edu.tr-38c5eeefad3be626.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · İŞKUR Gençlik Programı Başvurularına İlişkin Duyuru · https://www.usak.edu.tr/Home/Duyuru/1/16949 (`ilanlar/2026-11/uni-usak.edu.tr-a4468e31051b7dbb.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · ORTODONTİK PUNTO MAKİNASI ALIMI · https://www.usak.edu.tr/Home/Duyuru/3/17045 (`ilanlar/2026-11/uni-usak.edu.tr-c6ba1163367def34.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · Karar Defteri Alımı · https://www.usak.edu.tr/Home/Duyuru/3/17044 (`ilanlar/2026-11/uni-usak.edu.tr-88c1046028dd0f75.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · 26 Kalem Temizlik Malzeme Alımı · https://www.usak.edu.tr/Home/Duyuru/3/17035 (`ilanlar/2026-11/uni-usak.edu.tr-192eb77dffe43109.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · DİJİTAL TANSİYON ALETİ ALIMI · https://www.usak.edu.tr/Home/Duyuru/3/17033 (`ilanlar/2026-11/uni-usak.edu.tr-e10f4be5d54d8133.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · 14 Kalem Kırtasiye Malzemesi Alımı · https://www.usak.edu.tr/Home/Duyuru/3/17025 (`ilanlar/2026-11/uni-usak.edu.tr-e52781b0bb4f9813.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
 - tarih yok · Aksaray · akademik · Akademik Personel Bilgi-Belge · https://personel.aksaray.edu.tr/akademik-personel-bilgi-belge (`ilanlar/2026-11/uni-aksaray.edu.tr-8a2af1944ab1f1c2.md`)
   > 1. eğitim bilimleri ve öğretmen yetiştirme temel alanı 2. fen bilimleri ve matematik temel alanı 3. filoloji temel alanı 4. güzel sanatlar temel alanı
-- tarih yok · - · kamu · Personellere Yönelik Güncel Mevzuat ve Uygulama Eğitimi Ders Planı · https://www.ardahan.edu.tr/Home/Duyuru/7070 (`ilanlar/2026-11/uni-ardahan.edu.tr-2a64d286305d7715.md`)
-  > rihli ve 2002/4210 sayılı bakanlar kurulu kararı ile üniversiteye bağlı olarak uygulamalı matematik enstitüsü kurulmuştur. hacettepe üniversitesi:9 madde 9 – hacettepe üniv
-- tarih yok · - · kamu · BOWLİNG SALONU  DUYURUSU · https://www.ardahan.edu.tr/Home/Duyuru/7014 (`ilanlar/2026-11/uni-ardahan.edu.tr-fa08d5c3e3f1d726.md`)
-  > rihli ve 2002/4210 sayılı bakanlar kurulu kararı ile üniversiteye bağlı olarak uygulamalı matematik enstitüsü kurulmuştur. hacettepe üniversitesi:9 madde 9 – hacettepe üniv
-- tarih yok · - · kamu · Personellere Yönelik Güncel Mevzuat ve Uygulama Eğitimi Ders Planı · https://ardahan.edu.tr/Home/Duyuru/7070 (`ilanlar/2026-11/uni-ardahan.edu.tr-8ff418cb74bb93b2.md`)
-  > rihli ve 2002/4210 sayılı bakanlar kurulu kararı ile üniversiteye bağlı olarak uygulamalı matematik enstitüsü kurulmuştur. hacettepe üniversitesi:9 madde 9 – hacettepe üniv
-- tarih yok · - · kamu · BOWLİNG SALONU  DUYURUSU · https://ardahan.edu.tr/Home/Duyuru/7014 (`ilanlar/2026-11/uni-ardahan.edu.tr-2a1fa9d5007d1dbe.md`)
-  > rihli ve 2002/4210 sayılı bakanlar kurulu kararı ile üniversiteye bağlı olarak uygulamalı matematik enstitüsü kurulmuştur. hacettepe üniversitesi:9 madde 9 – hacettepe üniv
 - tarih yok · İstanbul · kamu · Duyurular · https://arel.edu.tr/duyurular/ (`ilanlar/2026-11/uni-arel.edu.tr-0c55e447979dbe4f.md`)
   > türkçe matematik-bilgisayar güzel sanatlar
 - tarih yok · - · kamu · Duyurular · https://www.atilim.edu.tr/tr/home/announcement/list (`ilanlar/2026-11/uni-atilim.edu.tr-37750e19ec8f437b.md`)
@@ -336,192 +201,21 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
 - tarih yok · Bilecik · kamu · Tüm Duyurular · https://bilecik.edu.tr/main/arama/4 (`ilanlar/2026-11/uni-bilecik.edu.tr-f4a1abaa5058319b.md`)
   > ı* tek yazarlı makalelerde yazar tam puan alır. iki yazarlı makalelerde fen bilimleri ve matematik, başlıca yazar tam puanın 0.8'ini, ikinci yazar 0.5'ini alır. üç ve daha mühendislik bili
 - tarih yok · Bilecik · kamu · Tüm Duyurular · https://www.bilecik.edu.tr/main/arama/4 (`ilanlar/2026-11/uni-bilecik.edu.tr-507eb2c677ab3925.md`)
-  > ı* tek yazarlı makalelerde yazar tam puan alır. iki yazarlı makalelerde fen bilimleri ve matematik, başlıca yazar tam puanın 0.8'ini, ikinci yazar 0.5'ini alır. üç ve daha mühendislik bili
-- tarih yok · Bilecik · kamu · Tüm Duyurular · https://www.bilecik.edu.tr/main/arama/5 (`ilanlar/2026-11/uni-bilecik.edu.tr-a22e7f65da24254a.md`)
-  > ı* tek yazarlı makalelerde yazar tam puan alır. iki yazarlı makalelerde fen bilimleri ve matematik, başlıca yazar tam puanın 0.8'ini, ikinci yazar 0.5'ini alır. üç ve daha mühendislik bili
+  > t**** diş hekimliği 11 11******06 m**** ö****** matematik 12 10******20 i*** n** ş**** matematik 13 53******48 f**** o***
 - tarih yok · - · akademik · 19.11.2026 tarihli ve 33435 sayılı Resmi Gazete'de yayımlanan Öğretim Üyesi Dışındaki Öğretim Elemanı İlanı · https://www.bilecik.edu.tr/personel/Icerik/19-11-2026-tarihli-ve-33435-sayili-resmi-gazete-de-yayimlanan-ogretim-uyesi-disindaki-ogretim-elemani-lani (`ilanlar/2026-11/uni-bilecik.edu.tr-82b4b207b97a9be7.md`)
-  > |ankara unıversıtesı e elektrik-elektronik | ann in mgendistiği ı jankara üniversitesi ii matematik 1 ankara üniversitesi ia bitki koruma ni ankara üniversitesi ral coğrafya ankara üniversi
-- tarih yok · - · akademik · 18.11.2026 tarihli ve 33434 sayılı Resmi Gazete'de Yayımlanan Öğretim Üyesi İlanı · https://www.bilecik.edu.tr/personel/Icerik/18-11-2026-tarihli-ve-33434-sayili-resmi-gazete-de-yayimlanan-ogretim-uyesi-lani (`ilanlar/2026-11/uni-bilecik.edu.tr-9caca2d77e4ac893.md`)
-  > |ankara unıversıtesı e elektrik-elektronik | ann in mgendistiği ı jankara üniversitesi ii matematik 1 ankara üniversitesi ia bitki koruma ni ankara üniversitesi ral coğrafya ankara üniversi
-- tarih yok · - · akademik · 16.09.2026 tarihli ve 33372 sayılı Resmi Gazete'de Yayımlanan Öğretim Üyesi İlanı · https://www.bilecik.edu.tr/personel/Icerik/16-09-2026-tarihli-ve-33372-sayili-resmi-gazete-de-yayimlanan-ogretim-uyesi-lani (`ilanlar/2026-11/uni-bilecik.edu.tr-a4e9d564fadc16c7.md`)
   > |ankara unıversıtesı e elektrik-elektronik | ann in mgendistiği ı jankara üniversitesi ii matematik 1 ankara üniversitesi ia bitki koruma ni ankara üniversitesi ral coğrafya ankara üniversi
 - tarih yok · - · akademik · Akademik İş · https://w3.bilkent.edu.tr/tr/akademik-is/ (`ilanlar/2026-11/uni-bilkent.edu.tr-7989f61dfbb25188.md`)
   > esi hukuk fakültesi kentsel tasarım ve peyzaj mimarlığı bölümü makine mühendisliği bölümü matematik bölümü mimarlık bölümü moleküler biyoloji ve genetik bölümü müzik bölümü psikoloji bölümü
-- tarih yok · Ordu · kamu · Öğrenci İşleri Daire Başkanlığı · https://iste.edu.tr/duyuru-merkezi/oidb/2026/08/14/6854 (`ilanlar/2026-11/uni-iste.edu.tr-04bfe37f9f5bcb26.md`)
-  > akültelerinde ortaöğretime öğretmen yetiştiren biyoloji, coğrafya, felsefe, fizik, kimya, matematik, tarih, türk dili ve edebiyatı öğretmenliği programlarının öğretim süresi 4 yıl (8 yarıyı
-- tarih yok · - · kamu · 23 Kasım Perşembe Vefat ve Taziye Duyurusu 3 Yıl Önce 05 · https://www.kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21979 (`ilanlar/2026-11/uni-kafkas.edu.tr-848fa45ca36c82c4.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · - · kamu · 20 Kasım Pazartesi Vefat ve Taziye Duyurusu 3 Yıl Önce 06 · https://www.kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21954 (`ilanlar/2026-11/uni-kafkas.edu.tr-68997c8e29bfcf53.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · - · kamu · 22 Ekim Pazar Vefat ve Taziye Duyurusu 3 Yıl Önce 07 · https://www.kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21758 (`ilanlar/2026-11/uni-kafkas.edu.tr-c33dbb31bcf34cfb.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · - · kamu · 22 Ekim Pazar Vefat ve Taziye Duyurusu 3 Yıl Önce 08 · https://www.kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21757 (`ilanlar/2026-11/uni-kafkas.edu.tr-905d2430dcdf2de5.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · Samsun · kamu · 18 Ekim Çarşamba Vefat ve Taziye Duyurusu 3 Yıl Önce 09 · https://www.kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21725 (`ilanlar/2026-11/uni-kafkas.edu.tr-ff8aa8f0e29da92d.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · - · kamu · 13 Ekim Cuma Vefat ve Taziye Duyurusu 3 Yıl Önce 10 · https://www.kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21680 (`ilanlar/2026-11/uni-kafkas.edu.tr-2f309b5920b52e45.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · - · kamu · 21 Eylül Perşembe Vefat ve Taziye Duyurusu 3 Yıl Önce 11 · https://www.kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21456 (`ilanlar/2026-11/uni-kafkas.edu.tr-c59b2cec4a33c7e1.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · - · kamu · 03 Eylül Pazar Vefat ve Taziye Duyurusu 3 Yıl Önce 12 · https://www.kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21307 (`ilanlar/2026-11/uni-kafkas.edu.tr-d98586460fba5003.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · Samsun · kamu · 23 Ağustos Çarşamba Vefat ve Taziye Duyurusu 3 Yıl Önce 13 · https://www.kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21245 (`ilanlar/2026-11/uni-kafkas.edu.tr-260dce58832ae952.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · - · kamu · 26 Haziran Pazartesi Vefat ve Taziye Duyurusu 3 Yıl Önce 14 · https://www.kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21038 (`ilanlar/2026-11/uni-kafkas.edu.tr-b46acf489b816c38.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · Samsun · kamu · 14 Haziran Çarşamba Vefat ve Taziye Duyurusu 3 Yıl Önce 15 · https://www.kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-20985 (`ilanlar/2026-11/uni-kafkas.edu.tr-e6c7a6f361ebf4fe.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · - · kamu · 12 Haziran Pazartesi Vefat ve Taziye Duyurusu 3 Yıl Önce 16 · https://www.kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-20963 (`ilanlar/2026-11/uni-kafkas.edu.tr-e6df60d1726d379a.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · - · kamu · İş Önlüğü Alımı · https://www.usak.edu.tr/Home/Duyuru/3/17004 (`ilanlar/2026-11/uni-usak.edu.tr-7eb5c23e71ebf16d.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · 1 Araç Trafik Sigortası Hizmet Alımı · https://www.usak.edu.tr/Home/Duyuru/3/17002 (`ilanlar/2026-11/uni-usak.edu.tr-072bac7aa9200e3f.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · İş Elbisesi Alımı · https://www.usak.edu.tr/Home/Duyuru/3/16989 (`ilanlar/2026-11/uni-usak.edu.tr-afe9f1a6c21deb3e.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · Eğitim Materyali Alımı · https://www.usak.edu.tr/Home/Duyuru/3/16986 (`ilanlar/2026-11/uni-usak.edu.tr-7f47409183b45eba.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · Eğitim Materyali Alımı · https://www.usak.edu.tr/Home/Duyuru/3/16983 (`ilanlar/2026-11/uni-usak.edu.tr-c76259be54901a98.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · Anestezik Sprey Alımı · https://www.usak.edu.tr/Home/Duyuru/3/16977 (`ilanlar/2026-11/uni-usak.edu.tr-2b78db1c7d5ab6ef.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · 64 AU 708 Plakalı Aracın Zorunlu Mali Sorumluluk Sigortası Hizmet Alımı · https://www.usak.edu.tr/Home/Duyuru/3/16976 (`ilanlar/2026-11/uni-usak.edu.tr-5ea3e9f94d380e1b.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · Soli Term Anakart Alımı · https://www.usak.edu.tr/Home/Duyuru/3/16957 (`ilanlar/2026-11/uni-usak.edu.tr-fa54b8f2b8f7ac66.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · Eğitim Programı Duyurusu · https://www.usak.edu.tr/Home/Duyuru/2/17038 (`ilanlar/2026-11/uni-usak.edu.tr-99ef3f60745f0f78.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · NEXT: Culture & Careers – Rethinking  Careers in Art, Culture & Heritage  Etkinlik Duyurusu · https://www.usak.edu.tr/Home/Duyuru/2/17021 (`ilanlar/2026-11/uni-usak.edu.tr-e511928e6c432abd.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · Sinangil Fikirden Urune Ar-Ge Proje Yarismasi Duyurusu Hk. · https://www.usak.edu.tr/Home/Duyuru/2/17020 (`ilanlar/2026-11/uni-usak.edu.tr-dc5a9cc9236424bc.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · Samsun · kamu · Uşak Üniversitesinde Amonyak Sentezi için Bimetalik Katalizörler Çalıştayı Düzenlendi 25 Kasım 2026, Çarşamba Uşak Üniversitesinde, amonyak sentezinde kullanılan yeni nesil katalizör teknolojilerinin ele alındığı “Amonyak Sentezi için Bimetalik Katalizörler Çalıştayı” gerçekleştirildi. · https://www.usak.edu.tr/Home/Haber/3523/usak-universitesinde-amonyak-sentezi-icin-bimetalik-katalizorler-calistayi-duzenlendi (`ilanlar/2026-11/uni-usak.edu.tr-a4afca86a6389a9e.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · 20.08.2026 Tarihli ve 33346 Sayılı Resmi Gazete'de Yayımlanan 4/B Sözleşmeli Personel İlanı · https://www.bilecik.edu.tr/personel/Icerik/20-08-2026-tarihli-ve-33346-sayili-resmi-gazete-de-yayimlanan-4-b-sozlesmeli-personel-lani (`ilanlar/2026-11/uni-bilecik.edu.tr-9964f0843bd15389.md`)
-  > |ankara unıversıtesı e elektrik-elektronik | ann in mgendistiği ı jankara üniversitesi ii matematik 1 ankara üniversitesi ia bitki koruma ni ankara üniversitesi ral coğrafya ankara üniversi
 - tarih yok · - · kamu · 2026-2027 Eğitim-Öğretim Yılı Güz Yarıyılı Merkezi Yerleştirme Puanıyla Yatay Geçiş Duyurusu · https://bilecik.edu.tr/ogrenciisleri/Icerik/Merkezi_Yerle%C5%9Ftirme_Puan%C4%B1yla_Yatay_Ge%C3%A7i%C5%9F_971b3 (`ilanlar/2026-11/uni-bilecik.edu.tr-73da62191f65f505.md`)
   > 50 2 16 101910104 fen fakültesi matematik 4 say 50 2 16 101910122
-- tarih yok · Bilecik · kamu · Arslantepe Spark Programı Duyurusu · https://www.bilecik.edu.tr/main/Icerik/Arslantepe_Spark_Program%C4%B1_Duyurusu_ad982 (`ilanlar/2026-11/uni-bilecik.edu.tr-17535572f1fff83b.md`)
-  > ı* tek yazarlı makalelerde yazar tam puan alır. iki yazarlı makalelerde fen bilimleri ve matematik, başlıca yazar tam puanın 0.8'ini, ikinci yazar 0.5'ini alır. üç ve daha mühendislik bili
-- tarih yok · Bilecik · kamu · Ticari İHA Pilot Eğitimi Duyurusu · https://www.bilecik.edu.tr/main/Icerik/ticari-ha-pilot-egitimi-duyurusu (`ilanlar/2026-11/uni-bilecik.edu.tr-feebc64a934437a6.md`)
-  > ı* tek yazarlı makalelerde yazar tam puan alır. iki yazarlı makalelerde fen bilimleri ve matematik, başlıca yazar tam puanın 0.8'ini, ikinci yazar 0.5'ini alır. üç ve daha mühendislik bili
-- tarih yok · Bilecik · kamu · Tüm Duyurular · https://bilecik.edu.tr/main/arama/5 (`ilanlar/2026-11/uni-bilecik.edu.tr-70d7d0f077e5179f.md`)
-  > ı* tek yazarlı makalelerde yazar tam puan alır. iki yazarlı makalelerde fen bilimleri ve matematik, başlıca yazar tam puanın 0.8'ini, ikinci yazar 0.5'ini alır. üç ve daha mühendislik bili
-- tarih yok · Bilecik · kamu · Arslantepe Spark Programı Duyurusu · https://bilecik.edu.tr/main/Icerik/Arslantepe_Spark_Program%C4%B1_Duyurusu_ad982 (`ilanlar/2026-11/uni-bilecik.edu.tr-e47e5ee3d980b1f8.md`)
-  > ı* tek yazarlı makalelerde yazar tam puan alır. iki yazarlı makalelerde fen bilimleri ve matematik, başlıca yazar tam puanın 0.8'ini, ikinci yazar 0.5'ini alır. üç ve daha mühendislik bili
-- tarih yok · - · kamu · Tüm Duyurular
-                                        » · https://kafkas.edu.tr/kau/tr/tumduyurular2 (`ilanlar/2026-11/uni-kafkas.edu.tr-1db3a6d0d1925083.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · - · kamu · 23 Kasım Pazartesi Lojman Tahsis Komisyon Başkanlığından Duyuru 5 Gün Önce 02 · https://kafkas.edu.tr/kau/tr/duyuru2/Lojman-Tahsis-Komisyon-Baskanligindan-Duyuru-29230 (`ilanlar/2026-11/uni-kafkas.edu.tr-1c5264ad76a3510b.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · - · kamu · 20 Kasım Cuma KADIN SERBEST YÜZME SEANSLARI HAKKINDA DUYURU 1 Hafta Önce 03 · https://kafkas.edu.tr/kau/tr/duyuru2/KADiN-SERBEST-YuZME--29225 (`ilanlar/2026-11/uni-kafkas.edu.tr-90a94154cd4360c9.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · - · kamu · 20 Kasım Cuma Taziye Duyurusu 1 Hafta Önce 04 · https://kafkas.edu.tr/kau/tr/duyuru2/Taziye-Duyurusu--29220 (`ilanlar/2026-11/uni-kafkas.edu.tr-259fafbe169f7e13.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · Samsun · kamu · 11 Kasım Çarşamba 16 Ekim 2026 Tarihli BAP Komisyonu Toplantı Kararlarına İlişkin Güncellenmiş Duyuru 2 Hafta Önce 08 · https://kafkas.edu.tr/kau/tr/duyuru2/16-Ekim-2026-Tarihli-BAP-Komisyonu-Toplanti-Kararlarina-iliskin-Guncellenmis-Duyuru-29147 (`ilanlar/2026-11/uni-kafkas.edu.tr-34b8921313253e33.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · - · kamu · 09 Kasım Pazartesi "10 Kasım Atatürk’ü Anma Töreni" Duyurusu 2 Hafta Önce 13 · https://kafkas.edu.tr/kau/tr/duyuru2/10-Kasim-Ataturk-u-Anma-Toreni-Duyurusu-29127 (`ilanlar/2026-11/uni-kafkas.edu.tr-7c749aeca19d9040.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · Samsun · kamu · 28 Şubat Çarşamba Vefat ve Taziye Duyurusu 2 Yıl Önce 01 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-22657 (`ilanlar/2026-11/uni-kafkas.edu.tr-5a874ccb35553741.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · Samsun · kamu · 20 Aralık Çarşamba Vefat ve Taziye Duyurusu 3 Yıl Önce 02 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-22139 (`ilanlar/2026-11/uni-kafkas.edu.tr-58e01d4893c426d1.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · - · kamu · 27 Kasım Pazartesi Vefat ve Taziye Duyurusu 3 Yıl Önce 03 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21996 (`ilanlar/2026-11/uni-kafkas.edu.tr-4d66f5fa69a648ef.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · - · kamu · 27 Kasım Pazartesi Vefat ve Taziye Duyurusu 3 Yıl Önce 04 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21995 (`ilanlar/2026-11/uni-kafkas.edu.tr-5493a7464ab8e5bd.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
 - tarih yok · Uşak · akademik · Kampüste Yaşam Uşak Üniversitesi'nde yer alan fakülteler, yüksekokullar, enstitüler eğitim ve etkinliklerin sürdürülmesini ve bilimsel araştırmaların yapılmasını sağlayacak etkin bir akademik yapılanmaya sahiptir. · https://usak.edu.tr/Home/KampusteYasam (`ilanlar/2026-11/uni-usak.edu.tr-69852903f4b72d7f.md`)
   > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · Öğrencilerimizin Dikkatine- İŞKUR Gençlik Programı Duyurusu · https://usak.edu.tr/Home/Duyuru/1/17026 (`ilanlar/2026-11/uni-usak.edu.tr-8b65fe2d27058a44.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · Erasmus+ KA131 Programı Personel Eğitim Alma/Ders Verme Hareketliliği Ön İlanı (Güncellenmiş) · https://usak.edu.tr/Home/Duyuru/1/17014 (`ilanlar/2026-11/uni-usak.edu.tr-14d80d3d8566a04d.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · İŞKUR Gençlik Programı Başvurularına İlişkin Duyuru · https://usak.edu.tr/Home/Duyuru/1/16949 (`ilanlar/2026-11/uni-usak.edu.tr-a9bd300395b5fc6c.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · ORTODONTİK PUNTO MAKİNASI ALIMI · https://usak.edu.tr/Home/Duyuru/3/17045 (`ilanlar/2026-11/uni-usak.edu.tr-31b6799d4abed681.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · Karar Defteri Alımı · https://usak.edu.tr/Home/Duyuru/3/17044 (`ilanlar/2026-11/uni-usak.edu.tr-f7cf2e027e3ca6b5.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · 26 Kalem Temizlik Malzeme Alımı · https://usak.edu.tr/Home/Duyuru/3/17035 (`ilanlar/2026-11/uni-usak.edu.tr-3516092cce3646b5.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · DİJİTAL TANSİYON ALETİ ALIMI · https://usak.edu.tr/Home/Duyuru/3/17033 (`ilanlar/2026-11/uni-usak.edu.tr-b292bac2c1578bd8.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · 14 Kalem Kırtasiye Malzemesi Alımı · https://usak.edu.tr/Home/Duyuru/3/17025 (`ilanlar/2026-11/uni-usak.edu.tr-55fd7db4296dda51.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · Bilecik · kamu · Ticari İHA Pilot Eğitimi Duyurusu · https://bilecik.edu.tr/main/Icerik/ticari-ha-pilot-egitimi-duyurusu (`ilanlar/2026-11/uni-bilecik.edu.tr-919e9706c7cbc9d2.md`)
-  > ı* tek yazarlı makalelerde yazar tam puan alır. iki yazarlı makalelerde fen bilimleri ve matematik, başlıca yazar tam puanın 0.8'ini, ikinci yazar 0.5'ini alır. üç ve daha mühendislik bili
-- tarih yok · - · kamu · 23 Kasım Perşembe Vefat ve Taziye Duyurusu 3 Yıl Önce 05 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21979 (`ilanlar/2026-11/uni-kafkas.edu.tr-657305d04ffe016d.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · - · kamu · 20 Kasım Pazartesi Vefat ve Taziye Duyurusu 3 Yıl Önce 06 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21954 (`ilanlar/2026-11/uni-kafkas.edu.tr-cdcccb04818715f7.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · - · kamu · 22 Ekim Pazar Vefat ve Taziye Duyurusu 3 Yıl Önce 07 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21758 (`ilanlar/2026-11/uni-kafkas.edu.tr-c8f20ab7f13245f8.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · - · kamu · 22 Ekim Pazar Vefat ve Taziye Duyurusu 3 Yıl Önce 08 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21757 (`ilanlar/2026-11/uni-kafkas.edu.tr-33d6a0e4df07b45b.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · Samsun · kamu · 18 Ekim Çarşamba Vefat ve Taziye Duyurusu 3 Yıl Önce 09 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21725 (`ilanlar/2026-11/uni-kafkas.edu.tr-a549a91ecdeee3b4.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · - · kamu · 13 Ekim Cuma Vefat ve Taziye Duyurusu 3 Yıl Önce 10 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21680 (`ilanlar/2026-11/uni-kafkas.edu.tr-e4adc273947a4821.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · - · kamu · 21 Eylül Perşembe Vefat ve Taziye Duyurusu 3 Yıl Önce 11 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21456 (`ilanlar/2026-11/uni-kafkas.edu.tr-e70e66cd75dbc544.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · - · kamu · 03 Eylül Pazar Vefat ve Taziye Duyurusu 3 Yıl Önce 12 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21307 (`ilanlar/2026-11/uni-kafkas.edu.tr-6867518b39178a47.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · Samsun · kamu · 23 Ağustos Çarşamba Vefat ve Taziye Duyurusu 3 Yıl Önce 13 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21245 (`ilanlar/2026-11/uni-kafkas.edu.tr-91a5d9cf2b620e05.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · - · kamu · 26 Haziran Pazartesi Vefat ve Taziye Duyurusu 3 Yıl Önce 14 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-21038 (`ilanlar/2026-11/uni-kafkas.edu.tr-65823c6c6f5778f1.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · Samsun · kamu · 14 Haziran Çarşamba Vefat ve Taziye Duyurusu 3 Yıl Önce 15 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-20985 (`ilanlar/2026-11/uni-kafkas.edu.tr-79986574b3b708d0.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · - · kamu · 12 Haziran Pazartesi Vefat ve Taziye Duyurusu 3 Yıl Önce 16 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-20963 (`ilanlar/2026-11/uni-kafkas.edu.tr-5ee8c1bd646d7a46.md`)
-  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
-- tarih yok · - · kamu · İş Önlüğü Alımı · https://usak.edu.tr/Home/Duyuru/3/17004 (`ilanlar/2026-11/uni-usak.edu.tr-36a47251580d1b5d.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · 1 Araç Trafik Sigortası Hizmet Alımı · https://usak.edu.tr/Home/Duyuru/3/17002 (`ilanlar/2026-11/uni-usak.edu.tr-02bd7e5a990ffb6f.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · İş Elbisesi Alımı · https://usak.edu.tr/Home/Duyuru/3/16989 (`ilanlar/2026-11/uni-usak.edu.tr-b7779a7c501a4fa0.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · Eğitim Materyali Alımı · https://usak.edu.tr/Home/Duyuru/3/16986 (`ilanlar/2026-11/uni-usak.edu.tr-43197f12b65e5cac.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · Eğitim Materyali Alımı · https://usak.edu.tr/Home/Duyuru/3/16983 (`ilanlar/2026-11/uni-usak.edu.tr-e3e9ab65985f8ec1.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · Anestezik Sprey Alımı · https://usak.edu.tr/Home/Duyuru/3/16977 (`ilanlar/2026-11/uni-usak.edu.tr-b2cbb63d3c846636.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · 64 AU 708 Plakalı Aracın Zorunlu Mali Sorumluluk Sigortası Hizmet Alımı · https://usak.edu.tr/Home/Duyuru/3/16976 (`ilanlar/2026-11/uni-usak.edu.tr-5bbf265e05823498.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · Soli Term Anakart Alımı · https://usak.edu.tr/Home/Duyuru/3/16957 (`ilanlar/2026-11/uni-usak.edu.tr-db51d9f27485a6f6.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · Eğitim Programı Duyurusu · https://usak.edu.tr/Home/Duyuru/2/17038 (`ilanlar/2026-11/uni-usak.edu.tr-10361394a7d2d45c.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · NEXT: Culture & Careers – Rethinking  Careers in Art, Culture & Heritage  Etkinlik Duyurusu · https://usak.edu.tr/Home/Duyuru/2/17021 (`ilanlar/2026-11/uni-usak.edu.tr-42157061d146bca0.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · Sinangil Fikirden Urune Ar-Ge Proje Yarismasi Duyurusu Hk. · https://usak.edu.tr/Home/Duyuru/2/17020 (`ilanlar/2026-11/uni-usak.edu.tr-a2561560cd0a8f4d.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · Samsun · kamu · Uşak Üniversitesinde Amonyak Sentezi için Bimetalik Katalizörler Çalıştayı Düzenlendi 25 Kasım 2026, Çarşamba Uşak Üniversitesinde, amonyak sentezinde kullanılan yeni nesil katalizör teknolojilerinin ele alındığı “Amonyak Sentezi için Bimetalik Katalizörler Çalıştayı” gerçekleştirildi. · https://usak.edu.tr/Home/Haber/3523/usak-universitesinde-amonyak-sentezi-icin-bimetalik-katalizorler-calistayi-duzenlendi (`ilanlar/2026-11/uni-usak.edu.tr-8b6e0c82b4599322.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · Trabzon · kamu · 30 Kasım 266.Dönem Konut Dağıtım İlanı İdari ve Mali İşler Daire Başkanlığı · https://www.ktu.edu.tr/idarimali/duyuru/266donem-konut-dagitim-ilani (`ilanlar/2026-11/uni-ktu.edu.tr-879d457dace20741.md`)
-  > er kitle iletişim proses kimyası bilgi güvenliği matematik elektrokimya nesnelerin interneti üroloji
-- tarih yok · Trabzon · kamu · 30 Kasım 266.Dönem Konut Dağıtım İlanı İdari ve Mali İşler Daire Başkanlığı · https://ktu.edu.tr/idarimali/duyuru/266donem-konut-dagitim-ilani (`ilanlar/2026-11/uni-ktu.edu.tr-4d16ba86f78844dd.md`)
-  > er kitle iletişim proses kimyası bilgi güvenliği matematik elektrokimya nesnelerin interneti üroloji
 - tarih yok · - · akademik · Öğretim Üyesi İlanları · https://nny.edu.tr/duyuru/ogretim-uyesi-ilanlari/2430 (`ilanlar/2026-11/uni-nny.edu.tr-97c929c9ebb6665b.md`)
   > yıl adı ve soyadı matematiksel model ve stokastik çok kriterli kabul edilebilirlik selahattin
 - tarih yok · - · akademik · Öğretim Üyesi İlanı · https://nny.edu.tr/duyuru/ogretim-uyesi-ilani/2429 (`ilanlar/2026-11/uni-nny.edu.tr-9df624f9ae821c67.md`)
   > yıl adı ve soyadı matematiksel model ve stokastik çok kriterli kabul edilebilirlik selahattin
 - tarih yok · - · kamu · 2026-2027 KIŞ DÖNEMİ GENEL İNGİLİZCE KURSLARI DUYURUSU · https://www.trakya.edu.tr/haber/2026-2027-kis-donemi-genel-ingilizce-kurslari-duyurusu (`ilanlar/2026-11/uni-trakya.edu.tr-83098d4c0ac8c277.md`)
   > 122 8 alanı 2 fen bilimleri ve matematik temel alanı 1952 4 108 7 3 meslek
-- tarih yok · - · kamu · Sopalı Branda Afiş Basım Hizmet Alımı · https://www.usak.edu.tr/Home/Duyuru/3/17051 (`ilanlar/2026-11/uni-usak.edu.tr-a2f59c2004010fa6.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · 4 Kalem Malzeme Alımı · https://www.usak.edu.tr/Home/Duyuru/3/17050 (`ilanlar/2026-11/uni-usak.edu.tr-36c88c6eb9fb4d16.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · TURNİKE ANAKARTI ALIMI · https://www.usak.edu.tr/Home/Duyuru/3/17049 (`ilanlar/2026-11/uni-usak.edu.tr-0d8c8811792f3161.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · Sopalı Branda Afiş Basım Hizmet Alımı · https://usak.edu.tr/Home/Duyuru/3/17051 (`ilanlar/2026-11/uni-usak.edu.tr-bd72c7631a1be684.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · 4 Kalem Malzeme Alımı · https://usak.edu.tr/Home/Duyuru/3/17050 (`ilanlar/2026-11/uni-usak.edu.tr-c177a0c957915ac0.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · - · kamu · TURNİKE ANAKARTI ALIMI · https://usak.edu.tr/Home/Duyuru/3/17049 (`ilanlar/2026-11/uni-usak.edu.tr-f3cc9575700c6973.md`)
-  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
-- tarih yok · İstanbul · akademik · 2026-2027 Akademik Yılı Erasmus+ Öğrenci Staj Hareketliliği Başvuru İlanı · https://arel.edu.tr/2026-2027-akademik-yili-erasmus-ogrenci-staj-hareketliligi-basvuru-ilani/ (`ilanlar/2026-11/uni-arel.edu.tr-0c113d6df87f3913.md`)
-  > türkçe matematik-bilgisayar güzel sanatlar
 - tarih yok · Balıkesir · kamu · 30.11.2026 tarihli 4/B Sözleşmeli Personel Alım İlanı (2026-02) · https://www.bandirma.edu.tr/tr/www/d/30112026-tarihli-4B-Sozlesmeli-Personel-Alim-Ilani-2026-02-95754 (`ilanlar/2026-11/uni-bandirma.edu.tr-5ff576acda08ec5b.md`)
   > mühendisliği • maliye • yeni medya ve iletişim • matematik • yönetim bilişim sistemleri • mekatronik mühendisli
 - tarih yok · Balıkesir · kamu · 30.11.2026 tarihli 4/B Sözleşmeli Personel Alım İlanı (2026-02) · https://bandirma.edu.tr/tr/www/d/30112026-tarihli-4B-Sozlesmeli-Personel-Alim-Ilani-2026-02-95754 (`ilanlar/2026-11/uni-bandirma.edu.tr-c01d0904258c0bc7.md`)
@@ -536,8 +230,10 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > de istatistik ve araştırma, eğitimde araştırma yöntemleri ve istatistik, matematik, matematik eğitimi, matematik öğretmenliği, ilköğretim matematik eğitimi, ilköğretim
 - tarih yok · Ordu · kamu · Duyurular · https://ikizcehem.meb.k12.tr/icerikler/20262027ustaogreticibasvurusukesinlisteleri_16621695.html (`ilanlar/2026-11/yerel-hem-ikizcehem.meb.k12.tr-471a34979679b602.md`)
   > matematik temalı) sıra t.c. kimlik no adı soyadı puan sı
+- tarih yok · - · kamu · 2026-2027 Kış Dönemi Genel İngilizce Kursları Duyurusu · https://kku.edu.tr/Anasayfa/Duyuru/Index/40179 (`ilanlar/2026-11/uni-kku.edu.tr-d713b16208d7606a.md`)
+  > öncesi eğitimi fen bilgisi eğitimi matematik ve fen bilimleri eğitimi matematik eği
 
-## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (127 ilan)
+## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (67 ilan)
 
 'herhangi bir lisans', 'bölüm ayrımı yapılmaksızın', '4 yıllık lisans', 4001 vb.
 
@@ -545,8 +241,6 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > uslararası ilişkiler, maliye, çalışma ekonomisi ve endüstri ilişkileri a. üniversitelerin en az dört yıllık lisans eğitimi veren iktisat, işletme, kamu yönetimi, siyaset bilimi ve kamu yönetimi, siyaset b
 - 2026-11-30 · Erzurum · akademik · Erzurum Teknik Üniversitesi Öğretim Elemanı Alım İlanı · https://ilan.memurlar.net/ilan/87002/ (`ilanlar/2026-11/memurlar-87002.md`)
   > e 0.84): https://ilan.memurlar.net/common/job/advert/documents/87002/5_000003.jpg seymzl/ herhangi bir alanda tezli yüksek lisans yapmış olmak. kariyer planlama uygulama ve 5 1 öğr. gör. sözel/ e-d
-- 2026-11-30 · Erzurum · akademik · Atatürk Üniversitesi Öğretim Üyesi Alım İlanı 16.11.2026 · https://atauni.edu.tr/ataturk-universitesi-ogretim-uyesi-alim-ilani-16-11-2026/ (`ilanlar/2026-11/uni-atauni.edu.tr-a12a2fa08973b209.md`)
-  > da olması önerilmiştir. önlisans programları için toplamda 120 akts (80±10 ulusal kredi), dört yıllık lisans programları için 240 akts (140±20 ulusal kredi), beş yıllık programlar için ise 300 akts
 - 2026-12-03 · Kayseri · kamu · Orta Anadolu Kalkınma Ajansı 7 Personel Alacak · https://ilan.memurlar.net/ilan/86748/ (`ilanlar/2026-11/memurlar-86748.md`)
   > navı'ndan tablo 2'de yer alan ilgili puan türünden en az 80 (seksen) puan almış olmak, b) en az dört yıllık lisans eğitimi veren yükseköğretim kurumlarının veya bunlara denkliği yükseköğretim kurulunca (y
 - 2026-12-04 · - · kamu · Hazine ve Maliye Bakanlığı 10 Stajyer Hazine Kontrolörü Alacak · https://ilan.memurlar.net/ilan/86965/ (`ilanlar/2026-11/memurlar-86965.md`)
@@ -556,12 +250,6 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   kopyalar: akademiktr `ilanlar/2026-11/akademiktr-dc7192f88c644368.md`
 - 2026-12-04 · Ankara · kamu · Ankara Kamu İş İlanları ve Memur Alımı 2026 · https://www.memurjet.com/is-ilanlari/ankara (`ilanlar/2026-11/memurjet-12c47977aee538f6.md`) · GÜNCELLENDİ 2026-11-30T21:21
   > erin personel alım ilanlarında açıkça belirtmeleri kaydıyla, üniversitelerin fakülte veya dört yıllık yüksekokullarından mezun olup 657 sayılı kanunun 48 inci maddesindeki genel şartları taşıyanlardan a
-- 2026-12-04 · Erzurum · akademik · Atatürk Üniversitesi Öğretim Üyesi Alım İlanı 20.11.2026 · https://atauni.edu.tr/ataturk-universitesi-ogretim-uyesi-alim-ilani-20-11-2026/ (`ilanlar/2026-11/uni-atauni.edu.tr-ca7834696f5d62da.md`)
-  > da olması önerilmiştir. önlisans programları için toplamda 120 akts (80±10 ulusal kredi), dört yıllık lisans programları için 240 akts (140±20 ulusal kredi), beş yıllık programlar için ise 300 akts
-- 2026-12-04 · Mardin · akademik · 20.11.2026 Tarihli ve 33436 Sayılı Resmi Gazete Öğretim Elemanı Alı... 20 Kasım 2026 · https://www.artuklu.edu.tr/tr/duyurular/20112026-tarihli-ve-33436-sayili-resmi-gazete-ogretim-elemani-alim-ilani-ogrgor-2011202604122026 (`ilanlar/2026-11/uni-artuklu.edu.tr-ed49a7b26b24e51b.md`)
-  > lendirmek kaydıyla avrupa birliğince desteklenen projelerde çalışmış olmak. 4 herhangi bir lisans programından mezun olmak. ilgili alanda en az 2 (iki) yıl tecrübeli olup, yükseköğretim k
-- 2026-12-04 · Mardin · akademik · 20.11.2026 Tarihli ve 33436 Sayılı Resmi Gazete Öğretim Elemanı Alı... 20 Kasım 2026 · https://artuklu.edu.tr/tr/duyurular/20112026-tarihli-ve-33436-sayili-resmi-gazete-ogretim-elemani-alim-ilani-ogrgor-2011202604122026 (`ilanlar/2026-11/uni-artuklu.edu.tr-15e0a37bc36171c7.md`)
-  > lendirmek kaydıyla avrupa birliğince desteklenen projelerde çalışmış olmak. 4 herhangi bir lisans programından mezun olmak. ilgili alanda en az 2 (iki) yıl tecrübeli olup, yükseköğretim k
 - 2026-12-04 · Aydın · akademik · 20.11.2026 Tarihli Öğretim Üyesi İlanımız · https://personel.balikesir.edu.tr/duyurular/20-11-2026-tarihli-ogretim-uyesi-ilanimiz-202611201405 (`ilanlar/2026-11/uni-balikesir.edu.tr-2b21e57b72d2b3b0.md`)
   > edarikçilerine, ürün ve hizmetlerini yürütmek üzere sözleşmeli olarak hizmet aldığı ya da herhangi bir alanda işbirliği yaptığı, yurt içinde ve/veya yurt dışında bulunan gerçek ve/veya tüzel üçüncü
 - 2026-12-04 · Aydın · akademik · 20.11.2026 Tarihli Öğretim Elemanı İlanımız · https://personel.balikesir.edu.tr/duyurular/20-11-2026-tarihli-ogretim-elemani-ilanimiz-202611201352 (`ilanlar/2026-11/uni-balikesir.edu.tr-c02079f1085273ab.md`)
@@ -574,8 +262,6 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
 - 2026-12-09 · - · kamu · Ön lisans ve Lisans Düzeyi-7592 Sayılı Kanun Kapsamında Öğrenci Affı Duyurusu · https://www.maltepe.edu.tr/tr/on-lisans-ve-lisans-duzeyi-2026-ogrenci-affi-hakkinda-duyuru (`ilanlar/2026-11/uni-maltepe.edu.tr-db84ad8e0ab46e6a.md`)
   > ile eğitim enstitülerinden ilişiği kesilenler için; üniversitenin bu programlarla ilgili 4 yıllık lisans eğitimi veren fakülte veya yüksekokulu bulunuyorsa, öğrencinin ayrıldığı programdan almas
   kopyalar: uni-maltepe.edu.tr `ilanlar/2026-11/uni-maltepe.edu.tr-26b90136d4ef0c6f.md`
-- 2026-12-09 · - · kamu · 7592 Sayılı Af Kanunu Hakkında Duyuru · https://www.sabanciuniv.edu/tr/7592-sayili-af-kanunu-hakkinda-duyuru (`ilanlar/2026-11/uni-sabanciuniv.edu-c4b423f794b0bddf.md`)
-  > ile eğitim enstitülerinden ilişiği kesilenler için; üniversitenin bu programlarla ilgili 4 yıllık lisans eğitimi veren fakülte veya yüksekokulu bulunuyorsa, öğrencinin ayrıldığı programdan almas
 - 2026-12-09 · İstanbul · kamu · GİB 138 Personel Alımı Resmi Gazete’de Yayımlandı · https://kariyerbankasi.net/gib-138-personel-alimi-resmi-gazete-de-yayimlandi/ (`ilanlar/2026-11/kariyerbankasi-62f0e2d49aae06be.md`)
   > olara göre özel başvuru şartları 45 hizmetli alımı özel şartları ortaöğretim kurumlarının herhangi bir alanından mezun olmak. 2026 kpss ortaöğretim sınavına katılmış olmak. kpss p94 puan türünden e
 - 2026-12-10 · Şanlıurfa · kamu · Şanlıurfa Eyyübiye Belediyesi 9 Zabıta Memuru Alacak · https://ilan.memurlar.net/ilan/86838/ (`ilanlar/2026-11/memurlar-86838.md`)
@@ -588,8 +274,6 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > memurları kanunu’nun 48. maddesinde belirtilen genel şartları taşımak. ilanda belirtilen dört yıllık lisans programlarından mezun olmak. ücret tavanının iki katına kadar ödeme yapılacak pozisyonlar
 - 2026-12-14 · - · akademik · Haliç Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · https://ilan.memurlar.net/ilan/87113/ (`ilanlar/2026-11/memurlar-87113.md`)
   > uments/87113/8_000005.jpg meslek yüksek ont ik 1 öğretim optisyenlik önlisans mezunu olup herhangi bir alanda lisans mezunu olmak ve herhangi bir alanda tezli yüksek lisans yapmış isyenli okulu pis
-- 2026-12-14 · Bartın · akademik · 30 kas Öğretim Üyesi (2026-04) ve Öğretim Elemanı (2026-04) Alım İlanı · https://www.bartin.edu.tr/duyurular/ogretimuyesi202604veogretimelemani202604alimilani.html (`ilanlar/2026-11/uni-bartin.edu.tr-b10516b477f47259.md`)
-  > amlar geliştirmek, hedef kitlenin bilim insanları ile çalışabilmelerine olanak sağlamak, herhangi bir alanda, bilgi almak isteyen hedef kitle kapsamındaki bireylere, bu bilgiyi sağlamak için teor
 - 2026-12-15 · Ordu · akademik · Haliç Üniversitesi Öğretim Elemanı ve Öğretim Üyesi Alım İlanı · https://akademiktr.com/ilan/halic-universitesi-ogretim-elemani-ve-ogretim-uyesi-alim-ilani-6 (`ilanlar/2026-11/akademiktr-9658ae0c225f3a3b.md`)
   > ptisyenlik öğretim görevlisi (1 kontenjan) özel şartlar: optisyenlik önlisans mezunu olup herhangi bir alanda lisans mezunu olmak ve herhangi bir alanda tezli yüksek lisans yapmış olmak, belgelendi
 - 2026-12-16 · Manisa · akademik · Manisa Celal Bayar Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · https://ilan.memurlar.net/ilan/87079/ (`ilanlar/2026-11/memurlar-87079.md`) · GÜNCELLENDİ 2026-11-30T21:21
@@ -612,16 +296,6 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
 - tarih yok · - · kamu · SGK 100 DENETMEN YARDIMCISI ALIMI BAŞVURUSU NASIL YAPILIR? 2026 SGK PERSONEL ALIMI BAŞVURU ŞARTLARI NELER, TARİHLERİ BELLİ Mİ? · https://www.posta.com.tr/galeri/sgk-100-denetmen-yardimcisi-alimi-basvurusu-nasil-yapilir-2026-sgk-personel-alimi-basvuru-sartlari-neler-tarihleri-belli-mi-3062529 (`ilanlar/2026-11/posta-241a857e6b7f0c4c.md`)
   > et memurları kanunu’nun 48. maddesinde belirtilen genel şartları taşımak. eğitim kriteri: en az 4 yıllık lisans eğitimi veren fakülte, yüksekokul veya bunlara denkliği yök tarafından kabul edilmiş yurt
 - tarih yok · Samsun · kamu · Günün Yemeği · https://www.omu.edu.tr/tr/kurumsal-kimlik/afis-ve-ilan-sablonlari (`ilanlar/2026-11/uni-omu.edu.tr-5e3d7021a3508880.md`)
-  > i ders kayıt tarihinden önce sisteme tanımlanacaktır.) l muafiyet başvurusu daha önce herhangi bir yükseköğretim kurumunda alıp başarılı olduğu dersleri bulunan öğrencilerin müfredatlarında var olan i
-- tarih yok · Samsun · kamu · Günün Yemeği · https://www.omu.edu.tr/tr/ihaleler (`ilanlar/2026-11/uni-omu.edu.tr-0804d731bceec10e.md`)
-  > i ders kayıt tarihinden önce sisteme tanımlanacaktır.) l muafiyet başvurusu daha önce herhangi bir yükseköğretim kurumunda alıp başarılı olduğu dersleri bulunan öğrencilerin müfredatlarında var olan i
-- tarih yok · Samsun · kamu · Günün Yemeği · https://www.omu.edu.tr/tr/icerik/duyuru/14082026-tarihli-sozlesmeli-personel-4b-alim-ilani-yedeklerden-yerlestirme-sonuclari-0 (`ilanlar/2026-11/uni-omu.edu.tr-d47cd1eb64e12317.md`)
-  > i ders kayıt tarihinden önce sisteme tanımlanacaktır.) l muafiyet başvurusu daha önce herhangi bir yükseköğretim kurumunda alıp başarılı olduğu dersleri bulunan öğrencilerin müfredatlarında var olan i
-- tarih yok · Samsun · kamu · Günün Yemeği · https://www.omu.edu.tr/tr/icerik/duyuru/akademik-personel-ve-lisansustu-egitimi-giris-sinavinda-ales-3-gorevli-bina-sinav (`ilanlar/2026-11/uni-omu.edu.tr-7b3cfd602dbef981.md`)
-  > i ders kayıt tarihinden önce sisteme tanımlanacaktır.) l muafiyet başvurusu daha önce herhangi bir yükseköğretim kurumunda alıp başarılı olduğu dersleri bulunan öğrencilerin müfredatlarında var olan i
-- tarih yok · Samsun · kamu · Günün Yemeği · https://www.omu.edu.tr/tr/icerik/duyuru/sozlesme-davet-duyurusu-1 (`ilanlar/2026-11/uni-omu.edu.tr-9d23f16069e67ed4.md`)
-  > i ders kayıt tarihinden önce sisteme tanımlanacaktır.) l muafiyet başvurusu daha önce herhangi bir yükseköğretim kurumunda alıp başarılı olduğu dersleri bulunan öğrencilerin müfredatlarında var olan i
-- tarih yok · Samsun · kamu · Günün Yemeği · https://www.omu.edu.tr/tr/icerik/duyuru/14082026-tarihli-sozlesmeli-personel-4b-alim-ilani-kapsaminda-yedek-listeden-asil (`ilanlar/2026-11/uni-omu.edu.tr-12a347dae144c91a.md`)
   > i ders kayıt tarihinden önce sisteme tanımlanacaktır.) l muafiyet başvurusu daha önce herhangi bir yükseköğretim kurumunda alıp başarılı olduğu dersleri bulunan öğrencilerin müfredatlarında var olan i
 - tarih yok · - · kamu · İçişleri Bakanlığı 60 Kaymakam Adayı Alacak · https://ilan.memurlar.net/ilan/87027/ (`ilanlar/2026-11/memurlar-87027.md`)
   > enkliği yükseköğretim kurulu tarafından onaylanmış olmak kaydıyla yabancı üniversitelerin en az dört yıllık lisans eğitimi veren fakültelerinin uluslararası ilişkiler, siyaset bilimi, kamu yönetimi, iktis
@@ -651,16 +325,6 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > an edilen kadro dağılımı ve aranan öğrenim şartları şunlardır: ı. grup (hukuk): 7 kadro - en az dört yıllık lisans eğitimi veren hukuk fakültelerinden mezun olmak. ösym tarafından 2025 veya 2026 yılında y
 - tarih yok · Samsun · kamu · Haberler · https://www.isbilgileri.com/haber/gundogmus-belediyesi-memur-alim-ilani-1938.html (`ilanlar/2026-11/isbilgileri-43ad4b32a1715a55.md`)
   > etmeliği hükümleri çerçevesinde açıktan atama yoluyla toplam 9 zabıta memuru alınacaktır. herhangi bir lisans programından mezun kadın ve erkek adayların başvuru yapabileceği kadrolar için aranan nit
-- tarih yok · Erzurum · akademik · Atatürk Üniversitesi Öğretim Üyesi Düzeltme İlanı · https://atauni.edu.tr/ataturk-universitesi-ogretim-uyesi-duzeltme-ilani/ (`ilanlar/2026-11/uni-atauni.edu.tr-416c01cfae38959b.md`)
-  > da olması önerilmiştir. önlisans programları için toplamda 120 akts (80±10 ulusal kredi), dört yıllık lisans programları için 240 akts (140±20 ulusal kredi), beş yıllık programlar için ise 300 akts
-- tarih yok · Erzurum · kamu · Konukevi-1 Restoran Tadilat Duyurusu · https://atauni.edu.tr/konukevi-1-restoran-tadilat-duyurusu/ (`ilanlar/2026-11/uni-atauni.edu.tr-d277a49b904a28f9.md`)
-  > da olması önerilmiştir. önlisans programları için toplamda 120 akts (80±10 ulusal kredi), dört yıllık lisans programları için 240 akts (140±20 ulusal kredi), beş yıllık programlar için ise 300 akts
-- tarih yok · Erzurum · kamu · ATA-AÖF 2026-2027 Güz Dönemi Vize Kurum Temsilcisi Görev Talebi Duyurusu · https://atauni.edu.tr/ata-aof-2026-2027-guz-donemi-vize-kurum-temsilcisi-gorev-talebi-duyurusu/ (`ilanlar/2026-11/uni-atauni.edu.tr-2cc3525dbbd3e79e.md`)
-  > da olması önerilmiştir. önlisans programları için toplamda 120 akts (80±10 ulusal kredi), dört yıllık lisans programları için 240 akts (140±20 ulusal kredi), beş yıllık programlar için ise 300 akts
-- tarih yok · Erzurum · kamu · Açılan Dersler · https://atauni.edu.tr/ (`ilanlar/2026-11/uni-atauni.edu.tr-e9748328a338076e.md`)
-  > da olması önerilmiştir. önlisans programları için toplamda 120 akts (80±10 ulusal kredi), dört yıllık lisans programları için 240 akts (140±20 ulusal kredi), beş yıllık programlar için ise 300 akts
-- tarih yok · Bartın · kamu · Tüm Duyurular · https://www.bartin.edu.tr/arsiv/duyuru-arsiv.html (`ilanlar/2026-11/uni-bartin.edu.tr-542801cf42fef887.md`)
-  > amlar geliştirmek, hedef kitlenin bilim insanları ile çalışabilmelerine olanak sağlamak, herhangi bir alanda, bilgi almak isteyen hedef kitle kapsamındaki bireylere, bu bilgiyi sağlamak için teor
 - tarih yok · Aksaray · kamu · 2026 DGS EK YERLEŞTİRME KAYIT DUYURUSU · https://ogris.aksaray.edu.tr/2026-dgs-ek-yerlestirme-kayit-duyurusu (`ilanlar/2026-11/uni-aksaray.edu.tr-bb6c056a04e7ed98.md`)
   > eştirme kayıt duyurusu kayıt işlemleri: 2026-dgs ek yerleştirme sonucunda üniversitemizin herhangi bir bölüm/programına yerleştirilen adayların kesin kayıt işlemleri aşağıda yazılı ilkeler doğrultus
 - tarih yok · Aksaray · kamu · 2026-2027 EĞİTİM ÖĞRETİM YILI YKS EK YERLEŞTİRME KAYIT İŞLEMLERİ DUYURUSU · https://ogris.aksaray.edu.tr/2026-2027-egitim-ogretim-yili-yks-ek-yerlestirme-kayit-islemleri-duyurusu (`ilanlar/2026-11/uni-aksaray.edu.tr-48bcd9bebbe002cb.md`)
@@ -687,114 +351,26 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > nik bölümleri) mezunu olmak. mühendislik ve idari pozisyonlar için üniversitelerin ilgili 4 yıllık lisans bölümlerinden mezun bulunmak. gıda hijyeni, kalite yönetim sistemleri ve iş sağlığı ve gü
 - tarih yok · Samsun · kamu · Haberler · https://www.isbilgileri.com/haber/roketsan-personel-alimi-is-ilanlari-87.html (`ilanlar/2026-11/isbilgileri-b19c55b4ca8ab444.md`)
   > rak şu nitelikler aranmaktadır: mühendislik ve idari kadrolar için üniversitelerin ilgili 4 yıllık lisans bölümlerinden mezun olmak ve yüksek akademik başarı ortalamasına sahip bulunmak. teknik v
-- tarih yok · - · kamu · Tüm Duyurular · https://kku.edu.tr/Anasayfa/Duyuru/Tumu (`ilanlar/2026-11/uni-kku.edu.tr-a08abe2f1ec80d16.md`)
-  > d) hedef kitlenin bilim insanları ile çalışabilmelerine olanak sağlamak, e) herhangi bir alanda, milli eğitim bakanlığı tarafından uygulanmakta olan programların da ötesinde bilgi alm
-- tarih yok · - · kamu · Duyurular · https://www.ksbu.edu.tr/defaultx/duyuru/10470/7592-sayili-kanun-kapsaminda-ogrenci-affi-basvuru-duyurusu (`ilanlar/2026-11/uni-ksbu.edu.tr-92291a8e8a114921.md`)
-  > ile eğitim enstitülerinden ilişiği kesilenler için; üniversitenin bu programlarla ilgili 4 yıllık lisans eğitimi veren fakülte veya yüksekokulu bulunuyorsa, öğrencinin ayrıldığı programdan almas
-- tarih yok · - · kamu · Duyurular · https://ksbu.edu.tr/defaultx/duyuru/10470/7592-sayili-kanun-kapsaminda-ogrenci-affi-basvuru-duyurusu (`ilanlar/2026-11/uni-ksbu.edu.tr-5f4341fc4eef8f37.md`)
-  > ile eğitim enstitülerinden ilişiği kesilenler için; üniversitenin bu programlarla ilgili 4 yıllık lisans eğitimi veren fakülte veya yüksekokulu bulunuyorsa, öğrencinin ayrıldığı programdan almas
-- tarih yok · - · kamu · Marmara Üniversitesi · https://www.marmara.edu.tr/allnotices (`ilanlar/2026-11/uni-marmara.edu.tr-55a8676b245d4cf6.md`)
-  > 282 5.1.2. rektörlüğe bağlı bölümler üniversitemizde herhangi bir fakülte, enstitü, yüksekokul veya meslek yüksekokuluna bağlı olmadan, doğrudan rektörlük bünyesin
-- tarih yok · - · kamu · Üniversitemize Kazandırılan Tesisler · https://www.mu.edu.tr/tr/genel-bilgiler/sitki-kocman-vakfi/universitemize-kazandirilan-tesisler (`ilanlar/2026-11/uni-mu.edu.tr-d443e1afce0f1fbf.md`)
-  > en az dört yıllık lisans
-- tarih yok · - · kamu · 17 Kasım Yeni Yapı İşleri ve Teknik Daire Başkanlığından Duyurulur · https://www.mu.edu.tr/tr/duyuru/yapi-isleri-ve-teknik-daire-baskanligindan-duyurulur-78692 (`ilanlar/2026-11/uni-mu.edu.tr-7c50689f32fe726c.md`)
-  > en az dört yıllık lisans
-- tarih yok · Muğla · kamu · MUĞLA SITKI KOÇMAN ÜNİVERSİTESİ · https://www.mu.edu.tr/tr/duyuru/fen-bilimleri-enstitusu-20262027-bahar-yariyili-uluslararasi-ogrenci-alim-ilani-78394 (`ilanlar/2026-11/uni-mu.edu.tr-9bc492db4bf57b5a.md`)
-  > en az dört yıllık lisans
-- tarih yok · - · kamu · 23 Eylül Yeni Öğretim Elemanlarımızın TÜSEB Proje Başarısı · https://www.mu.edu.tr/tr/duyuru/ogretim-elemanlarimizin-tuseb-proje-basarisi-77627 (`ilanlar/2026-11/uni-mu.edu.tr-2dfe37c1e38eb42f.md`)
-  > en az dört yıllık lisans
-- tarih yok · - · kamu · 22 Eylül Yeni Öğretim Elemanlarımızın TÜSEB Proje Başarısı · https://www.mu.edu.tr/tr/duyuru/ogretim-elemanlarimizin-tuseb-proje-basarisi-77596 (`ilanlar/2026-11/uni-mu.edu.tr-a62b847e9fd13ab7.md`)
-  > en az dört yıllık lisans
-- tarih yok · - · kamu · 21 Ağustos Yeni 7592 Sayılı Kanun İle 2547 Sayılı Kanuna Eklenen Geçici 85. Madde'ye Göre Başvuru Ve Kayıt Duyurusu · https://www.mu.edu.tr/tr/duyuru/7592-sayili-kanun-ile-2547-sayili-kanuna-eklenen-gecici-85_-maddeye-gore-basvuru-ve-kayit-duyurusu-76949 (`ilanlar/2026-11/uni-mu.edu.tr-7c3446c909cd1aec.md`)
-  > en az dört yıllık lisans
-- tarih yok · - · akademik · DEVAMINI OKU MSKÜ’lü Prof. Dr. Ali Akar’a Semerkant’tan Fahri Profesörlük Ünvanı MSKÜ Edebiyat Fakültesi öğretim üyesi Prof. Dr. Ali Akar, Semerkant Devlet Pedagoji Enstitüsü tarafından “Fahri Profesör” ünvanına layık görüldü. · https://www.mu.edu.tr/tr/haber/msku%E2%80%99lu-prof_-dr_-ali-akar%E2%80%99a-semerkant%E2%80%99tan-fahri-profesorluk-unvani-1930 (`ilanlar/2026-11/uni-mu.edu.tr-847653587065bee0.md`)
-  > en az dört yıllık lisans
-- tarih yok · - · kamu · DEVAMINI OKU MSKÜ’den Havacılık Eğitiminde Sektör İş Birliği MSKÜ, Çelebi Ground Handling Türkiye ve YDA Havalimanı Yatırım ve İşletme A.Ş. ile imzaladığı iş birliği protokolleriyle öğrencilerine uygulamalı eğitim, staj ve mesleki deneyim imkânı sunacak. · https://www.mu.edu.tr/tr/haber/msku%E2%80%99den-havacilik-egitiminde-sektor-is-birligi-1927 (`ilanlar/2026-11/uni-mu.edu.tr-45020ab572613bc2.md`)
-  > en az dört yıllık lisans
 - tarih yok · - · kamu · 7592 Sayılı Kanun İle Düzenlenen Öğrenci Affı Başvuru Duyurusu · https://www.siirt.edu.tr/duyuru/7592-sayili-kanun-ile-duzenlenen-ogrenci-affi-basvuru-duyurusu/500405880.html (`ilanlar/2026-11/uni-siirt.edu.tr-85e37bf1eb618d0a.md`)
   > ile eğitim enstitülerinden ilişiği kesilenler için; üniversitenin bu programlarla ilgili 4 yıllık lisans eğitimi veren fakülte veya yüksekokulu bulunuyorsa, öğrencinin ayrıldığı programdan almas
 - tarih yok · - · kamu · 7592 Sayılı Kanun İle Düzenlenen Öğrenci Affı Başvuru Duyurusu · https://siirt.edu.tr/duyuru/7592-sayili-kanun-ile-duzenlenen-ogrenci-affi-basvuru-duyurusu/500405880.html (`ilanlar/2026-11/uni-siirt.edu.tr-322b250ff93fa0a2.md`)
   > ile eğitim enstitülerinden ilişiği kesilenler için; üniversitenin bu programlarla ilgili 4 yıllık lisans eğitimi veren fakülte veya yüksekokulu bulunuyorsa, öğrencinin ayrıldığı programdan almas
-- tarih yok · - · kamu · Tüm Duyurular · https://www.uludag.edu.tr/oidb/duyuru (`ilanlar/2026-11/uni-uludag.edu.tr-7f5121dd4b085bda.md`)
-  > ye maliye bakanlığı yetkilidir. geçici madde 76- (ek: 9/5/2018-7141/5 md.) en az dört yıllık lisans eğitimi veren yükseköğretim kurumlarını bitirerek mesleğe özel yarışma sınavı ile girmiş
-- tarih yok · Ankara · kamu · 2025 2026 Donemi Avrupa Birligi Burslari Duyurusu · https://www.uludag.edu.tr/oidb/2025-2026-donemi-avrupa-birligi-burslari-duyurusu-87610 (`ilanlar/2026-11/uni-uludag.edu.tr-5a57d01e98e6ec5f.md`)
-  > ye maliye bakanlığı yetkilidir. geçici madde 76- (ek: 9/5/2018-7141/5 md.) en az dört yıllık lisans eğitimi veren yükseköğretim kurumlarını bitirerek mesleğe özel yarışma sınavı ile girmiş
-- tarih yok · - · kamu · Tüm Duyurular · https://uludag.edu.tr/oidb/duyuru (`ilanlar/2026-11/uni-uludag.edu.tr-af2d6b7efcc659dc.md`)
-  > ye maliye bakanlığı yetkilidir. geçici madde 76- (ek: 9/5/2018-7141/5 md.) en az dört yıllık lisans eğitimi veren yükseköğretim kurumlarını bitirerek mesleğe özel yarışma sınavı ile girmiş
-- tarih yok · Ankara · kamu · 2025 2026 Donemi Avrupa Birligi Burslari Duyurusu · https://uludag.edu.tr/oidb/2025-2026-donemi-avrupa-birligi-burslari-duyurusu-87610 (`ilanlar/2026-11/uni-uludag.edu.tr-e66eae6c25068425.md`)
-  > ye maliye bakanlığı yetkilidir. geçici madde 76- (ek: 9/5/2018-7141/5 md.) en az dört yıllık lisans eğitimi veren yükseköğretim kurumlarını bitirerek mesleğe özel yarışma sınavı ile girmiş
-- tarih yok · - · kamu · Önemli Duyuru – Sınav Yeri Bilgilendirmesi · https://www.yalova.edu.tr/Page/Duyuru/onemli-duyuru-sinav-yeri-bilgilendirmesi (`ilanlar/2026-11/uni-yalova.edu.tr-ffada0e83f544858.md`)
-  > tarih bölümü 2020 yılında kurulan ve beş anabilim dalından oluşan tarih bölümümüz, dört yıllık lisans eğitimi vermek üzere hazırlık çalışmalarını tamamlamış olup güz döneminde gelecek ilk
-- tarih yok · - · kamu · Önemli Duyuru – Sınavı Yeri Değişikliği · https://www.yalova.edu.tr/Page/Duyuru/onemli-duyuru-sinavi-yeri-degisikligi (`ilanlar/2026-11/uni-yalova.edu.tr-7359a579173d3906.md`)
-  > tarih bölümü 2020 yılında kurulan ve beş anabilim dalından oluşan tarih bölümümüz, dört yıllık lisans eğitimi vermek üzere hazırlık çalışmalarını tamamlamış olup güz döneminde gelecek ilk
 - tarih yok · Samsun · kamu · Duyurular · https://www.yalova.edu.tr/tr/Duyuru (`ilanlar/2026-11/uni-yalova.edu.tr-1dd5fea6b628dd4a.md`)
-  > tarih bölümü 2020 yılında kurulan ve beş anabilim dalından oluşan tarih bölümümüz, dört yıllık lisans eğitimi vermek üzere hazırlık çalışmalarını tamamlamış olup güz döneminde gelecek ilk
-- tarih yok · - · kamu · Önemli Duyuru – Sınav Yeri Bilgilendirmesi · https://yalova.edu.tr/Page/Duyuru/onemli-duyuru-sinav-yeri-bilgilendirmesi (`ilanlar/2026-11/uni-yalova.edu.tr-1528412ed696d9a3.md`)
-  > tarih bölümü 2020 yılında kurulan ve beş anabilim dalından oluşan tarih bölümümüz, dört yıllık lisans eğitimi vermek üzere hazırlık çalışmalarını tamamlamış olup güz döneminde gelecek ilk
-- tarih yok · - · kamu · Önemli Duyuru – Sınavı Yeri Değişikliği · https://yalova.edu.tr/Page/Duyuru/onemli-duyuru-sinavi-yeri-degisikligi (`ilanlar/2026-11/uni-yalova.edu.tr-84106c92fcd0ba11.md`)
   > tarih bölümü 2020 yılında kurulan ve beş anabilim dalından oluşan tarih bölümümüz, dört yıllık lisans eğitimi vermek üzere hazırlık çalışmalarını tamamlamış olup güz döneminde gelecek ilk
 - tarih yok · Samsun · kamu · Duyurular · https://yalova.edu.tr/tr/Duyuru (`ilanlar/2026-11/uni-yalova.edu.tr-beba5896ee14450b.md`)
   > tarih bölümü 2020 yılında kurulan ve beş anabilim dalından oluşan tarih bölümümüz, dört yıllık lisans eğitimi vermek üzere hazırlık çalışmalarını tamamlamış olup güz döneminde gelecek ilk
-- tarih yok · Yalova · akademik · Akademik Personel Şube Müdürlüğü Görev Tanımı · https://personel.yalova.edu.tr/tr/Icerik/Detay/Akademik%20Personel%20%C5%9Eube%20M%C3%BCd%C3%BCrl%C3%BC%C4%9F%C3%BC%20G%C3%B6rev%20Tan%C4%B1m%C4%B1 (`ilanlar/2026-11/uni-yalova.edu.tr-e90bf677ea9345a0.md`)
-  > i maddede sayılan şartlara ek olarak, yapılacak yarışma sınavında başarılı olma ve (…)309 en az dört yıllık lisans eğitimi veren 308 25/4/2013 tarihli ve 6462 sayılı kanunun 1 inci maddesiyle, bu m
-- tarih yok · Yalova · akademik · Akademik Personel Şube Müdürlüğü · https://personel.yalova.edu.tr/tr/Personeller/Index/akademik-personel-sube-mudurlugu (`ilanlar/2026-11/uni-yalova.edu.tr-a72c751a91e5f954.md`)
-  > i maddede sayılan şartlara ek olarak, yapılacak yarışma sınavında başarılı olma ve (…)309 en az dört yıllık lisans eğitimi veren 308 25/4/2013 tarihli ve 6462 sayılı kanunun 1 inci maddesiyle, bu m
-- tarih yok · - · akademik · Akademik Personel Şube Müdürlüğü İş Akışı Şemaları · https://personel.yalova.edu.tr/tr/Icerik/Detay/akademik-personel-sube-mudurlugu-is-akisi-semalari (`ilanlar/2026-11/uni-yalova.edu.tr-1034d8baf31dbc4d.md`)
-  > i maddede sayılan şartlara ek olarak, yapılacak yarışma sınavında başarılı olma ve (…)309 en az dört yıllık lisans eğitimi veren 308 25/4/2013 tarihli ve 6462 sayılı kanunun 1 inci maddesiyle, bu m
-- tarih yok · Yalova · kamu · İLK DEFA ÇALIŞTIRILACAK YABANCI UYRUKLU ÖĞRETİM ELEMANLARINA İLİŞKİN BİLGİLERİ GÖSTERİR TABLO · https://personel.yalova.edu.tr/tr/Icerik/Detay/ilk-defa-calistirilacak-yabanci-uyruklu-ogretim-elemanlarina-iliskin-bilgileri-gosterir-tablo-2 (`ilanlar/2026-11/uni-yalova.edu.tr-9137e365e89ee55c.md`)
-  > i maddede sayılan şartlara ek olarak, yapılacak yarışma sınavında başarılı olma ve (…)309 en az dört yıllık lisans eğitimi veren 308 25/4/2013 tarihli ve 6462 sayılı kanunun 1 inci maddesiyle, bu m
-- tarih yok · Yalova · akademik · Yabancı Uyruklu Öğretim Elemanı İstihdamıyla İlgili Usul ve Esaslar · https://personel.yalova.edu.tr/tr/Icerik/Detay/yabanci-uyruklu-ogretim-elemani-istihdamiyla-ilgili-usul-ve-esaslar (`ilanlar/2026-11/uni-yalova.edu.tr-3532b9c0645bb5f2.md`)
-  > i maddede sayılan şartlara ek olarak, yapılacak yarışma sınavında başarılı olma ve (…)309 en az dört yıllık lisans eğitimi veren 308 25/4/2013 tarihli ve 6462 sayılı kanunun 1 inci maddesiyle, bu m
-- tarih yok · Yalova · akademik · Öğretim Üyesi Başvuru Formu · https://personel.yalova.edu.tr/tr/Icerik/Detay/ogretim-uyesi-basvuru-formu (`ilanlar/2026-11/uni-yalova.edu.tr-66c8d4d4f03c2052.md`)
-  > i maddede sayılan şartlara ek olarak, yapılacak yarışma sınavında başarılı olma ve (…)309 en az dört yıllık lisans eğitimi veren 308 25/4/2013 tarihli ve 6462 sayılı kanunun 1 inci maddesiyle, bu m
 - tarih yok · - · kamu · KURUM İÇİ DUYURULAR · https://www.anadolu.edu.tr/duyurular/sozlesmeli-personel-alimi-ilani-1794568099 (`ilanlar/2026-11/uni-anadolu.edu.tr-3b49565522275ac9.md`)
   > mları mezunlarından aynı alanda önlisans yapmak isteyenler ile herhangi bir üniversitenin herhangi bir lisans ya da önlisans programı mezunları ve mevcut öğrencileri sınava girmeden kayıt yaptırabili
-- tarih yok · - · kamu · KURUM İÇİ DUYURULAR · https://www.anadolu.edu.tr/duyurular (`ilanlar/2026-11/uni-anadolu.edu.tr-1d2d6cfa7415a957.md`)
-  > mları mezunlarından aynı alanda önlisans yapmak isteyenler ile herhangi bir üniversitenin herhangi bir lisans ya da önlisans programı mezunları ve mevcut öğrencileri sınava girmeden kayıt yaptırabili
-- tarih yok · Ankara · kamu · KURUM DIŞI DUYURULAR · https://www.anadolu.edu.tr/kurum-disi-duyurular (`ilanlar/2026-11/uni-anadolu.edu.tr-47535163abac4ace.md`)
-  > mları mezunlarından aynı alanda önlisans yapmak isteyenler ile herhangi bir üniversitenin herhangi bir lisans ya da önlisans programı mezunları ve mevcut öğrencileri sınava girmeden kayıt yaptırabili
-- tarih yok · - · kamu · AÇIKÖĞRETİM DUYURULARI · https://www.anadolu.edu.tr/acikogretim/aof-duyurular (`ilanlar/2026-11/uni-anadolu.edu.tr-6298efb76d6dfda1.md`)
-  > mları mezunlarından aynı alanda önlisans yapmak isteyenler ile herhangi bir üniversitenin herhangi bir lisans ya da önlisans programı mezunları ve mevcut öğrencileri sınava girmeden kayıt yaptırabili
-- tarih yok · - · kamu · KURUM İÇİ DUYURULAR · https://anadolu.edu.tr/duyurular/sozlesmeli-personel-alimi-ilani-1794568099 (`ilanlar/2026-11/uni-anadolu.edu.tr-65f007e906cba772.md`)
-  > mları mezunlarından aynı alanda önlisans yapmak isteyenler ile herhangi bir üniversitenin herhangi bir lisans ya da önlisans programı mezunları ve mevcut öğrencileri sınava girmeden kayıt yaptırabili
-- tarih yok · - · kamu · KURUM İÇİ DUYURULAR · https://anadolu.edu.tr/duyurular (`ilanlar/2026-11/uni-anadolu.edu.tr-7556eb3276615ac4.md`)
-  > mları mezunlarından aynı alanda önlisans yapmak isteyenler ile herhangi bir üniversitenin herhangi bir lisans ya da önlisans programı mezunları ve mevcut öğrencileri sınava girmeden kayıt yaptırabili
-- tarih yok · Ankara · kamu · KURUM DIŞI DUYURULAR · https://anadolu.edu.tr/kurum-disi-duyurular (`ilanlar/2026-11/uni-anadolu.edu.tr-53d571a7e8efd0c9.md`)
-  > mları mezunlarından aynı alanda önlisans yapmak isteyenler ile herhangi bir üniversitenin herhangi bir lisans ya da önlisans programı mezunları ve mevcut öğrencileri sınava girmeden kayıt yaptırabili
-- tarih yok · - · kamu · AÇIKÖĞRETİM DUYURULARI · https://anadolu.edu.tr/acikogretim/aof-duyurular (`ilanlar/2026-11/uni-anadolu.edu.tr-52dd6acf8d4172a7.md`)
-  > mları mezunlarından aynı alanda önlisans yapmak isteyenler ile herhangi bir üniversitenin herhangi bir lisans ya da önlisans programı mezunları ve mevcut öğrencileri sınava girmeden kayıt yaptırabili
 - tarih yok · İstanbul · kamu · Duyurular · https://arel.edu.tr/duyurular/ (`ilanlar/2026-11/uni-arel.edu.tr-0c55e447979dbe4f.md`)
-  > nemli etki yapan ana unsurdur. tüm bunlara ek olarak üniversitemiz araştırma-geliştirmede herhangi bir alana odaklanmadan ulusal ve bölgesel strateji belgeleri kapsamında sürdürülebilirlik, bilişim
+  > cezası almış olması ne- lararası yabancı dil sınavlarının birinden en az deniyle herhangi bir lisans veya yüksek lisans 55 puan veya muadili bir puan aranır. diğer programından
 - tarih yok · - · kamu · 2026-2027 Eğitim-Öğretim Yılı Güz Yarıyılı Lisansüstü Programlara Başvuru İlanı (II. Alım) · https://www.bilecik.edu.tr/lisansustu/Icerik/2026_2027_E%C4%9Fitim_%C3%96%C4%9Fretim_Y%C4%B1l%C4%B1_G%C3%BCz_Yar%C4%B1y%C4%B1l%C4%B1_Lisans%C3%BCst%C3%BC_Programlara_Ba%C5%9Fvuru_%C4%B0lan%C4%B1_(II_Al%C4%B1m)_8cc9a (`ilanlar/2026-11/uni-bilecik.edu.tr-f56b3989b909a5e1.md`)
   > navı sonucu kazanmış oldukları kayıt haklarını yitireceklerdir. 6. herhangi bir lisansüstü programa kabul edilebilecek öğrenci sayısı 3(üç)’ten az ise, ilgili abd/asd
 - tarih yok · - · kamu · Duyurular · https://www.biruni.edu.tr/haberler/duyurular (`ilanlar/2026-11/uni-biruni.edu.tr-33bd287751ee4223.md`)
   > len nitelikleri taşımak. c) herhangi bir siyasi parti üyesi olmamak. ç) en az dört yıllık lisans düzeyinde yükseköğrenim görmüş olmak. d) (mülga: 2/7/2018-khk-703/163 md.) –––––
-- tarih yok · Ordu · kamu · Öğrenci İşleri Daire Başkanlığı · https://iste.edu.tr/duyuru-merkezi/oidb/2026/08/14/6854 (`ilanlar/2026-11/uni-iste.edu.tr-04bfe37f9f5bcb26.md`)
-  > ile eğitim enstitülerinden ilişiği kesilenler için; üniversitenin bu programlarla ilgili 4 yıllık lisans eğitimi veren fakülte veya yüksekokulu bulunuyorsa, öğrencinin ayrıldığı programdan almas
-- tarih yok · Yalova · akademik · Öğretim Elemanı Başvuru Formu · https://personel.yalova.edu.tr/tr/Icerik/Detay/ogretim-elemani-basvuru-formu (`ilanlar/2026-11/uni-yalova.edu.tr-297e7aadb89829e6.md`)
-  > i maddede sayılan şartlara ek olarak, yapılacak yarışma sınavında başarılı olma ve (…)309 en az dört yıllık lisans eğitimi veren 308 25/4/2013 tarihli ve 6462 sayılı kanunun 1 inci maddesiyle, bu m
-- tarih yok · Yalova · kamu · Sözleşmeli Personelden Kadroya Geçişte Gerekli Belgeler · https://personel.yalova.edu.tr/tr/Icerik/Detay/sozlesmeli-personelden-kadroya-geciste-gerekli-belgeler (`ilanlar/2026-11/uni-yalova.edu.tr-59a5be61f96a892c.md`)
-  > i maddede sayılan şartlara ek olarak, yapılacak yarışma sınavında başarılı olma ve (…)309 en az dört yıllık lisans eğitimi veren 308 25/4/2013 tarihli ve 6462 sayılı kanunun 1 inci maddesiyle, bu m
-- tarih yok · Yalova · kamu · Genel Kadro ve Usulü Hakkında Kanun Hükmünde Kararname · https://personel.yalova.edu.tr/tr/Icerik/Detay/genel-kadro-ve-usulu-hakkinda-kanun-hukmunde-kararname (`ilanlar/2026-11/uni-yalova.edu.tr-71d51c8572e67604.md`)
-  > i maddede sayılan şartlara ek olarak, yapılacak yarışma sınavında başarılı olma ve (…)309 en az dört yıllık lisans eğitimi veren 308 25/4/2013 tarihli ve 6462 sayılı kanunun 1 inci maddesiyle, bu m
 - tarih yok · - · kamu · 2026-2027 Eğitim-Öğretim Yılı Güz Yarıyılı Merkezi Yerleştirme Puanıyla Yatay Geçiş Duyurusu · https://bilecik.edu.tr/ogrenciisleri/Icerik/Merkezi_Yerle%C5%9Ftirme_Puan%C4%B1yla_Yatay_Ge%C3%A7i%C5%9F_971b3 (`ilanlar/2026-11/uni-bilecik.edu.tr-73da62191f65f505.md`)
   > tdışındaki diğer yükseköğretim kurumlarında öğrenime başlayan veya ösys/yks/özyes’e girip herhangi bir yükseköğretim programını tercih etmeden,kendi imkanları ile yurtdışı yükseköğretim kurumlarında öğrenim
-- tarih yok · Yalova · kamu · Oğretim Üyesi Atama Formları ve Ölçütleri · https://personel.yalova.edu.tr/tr/Icerik/Detay/ogretim-uyesi-alim-ilani (`ilanlar/2026-11/uni-yalova.edu.tr-fcd6468dbad58e2e.md`)
-  > i maddede sayılan şartlara ek olarak, yapılacak yarışma sınavında başarılı olma ve (…)309 en az dört yıllık lisans eğitimi veren 308 25/4/2013 tarihli ve 6462 sayılı kanunun 1 inci maddesiyle, bu m
-- tarih yok · - · kamu · Duyurular · https://personel.yalova.edu.tr/tr/Duyuru (`ilanlar/2026-11/uni-yalova.edu.tr-d68788cfeca85db2.md`)
-  > i maddede sayılan şartlara ek olarak, yapılacak yarışma sınavında başarılı olma ve (…)309 en az dört yıllık lisans eğitimi veren 308 25/4/2013 tarihli ve 6462 sayılı kanunun 1 inci maddesiyle, bu m
-- tarih yok · Yalova · akademik · 28.08.2026 24.08.2026 Tarihli ve 33350 sayılı Resmi Gazete'de Aslına uygun olarak yayımlanan Öğretim Üyesi ilanımız 28.08.2026 tarihli ve 33354 sayılı Resmi Gazate'de yayımlanarak aşağıdaki şekilde düzeltilmiştir. · https://personel.yalova.edu.tr/Page/Duyuru/24082026-tarihli-ve-33350-sayili-resmi-gazetede-aslina-uygun-olarak-yayimlanan-ogretim-uyesi-ilanimiz-28082026-tarihli-ve-33354-sayili-resmi-gazatede-yayimlanarak-asagidaki-sekilde-duzeltilmistir (`ilanlar/2026-11/uni-yalova.edu.tr-f9e6a0542de0647f.md`)
-  > i maddede sayılan şartlara ek olarak, yapılacak yarışma sınavında başarılı olma ve (…)309 en az dört yıllık lisans eğitimi veren 308 25/4/2013 tarihli ve 6462 sayılı kanunun 1 inci maddesiyle, bu m
-- tarih yok · Yalova · akademik · 24.08.2026 24.08.2026 Tarihli ve 33350 sayılı Resmi Gazete'de Yayımlanan Öğretim Üyesi İlanı · https://personel.yalova.edu.tr/Page/Duyuru/24082026-tarihli-ve-33350-sayili-resmi-gazetede-yayimlanan-ogretim-uyesi-ilani (`ilanlar/2026-11/uni-yalova.edu.tr-bdbbfca8c64717f2.md`)
-  > i maddede sayılan şartlara ek olarak, yapılacak yarışma sınavında başarılı olma ve (…)309 en az dört yıllık lisans eğitimi veren 308 25/4/2013 tarihli ve 6462 sayılı kanunun 1 inci maddesiyle, bu m
-- tarih yok · Samsun · kamu · Sözleşmeli Personel Sözleşme Daveti · https://www.omu.edu.tr/tr/icerik/duyuru/sozlesmeli-personel-sozlesme-daveti-0 (`ilanlar/2026-11/uni-omu.edu.tr-c8075b36ca1b0fbc.md`)
-  > i ders kayıt tarihinden önce sisteme tanımlanacaktır.) l muafiyet başvurusu daha önce herhangi bir yükseköğretim kurumunda alıp başarılı olduğu dersleri bulunan öğrencilerin müfredatlarında var olan i
 - tarih yok · - · kamu · Gelir İdaresi Başkanlığı 40 Memur Alımı Yapacak · https://kariyerbankasi.net/gelir-idaresi-baskanligi-40-memur-alimi-yapacak/ (`ilanlar/2026-11/kariyerbankasi-fb02b5bd9550c1f0.md`)
   > yardımcısı alımı özel başvuru şartları hangi fakülte mezunları başvurabilecek? adayların en az dört yıllık lisans eğitimi veren aşağıdaki fakültelerden birinden mezun olması gerekiyor: hukuk fakültesi si
-- tarih yok · - · kamu · 30 Kasım Yeni B Kapısı Araç Trafiği Düzenlemesi Hakkında Duyuru · https://www.mu.edu.tr/tr/duyuru/b-kapisi-arac-trafigi-duzenlemesi-hakkinda-duyuru-78951 (`ilanlar/2026-11/uni-mu.edu.tr-4203a408379f8c9e.md`)
-  > en az dört yıllık lisans
-- tarih yok · İstanbul · akademik · 2026-2027 Akademik Yılı Erasmus+ Öğrenci Staj Hareketliliği Başvuru İlanı · https://arel.edu.tr/2026-2027-akademik-yili-erasmus-ogrenci-staj-hareketliligi-basvuru-ilani/ (`ilanlar/2026-11/uni-arel.edu.tr-0c113d6df87f3913.md`)
-  > nemli etki yapan ana unsurdur. tüm bunlara ek olarak üniversitemiz araştırma-geliştirmede herhangi bir alana odaklanmadan ulusal ve bölgesel strateji belgeleri kapsamında sürdürülebilirlik, bilişim
 - tarih yok · Samsun · kamu · Haberler · https://www.isbilgileri.com/haber/gelir-idaresi-baskanligi-gib-devlet-gelir-uzman-yardimcisi-tekniker-koruma-ve-guvenlik-gorevlisi-sofor-ve-hizmetli-alimi-ilanlari-1963.html (`ilanlar/2026-11/isbilgileri-60563d678679c896.md`)
   > irinci günü itibarıyla 35 yaşını doldurmamış olmak ( 1 ocak 1992 ve sonrası doğumlular ). en az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakül
 - tarih yok · - · kamu · 2026-2027 Kış Dönemi Genel İngilizce Kursları Duyurusu · https://kku.edu.tr/Anasayfa/Duyuru/Index/40179 (`ilanlar/2026-11/uni-kku.edu.tr-d713b16208d7606a.md`)
@@ -912,10 +488,10 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - tarih yok · Tokat · isci · Engelli İşçi Kadrosunda Daimi İşçi Alımı 27 Kasım 2026 · https://www.niksar.bel.tr/duyurular/engelli-isci-kadrosunda-daimi-isci-alimi (`ilanlar/2026-11/yerel-belediye-niksar.bel.tr-aa3ecc663a450d28.md`)
   > ararası ilişkiler ve siyaset bilimi bölümünü tamamladı. niksar'da 3 yıl süreyle ingilizce öğretmenliği yaptı. öğretmenlik deneyimi sonrasında niksar'da çeşitli alanlarda ticari faaliyetler
 
-## Son başvurusu geçmemiş (365)
+## Son başvurusu geçmemiş (367)
 
-- 2026-11-30 · - · kamu · Milli Saraylar İdaresi Başkanlığı 38 sözleşmeli personel alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86915/ (`ilanlar/2026-11/memurlar-86915.md`)
-- 2026-11-30 · - · kamu · AFAD 20 uzman yardımcısı alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86998/ (`ilanlar/2026-11/memurlar-86998.md`)
+- 2026-11-30 · - · kamu · Milli Saraylar İdaresi Başkanlığı 38 sözleşmeli personel alacak · ocr:iyi · https://ilan.memurlar.net/ilan/86915/ (`ilanlar/2026-11/memurlar-86915.md`)
+- 2026-11-30 · - · kamu · AFAD 20 uzman yardımcısı alacak · ocr:orta · https://ilan.memurlar.net/ilan/86998/ (`ilanlar/2026-11/memurlar-86998.md`)
 - 2026-11-30 · - · kamu · Anadolu Üniversitesi 1 Sözleşmeli Personel Alacak · ocr:iyi · https://ilan.memurlar.net/ilan/86999/ (`ilanlar/2026-11/memurlar-86999.md`)
 - 2026-11-30 · Erzurum · akademik · Atatürk Üniversitesi Öğretim Üyesi Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87000/ (`ilanlar/2026-11/memurlar-87000.md`)
 - 2026-11-30 · - · akademik · Biruni Üniversitesi Öğretim Üyesi Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87001/ (`ilanlar/2026-11/memurlar-87001.md`)
@@ -943,23 +519,23 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-01 · Kastamonu · kamu · Kastamonu Sulama Birliği 1 Ziraat Mühendisi Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/kastamonu-sulama-birligi-1-ziraat-muhendisi-alimi (`ilanlar/2026-11/memurjet-84fdeebb6c081658.md`)
 - 2026-12-01 · Tokat · kamu · Niksar Belediye 2 Fatura ve Hesap Tahsilatçısı Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/niksar-belediye-2-fatura-ve-hesap-tahsilatcisi-alimi (`ilanlar/2026-11/memurjet-aa6f54e971f4be8d.md`)
 - 2026-12-01 · - · kamu · YILDIZ TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ - YILDIZ TEKNİK ÜNİVERSİTESİ SÖZLEŞMELİ BİLİŞİM PERSONELİ İLANI (2026/2) · ocr:- · https://kariyerkapisi.gov.tr/isealim (`ilanlar/2026-11/kariyerkapisi-pc-a1ba338b-81ac-4dfb-9cc3-dc53c4c438cd.md`)
-- 2026-12-02 · Kırşehir · kamu · Kırşehir Boztepe Belediyesi 1 memur alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86779/ (`ilanlar/2026-11/memurlar-86779.md`)
-- 2026-12-02 · İzmir · kamu · İzmir Karşıyaka Belediyesi 6 Memur Alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86822/ (`ilanlar/2026-11/memurlar-86822.md`)
+- 2026-12-02 · Kırşehir · kamu · Kırşehir Boztepe Belediyesi 1 memur alacak · ocr:orta · https://ilan.memurlar.net/ilan/86779/ (`ilanlar/2026-11/memurlar-86779.md`)
+- 2026-12-02 · İzmir · kamu · İzmir Karşıyaka Belediyesi 6 Memur Alacak · ocr:iyi · https://ilan.memurlar.net/ilan/86822/ (`ilanlar/2026-11/memurlar-86822.md`)
 - 2026-12-02 · Bayburt · akademik · Bayburt Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · ocr:orta · https://ilan.memurlar.net/ilan/87019/ (`ilanlar/2026-11/memurlar-87019.md`)
 - 2026-12-02 · Bilecik · akademik · Bilecik Şeyh Edebali Üniversitesi Öğretim Üyesi Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87020/ (`ilanlar/2026-11/memurlar-87020.md`)
 - 2026-12-02 · Burdur · akademik · Burdur Mehmet Akif Ersoy Üniversitesi Öğretim Üyesi Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87021/ (`ilanlar/2026-11/memurlar-87021.md`)
-- 2026-12-03 · Kayseri · kamu · Orta Anadolu Kalkınma Ajansı 7 Personel Alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86748/ (`ilanlar/2026-11/memurlar-86748.md`)
-- 2026-12-03 · Samsun · kamu · Samsun Asarcık Belediyesi 1 Memur Alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86820/ (`ilanlar/2026-11/memurlar-86820.md`)
+- 2026-12-03 · Kayseri · kamu · Orta Anadolu Kalkınma Ajansı 7 Personel Alacak · ocr:iyi · https://ilan.memurlar.net/ilan/86748/ (`ilanlar/2026-11/memurlar-86748.md`)
+- 2026-12-03 · Samsun · kamu · Samsun Asarcık Belediyesi 1 Memur Alacak · ocr:orta · https://ilan.memurlar.net/ilan/86820/ (`ilanlar/2026-11/memurlar-86820.md`)
 - 2026-12-03 · İstanbul · akademik · İstanbul Atlas Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87023/ (`ilanlar/2026-11/memurlar-87023.md`)
 - 2026-12-03 · Bilecik · akademik · Bilecik Şeyh Edebali Üniversitesi Öğretim Elemanı Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87024/ (`ilanlar/2026-11/memurlar-87024.md`)
 - 2026-12-03 · İstanbul · akademik · İstanbul Medipol Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87025/ (`ilanlar/2026-11/memurlar-87025.md`)
 - 2026-12-03 · - · kamu · ORTA ANADOLU KALKINMA AJANSI - PERSONEL ALIM İLANI - 2026 · ocr:- · https://kariyerkapisi.gov.tr/isealim (`ilanlar/2026-11/kariyerkapisi-pc-4850e095-8b16-4aba-9956-555740a41146.md`)
-- 2026-12-04 · Ankara · kamu · Ankara Büyükşehir Belediyesi 5 Müfettiş Yardımcısı Alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86712/ (`ilanlar/2026-11/memurlar-86712.md`)
-- 2026-12-04 · Ordu · kamu · Karabağlar Belediyesi 2 sözleşmeli personel alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86741/ (`ilanlar/2026-11/memurlar-86741.md`) · GÜNCELLENDİ
-- 2026-12-04 · Malatya · kamu · Malatya Doğanyol Belediyesi 2 sözleşmeli personel alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86777/ (`ilanlar/2026-11/memurlar-86777.md`)
-- 2026-12-04 · İzmir · kamu · İzmir Büyükşehir Belediyesi 90 zabıta memuru alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86799/ (`ilanlar/2026-11/memurlar-86799.md`)
-- 2026-12-04 · - · kamu · Türkiye Turizm Tanıtım ve Geliştirme Ajansı 13 Personel Alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86858/ (`ilanlar/2026-11/memurlar-86858.md`)
-- 2026-12-04 · - · kamu · Hazine ve Maliye Bakanlığı 10 Stajyer Hazine Kontrolörü Alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86965/ (`ilanlar/2026-11/memurlar-86965.md`)
+- 2026-12-04 · Ankara · kamu · Ankara Büyükşehir Belediyesi 5 Müfettiş Yardımcısı Alacak · ocr:iyi · https://ilan.memurlar.net/ilan/86712/ (`ilanlar/2026-11/memurlar-86712.md`)
+- 2026-12-04 · Ordu · kamu · Karabağlar Belediyesi 2 sözleşmeli personel alacak · ocr:orta · https://ilan.memurlar.net/ilan/86741/ (`ilanlar/2026-11/memurlar-86741.md`) · GÜNCELLENDİ
+- 2026-12-04 · Malatya · kamu · Malatya Doğanyol Belediyesi 2 sözleşmeli personel alacak · ocr:orta · https://ilan.memurlar.net/ilan/86777/ (`ilanlar/2026-11/memurlar-86777.md`)
+- 2026-12-04 · İzmir · kamu · İzmir Büyükşehir Belediyesi 90 zabıta memuru alacak · ocr:iyi · https://ilan.memurlar.net/ilan/86799/ (`ilanlar/2026-11/memurlar-86799.md`)
+- 2026-12-04 · - · kamu · Türkiye Turizm Tanıtım ve Geliştirme Ajansı 13 Personel Alacak · ocr:iyi · https://ilan.memurlar.net/ilan/86858/ (`ilanlar/2026-11/memurlar-86858.md`)
+- 2026-12-04 · - · kamu · Hazine ve Maliye Bakanlığı 10 Stajyer Hazine Kontrolörü Alacak · ocr:- · https://ilan.memurlar.net/ilan/86965/ (`ilanlar/2026-11/memurlar-86965.md`)
 - 2026-12-04 · - · akademik · Beykoz Üniversitesi Öğretim Üyesi Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87028/ (`ilanlar/2026-11/memurlar-87028.md`)
 - 2026-12-04 · İstanbul · akademik · İstanbul Üniversitesi-Cerrahpaşa Öğretim Üyesi ve Elemanı Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87029/ (`ilanlar/2026-11/memurlar-87029.md`)
 - 2026-12-04 · Balıkesir · akademik · Balıkesir Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87030/ (`ilanlar/2026-11/memurlar-87030.md`)
@@ -986,9 +562,9 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-04 · Aydın · akademik · 20.11.2026 Tarihli Öğretim Elemanı İlanımız · ocr:iyi · https://personel.balikesir.edu.tr/duyurular/20-11-2026-tarihli-ogretim-elemani-ilanimiz-202611201352 (`ilanlar/2026-11/uni-balikesir.edu.tr-c02079f1085273ab.md`)
 - 2026-12-04 · Sakarya · kamu · TÜRASAŞ 42 Elektrikçi Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/turasas-42-elektrikci-alimi (`ilanlar/2026-11/memurjet-a17925325868e62a.md`)
 - 2026-12-04 · İzmir · kamu · İzmir Büyükşehir Belediyesi 90 Memur Alımı Başvuruları Başlıyor · ocr:- · https://kariyerbankasi.net/izmir-buyuksehir-belediyesi-90-memur-alimi-basvurulari-basliyor/ (`ilanlar/2026-11/kariyerbankasi-936bb453bc84fce4.md`)
-- 2026-12-05 · İstanbul · akademik · İstanbul Medeniyet Üniversitesi Öğretim Üyesi Alım İlanı · ocr:dusuk · https://ilan.memurlar.net/ilan/87048/ (`ilanlar/2026-11/memurlar-87048.md`)
+- 2026-12-05 · İstanbul · akademik · İstanbul Medeniyet Üniversitesi Öğretim Üyesi Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87048/ (`ilanlar/2026-11/memurlar-87048.md`)
 - 2026-12-05 · Bartın · kamu · BARTIN ÜNİVERSİTESİ REKTÖRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIM İLANI (2026-4) · ocr:- · https://kariyerkapisi.gov.tr/isealim (`ilanlar/2026-11/kariyerkapisi-pc-0dee67ed-656b-4fa2-9ffd-deb7672253b8.md`)
-- 2026-12-06 · - · kamu · Adli Tıp Kurumu Başkanlığı 181 sözleşmeli personel alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/87034/ (`ilanlar/2026-11/memurlar-87034.md`)
+- 2026-12-06 · - · kamu · Adli Tıp Kurumu Başkanlığı 181 sözleşmeli personel alacak · ocr:- · https://ilan.memurlar.net/ilan/87034/ (`ilanlar/2026-11/memurlar-87034.md`)
 - 2026-12-06 · - · kamu · Adalet Bak. Adli Tıp 181 Sözleşmeli Personel Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/adalet-bak-adli-tip-181-sozlesmeli-personel-alimi (`ilanlar/2026-11/memurjet-4faf0d6c39d56477.md`)
 - 2026-12-06 · Ankara · kamu · Adalet Bakanlığı Personel Alımı 2026 : İş İlanları ve Memur Alımı · ocr:- · https://www.memurjet.com/kurumlar/adalet-bakanligi (`ilanlar/2026-11/memurjet-92476254bc40c7de.md`)
 - 2026-12-06 · Trabzon · kamu · DOĞU KARADENİZ KALKINMA AJANSI - PERSONEL ALIM İLANI-2026 · ocr:- · https://kariyerkapisi.gov.tr/isealim (`ilanlar/2026-11/kariyerkapisi-pc-35749108-46fb-4b62-bc89-3700f1525802.md`)
@@ -1017,7 +593,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-08 · Çanakkale · akademik · Çanakkale Onsekiz Mart Üniversitesi Öğretim Elemanı ve Öğretim Üyesi Alım İlanı · ocr:- · https://akademiktr.com/ilan/canakkale-onsekiz-mart-universitesi-ogretim-elemani-ve-ogretim-uyesi-alim-ilani-4 (`ilanlar/2026-11/akademiktr-d4ae7c52e93006c8.md`)
 - 2026-12-08 · - · akademik · Özyeğin Üniversitesi Öğretim Elemanı ve Öğretim Üyesi Alım İlanı · ocr:- · https://akademiktr.com/ilan/ozyegin-universitesi-ogretim-elemani-ve-ogretim-uyesi-alim-ilani-1 (`ilanlar/2026-11/akademiktr-fa35dd14612c5d44.md`)
 - 2026-12-08 · - · kamu · Marmara Üniversitesi · ocr:dusuk · https://www.marmara.edu.tr/notice/akademik-ilan-36 (`ilanlar/2026-11/uni-marmara.edu.tr-14829fc5eed5ac76.md`)
-- 2026-12-09 · Elazığ · kamu · Elazığ İl Özel İdaresi 3 sözleşmeli personel alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86827/ (`ilanlar/2026-11/memurlar-86827.md`)
+- 2026-12-09 · Elazığ · kamu · Elazığ İl Özel İdaresi 3 sözleşmeli personel alacak · ocr:orta · https://ilan.memurlar.net/ilan/86827/ (`ilanlar/2026-11/memurlar-86827.md`)
 - 2026-12-09 · - · akademik · Çağ Üniversitesi Öğretim Elemanı Alım İlanı · ocr:orta · https://ilan.memurlar.net/ilan/87078/ (`ilanlar/2026-11/memurlar-87078.md`)
 - 2026-12-09 · Ankara · kamu · Gelir İdaresi Başkanlığı 22 Sözleşmeli Avukat Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/gelir-idaresi-baskanligi-22-sozlesmeli-avukat-alimi (`ilanlar/2026-11/memurjet-553640bfe8734f7f.md`)
 - 2026-12-09 · Adana · kamu · Gelir İdaresi Başkanlığı 45 Destek Personeli Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/gelir-idaresi-baskanligi-45-destek-personeli-alimi (`ilanlar/2026-11/memurjet-38d5596c6e6dca90.md`)
@@ -1046,7 +622,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-09 · - · kamu · Gelir İdaresi Başkanlığı 45 Destek Personeli Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/gelir-idaresi-baskanligi-45-destek-personeli-alimi-2026 (`ilanlar/2026-11/memuralimilanlari-3c62ca47c35f2f3a.md`)
 - 2026-12-09 · - · kamu · 7592 Sayılı Af Kanunu Hakkında Duyuru · ocr:dusuk · https://www.sabanciuniv.edu/tr/7592-sayili-af-kanunu-hakkinda-duyuru (`ilanlar/2026-11/uni-sabanciuniv.edu-c4b423f794b0bddf.md`)
 - 2026-12-09 · İstanbul · kamu · GİB 138 Personel Alımı Resmi Gazete’de Yayımlandı · ocr:- · https://kariyerbankasi.net/gib-138-personel-alimi-resmi-gazete-de-yayimlandi/ (`ilanlar/2026-11/kariyerbankasi-62f0e2d49aae06be.md`)
-- 2026-12-10 · Şanlıurfa · kamu · Şanlıurfa Eyyübiye Belediyesi 9 Zabıta Memuru Alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86838/ (`ilanlar/2026-11/memurlar-86838.md`)
+- 2026-12-10 · Şanlıurfa · kamu · Şanlıurfa Eyyübiye Belediyesi 9 Zabıta Memuru Alacak · ocr:orta · https://ilan.memurlar.net/ilan/86838/ (`ilanlar/2026-11/memurlar-86838.md`)
 - 2026-12-10 · Kahramanmaraş · akademik · Kahramanmaraş Sütçü İmam Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · ocr:orta · https://ilan.memurlar.net/ilan/87082/ (`ilanlar/2026-11/memurlar-87082.md`)
 - 2026-12-10 · Afyonkarahisar · akademik · Afyonkarahisar Sağlık Bilimleri Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · ocr:orta · https://ilan.memurlar.net/ilan/87083/ (`ilanlar/2026-11/memurlar-87083.md`)
 - 2026-12-10 · - · akademik · Boğaziçi Üniversitesi Öğretim Üyesi Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87084/ (`ilanlar/2026-11/memurlar-87084.md`)
@@ -1071,10 +647,10 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-10 · Afyonkarahisar · akademik · Afyonkarahisar Sağlık Bilimleri Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı · ocr:- · https://www.ilan.gov.tr/ilan/2304205/kamu-akademik-personel-akademik-personel-alimlari-afyonkarahisar-saglik-bilimleri-universitesi-rektorlugu-ogretim-elemani-alim-ilani (`ilanlar/2026-11/ilangovtr-pc-444eb6109afb3980.md`)
 - 2026-12-10 · - · akademik · Boğaziçi Üniversitesi Rektörlüğünden Araştırma Görevlisi Alım İlanı · ocr:- · https://www.ilan.gov.tr/ilan/2304201/kamu-akademik-personel-akademik-personel-alimlari-bogazici%C2%A0universitesi%C2%A0rektorlugunden-arastirma-gorevlisi-alim-ilani (`ilanlar/2026-11/ilangovtr-pc-901b100f6fbd0f91.md`)
 - 2026-12-10 · - · akademik · Boğaziçi Üniversitesi Rektörlüğünden Öğretim Görevlisi Alım İlanı · ocr:- · https://www.ilan.gov.tr/ilan/2304191/kamu-akademik-personel-akademik-personel-alimlari-bogazici%C2%A0universitesi%C2%A0rektorlugunden-ogretim-gorevlisi-alim-ilani (`ilanlar/2026-11/ilangovtr-pc-3f2fe3ecc924d14e.md`)
-- 2026-12-11 · Ordu · kamu · Akhisar Belediyesi 1 Memur Alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86788/ (`ilanlar/2026-11/memurlar-86788.md`)
-- 2026-12-11 · İzmir · kamu · İzmir Bergama Belediyesi 4 Memur Alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86819/ (`ilanlar/2026-11/memurlar-86819.md`) · GÜNCELLENDİ
-- 2026-12-11 · Tokat · kamu · Gaziosmanpaşa Belediyesi 36 Zabıta Memuru Alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86837/ (`ilanlar/2026-11/memurlar-86837.md`)
-- 2026-12-11 · Ağrı · kamu · Ağrı Eleşkirt Belediyesi 1 Memur Alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86862/ (`ilanlar/2026-11/memurlar-86862.md`)
+- 2026-12-11 · Ordu · kamu · Akhisar Belediyesi 1 Memur Alacak · ocr:orta · https://ilan.memurlar.net/ilan/86788/ (`ilanlar/2026-11/memurlar-86788.md`)
+- 2026-12-11 · İzmir · kamu · İzmir Bergama Belediyesi 4 Memur Alacak · ocr:iyi · https://ilan.memurlar.net/ilan/86819/ (`ilanlar/2026-11/memurlar-86819.md`) · GÜNCELLENDİ
+- 2026-12-11 · Tokat · kamu · Gaziosmanpaşa Belediyesi 36 Zabıta Memuru Alacak · ocr:iyi · https://ilan.memurlar.net/ilan/86837/ (`ilanlar/2026-11/memurlar-86837.md`)
+- 2026-12-11 · Ağrı · kamu · Ağrı Eleşkirt Belediyesi 1 Memur Alacak · ocr:orta · https://ilan.memurlar.net/ilan/86862/ (`ilanlar/2026-11/memurlar-86862.md`)
 - 2026-12-11 · Ankara · kamu · İçişleri Bakanlığı Personel Alımı 2026 : İş İlanları ve Memur Alımı · ocr:- · https://www.memurjet.com/kurumlar/icisleri-bakanligi (`ilanlar/2026-11/memurjet-0a1e7fd198e4fe0b.md`)
 - 2026-12-11 · - · kamu · İçişleri Bakanlığı Lise Mezunu 138 Destek Personeli Alacak! Temizlik Görevlisi, Şoför ve Diğer Kadrolar · ocr:- · https://kariyerbankasi.net/i-cisleri-bakanligi-lise-mezunu-138-destek-personeli-alacak-temizlik-gorevlisi-sofor-ve-diger-kadrolar/ (`ilanlar/2026-11/kariyerbankasi-9d6052f1628917ff.md`)
 - 2026-12-11 · - · kamu · İçişleri Bakanlığı 621 Büro Personeli Alacak! Başvuru Şartları ve Kontenjanlar · ocr:- · https://kariyerbankasi.net/icisleri-bakanligi-621-buro-personeli-alacak-basvuru-sartlari-ve-kontenjanlar/ (`ilanlar/2026-11/kariyerbankasi-040b280146eae5f0.md`)
@@ -1091,11 +667,11 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-11 · - · akademik · Türkiye Uluslararası İslam, Bilim ve Teknoloji Üniversitesi 1 Doktor Öğretim Üyesi Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/turkiye-uluslararasi-islam-bilim-ve-teknoloji-universitesi-1-doktor-ogretim-uyesi-alimi (`ilanlar/2026-11/memuralimilanlari-e27b76b2a38af69f.md`)
 - 2026-12-12 · Aydın · akademik · Fenerbahçe Üniversitesi Öğretim Üyesi Alım İlanı · ocr:orta · https://ilan.memurlar.net/ilan/87104/ (`ilanlar/2026-11/memurlar-87104.md`)
 - 2026-12-12 · - · akademik · İhsan Doğramacı Bilkent Üniversitesi Öğretim Üyesi Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87105/ (`ilanlar/2026-11/memurlar-87105.md`)
-- 2026-12-14 · - · kamu · Yükseköğretim Kalite Kurulu Başkanlığı 5 Uzman Yardımcısı Alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86967/ (`ilanlar/2026-11/memurlar-86967.md`) · GÜNCELLENDİ
+- 2026-12-14 · - · kamu · Yükseköğretim Kalite Kurulu Başkanlığı 5 Uzman Yardımcısı Alacak · ocr:iyi · https://ilan.memurlar.net/ilan/86967/ (`ilanlar/2026-11/memurlar-86967.md`) · GÜNCELLENDİ
 - 2026-12-14 · - · kamu · Türk-Alman Üniversitesi KPSS Şartsız 5 Personel Alacak · ocr:- · https://kariyerbankasi.net/turk-alman-universitesi-kpss-sartsiz-5-personel-alacak/ (`ilanlar/2026-11/kariyerbankasi-994776c67aede5cb.md`)
 - 2026-12-14 · - · kamu · Selçuk Üniversitesi KPSS Şartsız 2 Personel Alacak · ocr:- · https://kariyerbankasi.net/selcuk-universitesi-kpss-sartsiz-2-personel-alacak/ (`ilanlar/2026-11/kariyerbankasi-bb4474a4a83ed26b.md`)
 - 2026-12-14 · Uşak · akademik · Uşak Üniversitesi 37 Öğretim Üyesi Alacak! Kadro Dağılımı ve Başvuru Şartları Açıklandı · ocr:- · https://kariyerbankasi.net/usak-universitesi-37-ogretim-uyesi-alacak-kadro-dagilimi-ve-basvuru-sartlari-aciklandi/ (`ilanlar/2026-11/kariyerbankasi-b2e0d3710626e3cf.md`)
-- 2026-12-14 · Ordu · kamu · Avrupa Birliği Başkanlığı 5 sözleşmeli personel alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/87098/ (`ilanlar/2026-11/memurlar-87098.md`)
+- 2026-12-14 · Ordu · kamu · Avrupa Birliği Başkanlığı 5 sözleşmeli personel alacak · ocr:iyi · https://ilan.memurlar.net/ilan/87098/ (`ilanlar/2026-11/memurlar-87098.md`)
 - 2026-12-14 · Uşak · akademik · Uşak Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · ocr:orta · https://ilan.memurlar.net/ilan/87100/ (`ilanlar/2026-11/memurlar-87100.md`)
 - 2026-12-14 · - · kamu · Selçuk Üniversitesi 2 Sözleşmeli Personel Alacak · ocr:iyi · https://ilan.memurlar.net/ilan/87101/ (`ilanlar/2026-11/memurlar-87101.md`) · GÜNCELLENDİ
 - 2026-12-14 · - · kamu · Avrupa Birliği Başkanlığı 5 Şoför Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/avrupa-birligi-baskanligi-5-sofor-alimi-2026 (`ilanlar/2026-11/memuralimilanlari-ec12b1c23a9a6375.md`)
@@ -1172,7 +748,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-14 · Konya · akademik · Konya Teknik Üniversitesi Öğretim Üyesi Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87108/ (`ilanlar/2026-11/memurlar-87108.md`)
 - 2026-12-14 · - · akademik · İstiklal Bilim ve Teknoloji Üniversitesi Öğretim Üyesi Alım İlanı · ocr:orta · https://ilan.memurlar.net/ilan/87109/ (`ilanlar/2026-11/memurlar-87109.md`)
 - 2026-12-14 · - · akademik · Nuh Naci Yazgan Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87110/ (`ilanlar/2026-11/memurlar-87110.md`)
-- 2026-12-14 · - · kamu · Türk-Alman Üniversitesi 5 Sözleşmeli Personel Alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/87111/ (`ilanlar/2026-11/memurlar-87111.md`)
+- 2026-12-14 · - · kamu · Türk-Alman Üniversitesi 5 Sözleşmeli Personel Alacak · ocr:iyi · https://ilan.memurlar.net/ilan/87111/ (`ilanlar/2026-11/memurlar-87111.md`)
 - 2026-12-14 · - · akademik · Haliç Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87113/ (`ilanlar/2026-11/memurlar-87113.md`)
 - 2026-12-14 · Ankara · akademik · Ankara Müzik Güzel Sanatlar Üni. 5 Öğretim Üyesi Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/ankara-muzik-guzel-sanatlar-uni-5-ogretim-uyesi-alimi (`ilanlar/2026-11/memurjet-fe398e106c94bd6e.md`)
 - 2026-12-14 · Kütahya · akademik · Kütahya Sağlık Bilimleri Üni. 28 Öğretim Üyesi Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/kutahya-saglik-bilimleri-uni-28-ogretim-uyesi-alimi (`ilanlar/2026-11/memurjet-75b0680f987f57e0.md`)
@@ -1223,18 +799,18 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-15 · Balıkesir · kamu · Bandırma Onyedi Eylül Üni. 7 Destek Personeli Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/bandirma-onyedi-eylul-uni-7-destek-personeli-alimi (`ilanlar/2026-11/memurjet-7e115097b0d2a264.md`)
 - 2026-12-15 · - · kamu · Bandırma Onyedi Eylül Üniversitesi 7 Destek Personeli Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/bandirma-onyedi-eylul-universitesi-7-destek-personeli-alimi-2026 (`ilanlar/2026-11/memuralimilanlari-928a03a336c7c74e.md`)
 - 2026-12-15 · Ordu · akademik · Haliç Üniversitesi Öğretim Elemanı ve Öğretim Üyesi Alım İlanı · ocr:- · https://akademiktr.com/ilan/halic-universitesi-ogretim-elemani-ve-ogretim-uyesi-alim-ilani-6 (`ilanlar/2026-11/akademiktr-9658ae0c225f3a3b.md`)
-- 2026-12-15 · - · kamu · Bandırma Onyedi Eylül Üniversitesi 7 Sözleşmeli Personel Alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/87112/ (`ilanlar/2026-11/memurlar-87112.md`)
+- 2026-12-15 · - · kamu · Bandırma Onyedi Eylül Üniversitesi 7 Sözleşmeli Personel Alacak · ocr:iyi · https://ilan.memurlar.net/ilan/87112/ (`ilanlar/2026-11/memurlar-87112.md`)
 - 2026-12-15 · - · kamu · Bandırma Onyedi Eylül Üniversitesi Mülakatsız 7 Personel Alacak · ocr:- · https://kariyerbankasi.net/bandirma-onyedi-eylul-universitesi-mulakatsiz-7-personel-alacak/ (`ilanlar/2026-11/kariyerbankasi-b935146a21900463.md`)
 - 2026-12-16 · Manisa · akademik · Manisa Celal Bayar Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87079/ (`ilanlar/2026-11/memurlar-87079.md`) · GÜNCELLENDİ
 - 2026-12-16 · Manisa · akademik · Manisa Celal Bayar Üniversitesi 22 Akademik Personel Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/manisa-celal-bayar-universitesi-22-akademik-personel-alimi-2026 (`ilanlar/2026-11/memuralimilanlari-feb8a2ff37ed865f.md`) · GÜNCELLENDİ
 - 2026-12-16 · Manisa · akademik · Manisa Celal Bayar Üniversitesi Öğretim Elemanı ve Öğretim Üyesi Alım İlanı · ocr:- · https://akademiktr.com/ilan/manisa-celal-bayar-universitesi-ogretim-elemani-ve-ogretim-uyesi-alim-ilani-1 (`ilanlar/2026-11/akademiktr-3abfa6312a0b2305.md`) · GÜNCELLENDİ
 - 2026-12-16 · İstanbul · akademik · İstanbul Bilgi Üniversitesi Öğretim Elemanı ve Öğretim Üyesi Alım İlanı · ocr:- · https://akademiktr.com/ilan/istanbul-bilgi-universitesi-ogretim-elemani-ve-ogretim-uyesi-alim-ilani-6 (`ilanlar/2026-11/akademiktr-64fc2359c6ab40be.md`)
 - 2026-12-17 · Ankara · kamu · Sosyal Güvenlik Kurumu Personel Alımı 2026 : İş İlanları ve Memur Alımı · ocr:- · https://www.memurjet.com/kurumlar/sosyal-guvenlik-kurumu (`ilanlar/2026-11/memurjet-e8d24d7deb54e012.md`)
-- 2026-12-18 · Ordu · kamu · Karatay Belediyesi 9 Memur Alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86821/ (`ilanlar/2026-11/memurlar-86821.md`)
-- 2026-12-18 · Afyonkarahisar · kamu · Zafer Kalkınma Ajansı 2 uzman personel alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86872/ (`ilanlar/2026-11/memurlar-86872.md`)
-- 2026-12-18 · Tokat · kamu · Tokat Tanoba Belediyesi 1 memur alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86899/ (`ilanlar/2026-11/memurlar-86899.md`)
-- 2026-12-18 · Batman · kamu · Dicle Kalkınma Ajansı 4 uzman personel alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86975/ (`ilanlar/2026-11/memurlar-86975.md`)
-- 2026-12-18 · - · kamu · SGK, 50 Müfettiş Yardımcısı Alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/87026/ (`ilanlar/2026-11/memurlar-87026.md`)
+- 2026-12-18 · Ordu · kamu · Karatay Belediyesi 9 Memur Alacak · ocr:orta · https://ilan.memurlar.net/ilan/86821/ (`ilanlar/2026-11/memurlar-86821.md`)
+- 2026-12-18 · Afyonkarahisar · kamu · Zafer Kalkınma Ajansı 2 uzman personel alacak · ocr:iyi · https://ilan.memurlar.net/ilan/86872/ (`ilanlar/2026-11/memurlar-86872.md`)
+- 2026-12-18 · Tokat · kamu · Tokat Tanoba Belediyesi 1 memur alacak · ocr:orta · https://ilan.memurlar.net/ilan/86899/ (`ilanlar/2026-11/memurlar-86899.md`)
+- 2026-12-18 · Batman · kamu · Dicle Kalkınma Ajansı 4 uzman personel alacak · ocr:iyi · https://ilan.memurlar.net/ilan/86975/ (`ilanlar/2026-11/memurlar-86975.md`)
+- 2026-12-18 · - · kamu · SGK, 50 Müfettiş Yardımcısı Alacak · ocr:- · https://ilan.memurlar.net/ilan/87026/ (`ilanlar/2026-11/memurlar-87026.md`)
 - 2026-12-18 · Ordu · kamu · SGK 50 Memur Alımı Yapacak! Başvuru Şartları ve Sınav Tarihleri · ocr:- · https://kariyerbankasi.net/sgk-50-memur-alimi-yapacak-basvuru-sartlari-ve-sinav-tarihleri/ (`ilanlar/2026-11/kariyerbankasi-1ec1a588ec01949b.md`)
 - 2026-12-18 · - · kamu · SOSYAL GÜVENLİK KURUMU BAŞKANLIĞI - MÜFETTİŞ YARDIMCILIĞI GİRİŞ SINAVI DUYURUSU 2026 · ocr:- · https://kariyerkapisi.gov.tr/isealim (`ilanlar/2026-11/kariyerkapisi-pc-6a34cb10-0ac0-41e0-a094-3ec83e29a644.md`)
 - 2026-12-18 · Tokat · kamu · Tanoba Belediyesi 1 Memur Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/tanoba-belediyesi-1-memur-alimi-2026 (`ilanlar/2026-11/memuralimilanlari-44ae1cda102d3c98.md`)
@@ -1248,39 +824,41 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-18 · Sakarya · kamu · TÜRASAŞ 16 Mekaniker-Vagon Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/turasas-16-mekaniker-vagon-alimi (`ilanlar/2026-11/memurjet-9da98b1c4f39eaf5.md`) · GÜNCELLENDİ
 - 2026-12-18 · Sakarya · kamu · TÜRASAŞ 21 Motor Teknisyeni Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/turasas-21-motor-teknisyeni-alimi (`ilanlar/2026-11/memurjet-b53df437d8f6c4e0.md`) · GÜNCELLENDİ
 - 2026-12-18 · Sakarya · kamu · Türkiye Raylı Sistem Araçları 2 Tren Makinisti Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/turkiye-rayli-sistem-araclari-2-tren-makinisti-alimi (`ilanlar/2026-11/memurjet-655fa74ed337d18b.md`) · GÜNCELLENDİ
-- 2026-12-21 · Ordu · kamu · Savunma Sanayii Başkanlığı 26 sözleşmeli personel alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86963/ (`ilanlar/2026-11/memurlar-86963.md`)
+- 2026-12-21 · Ordu · kamu · Savunma Sanayii Başkanlığı 26 sözleşmeli personel alacak · ocr:orta · https://ilan.memurlar.net/ilan/86963/ (`ilanlar/2026-11/memurlar-86963.md`)
 - 2026-12-21 · - · kamu · Rekabet Kurumu 55 Memur Alımı Yapacak · ocr:- · https://kariyerbankasi.net/rekabet-kurumu-55-memur-alimi-yapacak/ (`ilanlar/2026-11/kariyerbankasi-1a80387fca6a5198.md`)
 - 2026-12-21 · - · kamu · Rekabet Kurumu 55 Rekabet Uzman Yardımcısı Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/rekabet-kurumu-55-rekabet-uzman-yardimcisi-alimi-2026 (`ilanlar/2026-11/memuralimilanlari-5da6897b4d94af13.md`)
 - 2026-12-21 · - · kamu · SAVUNMA SANAYİİ BAŞKANLIĞI - PROJE BAZLI SÖZLEŞMELİ PERSONEL ALIMI GİRİŞ SINAVI 2026 · ocr:- · https://kariyerkapisi.gov.tr/isealim (`ilanlar/2026-11/kariyerkapisi-pc-41353f9d-7dda-4b65-b2ba-de6bf8e72f54.md`)
 - 2026-12-21 · - · kamu · REKABET KURUMU BAŞKANLIĞI - REKABET UZMAN YARDIMCILIĞI GİRİŞ SINAVI · ocr:- · https://kariyerkapisi.gov.tr/isealim (`ilanlar/2026-11/kariyerkapisi-pc-5fb0c697-781e-4ea8-befb-3f041d6b9385.md`)
-- 2026-12-23 · Ordu · kamu · Ula Belediyesi 4 zabıta memuru alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86898/ (`ilanlar/2026-11/memurlar-86898.md`)
-- 2026-12-23 · Ordu · kamu · Bozköy Belediyesi 1 İrfaiye Eri Alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86913/ (`ilanlar/2026-11/memurlar-86913.md`)
-- 2026-12-23 · - · kamu · Kültür ve Turizm Bakanlığı 20 Uzman Yardımcısı Alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/87080/ (`ilanlar/2026-11/memurlar-87080.md`)
+- 2026-12-23 · Ordu · kamu · Ula Belediyesi 4 zabıta memuru alacak · ocr:- · https://ilan.memurlar.net/ilan/86898/ (`ilanlar/2026-11/memurlar-86898.md`)
+- 2026-12-23 · Ordu · kamu · Bozköy Belediyesi 1 İrfaiye Eri Alacak · ocr:orta · https://ilan.memurlar.net/ilan/86913/ (`ilanlar/2026-11/memurlar-86913.md`)
+- 2026-12-23 · - · kamu · Kültür ve Turizm Bakanlığı 20 Uzman Yardımcısı Alacak · ocr:iyi · https://ilan.memurlar.net/ilan/87080/ (`ilanlar/2026-11/memurlar-87080.md`)
 - 2026-12-23 · - · kamu · Kültür ve Turizm Bakanlığı 20 Memur Alacak! Başvuru Şartları Açıklandı · ocr:- · https://kariyerbankasi.net/kultur-ve-turizm-bakanligi-20-memur-alacak-basvuru-sartlari-aciklandi/ (`ilanlar/2026-11/kariyerbankasi-6b94b4b4f28432d3.md`)
-- 2026-12-25 · Antalya · kamu · Antalya Akseki Belediyesi 1 Memur Alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86914/ (`ilanlar/2026-11/memurlar-86914.md`) · GÜNCELLENDİ
-- 2026-12-25 · Bolu · kamu · Bolu Mudurnu Belediyesi 1 sözleşmeli personel alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/87022/ (`ilanlar/2026-11/memurlar-87022.md`)
+- 2026-12-25 · Antalya · kamu · Antalya Akseki Belediyesi 1 Memur Alacak · ocr:orta · https://ilan.memurlar.net/ilan/86914/ (`ilanlar/2026-11/memurlar-86914.md`) · GÜNCELLENDİ
+- 2026-12-25 · Bolu · kamu · Bolu Mudurnu Belediyesi 1 sözleşmeli personel alacak · ocr:iyi · https://ilan.memurlar.net/ilan/87022/ (`ilanlar/2026-11/memurlar-87022.md`)
 - 2026-12-25 · İstanbul · kamu · Türkiye Su Enstitüsü 1 Bilgisayar Mühendisi Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/turkiye-su-enstitusu-1-bilgisayar-muhendisi-alimi-2026 (`ilanlar/2026-11/memuralimilanlari-caeb78ab1c8202c3.md`)
 - 2026-12-25 · - · kamu · Erasmus+ KA171 (ICM) Programla İlişkili Olmayan Üçüncü Ülkeler ile Personel Ders Verme ve Eğitim Alma Hareketliliği İlanı (2026 Projesi) · ocr:dusuk · https://gsu.edu.tr/tr/guncel/duyuru/erasmus-ka171-icm-programla-iliskili-olmayan-ucuncu-ulkeler-ile-personel-ders-verme-ve-egitim-alma-2026/5021b00d (`ilanlar/2026-11/uni-gsu.edu.tr-152e77156f6094f0.md`)
 - 2026-12-25 · İstanbul · kamu · TÜRKİYE SU ENSTİTÜSÜ BAŞKANLIĞI - SÖZLEŞMELİ PERSONEL ALIM İLANI - BİLGİSAYAR MÜHENDİSİ (İSTANBUL) · ocr:- · https://kariyerkapisi.gov.tr/isealim (`ilanlar/2026-11/kariyerkapisi-pc-0e649e12-a1b8-4d2f-a855-540f983ac98e.md`)
 - 2026-12-28 · İstanbul · kamu · İSKİ 5 Memur(Müfettiş Yardımıcısı) Alacak: Başvuru Şartları ve Sınav Tarihleri Açıklandı · ocr:- · https://kariyerbankasi.net/iski-5-memur-mufettis-yardimicisi-alacak-basvuru-sartlari-ve-sinav-tarihleri-aciklandi/ (`ilanlar/2026-11/kariyerbankasi-e79f6aca13b5a72b.md`)
 - 2026-12-28 · Ordu · kamu · İSKİ 5 Müfettiş Yardımcısı Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/iski-5-mufettis-yardimcisi-alimi-2026 (`ilanlar/2026-11/memuralimilanlari-cc3654ce3d5acb81.md`)
-- 2026-12-29 · - · kamu · Türkiye Su Enstitüsü Başkanlığı 1 sözleşmeli personel alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/87086/ (`ilanlar/2026-11/memurlar-87086.md`)
+- 2026-12-29 · - · kamu · Türkiye Su Enstitüsü Başkanlığı 1 sözleşmeli personel alacak · ocr:- · https://ilan.memurlar.net/ilan/87086/ (`ilanlar/2026-11/memurlar-87086.md`)
+- 2026-12-29 · İstanbul · kamu · İstanbul Su ve Kanalizasyon İdaresi 5 Müfettiş Yardımcısı Alacak · ocr:- · https://ilan.memurlar.net/ilan/87125/ (`ilanlar/2026-11/memurlar-87125.md`)
 - 2026-12-30 · Ankara · akademik · Ankara Akademik Kadro İlanları · ocr:- · https://akademiktr.com/ilan/ankara (`ilanlar/2026-11/akademiktr-bdc2956e0c886fdc.md`)
 - 2026-12-31 · Ankara · kamu · Milli Savunma Bakanlığı Personel Alımı 2026 : İş İlanları ve Memur Alımı · ocr:- · https://www.memurjet.com/kurumlar/milli-savunma-bakanligi (`ilanlar/2026-11/memurjet-b5cd30f6ec646d37.md`)
-- 2026-12-31 · Ankara · kamu · Sağlık Bakanlığı 35 müfettiş yardımcısı alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/87103/ (`ilanlar/2026-11/memurlar-87103.md`) · GÜNCELLENDİ
+- 2026-12-31 · Ankara · kamu · Sağlık Bakanlığı 35 müfettiş yardımcısı alacak · ocr:orta · https://ilan.memurlar.net/ilan/87103/ (`ilanlar/2026-11/memurlar-87103.md`) · GÜNCELLENDİ
 - 2026-12-31 · - · kamu · Sağlık Bakanlığı 35 Personel Alacak! Başvuru Şartları Açıklandı · ocr:- · https://kariyerbankasi.net/saglik-bakanligi-35-personel-alacak-basvuru-sartlari-aciklandi/ (`ilanlar/2026-11/kariyerbankasi-bf01f0baad85c7e5.md`)
 - 2026-12-31 · Ankara · kamu · Sağlık Bakanlığı 35 Müfettiş Yardımcısı Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/saglik-bakanligi-35-mufettis-yardimcisi-alimi (`ilanlar/2026-11/memurjet-e3f8697c290b70c2.md`)
 - 2026-12-31 · Ankara · kamu · Sağlık Bakanlığı 35 Müfettiş Yardımcısı Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/saglik-bakanligi-35-mufettis-yardimcisi-alimi-2026 (`ilanlar/2026-11/memuralimilanlari-d0b15f67f357ed69.md`)
-- 2027-01-05 · Antalya · kamu · Antalya Gündoğmuş Belediyesi 4 memur alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/86900/ (`ilanlar/2026-11/memurlar-86900.md`) · GÜNCELLENDİ
+- 2027-01-05 · Antalya · kamu · Antalya Gündoğmuş Belediyesi 4 memur alacak · ocr:orta · https://ilan.memurlar.net/ilan/86900/ (`ilanlar/2026-11/memurlar-86900.md`) · GÜNCELLENDİ
 - 2027-01-08 · Bursa · kamu · Bursa Büyükşehir Belediyesi 90 Zabıta Memuru Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/bursa-buyuksehir-belediyesi-90-zabita-memuru-alimi (`ilanlar/2026-11/memurjet-a7dfacd602a43024.md`)
 - 2027-01-08 · Karaman · kamu · Başyayla Belediye 1 Mühendis Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/basyayla-belediye-1-muhendis-alimi (`ilanlar/2026-11/memurjet-455abf970a8d1ffc.md`)
 - 2027-01-08 · Bursa · kamu · Bursa Büyükşehir Belediyesi 90 Memur Alımı Yapacak · ocr:- · https://kariyerbankasi.net/bursa-buyuksehir-belediyesi-90-memur-alimi-yapacak/ (`ilanlar/2026-11/kariyerbankasi-5a4af100d902afbe.md`)
+- 2027-01-08 · Bursa · kamu · Bursa Büyükşehir Belediyesi 90 Memur Alacak · ocr:orta · https://ilan.memurlar.net/ilan/87124/ (`ilanlar/2026-11/memurlar-87124.md`)
 - 2027-01-20 · Ankara · kamu · Gelir İdaresi 40 Devlet Gelir Uzman Yardımcısı Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/gelir-idaresi-40-devlet-gelir-uzman-yardimcisi-alimi (`ilanlar/2026-11/memurjet-e226da1a162df404.md`)
 - 2027-01-22 · - · kamu · Erasmus+ KA171 (ICM) Programla İlişkili Olmayan Üçüncü Ülkeler ile Doktora Öğrenim Hareketliliği 2026 Projesi İlanı · ocr:dusuk · https://gsu.edu.tr/tr/guncel/duyuru/erasmus-ka171-icm-programla-iliskili-olmayan-ucuncu-ulkeler-ile-doktora-ogrenim-hareketliligi-2026/75786970 (`ilanlar/2026-11/uni-gsu.edu.tr-b0071bacf6434b3d.md`)
 - 2027-05-14 · - · kamu · Sermaye Piyasası Kurulu Yurt Dışına Gönderilecek Personel Duyurusu 2027 · ocr:- · https://memuralimilanlari.com/ilan/sermaye-piyasasi-kurulu-yurt-disina-gonderilecek-personel-duyurusu-2027 (`ilanlar/2026-11/memuralimilanlari-99bbbd7994ab8873.md`)
 - 2027-12-11 · - · kamu · Erasmus+ Öğrenci Staj Hareketliliği Ek Başvuru İlanı (2025 Kmü Projesi) · ocr:iyi · https://kmu.edu.tr/erasmus/duyuru/49835/erasmus+-ogrenci-staj-hareketliligi-ek-basvuru-ilani-(2025-kmu-projesi)/tr (`ilanlar/2026-11/uni-kmu.edu.tr-78c71e425c991578.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1081)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1067)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · Merkez Bankası 9 Bilişim Uzman Yardımcısı alacak · https://ilan.memurlar.net/ilan/86490/ (`ilanlar/2026-11/memurlar-86490.md`)
@@ -1844,7 +1422,6 @@ Tarih, edebiyat, mimarlık ve sosyoloji alanlarını bir araya getiren kongrenin
 - 2026-11-27 · Samsun · kamu · Haberler · https://www.isbilgileri.com/haber/milli-saraylar-idaresi-baskanligi-sozlesmeli-personel-alimi-1925.html (`ilanlar/2026-11/isbilgileri-50d37b31b1d7787f.md`)
 - 2026-11-27 · Samsun · kamu · Haberler · https://www.isbilgileri.com/etiket/Sa%C4%9Fl%C4%B1k+Personeli.html (`ilanlar/2026-11/isbilgileri-1266fe527694b77d.md`)
 - 2026-11-27 · Samsun · kamu · Haberler · https://www.isbilgileri.com/etiket/yurtdisi+is+ilanlari.html (`ilanlar/2026-11/isbilgileri-c5a07080ee466114.md`)
-- 2026-11-27 · Tokat · kamu · EKPSS 2026 Yerleştirmeleri Hakkında Duyuru (03.02.2026) · https://personel.gop.edu.tr/duyuruDetay.aspx?d=tr-TR&m=duyuru_detay&mk=36044&id=47312 (`ilanlar/2026-11/uni-gop.edu.tr-c554f1f47741eec9.md`)
 - 2026-11-27 · Kastamonu · akademik · 27 Kas 2026 Kastamonu Üniversitesinde Uluslararası Öğrenciler 5. Kez Buluştu Kastamonu Üniversitesi, farklı coğrafyalardan ve kültürlerden gelen öğrencileri 5. Uluslararası Öğrenci Tanışma Günü’nde bir araya getirdi. Üniversitemiz Dış İlişkiler Genel Koordinatörlüğü, Uluslararası Öğrenci Koordinatörlüğü ve Uluslararası Öğrenci Topluluğu iş birliğinde düzenlenen etkinlik, 27 Kasım 2026 tarihinde Hoca Ahmet Yesevi Kültür Merkezi’nde gerçekleştirildi. Uluslararası öğrencilerimizin üniversite ve şehir yaşamına uyum süreçlerini desteklemek, öğrencilerimizin arasındaki iletişimi artırmak ve kültürlerarası etkileşimi geliştirmek amacıyla düzenlenen programda bilgilendirme sunumları, müzik dinletileri ve kültürel etkinlikler yer aldı. Programa Rektör Yardımcılarımız Prof. Dr. Mehmet Atalan ve Prof. Dr. Selahattin Kaymakcı, Dış İlişkiler Genel Koordinatörü Doç. Dr. M. Öztürk Akçaoğlu, Sağlık, Kültür ve Spor Daire Başkanı Mehmet Sena Aygül, Kastamonu Meslek Yüksekokulu Müdürü Doç. Dr. Muhammed Salman, akademik ve idari personelimiz ile öğrencilerimiz katıldı. Beş yıldır düzenlenen ve Üniversitemizde geleneksel hâle gelen etkinlikte, farklı ülkelerden gelen öğrencilerin birbirlerini tanımalarına, kültürel değerlerini paylaşmalarına ve üniversite yaşamına uyum sağlamalarına yönelik etkinlikler gerçekleştirildi. 65 Ülkeden 1.609 Uluslararası Öğrenci Program kapsamında Uluslararası Öğrenci Koordinatörü Doç. Dr. Ahmet Rıfat Kayiş ve Öğr. Gör. Yunus Sürücü tarafından Üniversitemizin uluslararası öğrenci profili, akademik altyapısı, sosyal faaliyetleri ve öğrencilere sunulan destek hizmetlerine ilişkin bilgilendirme yapıldı. Öğr. Gör. Yunus Sürücü, Üniversitemizin üç kıtada 65 farklı ülkeden 1.609 uluslararası öğrenciye ev sahipliği yaptığını belirtti. Öğrencilerin 1.279'unun Asya, 296'sının Afrika ve 34'ünün Avrupa kıtasından geldiğini aktaran Sürücü, uluslararası öğrenci sayısının en yüksek olduğu ülkelerin Azerbaycan, Türkmenistan, Endonezya, Afganistan ve Suriye olduğunu ifade etti. Sunumda Kastamonu’nun tarihî, doğal ve kültürel zenginliklerinin yanı sıra Üniversitemizin araştırma ve uygulama merkezleri, laboratuvarları, spor tesisleri, kütüphane hizmetleri, öğrenci toplulukları ve sosyal yaşam alanları hakkında da bilgi verildi. Uluslararası öğrencilerin akademik ve sosyal gelişimlerini destekleyen Türkçe dil eğitimi, psikolojik danışmanlık, rehberlik ve kariyer danışmanlığı hizmetleri ile Ulusal Staj Programı’ndan yararlanma koşulları da öğrencilere aktarıldı. Uluslararası Öğrenci Koordinatörü Doç. Dr. Ahmet Rıfat Kayış ise Yükseköğretim Kurulunun uluslararası öğrencilere yönelik güncel kararları, vize süreçleri nedeniyle uzatılan kayıt tarihleri ve Yunus Emre Enstitüsü tarafından düzenlenen Türkçe Yeterlik Sınavı hakkında bilgilendirmede bulundu. Uluslararası Öğrencilere İkamet ve Sağlık Güvencesi Anlatıldı Programda Kastamonu İl Göç İdaresi Müdürlüğü personeli Adem Erdoğan da bir sunum gerçekleştirdi. Erdoğan, uluslararası öğrencilerin Türkiye’deki ikamet süreçleri, sağlık güvencesi, kayıt işlemleri ve ikamet başvurularında destek alabilecekleri ilgili birimler hakkında katılımcıları bilgilendirdi. Farklı Kültürler Müziğin Evrensel Dilinde Buluştu Bilgilendirme sunumlarının ardından uluslararası öğrencilerimiz, ülkelerine özgü müzik performanslarıyla kültürel değerlerini katılımcılarla paylaştı. Filipinli öğrencilerimiz seslendirdikleri şarkılarla programa renk katarken Kazakistanlı öğrencilerimiz, geleneksel Kazak müziğinin simgelerinden dombra ile müzik dinletisi gerçekleştirdi. Programın sonunda katkılarından dolayı Kastamonu İl Göç İdaresi Müdürlüğü personeli Adem Erdoğan’a teşekkür belgesi Rektör Yardımcımız Prof. Dr. Mehmet Atalan tarafından takdim edildi. Müzik performanslarıyla programa katkı sunan Filipinli öğrencilere katılım belgeleri Rektör Yardımcımız Prof. Dr. Selahattin Kaymakcı, Kazakistanlı öğrencilere ise katılım belgeleri Dış İlişkiler Genel Koordinatörü Doç. Dr. M. Öztürk Akçaoğlu tarafından verildi. Etkinlik, ikram ve film gösteriminin ardından sona erdi. · https://www.kastamonu.edu.tr/tr/haberler/kastamonu-universitesinde-uluslararasi-ogrenciler-5-kez-bulustu-1706 (`ilanlar/2026-11/uni-kastamonu.edu.tr-18be8d3720e6bddc.md`)
 - 2026-11-27 · Kastamonu · akademik · 27 Kas 2026 Kastamonu Üniversitesinde Uluslararası Öğrenciler 5. Kez Buluştu Kastamonu Üniversitesi, farklı coğrafyalardan ve kültürlerden gelen öğrencileri 5. Uluslararası Öğrenci Tanışma Günü’nde bir araya getirdi. Üniversitemiz Dış İlişkiler Genel Koordinatörlüğü, Uluslararası Öğrenci Koordinatörlüğü ve Uluslararası Öğrenci Topluluğu iş birliğinde düzenlenen etkinlik, 27 Kasım 2026 tarihinde Hoca Ahmet Yesevi Kültür Merkezi’nde gerçekleştirildi. Uluslararası öğrencilerimizin üniversite ve şehir yaşamına uyum süreçlerini desteklemek, öğrencilerimizin arasındaki iletişimi artırmak ve kültürlerarası etkileşimi geliştirmek amacıyla düzenlenen programda bilgilendirme sunumları, müzik dinletileri ve kültürel etkinlikler yer aldı. Programa Rektör Yardımcılarımız Prof. Dr. Mehmet Atalan ve Prof. Dr. Selahattin Kaymakcı, Dış İlişkiler Genel Koordinatörü Doç. Dr. M. Öztürk Akçaoğlu, Sağlık, Kültür ve Spor Daire Başkanı Mehmet Sena Aygül, Kastamonu Meslek Yüksekokulu Müdürü Doç. Dr. Muhammed Salman, akademik ve idari personelimiz ile öğrencilerimiz katıldı. Beş yıldır düzenlenen ve Üniversitemizde geleneksel hâle gelen etkinlikte, farklı ülkelerden gelen öğrencilerin birbirlerini tanımalarına, kültürel değerlerini paylaşmalarına ve üniversite yaşamına uyum sağlamalarına yönelik etkinlikler gerçekleştirildi. 65 Ülkeden 1.609 Uluslararası Öğrenci Program kapsamında Uluslararası Öğrenci Koordinatörü Doç. Dr. Ahmet Rıfat Kayiş ve Öğr. Gör. Yunus Sürücü tarafından Üniversitemizin uluslararası öğrenci profili, akademik altyapısı, sosyal faaliyetleri ve öğrencilere sunulan destek hizmetlerine ilişkin bilgilendirme yapıldı. Öğr. Gör. Yunus Sürücü, Üniversitemizin üç kıtada 65 farklı ülkeden 1.609 uluslararası öğrenciye ev sahipliği yaptığını belirtti. Öğrencilerin 1.279'unun Asya, 296'sının Afrika ve 34'ünün Avrupa kıtasından geldiğini aktaran Sürücü, uluslararası öğrenci sayısının en yüksek olduğu ülkelerin Azerbaycan, Türkmenistan, Endonezya, Afganistan ve Suriye olduğunu ifade etti. Sunumda Kastamonu’nun tarihî, doğal ve kültürel zenginliklerinin yanı sıra Üniversitemizin araştırma ve uygulama merkezleri, laboratuvarları, spor tesisleri, kütüphane hizmetleri, öğrenci toplulukları ve sosyal yaşam alanları hakkında da bilgi verildi. Uluslararası öğrencilerin akademik ve sosyal gelişimlerini destekleyen Türkçe dil eğitimi, psikolojik danışmanlık, rehberlik ve kariyer danışmanlığı hizmetleri ile Ulusal Staj Programı’ndan yararlanma koşulları da öğrencilere aktarıldı. Uluslararası Öğrenci Koordinatörü Doç. Dr. Ahmet Rıfat Kayış ise Yükseköğretim Kurulunun uluslararası öğrencilere yönelik güncel kararları, vize süreçleri nedeniyle uzatılan kayıt tarihleri ve Yunus Emre Enstitüsü tarafından düzenlenen Türkçe Yeterlik Sınavı hakkında bilgilendirmede bulundu. Uluslararası Öğrencilere İkamet ve Sağlık Güvencesi Anlatıldı Programda Kastamonu İl Göç İdaresi Müdürlüğü personeli Adem Erdoğan da bir sunum gerçekleştirdi. Erdoğan, uluslararası öğrencilerin Türkiye’deki ikamet süreçleri, sağlık güvencesi, kayıt işlemleri ve ikamet başvurularında destek alabilecekleri ilgili birimler hakkında katılımcıları bilgilendirdi. Farklı Kültürler Müziğin Evrensel Dilinde Buluştu Bilgilendirme sunumlarının ardından uluslararası öğrencilerimiz, ülkelerine özgü müzik performanslarıyla kültürel değerlerini katılımcılarla paylaştı. Filipinli öğrencilerimiz seslendirdikleri şarkılarla programa renk katarken Kazakistanlı öğrencilerimiz, geleneksel Kazak müziğinin simgelerinden dombra ile müzik dinletisi gerçekleştirdi. Programın sonunda katkılarından dolayı Kastamonu İl Göç İdaresi Müdürlüğü personeli Adem Erdoğan’a teşekkür belgesi Rektör Yardımcımız Prof. Dr. Mehmet Atalan tarafından takdim edildi. Müzik performanslarıyla programa katkı sunan Filipinli öğrencilere katılım belgeleri Rektör Yardımcımız Prof. Dr. Selahattin Kaymakcı, Kazakistanlı öğrencilere ise katılım belgeleri Dış İlişkiler Genel Koordinatörü Doç. Dr. M. Öztürk Akçaoğlu tarafından verildi. Etkinlik, ikram ve film gösteriminin ardından sona erdi. · https://kastamonu.edu.tr/tr/haberler/kastamonu-universitesinde-uluslararasi-ogrenciler-5-kez-bulustu-1706 (`ilanlar/2026-11/uni-kastamonu.edu.tr-cf8b981c8557ab49.md`)
 - 2026-11-27 · - · akademik · Akademik Personel İşleri Şube Müdürlüğü · https://pdb.itu.edu.tr/birimlerimiz/akademik-personel (`ilanlar/2026-11/uni-itu.edu.tr-084f41edd4705b88.md`)
@@ -1857,7 +1434,6 @@ Tarih, edebiyat, mimarlık ve sosyoloji alanlarını bir araya getiren kongrenin
 - 2026-11-27 · - · kamu · 23 Kasım Pazartesi Lojman Tahsis Komisyon Başkanlığından Duyuru 4 Gün Önce 02 · https://www.kafkas.edu.tr/kau/tr/duyuru2/Lojman-Tahsis-Komisyon-Baskanligindan-Duyuru-29230 (`ilanlar/2026-11/uni-kafkas.edu.tr-df798183e8290ec0.md`)
 - 2026-11-27 · - · kamu · 20 Kasım Cuma KADIN SERBEST YÜZME SEANSLARI HAKKINDA DUYURU 1 Hafta Önce 03 · https://www.kafkas.edu.tr/kau/tr/duyuru2/KADiN-SERBEST-YuZME--29225 (`ilanlar/2026-11/uni-kafkas.edu.tr-617b1991b03b977c.md`)
 - 2026-11-27 · - · kamu · 20 Kasım Cuma Taziye Duyurusu 1 Hafta Önce 04 · https://www.kafkas.edu.tr/kau/tr/duyuru2/Taziye-Duyurusu--29220 (`ilanlar/2026-11/uni-kafkas.edu.tr-ab6e5c29375903d9.md`)
-- 2026-11-27 · Samsun · kamu · 11 Kasım Çarşamba 16 Ekim 2026 Tarihli BAP Komisyonu Toplantı Kararlarına İlişkin Güncellenmiş Duyuru 2 Hafta Önce 08 · https://www.kafkas.edu.tr/kau/tr/duyuru2/16-Ekim-2026-Tarihli-BAP-Komisyonu-Toplanti-Kararlarina-iliskin-Guncellenmis-Duyuru-29147 (`ilanlar/2026-11/uni-kafkas.edu.tr-3df4dcd38c13b5b6.md`)
 - 2026-11-27 · - · kamu · 09 Kasım Pazartesi "10 Kasım Atatürk’ü Anma Töreni" Duyurusu 2 Hafta Önce 13 · https://www.kafkas.edu.tr/kau/tr/duyuru2/10-Kasim-Ataturk-u-Anma-Toreni-Duyurusu-29127 (`ilanlar/2026-11/uni-kafkas.edu.tr-d610d48f87f6fd29.md`)
 - 2026-11-27 · Samsun · kamu · 28 Şubat Çarşamba Vefat ve Taziye Duyurusu 2 Yıl Önce 01 · https://www.kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-22657 (`ilanlar/2026-11/uni-kafkas.edu.tr-f7f112a9c3a99388.md`)
 - 2026-11-27 · Samsun · kamu · 20 Aralık Çarşamba Vefat ve Taziye Duyurusu 3 Yıl Önce 02 · https://www.kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-22139 (`ilanlar/2026-11/uni-kafkas.edu.tr-7004f5234879c8ab.md`)
@@ -1984,12 +1560,9 @@ Tarih, edebiyat, mimarlık ve sosyoloji alanlarını bir araya getiren kongrenin
 - 2026-11-28 · - · kamu · 18.11.2026 7592 SAYILI KANUN KAPSAMINDA ÖĞRENCİ AFFI HAKKINDA DUYURU · https://www.ufuk.edu.tr/uploads/ogrenci_isleri/7592_af/duyuru_af_7592.pdf (`ilanlar/2026-11/uni-ufuk.edu.tr-843d3b836eab97a5.md`)
 - 2026-11-28 · - · kamu · Duyurular · https://www.ufuk.edu.tr/home/duyurular (`ilanlar/2026-11/uni-ufuk.edu.tr-c9ac974eb21b3856.md`)
 - 2026-11-28 · - · kamu · Duyuru ve Haberler · https://www.ufuk.edu.tr/ogrenci-isleri/fakulte-duyurulari (`ilanlar/2026-11/uni-ufuk.edu.tr-f35bb714bb25e7f4.md`)
-- 2026-11-28 · - · kamu · Tüm Duyurular · https://www.uludag.edu.tr/oidb/duyuru (`ilanlar/2026-11/uni-uludag.edu.tr-7f5121dd4b085bda.md`)
-- 2026-11-28 · Ankara · kamu · 2025 2026 Donemi Avrupa Birligi Burslari Duyurusu · https://www.uludag.edu.tr/oidb/2025-2026-donemi-avrupa-birligi-burslari-duyurusu-87610 (`ilanlar/2026-11/uni-uludag.edu.tr-5a57d01e98e6ec5f.md`)
 - 2026-11-28 · Bursa · kamu · 2026 2027 Egitim Ogretim Yili İskur Genclik Programi İgp Genel Sekreterlik 24613 Ve 24604 Portal N · https://www.uludag.edu.tr/2026-2027-egitim-ogretim-yili-iskur-genclik-programi-igp-genel-sekreterlik-24613-ve-24604-portal-n-100711 (`ilanlar/2026-11/uni-uludag.edu.tr-79bf3cf503c0135f.md`)
 - 2026-11-28 · - · kamu · 2026 Yili 4 Donem Periton Diyalizi Ve Hemodiyaliz Hekimligi Ve Hemsireligi Resertifikasyon Sinavi B · https://www.uludag.edu.tr/2026-yili-4-donem-periton-diyalizi-ve-hemodiyaliz-hekimligi-ve-hemsireligi-resertifikasyon-sinavi-b-99589 (`ilanlar/2026-11/uni-uludag.edu.tr-2b438886cf8a8add.md`)
 - 2026-11-28 · - · kamu · Tüm Duyurular · https://uludag.edu.tr/oidb/duyuru (`ilanlar/2026-11/uni-uludag.edu.tr-af2d6b7efcc659dc.md`)
-- 2026-11-28 · Ankara · kamu · 2025 2026 Donemi Avrupa Birligi Burslari Duyurusu · https://uludag.edu.tr/oidb/2025-2026-donemi-avrupa-birligi-burslari-duyurusu-87610 (`ilanlar/2026-11/uni-uludag.edu.tr-e66eae6c25068425.md`)
 - 2026-11-28 · Bursa · kamu · 2026 2027 Egitim Ogretim Yili İskur Genclik Programi İgp Genel Sekreterlik 24613 Ve 24604 Portal N · https://uludag.edu.tr/2026-2027-egitim-ogretim-yili-iskur-genclik-programi-igp-genel-sekreterlik-24613-ve-24604-portal-n-100711 (`ilanlar/2026-11/uni-uludag.edu.tr-81d362069867e768.md`)
 - 2026-11-28 · - · kamu · 2026 Yili 4 Donem Periton Diyalizi Ve Hemodiyaliz Hekimligi Ve Hemsireligi Resertifikasyon Sinavi B · https://uludag.edu.tr/2026-yili-4-donem-periton-diyalizi-ve-hemodiyaliz-hekimligi-ve-hemsireligi-resertifikasyon-sinavi-b-99589 (`ilanlar/2026-11/uni-uludag.edu.tr-ec2a0ee06a6bdbdc.md`)
 - 2026-11-28 · Uşak · akademik · Kampüste Yaşam Uşak Üniversitesi'nde yer alan fakülteler, yüksekokullar, enstitüler eğitim ve etkinliklerin sürdürülmesini ve bilimsel araştırmaların yapılmasını sağlayacak etkin bir akademik yapılanmaya sahiptir. · https://www.usak.edu.tr/Home/KampusteYasam (`ilanlar/2026-11/uni-usak.edu.tr-f35114b04af374b8.md`)
@@ -2009,11 +1582,6 @@ Tarih, edebiyat, mimarlık ve sosyoloji alanlarını bir araya getiren kongrenin
 - 2026-11-28 · - · kamu · Önemli Duyuru – Sınavı Yeri Değişikliği · https://yalova.edu.tr/Page/Duyuru/onemli-duyuru-sinavi-yeri-degisikligi (`ilanlar/2026-11/uni-yalova.edu.tr-84106c92fcd0ba11.md`)
 - 2026-11-28 · Samsun · kamu · Duyurular · https://yalova.edu.tr/tr/Duyuru (`ilanlar/2026-11/uni-yalova.edu.tr-beba5896ee14450b.md`)
 - 2026-11-28 · Yalova · akademik · Akademik Personel Şube Müdürlüğü Görev Tanımı · https://personel.yalova.edu.tr/tr/Icerik/Detay/Akademik%20Personel%20%C5%9Eube%20M%C3%BCd%C3%BCrl%C3%BC%C4%9F%C3%BC%20G%C3%B6rev%20Tan%C4%B1m%C4%B1 (`ilanlar/2026-11/uni-yalova.edu.tr-e90bf677ea9345a0.md`)
-- 2026-11-28 · Yalova · akademik · Akademik Personel Şube Müdürlüğü · https://personel.yalova.edu.tr/tr/Personeller/Index/akademik-personel-sube-mudurlugu (`ilanlar/2026-11/uni-yalova.edu.tr-a72c751a91e5f954.md`)
-- 2026-11-28 · - · akademik · Akademik Personel Şube Müdürlüğü İş Akışı Şemaları · https://personel.yalova.edu.tr/tr/Icerik/Detay/akademik-personel-sube-mudurlugu-is-akisi-semalari (`ilanlar/2026-11/uni-yalova.edu.tr-1034d8baf31dbc4d.md`)
-- 2026-11-28 · Yalova · kamu · İLK DEFA ÇALIŞTIRILACAK YABANCI UYRUKLU ÖĞRETİM ELEMANLARINA İLİŞKİN BİLGİLERİ GÖSTERİR TABLO · https://personel.yalova.edu.tr/tr/Icerik/Detay/ilk-defa-calistirilacak-yabanci-uyruklu-ogretim-elemanlarina-iliskin-bilgileri-gosterir-tablo-2 (`ilanlar/2026-11/uni-yalova.edu.tr-9137e365e89ee55c.md`)
-- 2026-11-28 · Yalova · akademik · Yabancı Uyruklu Öğretim Elemanı İstihdamıyla İlgili Usul ve Esaslar · https://personel.yalova.edu.tr/tr/Icerik/Detay/yabanci-uyruklu-ogretim-elemani-istihdamiyla-ilgili-usul-ve-esaslar (`ilanlar/2026-11/uni-yalova.edu.tr-3532b9c0645bb5f2.md`)
-- 2026-11-28 · Yalova · akademik · Öğretim Üyesi Başvuru Formu · https://personel.yalova.edu.tr/tr/Icerik/Detay/ogretim-uyesi-basvuru-formu (`ilanlar/2026-11/uni-yalova.edu.tr-66c8d4d4f03c2052.md`)
 - 2026-11-28 · - · akademik · Akademik Kadro · https://www.yildiz.edu.tr/universite/universitemiz/akademik-kadro (`ilanlar/2026-11/uni-yildiz.edu.tr-49dcc72dae927103.md`)
 - 2026-11-28 · - · kamu · İŞKUR Gençlik Programı Noter Kura Çekimi Duyurusu · https://www.yildiz.edu.tr/universite/ytu-duyurular/iskur-genclik-programi-noter-kura-cekimi-duyurusu-0 (`ilanlar/2026-11/uni-yildiz.edu.tr-1006866a151f7866.md`)
 - 2026-11-28 · - · akademik · Akademik Kadro · https://yildiz.edu.tr/universite/universitemiz/akademik-kadro (`ilanlar/2026-11/uni-yildiz.edu.tr-1df84b631678d995.md`)
@@ -2197,10 +1765,7 @@ Temin İlanı · https://www.munzur.edu.tr/duyurular/sosyal-tesisler-i-sletme-mu
 - 2026-11-28 · - · kamu · NEXT: Culture & Careers – Rethinking  Careers in Art, Culture & Heritage  Etkinlik Duyurusu · https://www.usak.edu.tr/Home/Duyuru/2/17021 (`ilanlar/2026-11/uni-usak.edu.tr-e511928e6c432abd.md`)
 - 2026-11-28 · - · kamu · Sinangil Fikirden Urune Ar-Ge Proje Yarismasi Duyurusu Hk. · https://www.usak.edu.tr/Home/Duyuru/2/17020 (`ilanlar/2026-11/uni-usak.edu.tr-dc5a9cc9236424bc.md`)
 - 2026-11-28 · Samsun · kamu · Uşak Üniversitesinde Amonyak Sentezi için Bimetalik Katalizörler Çalıştayı Düzenlendi 25 Kasım 2026, Çarşamba Uşak Üniversitesinde, amonyak sentezinde kullanılan yeni nesil katalizör teknolojilerinin ele alındığı “Amonyak Sentezi için Bimetalik Katalizörler Çalıştayı” gerçekleştirildi. · https://www.usak.edu.tr/Home/Haber/3523/usak-universitesinde-amonyak-sentezi-icin-bimetalik-katalizorler-calistayi-duzenlendi (`ilanlar/2026-11/uni-usak.edu.tr-a4afca86a6389a9e.md`)
-- 2026-11-28 · Yalova · akademik · Öğretim Elemanı Başvuru Formu · https://personel.yalova.edu.tr/tr/Icerik/Detay/ogretim-elemani-basvuru-formu (`ilanlar/2026-11/uni-yalova.edu.tr-297e7aadb89829e6.md`)
-- 2026-11-28 · Yalova · kamu · Sözleşmeli Personelden Kadroya Geçişte Gerekli Belgeler · https://personel.yalova.edu.tr/tr/Icerik/Detay/sozlesmeli-personelden-kadroya-geciste-gerekli-belgeler (`ilanlar/2026-11/uni-yalova.edu.tr-59a5be61f96a892c.md`)
 - 2026-11-28 · - · kamu · 2547 Sayılı Kanunun 40/b maddesi Uyarınca yapılan Görevlendirmeler · https://personel.yalova.edu.tr/Files/2547_sayl_Kanun27un_40b_madde_gorevlendirmesi.docx (`ilanlar/2026-11/uni-yalova.edu.tr-c116ae6c56f01087.md`)
-- 2026-11-28 · Yalova · kamu · Genel Kadro ve Usulü Hakkında Kanun Hükmünde Kararname · https://personel.yalova.edu.tr/tr/Icerik/Detay/genel-kadro-ve-usulu-hakkinda-kanun-hukmunde-kararname (`ilanlar/2026-11/uni-yalova.edu.tr-71d51c8572e67604.md`)
 - 2026-11-28 · Gümüşhane · kamu · 24.11.2026 Valimiz Cevdet Atay Şehit Öğretmenimiz Necmettin Yılmaz’ı Kabri Başında Andı · https://www.gumushane.gov.tr/valimiz-cevdet-atay-sehit-ogretmenimiz-necmettin-yilmazi-kabri-basinda-andi (`ilanlar/2026-11/yerel-valilik-gumushane.gov.tr-8b65770659124ebf.md`)
 - 2026-11-28 · Gaziantep · kamu · GAZİANTEPLİ ÇİFTÇİLERE 5 YILDA YÜZDE YÜZ HİBE 21.5 MİLYON LİTRE MAZOT DAĞITILDI · https://gaziantep.bel.tr/tr/haberler/gaziantepli-ciftcilere-5-yilda-yuzde-yuz-hibe-215-milyon-litre-mazot-dagitildi (`ilanlar/2026-11/yerel-belediye-gaziantep.bel.tr-8a2c743864875750.md`)
 - 2026-11-28 · Samsun · kamu · Üniversitemiz güz yarıyılı sınavları nedeniyle, İŞKUR Gençlik Programı kapsamında belge teslim süresi 18 Kasım 2026 Çarşamba günü mesai bitimine kadar uzatılmıştır. · https://alparslan.edu.tr/tr/page/announcement/iskur-genclik-programi-belge-teslimi-ve-degerlendirme-sureci-hakkinda-duyuru-9690 (`ilanlar/2026-11/uni-alparslan.edu.tr-422de3afc697725d.md`)
@@ -2227,7 +1792,6 @@ Temin İlanı · https://www.munzur.edu.tr/duyurular/sosyal-tesisler-i-sletme-mu
 - 2026-11-28 · - · kamu · 23 Kasım Pazartesi Lojman Tahsis Komisyon Başkanlığından Duyuru 5 Gün Önce 02 · https://kafkas.edu.tr/kau/tr/duyuru2/Lojman-Tahsis-Komisyon-Baskanligindan-Duyuru-29230 (`ilanlar/2026-11/uni-kafkas.edu.tr-1c5264ad76a3510b.md`)
 - 2026-11-28 · - · kamu · 20 Kasım Cuma KADIN SERBEST YÜZME SEANSLARI HAKKINDA DUYURU 1 Hafta Önce 03 · https://kafkas.edu.tr/kau/tr/duyuru2/KADiN-SERBEST-YuZME--29225 (`ilanlar/2026-11/uni-kafkas.edu.tr-90a94154cd4360c9.md`)
 - 2026-11-28 · - · kamu · 20 Kasım Cuma Taziye Duyurusu 1 Hafta Önce 04 · https://kafkas.edu.tr/kau/tr/duyuru2/Taziye-Duyurusu--29220 (`ilanlar/2026-11/uni-kafkas.edu.tr-259fafbe169f7e13.md`)
-- 2026-11-28 · Samsun · kamu · 11 Kasım Çarşamba 16 Ekim 2026 Tarihli BAP Komisyonu Toplantı Kararlarına İlişkin Güncellenmiş Duyuru 2 Hafta Önce 08 · https://kafkas.edu.tr/kau/tr/duyuru2/16-Ekim-2026-Tarihli-BAP-Komisyonu-Toplanti-Kararlarina-iliskin-Guncellenmis-Duyuru-29147 (`ilanlar/2026-11/uni-kafkas.edu.tr-34b8921313253e33.md`)
 - 2026-11-28 · - · kamu · 09 Kasım Pazartesi "10 Kasım Atatürk’ü Anma Töreni" Duyurusu 2 Hafta Önce 13 · https://kafkas.edu.tr/kau/tr/duyuru2/10-Kasim-Ataturk-u-Anma-Toreni-Duyurusu-29127 (`ilanlar/2026-11/uni-kafkas.edu.tr-7c749aeca19d9040.md`)
 - 2026-11-28 · Samsun · kamu · 28 Şubat Çarşamba Vefat ve Taziye Duyurusu 2 Yıl Önce 01 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-22657 (`ilanlar/2026-11/uni-kafkas.edu.tr-5a874ccb35553741.md`)
 - 2026-11-28 · Samsun · kamu · 20 Aralık Çarşamba Vefat ve Taziye Duyurusu 3 Yıl Önce 02 · https://kafkas.edu.tr/kau/tr/duyuru2/Vefat-ve-Taziye-Duyurusu-22139 (`ilanlar/2026-11/uni-kafkas.edu.tr-58e01d4893c426d1.md`)
@@ -2252,7 +1816,6 @@ Temin İlanı · https://www.munzur.edu.tr/duyurular/sosyal-tesisler-i-sletme-mu
 - 2026-11-29 · - · kamu · 26 Kalem Temizlik Malzeme Alımı · https://usak.edu.tr/Home/Duyuru/3/17035 (`ilanlar/2026-11/uni-usak.edu.tr-3516092cce3646b5.md`)
 - 2026-11-29 · - · kamu · DİJİTAL TANSİYON ALETİ ALIMI · https://usak.edu.tr/Home/Duyuru/3/17033 (`ilanlar/2026-11/uni-usak.edu.tr-b292bac2c1578bd8.md`)
 - 2026-11-29 · - · kamu · 14 Kalem Kırtasiye Malzemesi Alımı · https://usak.edu.tr/Home/Duyuru/3/17025 (`ilanlar/2026-11/uni-usak.edu.tr-55fd7db4296dda51.md`)
-- 2026-11-29 · Yalova · kamu · Oğretim Üyesi Atama Formları ve Ölçütleri · https://personel.yalova.edu.tr/tr/Icerik/Detay/ogretim-uyesi-alim-ilani (`ilanlar/2026-11/uni-yalova.edu.tr-fcd6468dbad58e2e.md`)
 - 2026-11-29 · - · kamu · Duyurular · https://personel.yalova.edu.tr/tr/Duyuru (`ilanlar/2026-11/uni-yalova.edu.tr-d68788cfeca85db2.md`)
 - 2026-11-29 · Yalova · akademik · 28.08.2026 24.08.2026 Tarihli ve 33350 sayılı Resmi Gazete'de Aslına uygun olarak yayımlanan Öğretim Üyesi ilanımız 28.08.2026 tarihli ve 33354 sayılı Resmi Gazate'de yayımlanarak aşağıdaki şekilde düzeltilmiştir. · https://personel.yalova.edu.tr/Page/Duyuru/24082026-tarihli-ve-33350-sayili-resmi-gazetede-aslina-uygun-olarak-yayimlanan-ogretim-uyesi-ilanimiz-28082026-tarihli-ve-33354-sayili-resmi-gazatede-yayimlanarak-asagidaki-sekilde-duzeltilmistir (`ilanlar/2026-11/uni-yalova.edu.tr-f9e6a0542de0647f.md`)
 - 2026-11-29 · Yalova · akademik · 24.08.2026 24.08.2026 Tarihli ve 33350 sayılı Resmi Gazete'de Yayımlanan Öğretim Üyesi İlanı · https://personel.yalova.edu.tr/Page/Duyuru/24082026-tarihli-ve-33350-sayili-resmi-gazetede-yayimlanan-ogretim-uyesi-ilani (`ilanlar/2026-11/uni-yalova.edu.tr-bdbbfca8c64717f2.md`)
@@ -2384,3 +1947,4 @@ Temin İlanı · https://www.munzur.edu.tr/duyurular/sosyal-tesisler-i-sletme-mu
 - 2026-11-30 · - · kamu · 30 Kas NGN SIP TRUNK VE SES HİZMETİ ALIMI · https://iste.edu.tr/duyuru-merkezi/2026/11/30/7258 (`ilanlar/2026-11/uni-iste.edu.tr-09298a3e2373c33f.md`)
 - 2026-11-30 · - · kamu · Global Nurse Connect: Dünya Açılan Hemşirelik Kariyerleri · https://kapadokya.edu.tr/etkinlikler/global-nurse-connect-dunya-acilan-hemsirelik-kariyerleri (`ilanlar/2026-11/uni-kapadokya.edu.tr-4895ff89e4aeb8c1.md`)
 - 2026-11-30 · - · kamu · 2026-2027 Kış Dönemi Genel İngilizce Kursları Duyurusu · https://kku.edu.tr/Anasayfa/Duyuru/Index/40179 (`ilanlar/2026-11/uni-kku.edu.tr-d713b16208d7606a.md`)
+- 2026-11-30 · Ordu · kamu · Başyayla Belediyesi 1 Sözleşmeli Personel Alacak · https://ilan.memurlar.net/ilan/87123/ (`ilanlar/2026-11/memurlar-87123.md`)
