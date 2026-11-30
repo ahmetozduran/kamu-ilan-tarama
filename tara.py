@@ -77,7 +77,6 @@ ENGELLI_ALANLAR = [
     "cbiko.gov.tr",
     "ilan.gov.tr",
     "resmigazete.gov.tr",
-    "kamuilan.sbb.gov.tr",
     "osym.gov.tr",
     "turkiye.gov.tr",
 ]
@@ -91,6 +90,8 @@ LISTE_SAYFALARI = [
     ("posta", "https://www.posta.com.tr/haberleri/kamu-personel-alimi", ILAN_DESENI),
     ("milliyet", "https://www.milliyet.com.tr/haberleri/sozlesmeli-personel-alimi", ILAN_DESENI),
     ("bigpara", "https://bigpara.hurriyet.com.tr/haberleri/kamu-personeli", ILAN_DESENI),
+    # resmî: Cumhurbaşkanlığı SBB kamu personeli alım ilanları (LogiX 30.11.2026; GitHub'dan açılmazsa PC okur)
+    ("kamuilan-sbb", "https://kamuilan.sbb.gov.tr/", ILAN_DESENI),
     # ilan toplayıcı siteler (ana sayfa)
     ("memurjet", "https://www.memurjet.com/", ILAN_DESENI),
     ("kariyerbankasi", "https://kariyerbankasi.net/", ILAN_DESENI),
