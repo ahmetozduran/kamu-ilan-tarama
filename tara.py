@@ -279,12 +279,26 @@ YEREL_ALT_YOLLAR = ["", "duyurular", "ilanlar"]
 # ---- Bilgisayar okuyucusu görevleri (LogiX'in 27 Kasım 2026 talimatı: GitHub'dan açılmayanlar otomatik
 # bilgisayara kaysın). Bu çalışmada GitHub'dan açılamayan (robots engeli OLMAYAN) sayfalar pc/pc_gorevleri.json'a
 # yazılır; LogiX'in bilgisayarındaki pc/kk_tara.ps1 bunları Edge ile açıp pc/pc_sonuclar.json olarak geri yükler.
+def _ILANGOV_ARAMA(sorgu, ad, limit):
+    return {"anahtar": f"ilangovtr-{ad}", "url": [f"https://www.ilan.gov.tr/ilan/tum-ilanlar?q={sorgu}"],
+            "href_deseni": r"/ilan/\d{6,}/", "baglanti_deseni": "",
+            "haric": r"tebligat|ihale|kiralama|sat[ıi][şs]|icra|acente|kira|arsa|ta[şs][ıi]nmaz",
+            "limit": limit, "ek": {},
+            "liste_sayfa_deseni": r"tum-ilanlar.*[?&](p|page|sayfa|currentpage|pagenumber|pageindex)=\d+",
+            "liste_sayfa_sayisi": 2}
+
+
 PC_GOREVLERI = [{
     "anahtar": "ilangovtr", "url": ["https://www.ilan.gov.tr/ilan/tum-ilanlar/personel-alimi?ats=5"],
     "href_deseni": r"/ilan/\d{6,}/", "baglanti_deseni": "",
     "haric": r"tebligat|ihale|kiralama|sat[ıi][şs]|icra|acente", "limit": 40, "ek": {},
     "liste_sayfa_deseni": r"personel-alimi.*[?&](p|page|sayfa|currentpage|pagenumber|pageindex)=\d+",
-    "liste_sayfa_sayisi": 3}]
+    "liste_sayfa_sayisi": 3}, {
+    # LogiX 30.11.2026: ilan.gov.tr'de anahtar kelime aramaları (tüm kategoriler; ihale/icra vb. elenir).
+    # PC okuyucusu bir görevin url listesini YEDEK adres sayar (ilk açılanı okur), bu yüzden her arama ayrı görev.
+    **_ILANGOV_ARAMA("Matematik", "matematik", 20)}, {
+    **_ILANGOV_ARAMA("%C3%B6%C4%9Fretim%20g%C3%B6revlisi", "ogretim-gorevlisi", 15)}, {
+    **_ILANGOV_ARAMA("%C3%B6%C4%9Fretmen", "ogretmen", 15)}]
 
 
 def pc_gorev_ekle(anahtar, urller, desen, haric, limit, ek=None):
