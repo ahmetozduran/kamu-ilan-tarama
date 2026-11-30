@@ -8,11 +8,23 @@ Bugünün tarihini ve saatini sistemden al (Türkiye saati).
 Amaç (LogiX'in 27 Kasım 2026 talimatı: "Burası Türkiye, her şey olabilir; hiçbir ilanı kaçırmayacak şekilde
 hassas kur"): son 24 saatte sisteme düşen ilanlar arasında LogiX'in başvurabileceği bir şey varsa, haftalık
 raporu (Pazartesi akademik, Cuma memurluk) beklemeden HEMEN bildirmek; özellikle başvuru süresi 2-5 gün olan
-belediye/SYDV/il özel idaresi ilanları haftalık raporu beklerse kaçabilir. İkinci amaç: sistemin sağlık
-uyarılarını iletmek.
+belediye/SYDV/il özel idaresi ilanları haftalık raporu beklerse kaçabilir. İkinci amaç: takip listesindeki
+doğrulanmış ilanların açıldığı günü ve son gününü hatırlatmak. Üçüncü amaç: sistemin sağlık uyarılarını
+iletmek.
 
 ## Adımlar
 
+0. Hatırlatmalar (son gün): Claude Docs'taki "İlan takip listesi (otomatik)" dokümanını aç (doküman kimliği
+   9d639c9c-3536-4d93-85d2-e18e8c48b391). Araçları ToolSearch ile yükle
+   ('select:mcp__Claude_Docs__read,mcp__Claude_Docs__update,mcp__Claude_Docs__guide'); düzenlemeden önce
+   mcp__Claude_Docs__guide ile 'topic.instructions' ve 'topic.editing' oku. "## Hatırlatılacaklar (günlük alarm
+   okur)" bölümündeki her satırın "açılış" ve "son" tarihine bak (Türkiye saati):
+   - açılış = bugün → hatırlatma: "bugün başvuru açıldı (son <GG.AA SS:DD>)".
+   - son = yarın → hatırlatma: "yarın son gün (saat <SS:DD>)".
+   - son = bugün ve saati henüz geçmediyse → hatırlatma: "bugün son gün, saat <SS:DD>'e kadar".
+   - son geçtiyse → satırı "Kapananlar (son 8 hafta)" listesinin başına "[bugün] <Kurum> — <Unvan> · süresi
+     doldu" biçiminde taşı; bildirme.
+   Doküman açılamazsa bildirilecek sağlık satırı: "Takip notu açılamadı; son gün hatırlatmaları yapılamadı".
 1. Sağlık: `/tmp/ilan/saglik.json` dosyasını oku.
    - `zaman` 12 saatten eskiyse GitHub taraması durmuştur → bildirilecek sağlık satırı:
      "GitHub taraması <N> saattir çalışmıyor (son: <tarih saat TR>)".
@@ -39,6 +51,9 @@ uyarılarını iletmek.
    yayımlanmış ve depoda olmayan bir ilan çıkarsa onu da aynı kurallarla değerlendir.
 6. Kariyer Kapısı, ilan.gov.tr ya da robots engeli veren sitelere dolambaçla (önbellek, arşiv, ayna, proxy,
    kimlik taklidi) girmeye çalışma; doğrudan bir kez denemek serbest.
+7. Bu çalışmada bildireceğin her BAŞVURULABİLİR ilanı (son başvuru tarihi belliyse) takip dokümanının
+   "Hatırlatılacaklar" bölümüne o bölümde yazan satır biçimiyle ekle (aynı kurum + unvan + son tarih varsa
+   ekleme). "Emin olamadım" ilanlarını ekleme. Doküman açılamadıysa bu adımı atla.
 
 ## Çıktı (çok önemli)
 
@@ -50,9 +65,13 @@ uyarılarını iletmek.
   <kısa>. <bağlantı>". ACİL (son güne ≤5 gün) olanlar en üstte; sonra Ordu, Karadeniz, diğer. Bildirilecek
   sağlık satırı varsa raporun sonuna "Sistem: <satır>" olarak ekle. Ayrıca PushNotification gönder:
   <routine_summary> içinde 1-2 cümle (en önemli ilan: kurum, unvan, il, son gün).
-- Uygun ilan YOK ama bildirilecek sağlık satırı VARSA: SendUserMessage ile yalnızca "LogiX, sistem uyarısı:"
-  ve sağlık satırları; PushNotification'da tek cümle.
-- Uygun ilan da sağlık satırı da YOKSA: SendUserMessage GÖNDERME ve PushNotification GÖNDERME (LogiX'i her gün
+- Hatırlatma (adım 0) VARSA: aynı mesajın sonuna (yeni ilan yoksa tek başına, başlık "LogiX, hatırlatma:")
+  her biri tek satır: "<Kurum> — <Unvan>: <hatırlatma> · <başvuru yolu> · <bağlantı>". Hatırlatmalardan
+  sonra bir kez, tek satır: "Başvurduysan ya da ilgilenmiyorsan satırı takip listesinden silebilirsin."
+  PushNotification: tek cümle (ör. "Yarın son gün: MEB Akademi başvurusu, 16:00").
+- Uygun ilan ve hatırlatma YOK ama bildirilecek sağlık satırı VARSA: SendUserMessage ile yalnızca "LogiX,
+  sistem uyarısı:" ve sağlık satırları; PushNotification'da tek cümle.
+- Uygun ilan, hatırlatma ve sağlık satırı YOKSA: SendUserMessage GÖNDERME ve PushNotification GÖNDERME (LogiX'i her gün
   "yok" mesajıyla yormamak için; haftalık raporlar "yok" durumunu zaten bildiriyor). Oturumda tek satır not bırak.
 - Çalışma tamamen başarısız olursa (depo açılmadı, kurallar.md yok, araçlar çalışmadı): kısa SendUserMessage +
   PushNotification ("Alarm çalışmadı: <neden>").

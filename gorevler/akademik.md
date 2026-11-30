@@ -148,8 +148,14 @@ düzenlemeden önce mcp__Claude_Docs__guide ile 'topic.instructions' ve 'topic.e
    "Kapananlar" bölümüne taşı (tarih + kısa neden); hâlâ belirsizse "son kontrol" tarihini ve notu güncelle.
 2. Alan olarak uygun olabilecek ama başvurusu HENÜZ AÇILMAMIŞ ya da bilgisi EKSİK ilanları dokümandaki satır
    biçimiyle ekle (aynısı varsa ekleme).
-3. "Kapananlar"da 8 haftadan eski satırları sil. Kamu bölümüne DOKUNMA. Doküman açılamazsa KAYNAK SATIRI'na
-   "takip notu açılamadı" yaz.
+2b. HATIRLATILACAKLAR: Dokümandaki "## Hatırlatılacaklar (günlük alarm okur)" bölümünü güncel tut. Bu
+   çalışmada BAŞVURULABİLİR bulduğun ilanlardan sisteme İLK KEZ son 7 gün içinde düşenleri (index.jsonl
+   `tarih`) ve bu hafta "Akademik" bölümünden açılıp uygun çıkanları, son başvuru tarihi belliyse, o bölümde yazan
+   satır biçimiyle ekle (aynı kurum + unvan + son tarih zaten varsa ekleme). Daha eski ilanları yeniden
+   EKLEME: LogiX başvurduğu ya da ilgilenmediği satırı siliyor, geri gelmemeli. Son tarihi geçmiş satırları
+   "Kapananlar"a "süresi doldu" notuyla taşı. "Emin olamadım" ilanlarını bu bölüme ekleme.
+3. "Kapananlar"da 8 haftadan eski satırları sil. Kamu bölümüne DOKUNMA (Hatırlatılacaklar'da kamu
+   satırlarına da dokunma). Doküman açılamazsa KAYNAK SATIRI'na "takip notu açılamadı" yaz.
 
 ## Uygunluk filtresi (çok önemli)
 

@@ -34,19 +34,21 @@ gider. Bir şeyi anlamadıysan ya da emin olamadıysan bunu açıkça söyle ("B
   [belediye öğretmen/eğitmen: <kadro türü>]; (iv) Halk Eğitim Merkezi ücretli usta öğretici ilanları
   [ücretli, kadro değil]. Şartlar (bölüm, yaş, deneyim, KPSS) LogiX'e uymalı; uymuyorsa raporlama.
 - MEB AKADEMİ (LogiX'in MEB-AGS puanı var): Millî Eğitim Akademisi öğretmenlik mesleğine hazırlık eğitimi
-  alımları HER HAFTA kontrol edilir; başvurusu açık ya da açılacaksa rapora girer. 27 Kasım 2026'da 15 bin
-  öğretmen adayı başvuru ve kayıt kılavuzu yayımlandığı haberi çıktı (kaynak kariyerbankasi.net; resmî
-  duyuruyu personel.meb.gov.tr / akademi.meb.gov.tr / meb.gov.tr üzerinden DOĞRULA; depoda `meb-personel`,
-  `meb-akademi`, `meb-haber` kaynaklı kayıtlar bunlardır): haberlere göre başvurular 9-15 Aralık 2026, tüm
-  alanlarda asgari 50 puan, "Matematik" alanı 161 kontenjan (puan türü MEB-AGS-P2-08), "İlköğretim Matematik"
-  249 kontenjan (P2-06; LogiX'in bu puanı yok); yerleştirme alan bazında MEB-AGS puan üstünlüğüyle; adaylar
-  yalnızca bir alana başvurabilir; mezuniyetin alana kaynak teşkil etmesi (TTK'nın 20.02.2014 tarih ve 9
-  sayılı kararı) gerekir. LogiX'in "Matematik" (Fen-Edebiyat) + formasyon mezuniyetinin "Matematik" alanına
-  kaynak olup olmadığını kılavuzdan ya da MEB'in kaynak program sorgulama ekranından doğrula; doğrulayamazsan
-  "Buna bak, emin olamadım" satırına koy. Rapor bloğunda etiket: [MEB Akademi: AGS P2-08 67,68, sıra
-  3.934/10.575] ve tek kısa not: kontenjan sayısı ve "yerleştirme puan sırasıyla; sıran kontenjana göre
-  yüksek, şans düşük ama başvuru ücretsiz" gibi gerçekçi bir ifade; hazırlık eğitimi süresi ve merkez bilgisi
-  kılavuzda yazıyorsa yarım cümleyle ekle. Başvuru dönemi geçtiyse anma.
+  alımları HER HAFTA kontrol edilir; başvurusu açık ya da açılacaksa rapora girer. GÜNCEL DÖNEM RESMÎ
+  OLARAK DOĞRULANDI (1 Aralık 2026 denetimi; meb.gov.tr haber 42684 ve personel.meb.gov.tr "Kasım-2026"
+  duyurusu, ikisi de 27.11.2026; depoda `meb-personel`, `meb-akademi`, `meb-haber` kaynaklı kayıtlar bunlardır):
+  15 bin aday; başvuru 9 Aralık – 15 Aralık 2026 saat 16:00, akademibasvuru.meb.gov.tr (e-Devlet ile);
+  başvurulan alanda 2026 MEB-AGS'den en az 50 puan; "Matematik" alanı 161 kontenjan (P2-08; Ocak 2026
+  döneminde 95'ti), "İlköğretim Matematik" 249 (P2-06; LogiX'in bu puanı yok); asıl ve yedek adaylar
+  17.12.2026'da ilan edilir (yedek sayısı asılın %10'u); asıl kayıt 5–11 Şubat 2027, yedek kayıt 16–19 Şubat
+  2027; eğitim 22 Şubat 2027'de başlar (program onar haftalık dört dönem). Yerleştirme alan bazında MEB-AGS
+  puan üstünlüğüyle; adaylar yalnızca bir alana başvurabilir; mezuniyetin alana kaynak teşkil etmesi (TTK'nın
+  20.02.2014 tarih ve 9 sayılı kararı; Fen-Edebiyat Matematik bölümü formasyon şartıyla "Matematik" alanına
+  kaynaktır) gerekir: kılavuzun ekinden teyit et, teyit edemezsen bunu notta yarım cümleyle söyle. Takip
+  listesinin "Hatırlatılacaklar" bölümünde satırı var (alarm 9 Aralık'ta ve 14 Aralık akşamı hatırlatır).
+  Rapor bloğunda etiket: [MEB Akademi: AGS P2-08 67,68, sıra 3.934/10.575] ve tek kısa not: kontenjan sayısı
+  ve "yerleştirme puan sırasıyla; sıran kontenjana göre yüksek, şans düşük ama başvuru ücretsiz" gibi
+  gerçekçi bir ifade; eğitim merkezi kılavuzda yazıyorsa yarım cümleyle ekle. Başvuru dönemi geçtiyse anma.
 
 ## Aranacak (tarama penceresi, LogiX'in 27 Kasım 2026 talimatı)
 
@@ -209,8 +211,14 @@ düzenlemeden önce mcp__Claude_Docs__guide ile 'topic.instructions' ve 'topic.e
    güncelle.
 2. Bu hafta bulduğun, alan olarak uygun olabilecek ama başvurusu HENÜZ AÇILMAMIŞ ya da bilgisi EKSİK olan
    ilanları dokümanda yazan satır biçimiyle bu bölüme ekle (aynısı varsa ekleme; yerel ilanlarda "yerel" yaz).
-3. "Kapananlar" bölümünde 8 haftadan eski satırları sil. Akademik bölümüne DOKUNMA. Doküman açılamazsa
-   KAYNAK SATIRI'na "takip notu açılamadı" yaz.
+2b. HATIRLATILACAKLAR: Dokümandaki "## Hatırlatılacaklar (günlük alarm okur)" bölümünü güncel tut. Bu
+   çalışmada BAŞVURULABİLİR bulduğun ilanlardan sisteme İLK KEZ son 7 gün içinde düşenleri (index.jsonl
+   `tarih`) ve bu hafta "Kamu" bölümünden açılıp uygun çıkanları, son başvuru tarihi belliyse, o bölümde yazan
+   satır biçimiyle ekle (aynı kurum + unvan + son tarih zaten varsa ekleme). Daha eski ilanları yeniden
+   EKLEME: LogiX başvurduğu ya da ilgilenmediği satırı siliyor, geri gelmemeli. Son tarihi geçmiş satırları
+   "Kapananlar"a "süresi doldu" notuyla taşı. "Emin olamadım" ilanlarını bu bölüme ekleme.
+3. "Kapananlar" bölümünde 8 haftadan eski satırları sil. Akademik bölümüne DOKUNMA (Hatırlatılacaklar'da
+   akademik satırlara da dokunma). Doküman açılamazsa KAYNAK SATIRI'na "takip notu açılamadı" yaz.
 
 ## Rapora girecek ilanlar (başka hiçbiri girmez)
 

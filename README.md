@@ -57,3 +57,7 @@ Kaldırma: `irm https://raw.githubusercontent.com/ahmetozduran/kamu-ilan-tarama/
   bırakır), üniversite görevlerinde ana sayfa + personel sayfalarının hepsini okur, çalışma başına 100 sayfa /
   20 dakika, zamanlanmış görev süre sınırı 30 dakika. `ps-denetim` iş akışı her değişiklikte betiği Windows
   PowerShell 5.1 ile sözdizimi denetiminden geçirir.
+- **Son gün hatırlatmaları:** Claude Docs'taki "İlan takip listesi (otomatik)" notunda "Hatırlatılacaklar"
+  bölümü var. Görevler doğrulanmış (başvurulabilir) ilanları oraya yazar; günlük alarm başvurunun açıldığı gün
+  ve son günden bir önceki akşam hatırlatır, süresi geçeni Kapananlar'a taşır. Satırı silmek hatırlatmayı
+  durdurur. İlk satır: MEB Akademi hazırlık eğitimi (başvuru 9–15 Aralık 2026 16:00).
