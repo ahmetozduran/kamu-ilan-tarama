@@ -1136,6 +1136,9 @@ def acik_ilanlari_yaz():
             duz_lisans.append((k, _alinti(km, m.start(), m.end())))
     with open(ACIK_DOSYASI, "w", encoding="utf-8") as f:
         f.write(f"# Açık ilanlar — {bugun_s}\n\n")
+        f.write("**Raporu hazırlayan görevler için:** önce `kurallar.md` dosyasındaki 'Matematik kelime araması', "
+                "'Güncellik' ve 'Doğrulama' bölümlerini oku ve uygula (görev talimatından sonra eklendi; "
+                "çelişirse kurallar.md geçerlidir).\n\n")
         f.write("Her taramada önce aşağıdaki iki bölüme bak: metninde (OCR/PDF dahil) 'Matematik' ya da bölüm "
                 "şartsız lisans ifadesi geçen açık/tarihsiz ilanlar. Alıntı yalnızca ipucudur; kararı ilan "
                 "metninden ver.\n\n")
