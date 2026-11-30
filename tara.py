@@ -866,6 +866,7 @@ def memurlar(durum):
         bos = 0
         bulunan += 1
         durum["memurlar_son"] = n
+        durum["memurlar_son_ilerleme"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
         if bulunan % 20 == 0:
             durumu_yaz(durum)
         n += 1
@@ -1548,7 +1549,7 @@ def pc_sonuclari(durum):
 SAGLIK_DOSYASI = os.path.join(KOK, "saglik.json")
 
 
-def saglik_yaz(acik_sayi):
+def saglik_yaz(acik_sayi, durum=None):
     """Sistemin kendi sağlık raporu (30.11.2026 denetimi). Günlük alarm bu dosyayı okur:
     'bildir': true olan uyarıları LogiX'e iletir; dosyanın 'zaman'ı 12 saatten eskiyse GitHub taraması
     durmuş demektir. Aynı uyarının her gün tekrarlanmaması için 'bildir' yalnızca eşik günlerinde açılır."""
@@ -1564,6 +1565,42 @@ def saglik_yaz(acik_sayi):
         uyar("memurlar", "yuksek", f"memurlar.net bu taramada okunamadı ({mn or 'erişim yok'}).", True)
     elif "kalındı" in mn:
         uyar("memurlar-gecikme", "orta", f"memurlar.net taraması güne yetişemedi: {mn}.", False)
+    durum = durum if durum is not None else {}
+    # Sessiz arıza (1.12.2026 denetimi): site yapısı değişirse tarama "yeni ilan yok" sanır, hata vermez.
+    # memurlar.net günde onlarca ilan yayımlar; numara 36 saattir ilerlemiyorsa bir şey bozuktur.
+    ilerleme = durum.get("memurlar_son_ilerleme")
+    if not ilerleme:
+        durum["memurlar_son_ilerleme"] = simdi.isoformat(timespec="seconds")   # ilk çalışma: saymaya başla
+    else:
+        try:
+            saat = (simdi - dt.datetime.fromisoformat(ilerleme)).total_seconds() / 3600
+            if saat >= 36:
+                gun = int(saat // 24)
+                uyar("memurlar-durgun", "yuksek",
+                     f"memurlar.net'te {int(saat)} saattir yeni ilan numarası bulunamadı (son: "
+                     f"{durum.get('memurlar_son')}); site yapısı değişmiş olabilir, tara.py denetlenmeli.",
+                     gun in (1, 3, 7, 14))
+        except ValueError:
+            pass
+    # Hiçbir kaynaktan yeni kayıt gelmiyorsa (tüm tarama sessizce bozulmuş olabilir)
+    try:
+        en_yeni = ""
+        with open(INDEX_DOSYASI, encoding="utf-8") as f:
+            for satir in f:
+                try:
+                    t = json.loads(satir).get("tarih", "")
+                except ValueError:
+                    continue
+                if t > en_yeni:
+                    en_yeni = t
+        if en_yeni:
+            bos_gun = (bugun() - dt.date.fromisoformat(en_yeni)).days
+            if bos_gun >= 2:
+                uyar("yeni-kayit-yok", "yuksek",
+                     f"{bos_gun} gündür hiçbir kaynaktan yeni kayıt gelmedi (son: {en_yeni}); tarama bozulmuş olabilir.",
+                     bos_gun in (2, 4, 7, 14))
+    except (OSError, ValueError):
+        pass
     # Bilgisayar okuyucusu (Kariyer Kapısı ve ilan.gov.tr yalnızca bilgisayardan okunuyor)
     pc_gun, token_bitis = None, ""
     yol = os.path.join(KOK, "pc", "kariyerkapisi.json")
@@ -1574,6 +1611,15 @@ def saglik_yaz(acik_sayi):
             z = dt.datetime.fromisoformat(str(pcv.get("zaman", ""))[:19])   # bilgisayarın yerel (TR) saati
             pc_gun = (simdi.replace(tzinfo=None) + dt.timedelta(hours=3) - z).days
             token_bitis = str(pcv.get("token_bitis") or "")
+            kkd = (pcv.get("kaynaklar") or {}).get("kariyerkapisi") or {}
+            if kkd.get("durum") == 200 and not kkd.get("ilan_sayisi") and pc_gun < 3:
+                ilk = durum.setdefault("kk_bos_ilk", bugun().isoformat())
+                kg = (bugun() - dt.date.fromisoformat(ilk)).days
+                uyar("kk-bos", "yuksek",
+                     "Kariyer Kapısı bilgisayardan açıldı ama 0 aktif ilan döndü; sitenin veri yapısı değişmiş "
+                     "olabilir, kk_tara.ps1 denetlenmeli.", kg in (0, 3, 7))
+            else:
+                durum.pop("kk_bos_ilk", None)
         except (ValueError, OSError):
             pass
     if pc_gun is not None and pc_gun >= 3:
@@ -1650,7 +1696,8 @@ def main():
         log(f"[eleme] beklenmeyen hata: {e!r}")
     acik_sayi = acik_ilanlari_yaz()
     try:
-        saglik_yaz(acik_sayi)
+        saglik_yaz(acik_sayi, durum)
+        durumu_yaz(durum)
     except Exception as e:
         log(f"[sağlık] beklenmeyen hata: {e!r}")
     gun = bugun().isoformat()
