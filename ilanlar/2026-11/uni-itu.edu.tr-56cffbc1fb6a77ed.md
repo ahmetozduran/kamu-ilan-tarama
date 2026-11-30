@@ -1,0 +1,1301 @@
+# 29.11.2026 Tarihli ve 33445 Sayılı Resmi Gazete'de Yayımlanan Öğretim Üyesi Alımı İlanı (?)
+
+- kaynak: uni-itu.edu.tr
+- adres: https://pdb.itu.edu.tr/haberler/2026/11/30/31.12.2025-tarihli-ve-33124-say%C4%B1l%C4%B1-resmi-gazetede-yay%C4%B1mlanan-ogretim-%C3%BCyesi-al%C4%B1m%C4%B1-i-lan%C4%B1
+- alındı: 2026-11-30T09:48:24+00:00
+- ocr_kalite: dusuk
+- gorseller: https://pdb.itu.edu.tr/images/librariesprovider175/default-album/personel-daire-başkanlığı.png?sfvrsn=0 https://pdb.itu.edu.tr/images/librariesprovider68/default-album/imkanlar.jpg?sfvrsn=4 https://pdb.itu.edu.tr/Sitefinity/WebsiteTemplates/GenelTemplate/App_Themes/ITUGenelTemplate/Images/itu.png
+- tur: akademik
+
+## Metin
+
+
+
+## Ekler (görsel/PDF metni)
+
+--- GÖRSEL (OCR, kalite 0.0): https://pdb.itu.edu.tr/images/librariesprovider175/default-album/personel-daire-başkanlığı.png?sfvrsn=0
+a ae ren PERSONEL
+| | | | ee
+
+--- GÖRSEL (OCR, kalite 0.0): https://pdb.itu.edu.tr/images/librariesprovider68/default-album/imkanlar.jpg?sfvrsn=4
+SİK >
+
+NA
+pan
+
+la
+
+eR > | tty
+
+a\ Ke /s
+
+1773
+
+--- PDF (kalite 1.0): https://pdb.itu.edu.tr/docs/librariesprovider175/default-document-library/öğretim-üyesi-alım-ilanıbf8f754bceeb6433bf21ff0000f8c30d.pdf?sfvrsn=0
+İSTANBUL TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜNDEN
+                                                                                                          ÖĞRETİM ÜYESİ ALIM İLANI
+Üniversitemizin aşağıda belirtilen birimlerinde açık bulunan öğretim üyesi kadrolarına, 657 sayılı Kanunun 48. maddesindeki şartları sağlamak kaydıyla, 2547 Sayılı Kanunun 23, 24 ve 26. maddeleri ile Öğretim Üyeliğine
+Yükseltilme ve Atanma Yönetmeliği ve İTÜ Akademik Yükseltme ve Atama Ölçütleri ile İlgili Senato Esasları (2022) uyarınca öğretim üyeleri alınacaktır.
+(*) 23.03.2016 tarih ve 29662 sayılı Resmi Gazete’de yayımlanan “Yüksek Öğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik” uyarınca İngilizce ders
+verebilme yetkinliğine sahip olmak. (İlgili yönetmeliğin son haline www.mevzuat.gov.tr adresinden ulaşılmakta olup kanıtlayıcı belgenin sunulması gerekmektedir.)
+İlanımıza müracaat http://veti.itu.edu.tr/form/pdb/akademikilanbasvuru2026-2 adresinden yapılacaktır. Posta yoluyla ve elden yapılacak başvurular kabul edilmeyecektir.
+Müracaat süresi ilan tarihinden itibaren 15 gün olup bu süre içinde yapılmayan veya eksik belgeli başvurular kabul edilmeyecektir.
+İSTENEN BELGELER
+1-Doçentlik Belgesi, Doktora Belgesi/Denklik Belgesi (e-Devlet’ten alınmış karekodlu veya aslı gibidir onaylı)
+2-Başlıca Eser Listesi ve Yükseltme Atama İçin Gerekli Koşulların Sağlandığını Kanıtlayan Belgeler İle İlgili Form (Tıklayınız)
+3-Akademik Personel Yükseltme ve Atama Puan Çizelgesi (Tıklayınız)
+4-Özgeçmiş ve Yayın Listesi (Tıklayınız)
+5-Niyet Mektubu
+6-Nüfus Cüzdanı Fotokopisi
+7-İTÜ Akademik Yükseltme ve Atama Ölçütleri ile İlgili Senato Esasları (2022)'nda yer alan yabancı dil şartını sağladığına dair kanıtlayıcı belge (Doktor Öğretim Üyesi için)
+8-İTÜ Akademik Yükseltme ve Atama Ölçütleri ile İlgili Senato Esasları (2022)'nda yer alan uluslararası deneyim koşulunu sağladığına dair kanıtlayıcı belge (Doktor Öğretim Üyesi için)
+GENEL AÇIKLAMALAR
+1-Adaylar, ilan edilen kadrolardan sadece bir kadroya başvuru yapabilir.
+2-Üniversitemiz gerekli durumlarda ilanda iptal veya değişiklik yapma hakkına sahiptir.
+3-İlan ile ilgili detaylı bilgiler Üniversitemiz Personel Daire Başkanlığının http://pdb.itu.edu.tr sayfası ile 0 212 285 39 62 nolu telefonundan temin edilebilir.
+                                                                                                                  Profesör              Doçent        Dr. Öğr. Üyesi
+
+            Birim                                Bölüm                          Anabilim/ Anasanat Dalı         Kadro   Kadro Kadro        Kadro     Kadro    Kadro                                      İlan Nitelikleri
+                                                                                                                Adedi   Derece Adedi       Derece    Adedi    Derece
+
+                                                                                                                                                                          Doçentlik ünvanını Bilgisayar Bilimleri ve Mühendisliği bilim alanında almış
+                                                                                                                                                                          olmak, Bilgi Güvenliği ve Kriptoloji, Bulut Bilişim, Siber Güvenlik alanlarında
+Bilgisayar ve Bilişim Fakültesi Bilgisayar Mühendisliği                 Bilgisayar Mühendisliği                                     1            1
+                                                                                                                                                                          akademik çalışmalar yapmış olmak, İngilizce ders verebilme yetkinliğine
+                                                                                                                                                                          sahip olmak (*).
+
+                                                                                                                                                                          Doçentlik ünvanını Yer Bilimleri ve Mühendisliği bilim alanında almış olmak,
+                                Deniz Ulaştırma İşletme Mühendisliği    Deniz Ulaştırma İşletme Mühendisliği                        1            1
+                                                                                                                                                                          Deniz Kirliliği, Deniz Yapıları alanlarında akademik çalışmalar yapmış olmak.
+
+Denizcilik Fakültesi                                                                                                                                                      Doktora çalışmasını Deniz Ulaştırma Mühendisliği alanında yapmış olmak,
+                                                                                                                                                                          Gemi Ana ve Yardımcı Makineleri, Gemi Makineleri İşletme Mühendisliği
+                                Gemi Makinaları İşletme Mühendisliği    Gemi Makinaları İşletme Mühendisliği                                           1         5
+                                                                                                                                                                          alanlarında akademik çalışmalar yapmış olmak, İngilizce ders verebilme
+                                                                                                                                                                          yetkinliğine sahip olmak (*).
+
+                                                                                                                                                                          Doçentlik ünvanını Elektrik-Elektronik ve Haberleşme Mühendisliği bilim
+                                                                                                                                                                          alanında almış olmak, Elektrik Makineleri ve Enerji Dönüşümü, Elektrik
+                                Elektrik Mühendisliği                   Elektrik Mühendisliği                                       1            1
+                                                                                                                                                                          Motoru Tasarımı ve Uygulaması, Güç Elektroniği, Hibrit ve Elektrikli Araçlar,
+                                                                                                                                                                          Nesnelerin İnterneti alanlarında akademik çalışmalar yapmış olmak.
+Elektrik-Elektronik Fakültesi
+                                                                                                                                                                          Doktora çalışmasını Elektrik-Elektronik ve Haberleşme Mühendisliği
+                                                                                                                                                                          alanında yapmış olmak, Ağ Sistemleri, Haberleşme, İşaret İşleme, Makine
+                                Elektronik ve Haberleşme Mühendisliği   Elektronik ve Haberleşme Mühendisliği                                          1         5
+                                                                                                                                                                          Öğrenmesi alanlarında akademik çalışmalar yapmış olmak, İngilizce ders
+                                                                                                                                                                          verebilme yetkinliğine sahip olmak (*).
+                                                                                                                                                                          Doktora çalışmasını Kimya alanında yapmış olmak, Fiziksel Kimya, Sıvı
+                                                                                                                                                                          Kristaller, Su ve Atıksu Arıtma, Yüzey Kimyası alanlarında akademik
+                                Kimya                                   Kimya                                                                          1         5
+                                                                                                                                                                          çalışmalar yapmış olmak, İngilizce ders verebilme yetkinliğine sahip olmak
+                                                                                                                                                                          (*).
+
+                                                                                                                                                                          Doktora çalışmasını Matematik Mühendisliği alanında yapmış olmak, Hava
+                                                                                                                                                                          Kalitesi, Kirliliği ve Modellemesi, İstatistiksel Analiz, Risk Analizi, Teorik
+                                Matematik                               Matematik                                                                      1         5
+                                                                                                                                                                          İstatistik, Uygulamalı İstatistik alanlarında akademik çalışmalar yapmış
+                                                                                                                                                                          olmak, İngilizce ders verebilme yetkinliğine sahip olmak (*).
+
+                                                                                                                                                                          Doçentlik ünvanını Moleküler Biyoloji ve Genetik bilim alanında almış
+Fen-Edebiyat Fakültesi                                                                                                                                                    olmak, Gelişim Biyolojisi, Hücre Biyolojisi, Moleküler Biyoloji, Sinirbilimi
+                                Moleküler Biyoloji ve Genetik           Moleküler Biyoloji ve Genetik                               1            1
+                                                                                                                                                                          alanlarında akademik çalışmalar yapmış olmak, İngilizce ders verebilme
+                                                                                                                                                                          yetkinliğine sahip olmak (*).
+                                                                                                                                                                          Doçentlik ünvanını Eğitim Yönetimi bilim alanında almış olmak, Eğitim
+                                                                                                                                                                          Programları ve Öğretim, Eğitim Yönetimi, İngiliz Dili Eğitimi Yönetimi, Kalite
+                                                                                                                 1           1
+                                                                                                                                                                          Yönetimi alanlarında akademik çalışmalar yapmış olmak, İngilizce ders
+                                                                                                                                                                          verebilme yetkinliğine sahip olmak (*).
+                                Sosyoloji                               İnsan ve Toplum Bilimleri
+                                                                                                                                                                          Doktora çalışmasını Arkeoloji alanında yapmış olmak, Kentsel Arkeoloji,
+                                                                                                                                                                          Orta Çağ Arkeolojisi, Osmanlı Arkeolojisi, Su Altı Arkeolojisi alanlarında
+                                                                                                                                                       1         5
+                                                                                                                                                                          akademik çalışmalar yapmış olmak, İngilizce ders verebilme yetkinliğine
+                                                                                                                                                                          sahip olmak (*).
+
+                                                                                                                                                                          Doçentlik ünvanını Deniz ve Gemi Mühendisliği bilim alanında almış olmak,
+                                                                                                                                    1            1                        Deniz Araçları Yapısal Tasarımı, Deniz Yapıları, Gemi İnşaatı alanlarında
+Gemi İnşaatı ve Deniz           Gemi İnşaatı ve Gemi Makinaları         Gemi İnşaatı ve Gemi Makinaları                                                                   akademik çalışmalar yapmış olmak.
+Bilimleri Fakültesi             Mühendisliği                            Mühendisliği
+                                                                                                                                                                          Doktora çalışmasını Deniz ve Gemi Mühendisliği bilim alanında yapmış
+                                                                                                                                                       1         5        olmak, Gemi Hareketleri ve Kontrolü, Gemi Hidromekaniği, Gemi İnşaatı
+                                                                                                                                                                          alanlarında akademik çalışmalar yapmış olmak.
+
+                                                                                                                                                                          Doçentlik ünvanını Çevre Bilimleri ve Mühendisliği bilim alanında almış
+                                                                                                                                                                          olmak, Çevre Biyoteknolojisi, Çevre Mikrobiyolojisi, Çevre Sistemleri ve
+                                                                                                                                    1            1
+                                                                                                                                                                          Modelleme, Sürdürülebilir Enerji Yönetimi alanlarında akademik çalışmalar
+                                                                                                                                                                          yapmış olmak, İngilizce ders verebilme yetkinliğine sahip olmak (*).
+
+                                                                                                                                                                          Doçentlik ünvanını Çevre Bilimleri ve Mühendisliği bilim alanında almış
+                                Çevre Mühendisliği                      Çevre Mühendisliği                                                                                olmak, Atık Yönetimi, Çevre Biyoteknolojisi, Katı ve Tehlikeli Atıklar, Su
+                                                                                                                                    1            1
+                                                                                                                                                                          Kirliliği ve Kontrolü alanlarında akademik çalışmalar yapmış olmak, İngilizce
+                                                                                                                                                                          ders verebilme yetkinliğine sahip olmak (*).
+                                                                                                                                                                          Doktora çalışmasını Çevre Bilimleri ve Mühendisliği alanında yapmış olmak,
+İnşaat Fakültesi                                                                                                                                                          Atık Yönetimi, Çevresel Etki Değerlendirme, Katı ve Tehlikeli Atıklar, İklim
+                                                                                                                                                       1         5
+                                                                                                                                                                          Değişikliği alanlarında akademik çalışmalar yapmış olmak, İngilizce ders
+                                                                                                                                                                          verebilme yetkinliğine sahip olmak (*).
+                                                                                                                                                                          Doçentlik ünvanını İnşaat Mühendisliği bilim alanından almış olmak,
+                                                                                                                                                                          Ulaştırma Yapıları Mühendisliği (Raylı Sistemler) alanında akademik
+                                                                                                                                    1            1
+                                                                                                                                                                          çalışmalar yapmış olmak, İngilizce ders verebilme yetkinliğine sahip olmak
+                                                                                                                                                                          (*).
+                                İnşaat Mühendisliği                     İnşaat Mühendisliği
+                                                                                                                                                                          Doktora çalışmasını İnşaat Mühendisliği bilim alanında yapmış olmak, Çelik
+                                                                                                                                                                          Yapılar, Sayısal Modelleme, Mühendislik Tasarımı alanlarında akademik
+                                                                                                                                                       1         5
+                                                                                                                                                                          çalışmalar yapmış olmak, İngilizce ders verebilme yetkinliğine sahip olmak
+                                                                                                                                                                          (*).
+                                                                                                                         Doçentlik ünvanını Gıda Bilimleri ve Mühendisliği bilim alanında almış
+                                                                                                                         olmak, Fonksiyonel Gıdalar, Gıda Kimyası, Temel İşlemler alanlarında
+                                                                                                 1   1
+                                                                                                                         akademik çalışmalar yapmış olmak, İngilizce ders verebilme yetkinliğine
+                            Gıda Mühendisliği                 Gıda Mühendisliği                                          sahip olmak (*).
+                                                                                                                         Doçentlik ünvanını Gıda Bilimleri ve Mühendisliği bilim alanında almış
+Kimya-Metalurji Fakültesi                                                                                1   1           olmak, Gıda Teknolojileri, Meyve ve Sebze Teknolojisi, Temel İşlemler
+                                                                                                                         alanlarında akademik çalışmalar yapmış olmak.
+                                                                                                                         Doçentlik ünvanını Kimya Mühendisliği bilim alanında almış olmak,
+                                                                                                                         Adsorpsiyonlu Süreçler, Ayırma İşlemleri, Çevresel ve Sürdürülebilir
+                            Kimya Mühendisliği                Kimya Mühendisliği                         1   1
+                                                                                                                         Süreçler alanlarında akademik çalışmalar yapmış olmak, İngilizce ders
+                                                                                                                         verebilme yetkinliğine sahip olmak (*).
+                                                                                                                         Doktora çalışmasını Petrol Mühendisliği alanında yapmış olmak, Sondaj ve
+Maden Fakültesi             Petrol ve Doğalgaz Mühendisliği   Petrol ve Doğal Gaz Mühendisliği                   2   5   Kuyu Tamamlama alanında akademik çalışmalar yapmış olmak, İngilizce
+                                                                                                                         ders verebilme yetkinliğine sahip olmak (*).
+                                                                                                                         Doçentlik ünvanını Makine Mühendisliği alanında almış olmak, Hesaplamalı
+                                                                                                                         Akışkanlar Dinamiği, Isı Transferi, Optimizasyon ve Teknikleri alanlarında
+                                                                                                 1   1
+                                                                                                                         akademik çalışmalar yapmış olmak, İngilizce ders verebilme yetkinliğine
+                                                                                                                         sahip olmak (*).
+                                                                                                                         Doçentlik ünvanını Makine Mühendisliği alanında almış olmak, İçten
+                                                                                                 1   1                   Yanmalı Motorlar, Motor ve Taşıt Mekanizma Tekniği, Yakıtlar ve Yanma
+                                                                                                                         alanlarında akademik çalışmalar yapmış olmak.
+                                                                                                                         Doçentlik ünvanını Makine Mühendisliği alanında almış olmak, Katı
+                                                                                                                         Cisimlerin Mekaniği, Savunma Teknolojileri, Triboloji alanlarında akademik
+Makina Fakültesi            Makina Mühendisliği               Makina Mühendisliği                        1   1
+                                                                                                                         çalışmalar yapmış olmak, İngilizce ders verebilme yetkinliğine sahip olmak
+                                                                                                                         (*).
+                                                                                                                         Doçentlik ünvanını Makine Mühendisliği alanında almış olmak, Enerji, İçten
+                                                                                                         1   1           Yanmalı Motorlar, Yakıtlar ve Yanma alanlarında akademik çalışmalar
+                                                                                                                         yapmış olmak.
+                                                                                                                         Doçentlik ünvanını Makine Mühendisliği alanında almış olmak, Eklemeli
+                                                                                                                         İmalat, Enerjetik Malzemeler, Malzeme Tasarım ve Davranışları alanlarında
+                                                                                                         1   1
+                                                                                                                         akademik çalışmalar yapmış olmak, İngilizce ders verebilme yetkinliğine
+                                                                                                                         sahip olmak (*).
+
+                                                                                                                         Doktora çalışmalarını Endüstri Ürünleri Tasarımı, Endüstriyel Tasarım
+                            Endüstriyel Tasarım               Endüstriyel Tasarım                                1   5   alanlarının birinde yapmış olmak, Endüstriyel Tasarım, Kapsayıcı Tasarım ve
+                                                                                                                         Kullanılabilirlik alanlarında akademik çalışmalar yapmış olmak.
+
+                                                                                                                         Doçentlik ünvanını Mimarlık bilim alanında almış olmak, Mimarlık Eğitimi,
+                                                                                                 1   1                   Mimarlık ve Çevre Psikolojisi, Mimarlıkta Kuram, Eleştiri, Yöntem alanlarının
+                                                                                                                         en az ikisinde akademik çalışmalar yapmış olmak.
+
+                                                                                                                         Doçentlik ünvanını Mimarlık bilim alanında almış olmak, Mimarlık Eğitimi,
+                            Mimarlık                          Mimarlık                                                   Mimarlıkta Ekoloji, Sürdürülebilirlik ve Enerji Etkin Tasarım, Mimarlıkta
+                                                                                                         1   1
+                                                                                                                         Kuram, Eleştiri, Yöntem alanlarının en az ikisinde akademik çalışmalar
+Mimarlık Fakültesi                                                                                                       yapmış olmak.
+                                                                                                                         Doktora çalışmasını İnşaat Mühendisliği, Mimarlık alanlarının birinde
+                                                                                                                 1   5   yapmış olmak, Mimarlıkta Malzeme ve Teknoloji alanında akademik
+                                                                                                                         çalışmalar yapmış olmak.
+                                                                                                                         Doktora çalışmasını Peyzaj Mimarlığı alanında yapmış olmak, Peyzaj
+                            Peyzaj Mimarlığı                  Peyzaj Mimarlığı                                   1   5   Planlama ve Tasarımda Bilgisayar Teknolojileri alanında akademik
+                                                                                                                         çalışmalar yapmış olmak.
+                                                                                                                         Doktora çalışmasını Şehir ve Bölge Planlama bilim alanında yapmış olmak,
+                                                                                                                         Şehir Planlama, İklim Değişikliği ve Planlama, Planlamada Sürdürülebilirlik,
+                            Şehir ve Bölge Planlama           Şehir ve Bölge Planlama                            1   5
+                                                                                                                         Dayanıklılık, Ekoloji ve Enerji alanlarının en az birinde akademik çalışmalar
+                                                                                                                         yapmış olmak.
+
+                                                                                                                         Doçentlik ünvanını Mekatronik Mühendisliği, Makine Mühendisliği bilim
+                                                                                                                         alanlarının birinde almış olmak, Katı Cisimler Mekaniği, Kontrol Teorisi ve
+                                                                                                 1   1
+                                                                                                                         Uygulamaları, Mekatronik alanlarının en az birinde akademik çalışmalar
+                                                                                                                         yapmış olmak, İngilizce ders verebilme yetkinliğine sahip olmak (*).
+
+                                                                                                                         Doçentlik ünvanını Bilgisayar Bilimleri ve Mühendisliği, Endüstri
+                                                                                                                         Mühendisliği bilim alanlarının birinde almış olmak, Bilgisayar Grafiği,
+Tekstil Teknolojileri ve                                                                                                 Bilgisayarla Görme, Görüntü İşleme, İşaret İşleme, Makine Öğrenmesi,
+                            Tekstil Mühendisliği              Tekstil Mühendisliği
+Tasarımı Fakültesi                                                                                       1   1           Modelleme ve Simülasyon, Nesnelerin İnterneti, Sanal ve Artırılmış
+                                                                                                                         Gerçeklik, Veri Madenciliği, Yapay Zekâ alanlarının en az birinde akademik
+                                                                                                                         çalışmalar yapmış olmak, İngilizce ders verebilme yetkinliğine sahip olmak
+                                                                                                                         (*).
+                                                                                                                         Doktora çalışmasını Tekstil Mühendisliği alanında yapmış olmak,
+                                                                                                                         Biyomalzemeler, Dokusuz Yüzey Teknolojisi, Polimer Bilimi ve Teknolojileri
+                                                                                                                 1   5
+                                                                                                                         alanlarının en az birinde akademik çalışmalar yapmış olmak, İngilizce ders
+                                                                                                                         verebilme yetkinliğine sahip olmak (*).
+
+                                                                                                                         Doçentlik ünvanını Müzik bilim/sanat alanından almış olmak, Türk Sanat
+                            Bestecilik                        Bestecilik                         1   1
+                                                                                                                         Müziği (Bestecilik) alanında akademik çalışmalar yapmış olmak.
+
+                                                                                                                         Doktora çalışmasını Müzikoloji alanında yapmış olmak, Müzikoloji alanında
+                            Müzikoloji                        Müzikoloji                                         1   5
+Türk Musikisi Devlet                                                                                                     akademik çalışmalar yapmış olmak.
+Konservatuarı
+                                                                                                                         Doçentlik ünvanını Müzik, Sahne Sanatları bilim/sanat alanlarının birinden
+                            Ses Eğitimi                       Ses Eğitimi                        1   1
+                                                                                                                         almış olmak, Ses Eğitimi alanında akademik çalışmalar yapmış olmak.
+
+                                                                                                                         Doktora çalışmasını Türk Halk Oyunları alanında yapmış olmak, Türk Halk
+                            Türk Halk Oyunları                Türk Halk Oyunları                                 1   5
+                                                                                                                         Oyunları alanında çalışmaları olmak.
+
+                                                                                                                         Doçentlik ünvanını Uçak-Havacılık-Uzay Mühendisliği bilim alanında almış
+                                                                                                                         olmak, Güdüm, Seyrüsefer ve Kontrol, Hava-Uzay Araçları Dinamiği,
+                            Uçak Mühendisliği                 Uçak Mühendisliği                  1   1
+                                                                                                                         Kontrolü ve Otonom Sistemler alanlarında akademik çalışmalar yapmış
+                                                                                                                         olmak.
+                                                                                                                         Doktora çalışmasını Uçak-Havacılık-Uzay Mühendisliği alanında yapmış
+Uçak ve Uzay Bilimleri                                                                                                   olmak, Güdüm, Seyrüsefer ve Kontrol, Uzay Bilimleri ve Teknolojileri
+                                                                                                                 1   5
+Fakültesi                                                                                                                alanlarında akademik çalışmalar yapmış olmak, İngilizce ders verebilme
+                                                                                                                         yetkinliğine sahip olmak (*).
+                            Uzay Mühendisliği                 Uzay Mühendisliği
+                                                                                                                         Doktora çalışmasını Uçak-Havacılık-Uzay Mühendisliği alanında yapmış
+                                                                                                                         olmak, İtki Sistemleri, Uzay Bilimleri ve Teknolojileri alanlarında akademik
+                                                                                                                 1   5
+                                                                                                                         çalışmalar yapmış olmak, İngilizce ders verebilme yetkinliğine sahip olmak
+                                                                                                                         (*).
+                                                                  Doçentlik ünvanını İnşaat Mühendisliği bilim alanında almış olmak, Deprem,
+Afet Yönetimi Enstitüsü   Deprem Mühendisliği     1   1           Sayısal Modelleme, Yapı Dinamiği alanlarının en az birinde akademik
+                                                                  çalışmalar yapmış olmak.
+
+
+                                                                  Doçentlik ünvanını Makine Mühendisliği bilim alanında almış olmak, Katı
+                                                                  Cisimler Mekaniği, Malzeme Tasarım ve Davranışları, Makine Tasarımı ve
+Havacılık Enstitüsü       Savunma Teknolojileri           1   1
+                                                                  Makine Elemanları, Optimizasyon ve Teknikleri, Sonlu Elemanlar Analizi
+                                                                  alanlarında akademik çalışmalar yapmış olmak.
+
+--- PDF (kalite 1.0): https://pdb.itu.edu.tr/docs/librariesprovider175/default-document-library/it%C3%BC-akademik-y%C3%BCkseltme-ve-atama-%C3%B6l%C3%A7%C3%BCtleri-ile-ilgili-senato-esaslar%C4%B1-(2022)b222724bceeb6433bf21ff0000f8c30d.pdf?sfvrsn=0
+İTÜ
+           AKADEMİK YÜKSELTME VE ATAMA ÖLÇÜTLERİ İLE İLGİLİ SENATO ESASLARI
+                                       (2022)
+
+1.   Madde: AMAÇ – Akademik yükseltme ve atama ölçütleri, İTÜ’nün yükseköğretim kurumları arasında
+     yüklenmiş olduğu görev ve sorumlulukların ve bu doğrultuda belirlemiş ve tanımlamış olduğu vizyon ve
+     misyonunun gerçekleşmesi için gerekli akademik kadronun oluşması ve gelişmesi yolunda temel
+     araçlardan biri olarak tanımlanmıştır.
+     Bu çerçevede, akademik yükseltme ve atama ölçütleri, İTÜ’nün akademik birimlerinin kadro
+     gereksinimlerinin, gelişme hedeflerinin belirlediği öncelikler doğrultusunda karşılanması; adayların
+     akademik düzeyleri hakkında gerçekçi değerlendirmelerin yapılabilmesi; başvurularla ilgili olarak rapor
+     düzenleyen öğretim üyelerine, atamada yetkili amir ve kurullara değerlendirmelerde kolaylık ve tutarlılık
+     sağlanması; adayların kendilerini hazırlamaları ve akademik yetilerini değerlendirip geliştirmeleri
+     konularında gerekli esasların belirlenmesini amaçlamaktadır.
+
+2.   Madde: TEMEL İLKELER – Akademik yükseltme ve atama ölçütlerinin kullanımında göz önünde tutulması
+     gerekli temel ilkeler aşağıda özetlenmiştir.
+     2.1   Senato Esaslarında belirlenen yükseltme ve atama ölçütleri, İTÜ’nün tüm akademik yapısı için
+           bölümler ölçeğinde geçerli olacak en düşük düzeyi belirler. Bu düzey her bir birimde sağlanması
+           beklenen gerekliliği işaret eder ancak yeterlilik anlamı taşımaz.
+     2.2   Yükseltme ve atamaların, İTÜ içinden ve dışından gelebilecek başvurulara açık olması ve bilimsel
+           yarışmayı özendirmesi esastır.
+     2.3   Yükseltme ve atamalarda, adayın eğitim–öğretim, araştırma ve yayın potansiyelinin başvurduğu
+           birimin düzeyini yükseltecek nitelikte olması aranır. Bu kapsamda, yükseltme ve atama için kullanılan
+           puanlama tablosu Tablo 1’de verilmekte ve gerekli koşullar Tablo 2’de tanımlanmaktadır.
+     2.4   Senato Esasları sadece yükseltme ve atama başvurularının kabulü veya reddi konusunda belirleyici
+           bir ölçüt olarak kullanılır. Başvuruların değerlendirilmesinde adayın akademik nitelik ve
+           performansının ayrıntılı ve analitik incelenmesi zorunludur. Değerlendirmede adayın bilim
+           alanındaki yeri ve potansiyeli, eğitime katkısı, mesleki deneyim ve katkıları, başvurduğu birimin
+           hedeflerine yönelik getirebileceği katkılar, üniversite/birim yönetimine katkısı ve diğer üniversite
+           hizmetleri, hedefleri ile gelişim faaliyetleri dikkate alınır.
+     2.5   Başvuru koşullarını nicel yönden sağlayan adayların başvurularını nitel yönden de değerlendirerek
+           rapor oluşturmak için görevlendirilecek öğretim üyelerinin belirlenmesinde, İTÜ’den ve Türkiye’deki
+           diğer üniversitelerden veya yüksek teknoloji enstitülerinden konularında yapmış oldukları
+           çalışmalarla kendilerini bilimsel olarak kanıtlamış öğretim üyeleri ile ilgili bilim ve sanat alanında
+           Türkiye'de yeterli öğretim üyesi bulunamadığı durumlar için yurtdışındaki üniversitelerden öğretim
+           üyelerini kapsayan bir veri tabanından yararlanılır. Öğretim üyesi veri tabanı her bilim alanı ile ilgili
+           bölümlerden görüş alınarak Rektörlük tarafından hazırlanır ve belirli aralıklarla güncellenir.
+     2.6   İTÜ akademik yükseltme ve atamalarda uluslararası düzeyde deneyim ve birikimi önemser ve bu
+           konuda gerekli koşullar Tablo 2’de tanımlanmaktadır.
+     2.7   Doktor Öğretim Üyesi kadrosuna atanmak için başvuru yapan adayların Tablo 1 ve Tablo 2'de
+           düzenlenmiş asgari koşulları sağlamaları gerekir. Asgari koşulları sağlamayıp; doktora derecesini son iki
+           yıldaki QS veya THE derecelendirme sisteminde ilk 50 arasında yer alan Üniversitelerin birisinden,
+           başvuru tarihinden en fazla iki yıl önce almış ve ilgili bilim alanında kendini ispat etmiş adaylar,
+           ÜYK’nın belirlediği ilgili komisyon tarafından doktora tezi ve yayın potansiyeli açısından
+           değerlendirilerek bu esaslarda belirtilen asgari kadro koşullarını sağlamış sayılırlar.
+
+
+
+
+                                                                                                                 1
+     2.8   Doktor öğretim üyesi kadrolarına yapılacak atamalarda adayın, İngilizce olarak Yabancı Dil
+           Sınavı’ndan (YDS), Üniversitelerarası Kurul Yabancı Dil Sınavı’ndan (ÜDS), Kamu Personeli Yabancı
+           Dil Sınavı’ndan (KPDS) veya Yükseköğretim Kurumları Yabancı Dil (YÖKDİL) Sınavı’ndan 65 (altmış
+           beş) puan almış olmak veya bu puanlara eşdeğerliği Ölçme, Seçme ve Yerleştirme Merkezi
+           tarafından kabul edilen yabancı dil sınavlarından belirlenen puanı almış olmak.
+
+     2.9   Yükseköğretim Kurulunca yağmacı veya şaibeli nitelikte belirlenmiş olan dergilerde yayınlanan
+           yayınlar akademik yükseltme, atama ve doktor öğretim üyeleri için görev uzatmada kullanılamaz,
+           herhangi bir puanlama veya sınır koşulu sağlama bakımından kabul edilemez.
+3.   Madde: ESER PUANI TANIMI, SINIR DEĞERLERİ VE KAPSAMI – Yükseltme ve atamalarda, adayın
+     belirlenmiş eser türlerinde eser puanı için sınır değerleri olarak tanımlanan değerlerin üzerinde eser
+     puanına sahip olması gerekmektedir. Başvuru tarihinden önce yayınlanmış olan eserler puanlamaya katılır.
+     Tüm birimler ve diğer istisna oluşturan birim veya temel alanlarla ilgili olarak eser puanı kapsamına giren
+     eser türleri Tablo 3’te verilmektedir. Üniversitemizin beş yıllık stratejik planlarıyla uyumlu olarak her birimin
+     stratejik hedefleri doğrultusunda doktor öğretim üyesi, doçent ve profesör kadroları için Tablo 4’te belirtilen
+     sınır değerleri belirlenir ve Üniversite Yönetim Kuruluna (ÜYK) sunulur. ÜYK tarafından belirlenen ve her birime
+     ait olan Doktor Öğretim Üyesi için Atama Sınır Puanı (DÖSP), Doçentlik için Atama Sınır Puanı (DSP),
+     Profesörlük için Atama Sınır Puanı(PSP) şeklinde kabul edilen değerler ilan edilir.
+     Tablo 3’te ayrı bir satırda belirtilmeyen tüm birim, temel alan veya bilim alanlarıyla ilişkili başvurularda
+     “Tüm Birimler” hükümleri geçerlidir.
+4.   Madde: BAŞLICA ESER TANIMI VE TÜRLERİ –Tüm birimler için başlıca eser tanımı yayınlar için ortak olup,
+     başlıca eser türleri Tablo 5’te verilmektedir.
+     Tablo 5’te ayrı bir satırda belirtilmeyen tüm birim, temel alan veya bilim alanlarıyla ilişkili başvurularda
+     “Tüm Birimler” hükümleri geçerlidir.
+
+
+
+
+                YÜKSELTME VE ATAMA İÇİN BAŞVURU VE DEĞERLENDİRME SÜRECİ
+
+
+5.   Madde: BAŞVURU – Aday, 2547 Sayılı Kanun ve "Akademik Yükseltme ve Atama Yönetmeliği"hükümlerince
+     öngörülen hususların yanı sıra, akademik faaliyetleri ve yayınları ile ilgili Tablo 1 ve Tablo 2’de belirtilmiş
+     puanlama sisteminin ve koşulların gerektirdiği tüm kanıtlayıcı belgeleri başvurusuna ekler.
+     Her yayın türünü gerekli farklı başlıklarla belirten bir yayın listesi, başlıca eserlerinin belirtilmesi ve tüm
+     etkinliklere ait kanıtlayıcı belgelerin (yayınlara ilişkin indeks belgeleri, kitap, patent, araştırma projeleri,
+     ödüller, lisansüstü tez danışmanlığı için kanıtlayıcı belgeler, kabul edilip DOI numarası almış ancak başvuru
+     tarihinde henüz yayınlanmamış yayınlarla ilgili kesin kabul belgeleri, atıflar ve hakemlikleri kanıtlayan
+     belgeler, h-indeksi için Scopus çıktısı, proje görevlerini belirten kanıtlayıcı belgeler ve proje kapanış yazıları,
+     eğitim ve öğretim faaliyetlerine ait resmi belgeler, uygulama ve sanatsal faaliyetlere ilişkin resmi belgeler,
+     yabancı dil belgesi, lisansüstü öğrencilerine ait resmi yazılar; lisans, yüksek lisans ve doktora diplomaları;
+     Türk Musikisi Devlet Konservatuarı başvurularıyla sınırlı olmak üzere sanatta yeterlik diploması, uluslararası
+     deneyim için süreyi kanıtlayıcı belgeler, doçent ve profesör kadrolarına başvurularda ÜAK’tan alınan
+     Doçentlik Belgesi, idari veya akademik görevlendirmelere ilişkin resmi belgeler ve niyet mektubu, vb.)
+     sisteme girilmesi gereklidir. Başvurular elektronik ortamda akademik başvuru yönetim sistemi üzerinden
+     yapılır. Değerlendirme ve atamayla ilgili koşullarda tanımlandığı şekilde ilgili dönemlere ait yayınların
+     (doktora sonrası, doçentlik sonrası vb.) yayın listesinde açık olarak belirtilmesi zorunludur.
+
+
+
+
+                                                                                                                     2
+6.      Madde: ÖN İNCELEME – Üniversite Yönetim Kurulu tarafından oluşturulan Rektörlük Akademik Atama ve
+        Yükseltme Ön İnceleme Komisyonu, adayın belgelediği tüm faaliyetleri nicelik yönünden, ayrıntıları
+        Tablo 1 ve Tablo 2’de adayın ilgili olduğu alana göre düzenlenmiş puanlama sistemi ve koşullar tablosu ile Tablo
+        4’te yer alan eser puanı sınır değerlerini temel alarak, ilanda belirtilen niteliklerine uygunluğunu ön
+        incelemeye tabi tutar. Komisyona intikal eden başvuru dosyaları için ön inceleme başvuruya müteakip 15 (on
+        beş) iş günü içerisinde tamamlanır. Tablo 2’de atıf yapılan eser puanı ve başlıca eser kapsamlarına ilişkin
+        bilgiler sırası ile Tablo 3 ve Tablo 5’te sunulmaktadır.
+7.      Madde: DEĞERLENDİRME RAPORU – Adayın başvurusunu değerlendirmek üzere, başvurduğu bilim
+        alanında ilgili bölümlerin görüşü alınarak oluşturulan veri tabanından adayın alanına uygun olarak doktor
+        öğretim üyesi ve doçent kadrosu için 3, profesör kadrosu için 5 kişiden oluşacak biçimde değerlendirme
+        jürisi oluşturulur. İlgili değerlendirme jüri üyelerinden aşağıda belirtilen esaslara uygun olarak
+        hazırlayacakları kişisel değerlendirme raporları istenir.
+        7.1 Değerlendirme raporunda, adayın/adayların ilgili maddelerde tanımlı ön değerlendirme koşullarını
+            sağlayıp sağlamadıkları açıkça belirtilir. Ön değerlendirme kapsamında tanımlı koşulların aday/adaylar
+            tarafından sağlanması, tek başına bir değerlendirme unsuru olarak kullanılamaz ve akademik yükseltme
+            ve atamalarda adaylar için bağlayıcı bir hak oluşturmaz. Bu koşulları sağladıkları saptanmış olan
+            adayların bilimsel yayınları nitelikleri yönünden derinlemesine analitik incelemeye tabi tutulur.
+
+         7.2 Değerlendirme raporunda adayın/adayların ilgili bilim ve meslek alanındaki yeri ve potansiyeli Tablo 1’de
+             yer alan dört ana grupta derinlemesine değerlendirilir. Bu bağlamda Araştırma Faaliyetlerine Katkı
+             kategorisinde yer alan yayınlarının sürekliliği, yayınlarına yapılan uluslararası atıflar, yürüttüğü veya
+             katıldığı bilimsel araştırmalar ve benzeri önemli etkinlikler ile adayın araştırma potansiyeli ortaya
+             konulur. Eğitim ve Öğretim Faaliyetlerine Katkı kategorisinde adayın eğitime katkısı, verdiği lisans ve
+             lisansüstü dersler, yönettiği yükseklisans ve doktora tezleri, geliştirdiği ders ve programlar kapsamında
+             gerekli ağırlıkta dikkate alınır. Uygulama Alanına ve Sanata Katkı kategorisinde adayın yürütmüş
+             olduğu, müzik, sahne, tasarım, mimarlık ve planlama çalışmaları gerekli ağırlıkta dikkate alınır.
+             Kurumsal ve Toplumsal Katkı kategorisinde ise adayın topluma ve kurumun başarısının sürekliliği için
+             yürütülen etkinliklere katkısı, idari görevleri ve benzeri çalışmalar değerlendirilir.
+
+         7.3 İlan edilen kadrolara, kadro sayısı kadar başvuru olması halinde, değerlendirme raporunda aday veya
+             adayların atanmaya değer görülüp görülmedikleri, gerekçeleri ile açıkça belirtilir. Kadrolara kadro
+             sayısından daha fazla başvuru olması halinde, olumsuz değerlendirmeler açıkça; olumlu
+             değerlendirmeler ise tercih edilen aday veya adayların tercih sırası mutlaka belirtilerek
+             raporlandırılmalıdır.
+
+     8. Madde: YÜKSELTME VE ATAMA İÇİN ÖZET RAPOR – Adayın başvurusunu değerlendiren öğretim
+        üyelerinden gelen kişisel raporların derlenmesi amacı ile biri ilgili birimin Fakülte Dekanı/Enstitüsü
+        Müdürü/Konservatuar Müdürü ve diğeri Üniversite Yönetim Kurulu Üyesi olmak üzere iki öğretim üyesi
+        bir özet rapor hazırlar. Özet raporda adayın başvuru koşullarını sağladığını kanıtlayan özet bilgi ve
+        değerlendirme komisyonu üyelerinden alınan raporların sonuç bölümleri yer alır. Adayın başvuru
+        esnasında verdiği evrakın bir kopyası özet rapor dosyasına konur; bu dosyada çalışmaların ve yayınların
+        kopyaları bulunmaz, sadece listeleri bulunur. Bu rapora, aday tarafından oluşturulmuş ve ilgili komisyon
+        tarafından onaylanmış başvuru sistemi çıktısı da eklenir.
+
+
+
+
+                                                                                                                     3
+                     DOKTOR ÖĞRETİM ÜYESİ İÇİN GÖREV SÜRESİ UZATMA SÜRECİ
+
+
+ 9. Madde: GÖREV SÜRESİ UZATMA BAŞVURUSU VE SÜREÇ– Doktor öğretim üyesi kadrosunda bulunan öğretim
+    üyelerinin görev süresi uzatımında uygulanacak esaslar bu bölümde belirlenmiştir.
+
+           9.1 Doktor öğretim üyesi kadrosuna ilk defa atanacaklar üç yıl süre ile atanırlar ve görev süresi
+               uzatmaları üç yıllık aralıklarla yapılır.
+
+           9.2 Doktor öğretim üyesinin görev süresinin uzatılması için eser puanı ve toplam puan üzerinden
+               asgari koşulların sağlanması gerekmektedir. Görev süresinin uzatılması için tanımlanan tüm
+               faaliyetlere ilişkin puanlamalar Tablo 1’de; eser puanı için birimlere göre tanımlanmış eser türleri
+               Tablo 3’te; eser puanı sınır değeri (U1) ve toplam puan sınır değeri (U2) Tablo 4’te verilmiştir.
+
+           9.3 Daha önce atanmış olan doktor öğretim üyesi, görev süresinin bitmesinden en az 30 gün önce,
+               özgeçmiş ve yayın listeleri, bilimsel çalışmaları, atıfları, yayınları, tüm faaliyetlerine ilişkin kanıtlayıcı
+               belgeleri, niyet mektubu (R1) ve ilgili komisyon tarafından onaylanmış başvuru sistem çıktısını içeren
+               dosyayı ilgili Dekanlık veya Enstitü/Konservatuvar Müdürlüğüne teslim eder.
+
+           9.4 İlgilinin durumuna ilişkin uzatma koşullarına göre onaylanmış başvuru sistemi çıktısı ve
+               faaliyetlerini kanıtlayıcı belgeler ile ilgili kişi hakkındaki Fakülte/Enstitü Yönetim Kurulu kararı ile
+               ataması yapılarak görev süresi uzatılır.
+
+           9.5 Görev süresinin bitmesinden en az 30 gün önce görev süresi uzatma başvurusunda bulunmayan
+               veya görev süresi uzatımı onaylanmayan doktor öğretim üyelerinin görev süresi uzatılmaz.
+
+
+                                                        YÜRÜRLÜK
+
+10.   Madde: Bu esaslar, İTÜ Senatosunun 04.11.2022 tarihli ve 817 sayılı toplantısında kabul edilmiş olup,
+      Yükseköğretim Kurulunun onayının ardından yürürlüğe girer. İTÜ Akademik Yükseltme ve Atama Ölçütleri İle
+      İlgili Senato Esasları (2018) ise 31.12.2023 tarihinde yürürlükten kaldırılır.
+11.   Madde: İTÜ Yükseltme ve Atama Ölçütleri yürürlüğe girdiği andan itibaren mevcut doktor öğretim üyeleri
+      için yapılacak olan ilk görev uzatımını müteakip dördüncü yılın sonunda Tablo 2’de belirtilen birinci uzatma
+      koşulunun sağlanması aranacak ve ilk uzatma süreci uygulanacak; takip eden üç yıllık aralarda da ikinci ve
+      sonraki uzatma koşullarının sağlanması aranacak ve ilgili süreç uygulanacaktır.
+                                                        GEÇİCİ MADDE
+12.   Madde: Bu esasların yürürlüğe girdiği tarih itibariyle İTÜ Akademik Yükseltme ve Atama Ölçütle İle İlgili
+      Senato Esasları (2018)’ nda Madde 2.7‘ deki İngilizce seminer verme zorunluluğu kaldırılır.
+
+      Birim ve Alanlara İlişkin Tablolarda Yer Alan Kısaltmalar (Alfabetik Sıraya Göre):
+      H: Hukuk Temel Alanı
+      MF: Mimarlık Fakültesi
+      S: Sosyoloji Bölümü
+      TMDK: Türk Musikisi Devlet Konservatuarı
+
+
+
+
+                                                                                                                         4
+TABLO 1. AKADEMİK, KURUMSAL VE TOPLUMSAL KATKI FAALİYETLERİNE İLİŞKİN
+                            PUANLAR
+
+                                                 ARAŞTIRMA FAALİYETLERİNE KATKI
+                                           Etkinlik                                                                  Puan
+                                    A- Araştırma Makaleleri
+Yayın puanı hesabında, makalenin yayımlandığı yıla ait ilgili indeks tarafından                           Tüm
+belirlenen dergi puanları kullanılır. Yayınlandığı yıla ait indeks bilgisi mevcut olmayan               Birimler
+                                                                                                                                 H, S,
+dergiler için başvuru yılı esas alınır. Bir yayın birden fazla indekste taranıyorsa, aday              ( H, S,MF,    MF
+                                                                                                                                 TMDK
+başvurusunda ilgili yayın için tek bir indeks belirtir ve yayın yalnızca o kategoride                    TMDK
+puanlandırılır. Scopus Q değerleri SNIP veya Citescore baz alınarak hesaplanır.                          hariç)
+
+A.1 Scopus Q1 olarak taranan dergilerde yayınlanan makale                                                 10         10                10
+A.2 Scopus Q2 olarak taranan dergilerde yayınlanan makale                                                 8           8                 8
+A.3 Scopus Q3 olarak taranan dergilerde yayınlanan makale                                                 4           4                 4
+A.4 Scopus Q4 olarak taranan dergilerde yayınlanan makale                                                 3           3                 3
+A.5 AHCI tarafından taranan dergilerde yayınlanan makale                                                   -          4                10
+A.6 SSCI, ESCI veya SCI-E tarafından taranan dergilerdeyayınlanan
+makale
+                                                                                                           -          4                8
+A.7 EBSCO, Proquest, RILM veya MLA tarafından taranan dergilerde
+yayınlanan makale                                                                                          -          -                6
+A.8 ASOS veya Sobiad tarafından taranan dergilerde yayınlanan makale
+                                                                                                           -          -                6
+A.9 ÜAK tarafından tanımlanmış ilgili alan indekslerinde yer alan
+dergilerde yayınlanan makale                                                                               -          4                4
+A.10 WOS ve Scopus’ta taranan dergilerde yayınlanan forumlar ve kitap
+değerlendirmeleri
+                                                                                                           -          3                3
+A.11 TR Dizin tarafından taranan dergilerde yayınlanan makale                                             3           3                8
+                              B – Bildiriler
+Bilimsel toplantılarda sunulan, tam metni veya özeti matbu veya elektronik olarakbildiri
+kitapçığında yayımlanmış çalışmalar.
+B.1 Uluslararası bildiriler                                                                                           3
+B.2 Ulusal bildiriler                                                                                                 2
+                                           C –Kitap
+Kitap yazarlığı/kitap içinde bölüm yazarlığı/editörlük, yayıneviyle yapılan sözleşme,
+kitabevinden veya editörden gelen davet mektubu gibi evraklarla belgelenmelidir. Kongre,
+konferans kitapları ve buralarda basılan bildiriler bu kapsamda ele alınmaz. Uluslararası
+kitaplarda ‘WOS Books Citation Index’ tarafından taranan veya adayın başvurduğu
+birimlerin (Fakülte Kurulu/Enstitü Kurulu) kabul ettiği ve uluslararası tanınırlığı olan yayın        Tüm Birimler
+evlerinin bastığı kitap olması koşulu aranır.                                                          ( H, S,            H, S, TMDK
+Ulusal Yayınevleri olarak İTÜ Yayınevi veya en az 5 yıl ulusal duz̈ eyde düz e nli olarak             TMDK hariç)
+faaliyet gösteren ve aynı alanda farklı yazarlara ait Türkçe veya Türkçe dışındaki dillerde en
+az 20 kitap yayımlamış olduğunu gösteren belge veya internet sayfası ekran görüntüleri
+sunulan yayınevleri kabul edilmektedir. İnternet sayfası görüntüleri sunulması durumunda
+görüntülerinin alındığı internet sitesinin adresi belirtilmelidir.
+C.1 Uluslararası kitap yazarlığı                                                                               40                40
+C.2 Ulusal kitap yazarlığı                                                                                     30                30
+C.3 Uluslararası kitap içinde bölüm yazarlığı                                                                  10                10
+C.4 Ulusal kitap içinde bölüm yazarlığı                                                                         3                6
+C.5 Uluslararası kitap editörlüğü                                                                              30                30
+C.6 Ulusal kitap editörlüğü                                                                                    15                15
+C.7 Kitap çevirisi                                                                                             10                10
+C.8 Uluslararası ansiklopedi maddesi                                                                            -                6
+                                            D- Atıf
+D1. h-indeksine dayalı puan
+Adayın Scopus veri tabanındaki yayınları dikkate alınarak ve kendi yayınlarına yapılan
+atıflar hariç tutularak belirlenir ve başvuru sırasında aday gerekli belgelendirmeyi
+başvurusuna ekler. Adayın h-indeksinden ilgili sınır değer çıkarılır ve bulunan farkın 25 ile
+çarpılmasıyla h-indeksine dayalı puanı hesaplanır. Fark değeri sıfırdan küçük ise aday bu             (h-indeksi – Sınır Değer) x 25
+bölümden 0 puan alır. Genel tanımlarda, Dr. Öğr. Üyeliği, Doçentlik ve Profesörluk̈ için sınır
+değerler sırası ile 4, 6 ve 10 olarak belirlenmiştir. İşletme Fakul̈tesi, MF, Tekstil Teknolojileri
+ve Tasarımı Fakültesi Moda Tasarımı Anahtar Kelimesi ve TMDK kapsamında yapılan
+başvurular için sınır değerler sırasıyla 0, 3 ve 4 olarak alınır. H ve Sosyoloji Bölümü için
+tüm kadro başvurularında sınır değerler 0 olarak alınır.
+
+                                                                                                                                            5
+  D2. Alan ağırlıklı atıf etkisine (FWCI) dayalı puan
+  Adayın Scopus veri tabanındaki yayınları dikkate alınarak hesaplanır ve başvuru sırasında
+  aday gerekli belgelendirmeyi başvurusuna ekler. Başvurduğu alandaki son 5 yıla ait tüm         (FWCI-1) x Yayın Sayısı
+  yayınların hesaba dahil olduğu FWCI değeri esas alınır.
+                                         E – Patentler
+              Puan alınabilmesi için patentin tescil edilmiş olması gerekmektedir.
+ E1 Ticarileştirilmiş patent
+ Patentin devir veya lisanslama yolu ile ticari değere dönüşmesi i gerekmektedir.                          40
+ E.2 Yurtdışı incelemeli patent                                                                            10
+ E.3 Yurtiçi incelemeli patent                                                                             10
+                          F – Araştırma Projeleri
+  Araştırma projeleri tamamlanmış olmalı ve resmi kapanış yazıları belge olarak
+  sunulmalıdır.
+    – Uluslararası projeler: AB, AVICENNE, MED-CAMPUS, MEDA, EUREKA, NATO, UN, NSF
+  projeleri veya Senatonun onayladığı diğer uluslararası araştırma fonlarınca desteklenen
+  projeler.
+    – Ulusal projeler: TÜBİTAK’ın kodlu projeleri içinden Senatonun onayladığı liste içinde
+  yer alanlar, TTGV, Kalkınma Bakanlığı Projeleri, Senatonun onayladığı kamu veya özel
+  sektör projeleri, TEYDEB, Kalkınma Ajansları projeleri, BAP kapsamında ilgili proje tipine
+  özgü yayın kriterini de sağlayacak şekilde kapatılmış olan GAP, DAP, UAİP, EÜDEP ve YAP
+  projeleri.
+ F.1 Uluslararası projenin baş yürütücüsü                                                                  50
+ F.2 Uluslararası projede ortak yürütücü                                                                   40
+ F.3 Uluslararası projede araştırmacı                                                                      20
+ F.4 Uluslararası projede danışman                                                                         5
+ F.5 Ulusal projede yürütücü                                                                               25
+ F.6 Ulusal projede araştırmacı                                                                            10
+ F.7 Ulusal projede danışman                                                                               3
+                                 G – Ödüller
+                       Yayınlar için verilen parasal ödüllere puan verilmez.
+ G.1 Sürekli ve periyodik olarak verilen, jürili uluslararası bilim vesanat
+ ödülleri
+                                                                                                           80
+ G.2 TÜBİTAK/TÜBA bilim ödülleri                                                                           80
+ G.3 TÜBİTAK/TÜBA teşvik ödülleri                                                                          50
+ G.4 TÜBA telif kitap ödülü                                                                                20
+ G.5 Diğer sürekli ve periyodik olarak verilen, jürili ulusal bilim vesanat
+ ödülleri                                                                                                  20
+ G.6. En iyi makale ve bildiri ödülleri                                                                    10
+ G.7 MF için yarışma ödülleri
+ Geçerli yasa, yönetmelik ve esaslar çerçevesinde, ilgili kuruluşlar (meslek odaları,yerel
+ yönetimler, kamu kurumları, özel kuruluşlar, uluslararası kuruluşlar)t arafından düzenlenen,
+ planlama, mimarlık, kentsel tasarım, peyzaj mimarlığı, iç mimari tasarım, endüstriyel
+ tasarım ve mimarlık temel alanındaki yarışmalarda ekip başı veya üyesi olarak ödül,
+ mansiyon veya satın alma almış olmak. Danışmanlıklar ve öğrenci yarışmaları bu madde
+ kapsamında değerlendirilmez.
+ G.7a Uluslararası derece                                                                                  20
+ G.7b Uluslararası mansiyon                                                                                10
+ G.7c Uluslararası satın alma                                                                              5
+ G.7d Ulusal derece                                                                                        10
+ G.7e Ulusal mansiyon                                                                                      5
+ G.7f Ulusal satın alma                                                                                    3
+                         H –Dergilerde editörlük
+ Tablo 3'te birimine göre belirlenmiş indeksli dergilerde editörlük yapan aday ilgilibelgeleri
+dosyasına ekler.
+ H.1 Editör                                                                                                40
+ H.2 Editör yardımcısı                                                                                     30
+ H.3 Editör listesinde                                                                                     20
+ H.4 Konuk editör                                                                                          10
+                                      –Hakemlik (≤ 20)
+Tablo 5'te birimine göre belirlenmiş indeksli uluslararası dergilerde hakemlik yapanaday,
+hakemlik yaptığı makale için ilgili derginin “Tamamlanmış Hakem Değerlendirmesi”
+kısmında bulunan; makale başlığı, sorumlu yazar, hakem adı,makale hakkındaki final
+kararı vb. bilgileri gösteren ekran görüntüsünün çıktısını başvurusuna ekler. Bu kapsamda
+                                                                                                           2
+alınabilecek en üst puan 20 ile sınırlıdır.
+
+
+                                                                                                                           6
+                                              EĞİTİM VE ÖĞRETİM FAALİYETLERİNE KATKI
+                                            Etkinlik                                                              Puan
+                                J – Tez yönetimi                                                      Tüm
+ Lisansüstü tezler tamamlanmış olmalı ve kanıtlayıcı resmi belge                                    Birimler                 H, S
+ sunulmalıdır.                                                                                    ( H, S hariç)
+ J.1 Doktora tezi (Danışman)                                                                          40                     60
+ J.2 Yüksek lisans tezi (Danışman)                                                                    10                     15
+ J.3 Doktora tezi (Eş danışman)                                                                       20                     30
+ J.4 Yüksek lisans tezi (Eş Danışman)                                                                  5                     8
+                            K – Öğretim
+ K.1 Lisans ve lisansüstü ders
+Lisans ve lisansüstü ders puanı adayın son iki yıl içinde verdiği ders kredilerinin toplamıdır.              ∑Ders kredisi
+Yapılan tüm çalışmalar için ilgili kanıtlayıcı belgeler sunulmalıdır.
+ K.2 Yaygın açık çevrimiçi ders (massive open online course,MOOC)
+ geliştirme
+                                                                                                                   10
+ K.3 Uluslararası yaz okulu vb. program düzenleme                                                                  10
+ K.4 MF için yürütücülüğünü yapmış olduğu derslerden birinin ürünlerini İTÜ
+ dışında sergilemiş ya da ürünleri makale/kitap/kitap bölümü/sempozyum
+                                                                                                                    3
+ bildirisi düzeyinde yayımlamış olma
+
+ K.5 MF için eğitime yönelik kurulan laboratuvar, atölye vb. Bir
+ organizasyon
+                                                                                                                    3
+ K.6 MF için eğitime yönelik ulusal veya uluslararası düzenlenen atölye,
+ çalıştay vb. bir çalışma                                                                                           3
+ K.7 İTÜ SEM aracılığı ile yeni eğitim programı tasarlama                                                           1
+ K.8 Uluslararası kısa süreli (yaz okulu, ATHENS vb.programlarında)
+ verilen ders                                                                                                       1
+
+
+                                                 UYGULAMA ALANINA VE SANATA KATKI
+                                            Etkinlik                                                              Puan
+                                L – Müzik ve Sahne Çalışmaları
+ L.1 Uluslararası kurum, kuruluş ve organizasyonlara ait fiziksel yayın veya dijital
+ platformlarda resmi bir yapım şirketinin ürünü olan görsel- işitsel yapımlarda solo
+ icracı, besteci, şef, solo dansçı, koreograf, sahne tasarımcısı, sanat yönetmeni,
+                                                                                                                   25
+ küratör, ses tasarımcısı, ses kayıtları direktörü (kayıt, edit, miks, mastering) veya
+ uzmanı, müzik direktörü,çalgı yapımcısı vb. olarak yer almak.
+
+ L.2 Ulusal kurum, kuruluş ve organizasyonlara ait fiziksel yayın veya dijital
+ platformlarda resmi bir yapım şirketinin ürünü olan görsel-işitsel yapımlarda solo
+ icracı, besteci, şef, solo dansçı, koreograf, sahne tasarımcısı, sanat
+ yönetmeni, küratör, ses tasarımcısı, ses kayıtları direktörü (kayıt, edit, miks,
+                                                                                                                   15
+ mastering) veya uzmanı, müzik direktörü,çalgı yapımcısı vb. olarak yer almak.
+
+ L.3 Uluslararası kurum, kuruluş ve organizasyonlara ait fiziksel yayın ve dijital
+ platformlarda resmi bir yapım şirketinin ürünü olan görsel-işitsel yapımlarda
+ aranjör olarak, topluluk içinde çalgı icrası, ses icracısı, dansçı veya müzik                                     15
+ teknolojileri, çalgı yapım, halk oyunları, bestecilik ve şeflik alanlarında ortak eser
+ üretiminde yer almak.
+  L.4 Ulusal kurum, kuruluş ve organizasyonlara ait fiziksel yayın ve dijital
+ platformlarda resmi bir yapım şirketinin ürünü olan görsel-işitsel yapımlarda
+ aranjör olarak, topluluk içinde çalgı icrası, ses icracısı, dansçı veya müzik                                      8
+ teknolojileri, çalgı yapım, halk oyunları, bestecilik ve şeflik alanlarında ortak eser
+ üretiminde yer almak.
+  L.5 Uluslararası etkinliklerde solo icracı, besteci, şef, solo dansçı, koreograf,
+  sahne tasarımcısı, sanat yönetmeni, küratör, ses tasarımcısı, ses kayıtları
+  direktörü (kayıt, edit, miks, mastering) veya uzmanı, müzik direktörü veya çalgı                                 10
+  yapımcısı olmak veya bu rollerde atölye düzenlemek/sergilemek.
+
+ L.6 Ulusal etkinliklerde solo icracı, besteci, şef, solo dansçı, koreograf, sahne
+ tasarımcısı, sanat yönetmeni, küratör, ses tasarımcısı, ses kayıtları direktörü
+ (kayıt, edit, miks, mastering) veya uzmanı, müzik direktörü veya çalgı yapımcısı                                   5
+ olmak ve bu rollerde atölye düzenlemek/sergilemek.
+
+                                                                                                                                    7
+L.7 Uluslararası etkinliklerde aranjör olarak, topluluk içinde çalgı icrası, ses
+icracısı, dansçı veya müzik teknolojileri, çalgı yapım, halk oyunları, bestecilik ve        8
+şeflik alanlarında ortak eser üretiminde yer almak.
+L.8 Ulusal etkinliklerde aranjör olarak, topluluk içinde çalgı icrası, ses icracısı,
+dansçı veya müzik teknolojileri, çalgı yapım, halk oyunları, bestecilik ve şeflik           3
+alanlarında ortak eser üretiminde yer almak.
+L.9 Uluslararası kurum, kuruluş ve organizasyonlara ait görsel, işitsel yayınlarda
+(radyo, televizyon, sinema, live stream vb.) soloicracı, besteci, şef, solo dansçı,
+koreograf, sahne tasarımcısı, sanat yönetmeni, küratör, ses tasarımcısı, ses
+kayıtları direktörü (kayıt, edit, miks, mastering) veya uzmanı, müzik direktörü
+                                                                                            10
+veya çalgıyapımcısı olmak veya bu rollerde atölye düzenlemek/sergilemek.
+
+L.10 Ulusal kurum, kuruluş ve organizasyonlara ait görsel, işitselyayınlarda (radyo,
+televizyon, sinema, live stream vb.) solo icracı, besteci, şef, solo dansçı, koreograf,
+sahne tasarımcısı, sanat yönetmeni, küratör, ses tasarımcısı, ses kayıtları
+direktörü (kayıt, edit, miks, mastering) veya uzmanı, müzik direktörü veya
+                                                                                            5
+çalgıyapımcısı olmak veya bu rollerde atölye düzenlemek/sergilemek.
+
+L.11 Uluslararası kurum, kuruluş ve organizasyonlara ait görsel, işitsel yayınlarda
+(radyo, televizyon, live stream vb.) aranjör olarak, toplulukiçinde çalgı icrası,
+ses icracısı, dansçı veya müzik teknolojileri, çalgı yapım, halk oyunları, bestecilik       8
+ve şeflik alanlarında ortak eser üretiminde yer almak.
+
+L.12 Ulusal kurum, kuruluş ve organizasyonlara ait görsel, işitsel yayınlarda (radyo,
+televizyon, live stream vb.) aranjör olarak, topluluk içinde çalgı icrası, ses icracısı,
+dansçı veya müzik teknolojileri, çalgı yapım, halk oyunları, bestecilik ve şeflik           3
+alanlarında ortak eser üretiminde yer almak.
+
+M-Moda Tasarımı Çalışmaları
+M.1 Özgün tasarımları/sanat eserleri/yorum çalışmalarıyla uluslararası kişisel
+etkinlikte bulunmak.                                                                        30
+M.2 Özgün tasarımları/sanat eserleri/yorum çalışmalarıyla ulusal kişisel etkinlikte
+bulunmak.                                                                                   10
+M.3 Özgün tasarımları/sanat eserleri/yorum çalışmalarıyla, uluslararası karma-
+ortak etkinliklere (sergi, bienal, gösteri, festival, gösterim vb.) katılmak.               20
+M.4 Özgün tasarımları/sanat eserleri/yorum çalışmalarıyla, ulusal karma-
+ortak etkinliklere (sergi, bienal, gösteri, festival, gösterim vb.) katılmak.               8
+M.5 Uluslararası sempozyum, festival, çalıştay, bienal, gibi etkinliklere
+tasarımlarıyla katılmak ve/veya uluslararası kuruluşlar tarafından düzenlenen               15
+tasarım yarışmalarında derece/mansiyon almak.
+M.6 Ulusal sempozyum, festival, çalıştay, bienal, gibi etkinliklere tasarımlarıyla
+katılmak ve/veya geçerli yasa, yönetmelik ve esaslarçerçevesinde, ilgili kuruluşlar
+(Meslek Odaları, Yerel Yönetimler, Bakanlıklar, vs.) tarafından düzenlenen tasarım          6
+yarışmalarında derece/mansiyon almak.
+
+N-Tasarım/Planlama/Koruma Uygulamaları
+N.1 Geçerli yasa, yönetmelik ve esaslar çerçevesinde, ilgili kuruluşlar (meslek
+odaları, yerel yönetimler, kamu kurumları, özel kuruluşlar, uluslararası
+kuruluşlar) tarafından düzenlenen, planlama, mimarlık, kentsel tasarım, peyzaj
+mimarlığı, iç mimari tasarım, endüstriyel tasarım ve mimarlık temel alanındaki
+                                                                                            3
+yarışmalarda jüri üyeliği yapmışolmak.
+
+N.2 Geçerli yasa ve yönetmelikler çerçevesinde üniversite döner sermayesi veya
+üniversiteye bağlı kuruluşlar aracılığı ile veya üniversite dışında bulunduğu sürede
+ürettiği uygulanmış bir tasarım/planlama/koruma projesi hakkında kendisi veya               3
+başkası tarafından makale, kitap bölümü veya kitap yazılmış olmak.
+
+N.3 MF için çalışma alanı ile ilgili olmak koşulu ile yazılım üreticisi veyafaydalı model
+sahibi olmak.                                                                               3
+N.4 Şantiye, arkeolojik kazı, restorasyon ve benzeri işlerde olmaküzere, üniversite
+döner sermayesi, teknoloji transfer ofisi veya teknokentler üzerinden
+gerçekleştirilmiş olmak koşuluyla proje/planlama/tasarım ürünü üretim ve                    3
+uygulama süreçlerini yürütmüş olması veya bu tür işlerde danışmanlık yapmak.
+
+
+
+
+                                                                                                 8
+                                                 KURUMSAL VE TOPLUMSAL KATKI
+                                    Etkinlik                                              Puan
+Görev puanlamaları yıl bazında tanımlanmış olup, kesirli yıllarda oranlanarak
+hesaplanır. Görevlendirmeler için kanıtlayıcı resmi belgeler sunulmalıdır.
+
+
+                  O – İdari Görevler ve Komisyon/Kurul Çalışmaları
+O.1 İdari görevler / yıl
+Bu kısımdan alınabilecek toplam puan atama yapılacak unvan için istenilen
+asgari puanın yüzde 10'unu geçemez.
+
+Dekan, Enstitü/ Yüksekorul//Konservatuvar Müdürü                                           10
+Fakültelerde Bölüm Başkanı/Enstitülerde Anabilim Dalı Başkanı                               8
+Merkez Müdürü                                                                               8
+Dekan Yardımcısı, Enstitü/Yüksekokul/Konservatuar/Merkez Müdür
+Yardımcısı/Bölüm Başkanı Yardımcısı                                                        5
+O.2 Rektörlük komisyon veya ofis çalışmaları / yıl
+Akademik Teşvik Düzenleme, Denetleme ve İtiraz Komisyonu, Yabancı
+Uyruklu Öğretim Elemanı İnceleme ve Değerlendirme Komisyonu, Proje                         4
+Değerlendirme Komisyonu, Bilimsel Araştırma Projeleri Komisyonu, Kalite
+Komisyonu, Derecelendirme Komisyonu, Senato Eğitim Komisyonu,
+Sürdürebilirlik Ofisi (Komisyon Başkanlarının ve ofis koordinatörlerinin puanı iki
+ile çarpılır.)
+
+O.3 Kurul üyelikleri / yıl Fakülte /Enstitü Kurulu, Fakülte/Enstitü Yönetim Kurulu,
+Program Yürütme Kurulu                                                                     2
+
+O.4 Fakülte/Bölüm komisyon çalışmaları / yıl
+Eğitim, kalite ve akreditasyon, tanıtım ve halkla ilişkiler, staj, muafiyet ve intibak,
+ERASMUS, ÇAP ve yandal vb komisyonlar (Komisyon başkanlarının puanı iki ile                3
+çarpılır.)
+
+                 P – Kurumsal Düzeyde Akademik Faaliyetler
+P.1 Lisansüstü program koordinatörlüğü / yıl                                               3
+P.2 Çift diploma program koordinatörlüğü / yıl                                             3
+P.3 Öğrenci proje takımları danışmanlığı / yıl                                             3
+P.4 Uluslararası ve ulusal bilimsel toplantılarda ve yarışmalarda
+düzenleyici/seçici/bilim kurulu üyelik sayısı Kongre, sempozyum, seminer vb.
+bilimsel toplantıların düzenleme kurulu ve bilimsel seçici kuruluna katılım puanı          3
+(Kurul başkanlarının puanı iki ile çarpılır.)
+
+
+
+
+                                                                                                 9
+                                                     NİYET MEKTUBU
+
+
+    R.1 (Dr. Öğr. Üyesi ve Doçent kadrosu başvuruları için, en fazla 1000 kelime olup, isteğe bağlı olarak sunulur.)
+
+Puanlama tablosunda değinilemeyen diğer tüm faaliyetlerin detaylandırılabileceği kısımdır. Bu bölümde adayın yer
+verebileceği hususlar aşağıdaki başlıklar altında verilmiştir.
+
+                                             Araştırma ve Uluslararası İlişkiler Profili
+Bu bölümde aday mevcut yürütmekte olduğu araştırma fonlarını ve bu fonları almadaki rolünü, kamu, endüstri ve sektörel
+i ş birliklerini ve bunlara ait çıktıları, uluslararası ağlara katılımını ve aktif işbirliklerini, planlanan araştırma faaliyetlerini,
+vurgulamak istediği diğer bilimsel liderlik ve geliştirme faaliyetlerini açıklayabilir.
+
+                                              Yükseköğretimde Eğitici Profili
+Bu bölümde aday ge liş tird iği veya uyguladığı öğrenme yöntemlerini, uyguladığı pedagojik metrikleri, eğ it im yönetimi
+ve liderlik rollerini, ders ve tez çalışmaları düzeyinde öğrenme süreçlerinin araştırmayla ilişkisi üzerine deneyim ve
+değerlendirmelerini açıklayabilir.
+
+                                                      Liderlik Profili
+Bu bölümde aday araştırma grubu, bölüm veya biriminde aldığı liderlik görevlerindeki yaklaşımını; eşitlik, kapsayıcılık,
+kalite, çoğulculuk, çeşitlilik konusunda vurgulamak istediği katkıları açıklayabilir.
+
+
+
+
+                          R.2 (Profesör kadrosu başvuruları için, 1500-2000 kelime arası)
+
+ Puanlama tablosunda değinilemeyen, akademik ve uluslararası diğer deneyim ve takım çalışmalarının açıklandığı,
+ toplumsal fayda içeren diğer tüm faaliyetlerin detaylandırıldığı kısımdır. Bu bölümde adayın yer verebileceği hususlar
+ aşağıdaki başlıklar altında verilmiştir.
+
+                                             Araştırma ve Uluslararası İlişkiler Profili
+ Bu bölümde aday mevcut yürütmekte olduğu araştırma fonlarını ve bu fonları almadaki rolünü, kamu, endüstri ve sektörel
+ işbirliklerini ve bunlara ait çıktıları, uluslararası ağlara katılımını ve aktif işbirliklerini, planlanan araştırma faaliyetlerini,
+ vurgulamak istediği diğer bilimsel liderlik ve geliştirme faaliyetlerini açıklayabilir.
+
+                                             Yükseköğretimde Eğitici Profili
+ Bu bölümde aday geliştirdiği veya uyguladığı öğrenme yöntemlerini, uyguladığı pedagojik metrikleri, e ğ i t i m yönetimi ve
+ liderlik rollerini, ders ve tez çalışmaları düzeyinde öğrenme süreçlerinin araştırmayla ilişkisi üzerine deneyim ve
+ değerlendirmelerini açıklayabilir.
+
+                                                         Liderlik Profili
+ Bu bölümde aday araştırma grubu, bölüm veya biriminde aldığı liderlik görevlerindeki yaklaşımını; eşitlik, kapsayıcılık,
+ kalite, çoğulculuk, çeşitlilik konusunda vurgulamak istediği katkıları, çeşitli kurul veya konseylerde, mesleki veya sivil toplum
+ kuruluşlarında aldığı görevlerin oluşturduğu kazanımlar konusundaki değerlendirmelerini açıklayabilir.
+
+                                                    Toplumsal Katkısı
+ Adayın toplumsal fayda içeren çalışmalarının bulunması gereklidir. Bu bölümde adayın tüm faaliyetleriyle yapmış olduğu
+ toplumsal katkısını ortaya koyan ve akademik kadroya başvurduğu birime yapmayı planladığı katkıyı açıkladığı kısımdır.
+
+
+                                                                                                                                         10
+                                                                                                    TABLO 2. YÜKSELTME ve ATAMA İÇİN GEREKLİ KOŞULLAR
+                                                                                               Dr. Öğr. Üyesi                                Doçent                                             Profesör
+                                 Eser Puanı
+                                 (Birimlere göre eser türleri
+                                 Tablo 3’te; eser puanı sınır
+                                 değerleri -DÖSP, U1,U2, DSP ve    Tüm Birimler                 En az DÖSP                                    En az DSP                                          En az PSP
+                                 PSP-Tablo 4’te verilmiştir.)
+
+                                                                                                                                                                                                 En az 7 adet
+                                                                   Tüm Birimler                                                               En az 4 adet
+                                                                                                En az 2 adet                                                                                     (En az 3’ ü Doçent unvanı sonrası)
+                                                                   ( H, S, MF ve TMDK hariç)                                                  (Dr unvanı sonrası)
+
+                                                                   Hukuk Temel Alanı                                                                                                             En az 7 adet
+                                                                                                                                              En az 4 adet
+                                                                                                En az 2 adet                                  (Dr unvanı sonrası ve en az 2’si                   (En az Doçent unvanı sonrası ve en az 3’ü
+                                                                                                                                              A1/A2/A3/A5/A6/A11)                                A1/A2/A3/A5/A6/A11)
+
+                                                                                                                                                                                                 En az 7 adet
+                                                                                                En az 2 adet                                  En az 4 adet
+                                                                                                                                                                                                 (En az 3’ ü A1/A2/A3;
+                                                                                                                                              (En az 2’si A1/A2/A3;
+                                 Başlıca Eser                      Mimarlık Fakültesi           (En az 1’i A1/A2/A3;en fazla 1’i                                                                 en az 3’ ü Doçent unvanı sonrası
+                                                                                                C1/C3/G7a/G7b/ G7d/G7e)                       en az 2’si Dr unvanı sonrası
+                                 Adedi                                                                                                                                                           A1/A2/A3/C1/C3;
+                                                                                                                                              A1/A2/A3/C1/C3;
+
+
+
+
+ARAŞTIRMA FAALİYETLERİNE KATKI
+                                 (Birimlere göre başlıca eser                                                                                                                                    en fazla 2’si G7a/G7b/G7d/G7e)
+                                                                                                                                              en fazla 1’i G7a/G7b/G7d/G7e)
+                                 tanımıve türleri Tablo 5’te
+                                 verilmiştir.)                                                  En az 2 adet                                  En az 4 adet                                       En az 7 adet
+                                                                                                (En az 1’i A türü, biri L1/L2/L3/L4/L5/L6)    (En az 1’i A türü, biri L1/L2/L3/L4/L5/L6) türü    (En az 3’ ü Doçent unvanı sonrası ve en az 3’ ü A
+                                                                   Türk Musikisi
+                                                                                                türü ve C1/C2/C3/C4/C5/ C6/C7 türü)           ve C1/C2/C3/C4/C5/ C6/C7 türü (En az 2’si Dr       türü veya C1/C2/C3/C4/C5/C6/C7 veya
+                                                                   Devlet
+                                                                   Konservatuvarı                                                             unvanı sonrası A türü C1/C2/C3/C4/C5/C6/C7)        L1/L2/L3/L4/L5/L6 türü
+                                                                                                                                              türü, L1/L2/L3/L4/L5/L6 türü)
+
+                                                                                                En az 2 adet                                  En az 4 adet                                       En az 7 adet
+                                                                                                (En az 1’i A1/A2/A3/A5/A6/A7; en fazla 1’i
+                                                                                                                                              (En az 2’si A1/A2/A3/A5/A6/A7                      (En az 4’ü A1/A2/A3/A5/A6/A7
+                                                                                                C1/C3/C5)
+                                                                  Sosyoloji                                                                   en az 2’si Dr unvanı sonrası                       en az 2’si Doç. unvanı sonrası
+                                                                                                                                              A1/A2/A3/A5/A6/A7                                  A1/A2/A3/A5/A6/A7
+                                                                                                                                              en fazla 2’si C1/C3/C5)                            en fazla 3’ü C1/C3/C5)
+
+                                                                                                                                                                                                 En az 2 adet TR Dizin makalesi
+                                                                                                                                              En az 1 adet TR Dizin makalesi
+                                                                                                                                                                                                 (Dr unvanı sonrası)
+                                 Türkçe Yayın Adedi                Tüm Birimler                                                               (Yoksa, sağlanması gereken eser puanı
+                                                                                                -                                                                                                (Yoksa, sağlanması gereken eser puanısınır
+                                                                                                                                              sınır değerine 3 puan eklenir)
+                                                                                                                                                                                                 değerine 6 puan eklenir)
+                                                                                                                                                                                                 En az 2 adet tamamlanmış araştırma
+                                                                                                                                              En az 1 adet tamamlanmış araştırma projesinde
+                                                                                                                                                                                                 projesinde yürütücü veya uluslararası
+                                                                   Tüm Birimler                                                               araştırmacı veya yürütücü
+                                                                                                -                                                                                                projede araştırmacı
+                                                                   ( H, S ve TMDK hariç)                                                      (Dr unvanı sonrası)
+                                                                                                                                                                                                 (Dr unvanı sonrası)
+                                 Araştırma
+                                 Projesi Görevi                    Hukuk Temel Alanı,                                                         En az 1 adet araştırma projesinde araştırmacı      En az 1 adet araştırma projesinde yürütücü veya
+                                                                   Sosyoloji Bölümü ve                                                        veya yürütücü (Dr unvanı sonrası) (Yoksa,          uluslararası projede araştırmacı (Dr unvanı
+                                                                   TMDK                                                                       sağlanması gereken eser puanı sınır değerine       sonrası) (Yoksa, sağlanması gereken eser puanı
+                                                                                                                                              10 puan eklenir)                                   sınırına 20 puan eklenir)
+
+
+
+
+                                                                                                                                                                                                                                      11
+                                       Tüm Birimler
+                                       (H, S, Tekstil Teknolojileri ve                                                   Tamamlanmış en az 1 adet                           Tamamlanmış en az 3 adet
+                                       Tasarımı Fakültesi Moda            -
+                                                                                                                         (Yoksa 1 adet ek başlıca eser)
+                                       Tasarımı Anahtar Kelimesi ve
+                                       TMDK hariç)
+                    Lisansüstü Tez     Hukuk Temel Alanı,Sosyoloji
+                    Danışmanlığı       Bölümü, Tekstil Teknolojileri ve
+
+
+
+    EĞİTİME KATKI
+                                       Tasarımı Fakültesi Moda
+                                       Tasarımı Anahtar Kelimesi ve                                                      Tamamlanmış en az 1 adet                           Tamamlanmış en az 1 adet
+                                                                          -
+                                       TMDK                                                                               (Yoksa 1 adet ek başlıca eser)                     (Yoksa 1 adet ek başlıca eser)
+
+
+
+                                                                                                                                                                            En az 1 adet Doçent atamasında
+                                                                                                                         En az 1 adet K2/K3/K4/K5/K6/K7/K8
+                                                                                                                                                                            sayılmamış K2/K3/K4/K5/K6/K7/K8
+                    Eğitim Faaliyeti   Mimarlık Fakültesi                 -                                              (Yoksa 1 adet ek A1/A2/A3 veya C1/C3
+                                                                                                                                                                            (Yoksa 1 adet ek A1/A2/A3 veya C1/C3 türü
+                                                                                                                         türü başlıca eser)
+                                                                                                                                                                            başlıca eser)
+
+                                                                                                                                                                            En az 1 adet
+                                                                                                                         En az 1 adet
+                                                                                                                                                                            Yukarıda başlıca esere veya Doçent atamasında
+                                                                                                                         Yukarıda başlıca esere sayılmamış
+                                                                                                                                                                            sayılmamış G7a/G7b/G7d/G7e veya G7c/G7f
+                                                                                                                         G7a/G7b/G7d/G7e veya G7c/G7f veya
+                                                                                                                                                                            veya N1/N2/N3/N4 veya E1/E2/E3
+
+
+UYGULAMA ALANI VE
+                                       Mimarlık Fakültesi                 -                                              N1/N2/N3/N4 veya E1/E2/E3
+                                                                                                                                                                            (Yoksa 1 adet ek A1/A2/A3/C1/C3 başlıca
+                                                                                                                         (Yoksa, 1 adet ek A1/A2/A3/C1/C3                   eser)
+                                                                                                                         başlıca eser)
+
+
+
+
+   SANATA KATKI
+                                                                                                                                                                            En az 4 adet M1/M2/M3/M4/M5/M6
+                                       Tekstil Teknolojileri ve                                                          En az 3 adet                                       (En az biri doçent unvanı sonrası)
+                                       Tasarımı Fakültesi Moda
+                                                                                                                         M1/M2/M3/M4/M5/6
+                                       Tasarımı Anahtar Kelimesi
+
+
+
+ NİYET
+                                       Tüm Birimler                       R1                                             R1                                                 R2
+MEKTUBU
+
+                                                                          Doktor öğretim üyesi adayı, yüksek lisans veya doktora çalışmalarından en az birini yurtdışında tamamlamışsa, uluslararası deneyim koşulunu
+                                                                          sağlamış olarak kabul edilir.
+ULUSLARARASI                           Tüm Birimler                       Tüm birimlere ( Hukuk Temel Alanı, Tekstil Teknolojileri ve Tasarımı Fakültesi Moda Tasarımı Anahtar Kelimesi ve Türk Musikisi Devlet Konservatuarı
+                                                                          hariç) ilk kez yapılacak doktor öğretim üyesi atamalarında, aday lisansüstü çalışmalarını yurtiçinde tamamlamış ise lisansüstü çalışmaları sırasında
+                                       (H ve TMDK hariç)
+                                                                          veya sonrasında en az bir yıllık süreyi yurtdışı eğitim/araştırma kurum ve kuruluşlarında veya doktora sonrasında en az iki yıllık süreyi
+   DENEYİM
+                                                                          yurtiçi eğitim/araştırma kurum veya kuruluşlarında araştırmacı olarak geçirmiş olmalıdır. Doçent ve profesör atamalarında bu şart aranmaz.
+
+
+
+
+                                                                                                                                                                                                                       12
+                                     Doktor Öğretim Üyesi için 2 adet B1 (Sözlü sunum ve kendi adına düzenlenmiş katılım belgesi ile), Doçentlik için Dr. unvanını aldıktan sonra 3 adet
+                                     B1 (Sözlü sunum ve kendi adına düzenlenmiş katılım belgesi ile), Profesörlük için doçentlik sonrası 4 adet B1 (Sözlü sunum ve kendi adına
+                 Hukuk Temel Alanı   düzenlenmiş katılım belgesi ile) sunması gerekir.
+
+                                     Doktor öğretim üyesi kadrolarına yapılacak atamalarda adayın, İngilizce olarak Yabancı Dil Sınavı’ndan (YDS), Üniversitelerarası Kurul Yabancı Dil
+
+
+
+YABANCI DİL
+                                     Sınavı’ndan (ÜDS), Kamu Personeli Yabancı Dil Sınavı’ndan (KPDS) veya Yükseköğretim Kurumları Yabancı Dil (YÖKDİL) Sınavı’ndan 65 (altmış beş)
+                                     puan almış olmak veya bu puanlara eşdeğerliği Ölçme, Seçme ve Yerleştirme Merkezi tarafından kabul edilen yabancı dil sınavlarından belirlenen
+                 Tüm Birimler        puanı almış olmak.
+
+
+
+
+   Toplam Puan   Tüm Birimler                                    En az 60 puan                                           En az 250 puan                         En az 500 puan
+
+
+
+
+                                                                                                                                                                                   13
+                                                    TABLO 3. ESER PUANI TANIMI VE KAPSAMINA GİREN ESER TÜRLERİ
+Tanım                                                            Birim                                                           Eser Türü
+Eser puanı, adayın başvurduğu kadroya yükseltilmesi, atanması    Tüm Birimler                                                      A1/A2/A3
+veya doktor öğretim üyesinin görev süresinin uzatılması için     (Sosyoloji Bölümü, Mimarlık Fakültesi ve Tekstil Teknolojileri ve
+birimine göre belirlenmiş türdeki eserlerinin Tablo 1’e dayalı   Tasarımı Fakültesi Moda Tasarımı Anahtar Kelimesi, Türk
+hesaplanmış puanıdır.                                            Musikisi Devlet Konservatuarı hariç)
+Adayın eser puanı, Tablo 4’te tüm kadrolara ait birimler için
+eser puanı sınır değeri olarak belirlenen sınırın üzerinde                                                                       A1/A2/A3/A4/A5/A6/A7/A8/A9/A10/A11, B1/B2,
+olmalıdır.                                                       Hukuk Temel Alanı, Sosyoloji Bölümü
+                                                                                                                                 C1/C2/C3/C4/C5/C6/C7/C8
+Hukuk Temel Alanı, Sosyoloji Bölümü için A1/A2/A3 türü
+yayınların puanları ‘2’ ile çarpılır.                            Mimarlık Fakültesi                                              A1/A2/A3/A4/A5/A6/A9,
+                                                                                                                                 B1,
+                                                                                                                                 C1/C3,
+                                                                                                                                 G7a/G7b/G7d/G7e
+                                                                 Tekstil Teknolojileri ve Tasarımı Fakültesi Moda Temel          Doktor Öğretim Üyesi için:
+                                                                 Alanı                                                           A1/A2/A3, B1,
+                                                                                                                                 C1/C2/C3/C4/C5/C6/C7,
+                                                                                                                                 M1/M2/M3/M4/M5/M6
+
+                                                                                                                                 Doçent/Profesör için:
+                                                                                                                                 A1/A2/A3, B1/B2,
+                                                                                                                                 C1/C3/C5,
+                                                                                                                                 M1/M2/M3/M4/M5/M6
+                                                                 Türk Musikisi Devlet Konservatuarı                              A1/A2/A3/A4/A5/A6/A7/A8/A11,
+                                                                                                                                 C1/C2/C3/C4/C5/C6/C7,
+                                                                                                                                 L1/L2/L3/L4/L5/L6
+
+
+
+
+                                                                                                                                                                              14
+      TABLO 4- BİRİMLER İÇİN SAĞLANMASI GEREKEN PUAN SINIR DEĞERLERİ
+
+
+
+                                                                Puan Sınır Değerleri
+
+
+                                                      Doktor        Doktor         Doçent      Profesör
+                                                      Öğretim       Öğretim        Atama        Atama
+                           Birimler                    Üyesi     Üyesi Görev         Eser        Eser
+                                                      Atama          Süresi         Sınır        Sınır
+                                                       Eser      Uzatma için        Puanı       Puanı
+                                                       Sınır      Eser Puanı
+                                                      Puanı      Sınır Değerive
+                                                                    Toplam
+                                                      (DÖSP)       Puan Sınır          (DSP)    (PSP)
+                                                                     Değeri
+                                                                   (U1 / U2)
+Bilgisayar ve Bilişim Fakültesi
+Bilgisayar Mühendisliği Bölümü                          30           15/60              70      110
+Yapay Zeka ve Veri Mühendisliği Bölümü                  30           15/60              70      110
+Denizcilik Fakültesi
+Deniz Ulaştırma ve İşletme Mühendisliği Bölümü          30           15/60              70      110
+Gemi Makinaları İşletme Mühendisliği Bölümü             30           15/60              70      110
+Temel Bilimler Bölümü                                   30           15/60              70      110
+Elektrik-Elektronik Fakültesi
+Elektrik Mühendisliği Bölümü                            30           15/60              70      110
+Elektronik ve Haberleşme Mühendisliği Bölümü            30           15/60              70      110
+Kontrol ve Otomasyon Mühendisliği Bölümü                30           15/60              70      110
+Fen – Edebiyat Fakültesi
+Fizik Mühendisliği Bölümü                               30           15/60              70      110
+Kimya Bölümü                                            30           15/60              70      110
+Matematik Bölümü                                        30           15/60              70      110
+Moleküler Biyoloji ve Genetik Bölümü                    30           15/60              70      110
+Sosyoloji Bölümü                                        20           10/50              50       90
+Gemi İnşaatı ve Deniz Bilimleri Fakültesi
+Gemi ve Deniz Teknolojisi Mühendisliği Bölümü           30           15/60              70      110
+Gemi İnşaatı ve Gemi Makinaları Mühendisliği Bölümü     30           15/60              70      110
+İnşaat Fakültesi
+İnşaat Mühendisliği Bölümü                              30           15/60              70      110
+Geomatik Mühendisliği Bölümü                            30           15/60              70      110
+Çevre Mühendisliği Bölümü                               30           15/60              70      110
+İşletme Fakültesi
+Endüstri Mühendisliği Bölümü                            30           15/60              70      110
+İşletme Mühendisliği Bölümü                             30           15/60              70      110
+Ekonomi Bölümü                                          30           15/60              70      110
+Kimya ve Metalurji Fakültesi
+Gıda Mühendisliği Bölümü                                30           15/60              80      120
+Kimya Mühendisliği Bölümü                               40           15/60              80      120
+Metalurji ve Malzeme Mühendisliği Bölümü                30           15/60              80      120
+Maden Fakültesi
+Cevher Hazırlama Mühendisliği Bölümü                    30           15/60              70      110
+Maden Mühendisliği Bölümü                               30           15/60              70      110
+Petrol ve Doğal Gaz Mühendisliği Bölümü                 30           15/60              70      110
+Jeoloji Mühendisliği Bölümü                             30           15/60              70      110
+Jeofizik Mühendisliği Bölümü                            30           15/60              70      110
+Makina Fakültesi
+Makina Mühendisliği Bölümü                              30           15/60              70      110
+Mimarlık Fakültesi
+Mimarlık Bölümü                                         20           10/50              50       90
+Şehir ve Bölge Planlama Bölümü                          20           10/50              50       90
+
+
+                                                                                                        15
+Endüstriyel Tasarım Bölümü                   20   10/50   50   90
+İç Mimarlık Bölümü                           20   10/50   50   90
+Peyzaj Mimarlığı Bölümü                      20   10/50   50   90
+Tekstil Teknolojileri ve Tasarım Fakültesi
+Tekstil Mühendisliği Bölümü                  30   15/60   70   110
+(Moda Temel Alanı hariç)
+Moda Temel Alanı                             20   10/50   50   90
+Uçak ve Uzay Fakültesi
+Uçak Mühendisliği Bölümü                     30   15/60   70   110
+Uzay Mühendisliği Bölümü                     30   15/60   70   110
+Meteoroloji Mühendisliği Bölümü              30   15/60   70   110
+Konservatuvar
+Müzik Teorisi Bölümü                         30   15/60   70   110
+Kompozisyon                                  30   15/60   70   110
+Türk Halk Oyunları Bölümü                    30   15/60   70   110
+Çalgı Eğitimi Bölümü                         30   15/60   70   110
+Müzik Teknolojisi Bölümü                     30   15/60   70   110
+Ses Eğitimi Bölümü                           30   15/60   70   110
+Müzikoloji Bölümü                            30   15/60   70   110
+Avrasya Yer Bilimleri Enstitüsü              30   15/60   70   110
+Afet Yönetim Enstitüsü                       30   15/60   70   110
+Bilişim Enstitüsü                            30   15/60   70   110
+Enerji Enstitüsü                             30   15/60   70   110
+Havacılık Enstitüsü                          30   15/60   70   110
+Atatürk İlkeleri ve İnkılap Tarihi Bölümü    20   10/50   50   90
+
+
+
+
+                                                                     16
+                                   TABLO 5. BAŞLICA ESER TANIMI VE TÜRLERİ
+
+Tanım                                       Birim                                          Eser Türü
+İlgiili birim için belirlenmmiş eser        Tüm Birimler
+türünde olup, yayınlar için                 ( Hukuk Temel Alanı, Denizcilik
+aşağıdaki koşullardan en az birini          Fakültesii, Fen Edebiyat Fakültesi
+sağlayan yayınlanmış eserdir:               Matematik Temel Alanı,
+                                            İşletme Fakültesi, Sosyoloji Bölümü,
+Doktor Öğretim Üyesi kadrosu                Mimarlık Fakültesi, Tekstil Teknolojileri ve   A1/A2
+başvurusu için:                             Tasarımı Moda Tasarımı Anahtar
+    1- Tek yazarlı,                         Kelimesi, Türk Musikisi Devlet
+    2- Adayın kendi lisansüstü              Konservatuarı hariç)
+         tezleri veya doktora
+         sonrası çalışmalarından
+         çıkmış olup ilk ve/veya            Hukuk Temel Alanı                              A1/A2/A3/A5/A6/A11,
+         sorumlu yazar olunan,                                                             C1/C2/C3/C5
+    3- Tez danışmanlığını yaptığı           Denizcilik Fakültesi, Fen Edebiyat
+         lisansüstü tezlerinden             Fakültesi Matematik Temel Alanı,               A1/A2/A3
+         üretilmiş.                         İşletme Fakültesi
+    4- Araştırmacı olduğu veya                                                             A1/A2/A3/A5/A6/A7
+                                            Sosyoloji Bölümü
+         yürütücülüğünü yaptığı                                                            C1/C3/C5
+         bilimsel araştırma
+                                                                                        A1/A2/A3, C1/C3,
+         projesinden üretilmiş olup ilk     Mimarlık Fakültesi                          G7a/G7b/G7d/G7e
+         ve/veya sorumlu yazar
+                                            Tekstil Teknolojileri ve Tasarımı Fakültesi A1/A2/A3, C1/C2/C3/C4,
+         olunan.
+                                            Moda Tasarımı Anahtar Kelimesi              M1/M2/M3/M4/M5/M6
+                                                                                        (C türlerinde tek veya ilk veya
+                                                                                        sorumlu yazar olmak şartıyla)
+
+
+Doçent ve Profesör kadrosu
+başvurusu için:
+                                                                                           Tüm dallar (Müzikoloji ve Müzik
+                                                                                           Teorisi Anabilim Dalları hariç):
+   1- Tek yazarlı,                                                                         A1/A2/A3/A4/A5/A6/A7/A8/A11,
+   2- Tez danışmanlığını yaptığı                                                           C1/C2/C3/C4/C6/C7/C8;
+      lisansüstü tezlerinden üretilmiş,                                                    L1/L2/L3/L4/L5/L6
+   3- Araştırmacı olduğu veya               Türk Musikisi Devlet Konservatuarı
+     yürütücülüğünü yaptığı bilimsel                                                       Müzikoloji ve Müzik Teorisi
+     araştırma projesinden üretilmiş olup
+     ilk ve/veya sorumlu yazar olunan                                                      Anabilim Dalları:
+                                                                                           A1/A2/A3/A4/A5/A6/A7/A8/A11,
+                                                                                           C1/C2/C3/C4/C5/C6/C7
+
+
+
+
+                                                                                                                              17
+
+--- PDF (kalite 0.78): https://pdb.itu.edu.tr/docs/librariesprovider175/default-document-library/it%C3%BC-akademik-y%C3%BCkseltme-ve-atama-%C3%B6l%C3%A7%C3%BCtlerine-ili%C5%9Fkin-senato-esaslar%C4%B1-(2022)-tablo-1-f--ara%C5%9Ft%C4%B1rma-projeleric022724bceeb6433bf21ff0000f8c30d.pdf?sfvrsn=0
+bs 2 Ep) İf YıL
+İSTANBUL TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ
+Sayı .E-43395780-050.06.04-1477914 02.12.2024
+Konu O :"İTÜ Akademik Yükseltme ve Atama
+Ölçütleri İle İlgili Senato Esasları
+(2022)" F-Araştırma Projeleri
+DAĞITIM YERLERİNE
+Üniversitemiz Senatosunun 25.01 .2024 tarihli ve 853 sayılı toplantısında onaylanan "İTÜ
+Akademik Yükseltme ve Atama Ölçütleri İle İlgili Senato Esasları (2022)" Tablo 1. F-Araştırma Projeleri
+başlığı altındaki “Senatonun onayladığı projeler”e ilişkin liste, Üniversite Senatosunun 26.11.2024
+tarihli, 869 sayılı toplantısında görüşülmüş ve alınan kararın bir örneği ekte gönderilmiştir.
+Bilgilerinizi ve gereğini rica ederim.
+Prof. Dr. Hasan MANDAL
+Rektör
+Ek:
+1- Senato Karar Örneği ve Eki (2 Sayfa)
+2- Dağıtım Listesi (22 Muhatap)
+Bu belge güvenli elektronik imza ile imzalanmıştır.
+Belge Doğrulama Kodu: O*RZPMYWM4 Belge Doğrulama Adresi: https://www.turkiye.gov.tr/istanbul-teknik-universitesi-ebys
+Kep Adresi: itu@hs01.kep.tr Bilgi İçin: Muhammed Ali Yağmur o SEİR
+Telefon No: 90-212-2853995-3995 o Kiye
+e-Posta: yagmural@itu.edu.tr Ce
+1477914
+SED
+ISTANBUL TEKNIK UNIVERSITESI
+UNIVERSITE SENATOSU
+KARAR ORNEGI
+TOPLANTI TARIHI: 26.11.2024
+TOPLANTI SAYISI :869
+Madde Sa- Universitemiz Senatosunun 25.01.2024 tarihli ve 853 sayılı toplantısında onaylanan
+"İTÜ Akademik Yükseltme ve Atama Ölçütleri İle İlgili Senato Esasları (2022)" Tablo 1.
+F-Araştırma Projeleri başlığı altındaki “Senatonun onayladığı projeler”e ilişkin liste yeniden
+görüşüldü ve ekteki şekliyle uygun olduğuna karar verildi.
+Ek: Liste (1 Sayfa)
+Asli gibidir
+Dr.Öğr.Üyesi Ümit KARADOĞAN
+Genel Sekreter
+26/11/2024 tarih ve 869 Sayılı Üniversite Senatosu kararı ekidir.
+İTÜ Akademik Yükseltme ve Atama Ölçütlerine İlişkin Senato Esasları (2022) Tablo 1.
+F- Araştırma Projeleri (*)
+Ulusal Projeler
+> TÜBİTAK Araştırma Destek Programları Başkanlığınca Yürütülen Tüm Projeler (**)
+(**) 1002 Hızlı Destek Projeleri bu Senato karar tarihinden itibaren 2 yıl süre ile geçerli olacaktır.
+Kamu Projeleri
+> TENMAK Projeleri
+> TÜSEB Projeleri
+Uluslararası Projeler
+# 7. Çerçeve Programı (7.ÇP) Projeleri,
+> British Academy Projeleri,
+> British Council Projeleri,
+> COST Programı Projeleri,
+> Dijital Avrupa Programı (Digital Europe “DIGITAL”) Projeleri,
+> ERA-NET Programı,
+> PRIMA Programı Projeleri,
+> Erasmust Programı Projeleri,
+> EUREKA Programı,
+> Avrupa Meteorolojik Uyduları İşletme Teşkilatı (European Organisation for the Exploitation
+of Meteorological Satellites “EUMETSAT”) Programı Projeleri,
+> Ufuk 2020 (Horizon 2020) Programı Projeleri,
+> Ufuk Avrupa (Horizon Europe) Programı Projeleri,
+> — Katılım Öncesi Yardım Aracı (Instrument for Pre-accession Assistance “IPA”) Programı
+Projeleri. ği
+> Uluslararası Denizcilik Üniversiteleri Birliği (International Association of Maritime
+Universities “LAMU”) Projeleri,
+> Uluslararası Atom Enerjisi Ajansı (International Atomic Energy Agency “IAEA”) Projeleri,
+> Karadeniz Havzasında Sınır Ötesi İş Birliği Programı (Interreg NEXT Black Sea Basin
+“Interreg VI-B”) Projeleri,
+> Newton Programı Projeleri,
+> Kuzey Atlantik Antlaşması Örgütü (North Atlantic Treaty Organization “NATO”) Projeleri,
+> TÜBİTAK İkili ve Çoklu İş Birliği Programları,
+> Birleşmiş Milletler Eğitim, Bilim ve Kültür Örgütü (UNESCO) Projeleri,
+> Birleşmiş Milletler (United Nations “UN”) Projeleri
+(9 Not: Burada belirtilmeyen projeler için karar verme yetkisi Üniversite Senatosunda olup,
+kabul edilen proje bilgileri dönemsel olarak güncellenebilecektir.
+
+--- PDF (kalite 1.0): https://pdb.itu.edu.tr/docs/librariesprovider175/default-document-library/proje-de%C4%9Ferlendirme-ba%C5%9Fvurusunda-istenecek-bilgi-ve-belgelerce22724bceeb6433bf21ff0000f8c30d.pdf?sfvrsn=0
+İTÜ Akademik Yükseltme ve Atama Ölçütleri Kapsamında Proje Değerlendirme Başvurusu
+        için İstenen Bilgi ve Belgeler
+
+
+1. Aynı proje için Yürütücü ve Araştırmacılar başvurularını ayrı ayrı yapmalıdır.
+2. Başvuru formu doldurulmalıdır.
+3. Projenin (özgünlüğünü gösteren) çıktılarının ispat edilmesi için proje kapanış yazısı, sonuç raporu
+    (ticari gizliyse ticari gizli olduğuna dair şirketten yazı eklenmesi) ve varsa yayın, bildiri, kitap, kitap
+    bölümü, patent, faydalı model vb. sunulmalıdır.
+4. Başvuranın projedeki rolü/rolleri ve katkısı somut bir şekilde açıklanmalıdır. Eğer Araştırmacı ise,
+    Yürütücü veya Destekleyen Kuruluştan alınacak yazı sunulmalıdır.
+5. Proje personelinin görevlendirilme yazıları (varsa) eklenmelidir.
+6. Süresi 6 ay’dan daha kısa olan projelerde, projenin süresiyle ilgili gerekçe sunulmalıdır.
+7. Proje bütçesinin proje kapsamıyla uyumluluğuna ilişkin açıklama yapılmalıdır.
+8. Proje çalışanı, “Yürütücü/ Araştırmacı/ Bursiyer /Doktora Sonrası Araştırmacı” olarak projedeki
+    pozisyonunu belirtmelidir.
+9. Özel sektör tarafından desteklenen projelerde destek veren kuruluş ile başvuran kişi arasındaki
+   çıkar ilişkisi belirtilmelidir.
+
+
+Not: 1-Başvurular bağlı olduğunuz birim üzerinden Rektörlüğe sunulmalıdır.
+     2-Akademik Kadro ilan başvurularında Senato Kararının başvuru dosyasına eklenmesi
+     gerekmektedir. Süreçle alakalı sorumluluk başvurana aittir.
