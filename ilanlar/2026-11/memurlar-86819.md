@@ -10,7 +10,7 @@
 - son_basvuru_iso: 2026-11-10
 - kategori: ler
 - kaynak_notu: Resmi gazete
-- ocr_kalite: atlandi
+- ocr_kalite: dusuk
 - gorseller: https://ilan.memurlar.net/common/job/images/86819/izmir-bergama-belediyesi-4-memur-alacak.jpg https://ilan.memurlar.net/common/job/advert/documents/86819/6_000001.jpg
 - il: İzmir
 - tur: kamu
@@ -88,3 +88,152 @@ d) Sınav Kurulu; Sınav sonunda personel alımı için ilana çıktığı kadro
 e) Başvuru ve işlemler sırasında gerçeğe aykırı beyanda bulunduğu veya herhangi bir şekilde gerçeği sakladığı tespit edilenlerin sınavları geçersiz sayılır ve bunların atamaları yapılmaz. Bu gibi durumları tespit edilenlerin atamaları yapılmış olsa dahi atamaları iptal edilir. Bu kişiler hiçbir hak ve talep edemezler ve haklarında Cumhuriyet Başsavcılığına suç duyurusunda bulunulacaktır.
 f) Sınav sonuçlarına, başarı listesinin belediyenin internet adresinde ilanından itibaren yedi gün içinde yazılı olarak itiraz edilebilir. İtirazlar, sınav kurulu tarafından yedi gün içerisinde sonuçlandırılır ve ilgiliye yazılı olarak bilgi verilir.
 İlan olunur. 11071/1-1
+
+## Ekler (görsel/PDF metni)
+
+--- GÖRSEL (OCR, kalite 0.18): https://ilan.memurlar.net/common/job/images/86819/izmir-bergama-belediyesi-4-memur-alacak.jpg
+! DE İM ee Oe
+Ti lly : gg gr I
+Aly
+
+wi .k Uy 1 BERGAMA İğ 1 fy | gi
+
+: , a i BELEDIYES! fl gi |
+~ 5 | İbi, = 57 ¥ = =
+
+Lh |? BS a ai e e Te“
+> >
+
+--- GÖRSEL (OCR, kalite 0.78): https://ilan.memurlar.net/common/job/advert/documents/86819/6_000001.jpg
+. KPSS | KPSS
+Sira Kadro Hizmet Kadro Kadro ae an
+i . Niteligi Cmsiyeti | Puan | Taban
+No Unvanı Sınıfı Derecesi | Adedi Ni
+Türü Puanı
+Lisans düzeyinde
+eğitim veren
+kurumların E
+: ekonomi, iktisat, Kadin/ maz
+1 Memur GIH 7 2, ; P3 80
+maliye Erkek
+_ Puan
+bölümlerinin
+birinden mezun
+olmak
+Lisans düzeyinde
+eğitim veren
+kurumların
+uluslararası E
+naz
+Evlendirme . ilişkiler, maliye, Kadın/
+2 GIH 2 lye P3 80
+Memuru halkla ilişkiler ve Erkek
+Puan
+tanıtım
+bölümlerinin
+birinden mezun
+olmak
+
+--- PDF (kalite 1.0): https://www.memurlar.net/global/doc/kvkk-veri-sahibi-basvuru-formu.pdf
+6698 SAYILI KİŞİSEL VERİLERİN KORUNMASI HAKKINDA KANUN
+                                        KAPSAMINDA
+                           VERİ SORUMLUSUNA BAŞVURU FORMU
+
+
+GENEL AÇIKLAMALAR
+6698 sayılı Kişisel Verilerin Korunması Kanunu’nda (“KVKK”) ilgili kişi olarak
+tanımlanan kişisel veri sahiplerine, KVKK’nın 11inci maddesinde kişisel verilerinin
+işlenmesine ilişkin belirli haklar tanınmıştır. KVKK’nın 13. maddesinin 1.fıkrası
+uyarınca; veri sorumlusu olan şirketimize bu haklara ilişkin olarak yapılacak
+başvuruların;
+ Kimlik teyidini sağlayacak bir belge ile birlikte ıslak imzalı başvuru formunun elden,
+veya noter aracılığı ile,
+ 5070 sayılı Elektronik İmza Kanunu kapsamında düzenlenen güvenli elektronik imza
+ile imzalanarak,
+ Size ait olduğu önceden tarafımızca doğrulanmış veya sistemimize kayıtlı olan e-mail
+adresiniz kullanılarak,
+ Kişisel Verileri Koruma Kurulu tarafından öngörülen bir yöntemin izlenmesi
+usullerinden biri ile tarafımıza iletilmesi gerekmektedir.
+ Başvuru Yöntemi            Başvurunun         Yapılacağı Dikkat Edilecekler
+                            Adres
+ Kimlik        tespitini
+ sağlayacak          bir    Sakarya Mh. Hamamarkası sk. Şirkete temsile yetkili kişilere
+ belge     ile    ıslak     No:32 Altındağ/ANKARA       teslim edilmelidir.
+ imzalı        başvuru
+ formunun        elden
+ teslimi
+ Kimlik        tespitini
+ sağlayacak          bir    Sakarya Mh. Hamamarkası sk. Gönderinin üzerine “Kişisel
+ belge     ile    ıslak     No:32 Altındağ/ANKARA       Verilerin Korunması Kanunu
+ imzalı        başvuru                                  Bilgi Talebi” yazılacaktır
+ formunun         noter
+ aracılığıyla posta
+ yoluyla teslimi
+                                                           Başvurunuzun geçerli kabul
+ Elektronik      posta                                     edilebilmesi için e-posta
+ yoluyla                    mnmedya@hs01.kep.tr            adresinizin tarafımıza
+                                                           önceden bildirilmiş olması
+                                                           veya sistemimizde zaten
+                                                           kayıtlı olması gerekir.
+Şirketimize iletilmiş olan başvurularınız KVKK’nın 13. maddesinin 2. fıkrası gereğince,
+talebinizin niteliğine göre talebinizin bizlere ulaştığı tarihten itibaren “en kısa sürede ve
+en geç 30 gün içinde” yanıtlandırılacaktır. Yanıtlarımız KVKK’nın 13. maddesi hükmü
+gereğince yazılı veya elektronik ortamdan tarafınıza ulaştırılacaktır.
+   1. Başvuru Sahibi İletişim Bilgileri:
+
+        Adı Soyadı:
+        T.C. Kimlik No:
+        Telefon No:
+        E-Posta Adresi:
+        Tebligat Adresi:
+
+
+
+   2. Şirketimiz ile olan ilişkiniz:
+
+                              Çalıştığınız Dönem ve Biriminiz:
+        ( ) Çalışan
+
+                              Satış Faturası Bilgileriniz:
+        ( ) Müşteri
+
+        ( ) Tedarikçi / Şirket adı ve Unvanınız:
+        Hizmet Veren
+
+                              Ziyaret Zamanınız ve Görüştüğünüz Birim:
+        (   ) Ziyaretçi
+
+                              Açıklayınız:
+        (   ) Diğer
+
+
+
+
+  3. Lütfen KVKK kapsamındaki talebinizi detaylı olarak belirtiniz:
+3. Lütfen başvurunuza vereceğimiz yanıtın tarafınıza bildirilme yöntemini
+   seçiniz:
+
+   ( ) Tebligat adresime gönderilmesini istiyorum
+
+   ( ) E-posta adresime gönderilmesini istiyorum.
+
+   ( ) KEP adresime gönderilmesini istiyorum.
+
+
+   İşbu başvuru formu, Şirketimiz ile olan ilişkinizi tespit ederek, varsa, Şirketimiz
+   tarafından işlenen kişisel verilerinizi eksiksiz olarak, ilgili başvurunuza doğru ve
+   kanuni süresinde cevap verilebilmesi için tanzim edilmiştir. Hukuka aykırı ve
+   haksız bir şekilde veri paylaşımından kaynaklanabilecek hukuki risklerin
+   bertaraf edilmesi ve özellikle kişisel verilerinizin güvenliğinin sağlanması
+   amacıyla, kimlik ve yetki tespiti için Şirketimiz ek evrak (kimlik, ehliyet gibi.) talep
+   etme hakkını saklı tutar. Form kapsamında iletmekte olduğunuz taleplerinize
+   ilişkin bilgilerin doğru ve güncel olmaması ya da yetkisiz bir başvuru yapılması
+   halinde Şirketimiz, söz konusu yanlış bilgi ya da yetkisiz başvuru kaynaklı
+   taleplerden dolayı mesuliyet kabul etmemektedir.
+
+   Başvuruda Bulunan İlgili Kişi:
+   (Kişisel Veri Sahibi)
+
+   Başvuru Tarihi :
+
+   İmza :
