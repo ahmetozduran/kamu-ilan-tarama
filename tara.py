@@ -518,7 +518,7 @@ def bitis_tarihleri(metin):
     return sorted(bulunan)
 
 
-def son_tarihleri_duzelt():
+def son_tarihleri_duzelt(durum=None):
     """Kaynağın verdiği son başvuru tarihi (ör. memurlar.net başlığı) ilan metnindeki bitiş tarihinden
     ERKENSE metindeki tarihi esas alır. Örnek: Sağlık Bakanlığı 35 müfettiş yardımcısı — başlık
     '12 Aralık', metin 'başvurular 21 Aralık'ta başlayıp 31 Aralık'ta sona erecektir'. Erken tarih
@@ -545,6 +545,12 @@ def son_tarihleri_duzelt():
             k["son_basvuru_kaynak_tarihi"] = sb
             k["son_basvuru_iso"] = adaylar[-1]
             degisen += 1
+            # Kapanmış sanıldığı için tablo OCR'ı atlanmışsa yeniden okunsun
+            if (durum is not None and k.get("kaynak") == "memurlar" and k.get("ocr_kalite") == "atlandi"
+                    and k.get("tur") != "isci" and adaylar[-1] >= bugun().isoformat() and k.get("ilan_no")):
+                kuyruk = durum.setdefault("ocr_bekleyen", [])
+                if k["ilan_no"] not in kuyruk:
+                    kuyruk.append(k["ilan_no"])
             log(f"[tarih] {k.get('baslik', '')[:60]}: {sb} -> {adaylar[-1]} (ilan metninden)")
     with open(INDEX_DOSYASI, "w", encoding="utf-8") as f:
         for k in satirlar:
@@ -832,6 +838,12 @@ def memurlar_tek(n):
     tam = temiz_metin(BeautifulSoup(r.text, "html.parser"))
     metin = temiz_metin(ana_icerik(BeautifulSoup(r.text, "html.parser")))
     sb_on = tarih_iso(bul(r"Son Ba[şs]vuru(?: Tarihi)?\s*:?\s*([0-9]{1,2}[\s./]+\w+[\s./]+[0-9]{4})", tam))
+    # memurlar.net başlık tarihi bazen yanlış (ör. Gündoğmuş Bld.: başlık 19 Kasım, metin 21.12–05.01):
+    # metinde daha geç bir başvuru bitişi varsa ilan kapanmış sayılmaz
+    if sb_on:
+        gec = [t for t in bitis_tarihleri(metin) if t > sb_on]
+        if gec:
+            sb_on = gec[-1]
     # Hız: başvurusu kapanmış ya da işçi ilanında tablo OCR'ı gerekmez (görsel adresleri yine kaydedilir)
     ocr_gerek = not ((sb_on and sb_on < bugun().isoformat()) or tur_bul(baslik) == "isci")
     # Görseller memurlar.net'te ilan numarasını içeren yollarda durur
@@ -860,6 +872,50 @@ def memurlar_tek(n):
     }
     kaydet(ad, n, r.url, baslik, metin, ek, meta)
     return True
+
+
+def memurlar_yeniden_ocr(durum):
+    """Başvurusu kapanmış sanılıp tablo OCR'ı atlanmış, sonradan açık olduğu anlaşılan memurlar ilanlarının
+    görsellerini okur; mevcut dosyaya Ekler bölümünü yazar ve index'teki ocr_kalite'yi günceller."""
+    ad = "memurlar"
+    kuyruk = list(durum.get("ocr_bekleyen", []))
+    if not kuyruk:
+        return
+    with open(INDEX_DOSYASI, encoding="utf-8") as f:
+        satirlar = [json.loads(x) for x in f if x.strip()]
+    bitti = []
+    for n in kuyruk:
+        if sure_bitti(MEMURLAR_PAY + 0.05):
+            break
+        r = getir(f"https://ilan.memurlar.net/ilan/{n}/", ad)
+        if r is None or r.status_code != 200:
+            continue
+        ek, kalite, gorseller = ekleri_coz(BeautifulSoup(r.text, "html.parser"), r.url, ad,
+                                           anahtar=f"/{n}/", gorsel=True, pdf=True)
+        if not gorseller:
+            r2 = getir(r.url.split("?")[0] + "?amp=1", ad)
+            if r2 is not None and r2.status_code == 200:
+                ek, kalite, gorseller = ekleri_coz(BeautifulSoup(r2.text, "html.parser"), r2.url, ad,
+                                                   anahtar=f"/{n}/", gorsel=True, pdf=True)
+        etiket = kalite_etiketi(kalite) if gorseller else ""
+        for k in satirlar:
+            if k.get("kaynak") == ad and str(k.get("ilan_no")) == str(n):
+                k["ocr_kalite"] = etiket
+                yol = os.path.join(KOK, k["dosya"])
+                if os.path.exists(yol):
+                    with open(yol, encoding="utf-8") as f:
+                        icerik = f.read()
+                    icerik = icerik.replace("- ocr_kalite: atlandi", f"- ocr_kalite: {etiket or 'yok'}", 1)
+                    if ek and "## Ekler" not in icerik:
+                        icerik += "\n## Ekler (görsel/PDF metni)\n" + ek + "\n"
+                    with open(yol, "w", encoding="utf-8") as f:
+                        f.write(icerik)
+        bitti.append(n)
+        log(f"[ocr] memurlar {n}: tablo yeniden okundu ({etiket or 'görsel yok'})")
+    with open(INDEX_DOSYASI, "w", encoding="utf-8") as f:
+        for k in satirlar:
+            f.write(json.dumps(k, ensure_ascii=False) + "\n")
+    durum["ocr_bekleyen"] = [n for n in kuyruk if n not in bitti]
 
 
 # ---------------------------------------------------------------- 2) liste sayfaları
@@ -1261,9 +1317,13 @@ def main():
         with open(DURUM_DOSYASI, encoding="utf-8") as f:
             durum = json.load(f)
     tarih_tamamla()
+    try:
+        son_tarihleri_duzelt(durum)   # eski kayıtlar: erken tarihleri düzelt, OCR'ı atlananları kuyruğa al
+    except Exception as e:
+        log(f"[tarih] beklenmeyen hata: {e!r}")
     # Yerel kurumlar üniversitelerden önce: kısa süreli belediye/SYDV ilanları önceliklidir (28.11.2026:
     # üniversitelerin ilk tur birikimi süreyi doldurup yerel siteleri tümden atlatmıştı)
-    adimlar = [kariyerkapisi_pc, memurlar, liste_sayfalari, yerel_kurumlar, universiteler, pc_sonuclari]
+    adimlar = [kariyerkapisi_pc, memurlar, memurlar_yeniden_ocr, liste_sayfalari, yerel_kurumlar, universiteler, pc_sonuclari]
     for adim in adimlar:
         try:
             adim(durum)
@@ -1274,7 +1334,8 @@ def main():
 
     pc_gorevlerini_yaz()
     try:
-        son_tarihleri_duzelt()
+        son_tarihleri_duzelt(durum)
+        durumu_yaz(durum)
     except Exception as e:
         log(f"[tarih] beklenmeyen hata: {e!r}")
     try:
