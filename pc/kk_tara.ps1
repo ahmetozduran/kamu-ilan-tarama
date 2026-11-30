@@ -20,6 +20,9 @@ $Depo    = "ahmetozduran/kamu-ilan-tarama"
 $UA      = "kamu-ilan-tarama/2.0 (kisisel ilan takibi; github.com/ahmetozduran/kamu-ilan-tarama)"
 $TR      = [Globalization.CultureInfo]::GetCultureInfo("tr-TR")
 $Basla   = Get-Date
+# Kendini güncelleyince yeni sürüm alt süreçte başlar; süre sınırı ana sürecin başladığı andan sayılsın
+if ($env:KK_TARA_BASLA) { try { $Basla = [datetime]::Parse($env:KK_TARA_BASLA, [Globalization.CultureInfo]::InvariantCulture, [Globalization.DateTimeStyles]::RoundtripKind) } catch { } }
+$env:KK_TARA_BASLA = $Basla.ToString("o")
 $SayfaSiniri = 100
 $SureSiniriDk = 20
 New-Item -ItemType Directory -Force -Path $Klasor | Out-Null
@@ -68,6 +71,11 @@ try {
     }
     $sinir = [string]$gorev.Settings.ExecutionTimeLimit
     if ($sinir -and $sinir -ne "PT30M" -and $sinir -ne "PT0S") {
+        # Bu çalışma eski sınırla başladı (yeni sınır bir sonraki çalışmada geçerli): iç sınırı ona göre kıs
+        try {
+            $eskiDk = ([Xml.XmlConvert]::ToTimeSpan($sinir)).TotalMinutes
+            if ($eskiDk -gt 0 -and $eskiDk -lt 30) { $SureSiniriDk = [Math]::Max(5, [int]$eskiDk - 4) }
+        } catch { }
         $ayar = $gorev.Settings
         $ayar.ExecutionTimeLimit = "PT30M"
         Set-ScheduledTask -TaskName "Kamu ilan okuyucu" -Settings $ayar | Out-Null
@@ -87,7 +95,10 @@ try {
     $rl = Invoke-WebRequest -Uri "https://api.github.com/rate_limit" -Headers $GH -UseBasicParsing -TimeoutSec 30
     $baslikAdi = $rl.Headers.Keys | Where-Object { $_ -ieq "github-authentication-token-expiration" } | Select-Object -First 1
     if ($baslikAdi) {
-        $TokenBitis = ([datetime]::Parse(($rl.Headers[$baslikAdi] -replace "\s*UTC\s*$", "").Trim())).ToString("s")
+        # Başlık "2026-12-30 21:00:00 UTC" biçiminde; bölge ayarından bağımsız okunur, okunamazsa ham değer saklanır
+        $ham = ([string]$rl.Headers[$baslikAdi]).Trim()
+        $tm = [regex]::Match($ham, "(\d{4}-\d{2}-\d{2})[ T](\d{2}:\d{2}:\d{2})")
+        $TokenBitis = if ($tm.Success) { "$($tm.Groups[1].Value)T$($tm.Groups[2].Value)" } else { $ham }
         Yaz "GitHub token geçerli; süresi $TokenBitis (UTC) tarihinde doluyor."
     } else { Yaz "GitHub token geçerli (süresiz)." }
 } catch {
