@@ -698,7 +698,7 @@ def pdf_metin(icerik):
         with open(yol, "wb") as f:
             f.write(icerik)
         try:
-            out = subprocess.run(["pdftotext", "-layout", yol, "-"],
+            out = subprocess.run(["pdftotext", "-layout", "-l", str(EK_PDF_SAYFA), yol, "-"],
                                  capture_output=True, text=True, timeout=180)
             metin = out.stdout.strip()
         except Exception as e:
@@ -706,7 +706,7 @@ def pdf_metin(icerik):
         if len(metin) >= 200:
             return metin, 1.0
         try:
-            subprocess.run(["pdftoppm", "-r", "250", "-png", yol, os.path.join(d, "s")],
+            subprocess.run(["pdftoppm", "-r", "250", "-png", "-l", str(EK_OCR_SAYFA), yol, os.path.join(d, "s")],
                            capture_output=True, timeout=300)
             parcalar, kaliteler = [], []
             for ad in sorted(os.listdir(d)):
@@ -748,30 +748,73 @@ def gorsel_adresleri(soup, sayfa_url, anahtar=None):
     return sonuc
 
 
-def ekleri_coz(soup, sayfa_url, kaynak_adi, anahtar=None, gorsel=True, pdf=True):
+# Ek okuma sınırları (1.12.2026 denetimi: üniversite haber sayfalarının galeri görselleri ve kenar çubuğundaki
+# mevzuat PDF'leri her kayda yeniden okunup dosya başına 2-5 MB metin biriktiriyordu; depo bir ayda 325 MB oldu)
+EK_PDF_SAYFA = 60          # pdftotext en fazla bu kadar sayfa
+EK_OCR_SAYFA = 20          # metin katmanı olmayan PDF'de en fazla bu kadar sayfa OCR'lanır
+EK_PARCA_SINIR = 150_000   # tek görsel/PDF metni en fazla (karakter)
+EK_TOPLAM_SINIR = 250_000  # bir kaydın ek metni en fazla (karakter)
+_EK_OKUNDU = set()         # bu çalışmada okunmuş ek adresleri (aynı eki her sayfada yeniden okumamak için)
+# Ana metni uzun olan (haber gibi) sayfalarda eklere yalnızca ilan/alım işareti varsa girilir.
+_EK_KAPI = re.compile(r"(al[ıi]m[ıi]?\b|al[ıi]nacak|\balacak|ilan[ıi]?\b|ba[şs]vuru|istihdam|g[öo]revlendirme|"
+                      r"s[öo]zle[şs]meli|[üu]cretli|usta [öo]ğretici|[öo]ğretmen|e[ğg]itmen|sydv|"
+                      r"[öo]ğretim (?:g[öo]revlisi|eleman)|ara[şs]t[ıi]rma g[öo]revlisi|kadro)")
+_EK_SITE_GENELI = re.compile(r"(kvkk|ayd[ıi]nlatma|veri[-_ ]?sahibi|ki[şs]isel[-_ ]?veri|[çc]erez|gizlilik|"
+                             r"bilgi[-_ ]?edinme|organizasyon[-_ ]?[şs]emas|orgsema|logo)", re.I)
+_EK_KAPI_HARIC = re.compile(r"([öo]ğrenci al|lisans[üu]st[üu] [öo]ğrenci|y[üu]ksek lisans program|doktora program|"
+                            r"erasmus|staj hareketlili|burs|sonu[çc]lar[ıi]? (?:a[çc][ıi]kland|ilan)|kazanan)")
+
+
+def ekleri_coz(soup, sayfa_url, kaynak_adi, anahtar=None, gorsel=True, pdf=True, baslik_metin=None):
     """Sayfadaki ilan görsellerini ve PDF eklerini metne çevirir.
+    anahtar (memurlar.net ilan numarası yolu) yoksa yalnızca sayfanın ana içeriğindeki ekler okunur;
+    baslik_metin=(başlık, ana metin) verilirse ve metin uzunsa, ilan/alım işareti olmayan sayfada eklere girilmez.
     Döner: (ek_metni, en_dusuk_kalite veya None, görsel adresleri)"""
     parcalar, kaliteler = [], []
-    gorseller = gorsel_adresleri(soup, sayfa_url, anahtar)
-    for u in (gorseller[:12] if gorsel else []):
+    alan = soup if anahtar else ana_icerik(soup)
+    gorseller = gorsel_adresleri(alan, sayfa_url, anahtar)
+    if anahtar is None and baslik_metin is not None:
+        bas, met = (baslik_metin[0] or ""), (baslik_metin[1] or "")
+        if _EK_KAPI_HARIC.search(kucuk(bas)) or (
+                len(met) >= 300 and not _EK_KAPI.search(kucuk(bas + "\n" + met[:3000]))):
+            return "", None, gorseller[:12]
+    toplam = 0
+
+    def ekle(baslik, u, metin, k):
+        nonlocal toplam
+        if len(metin) > EK_PARCA_SINIR:
+            metin = metin[:EK_PARCA_SINIR] + f"\n[… kısaltıldı: toplam {len(metin)} karakter]"
+        kaliteler.append(k)
+        parcalar.append(f"\n--- {baslik}: {u}\n{metin}")
+        toplam += len(metin)
+
+    for u in (gorseller[:(12 if anahtar else 6)] if gorsel else []):
+        if toplam >= EK_TOPLAM_SINIR:
+            break
+        if u in _EK_OKUNDU:
+            parcalar.append(f"\n--- GÖRSEL (bu çalışmada başka kayıtta okundu): {u}")
+            continue
         r = getir(u, kaynak_adi)
         if r is not None and r.status_code == 200 and len(r.content) > 5000:
+            _EK_OKUNDU.add(u)
             m, k = ocr_gorsel(r.content)
-            kaliteler.append(k)
-            parcalar.append(f"\n--- GÖRSEL (OCR, kalite {k}): {u}\n{m}")
+            ekle(f"GÖRSEL (OCR, kalite {k})", u, m, k)
     gorulen = set()
-    for a in soup.find_all("a", href=True):
+    for a in alan.find_all("a", href=True):
         u = urljoin(sayfa_url, a["href"])
-        if not pdf or not re.search(r"\.pdf(\?|$)", u, re.I) or u in gorulen:
+        if not pdf or not re.search(r"\.pdf(\?|$)", u, re.I) or u in gorulen or _EK_SITE_GENELI.search(u):
             continue
         gorulen.add(u)
-        if len(gorulen) > 8:
+        if len(gorulen) > (8 if anahtar else 4) or toplam >= EK_TOPLAM_SINIR:
             break
+        if u in _EK_OKUNDU:
+            parcalar.append(f"\n--- PDF (bu çalışmada başka kayıtta okundu): {u}")
+            continue
         r = getir(u, kaynak_adi)
         if r is not None and r.status_code == 200:
+            _EK_OKUNDU.add(u)
             m, k = pdf_metin(r.content)
-            kaliteler.append(k)
-            parcalar.append(f"\n--- PDF (kalite {k}): {u}\n{m}")
+            ekle(f"PDF (kalite {k})", u, m, k)
     return "\n".join(parcalar), (min(kaliteler) if kaliteler else None), gorseller
 
 
@@ -1068,7 +1111,7 @@ def liste_sayfalari(durum):
             h1 = s2.find("h1")
             baslik = h1.get_text(" ", strip=True) if h1 else yazi
             metin = temiz_metin(ana_icerik(BeautifulSoup(r2.text, "html.parser")))
-            ek, kalite, gorseller = ekleri_coz(s2, r2.url, ad, gorsel=False)
+            ek, kalite, gorseller = ekleri_coz(s2, r2.url, ad, gorsel=False, baslik_metin=(baslik, metin))
             yayin = ""
             m = s2.find("meta", attrs={"property": "article:published_time"}) or \
                 s2.find("meta", attrs={"name": "pubdate"})
@@ -1129,7 +1172,7 @@ def _adaylari_kaydet(ad, il, adaylar, gorulen, limit, ek_meta):
         if len(baslik) < 8:
             baslik = yazi
         metin = temiz_metin(ana_icerik(BeautifulSoup(r2.text, "html.parser")))
-        ek, kalite, gorseller = ekleri_coz(s2, r2.url, ad)
+        ek, kalite, gorseller = ekleri_coz(s2, r2.url, ad, baslik_metin=(baslik, metin))
         kaydet(ad.replace(":", "-"), h, r2.url, baslik, metin[:60000], ek,
                {**meta, "ocr_kalite": kalite_etiketi(kalite), "gorseller": gorseller}, sayac=ad)
 
@@ -1383,6 +1426,60 @@ def en_yeni_tarih(metin):
         if t and t <= (bugun() + dt.timedelta(days=400)).isoformat() and t > en:
             en = t
     return en
+
+
+EK_BAKIM_ESIK = 100_000    # bu boyuttan büyük .md dosyalarına bakılır
+EK_BAKIM_KALAN = 20_000    # "Ekler" bölümünün bu kadarı kalır
+
+
+def ekleri_kisalt():
+    """Depo bakımı (1.12.2026 denetimi): başvurusu bir haftadan uzun süre önce kapanmış, elenmiş, 60 günden eski
+    ya da ilan olmayan (haber vb.) kayıtların .md dosyalarında "Ekler" bölümünü kısaltır. Depo ve günlük
+    klonlar küçük kalır; index.jsonl'daki özet alanlar değişmez. Açık ilanlara dokunmaz."""
+    bugun_ = bugun()
+    s7 = (bugun_ - dt.timedelta(days=7)).isoformat()
+    s60 = (bugun_ - dt.timedelta(days=60)).isoformat()
+    kisalan, kazanc = 0, 0
+    for dosya_adi, elenen in ((INDEX_DOSYASI, False), (ELENEN_DOSYASI, True)):
+        if not os.path.exists(dosya_adi):
+            continue
+        with open(dosya_adi, encoding="utf-8") as f:
+            satirlar = f.readlines()
+        for satir in satirlar:
+            try:
+                k = json.loads(satir)
+            except ValueError:
+                continue
+            yol = os.path.join(KOK, k.get("dosya") or "")
+            try:
+                if not k.get("dosya") or os.path.getsize(yol) < EK_BAKIM_ESIK:
+                    continue
+                with open(yol, encoding="utf-8") as f:
+                    icerik = f.read()
+            except OSError:
+                continue
+            i = icerik.find("\n## Ekler")
+            if i < 0 or len(icerik) - i <= EK_BAKIM_KALAN or "[depo bakımı:" in icerik[i:]:
+                continue
+            sb, tarih_ = k.get("son_basvuru_iso") or "", k.get("tarih") or ""
+            j = icerik.find("## Metin")
+            met = icerik[j + 8:i] if j >= 0 else ""
+            bas = k.get("baslik") or ""
+            ilan_degil = bool(_EK_KAPI_HARIC.search(kucuk(bas))) or (
+                len(met.strip()) >= 300 and not _EK_KAPI.search(kucuk(bas + "\n" + met[:3000])))
+            neden = ("elendi" if elenen and tarih_ < s7 else "kapandı" if sb and sb < s7 else
+                     "60 günden eski" if not sb and tarih_ and tarih_ < s60 else "ilan değil" if ilan_degil else "")
+            if not neden:
+                continue
+            ek = icerik[i:]
+            yeni = (icerik[:i] + ek[:EK_BAKIM_KALAN] +
+                    f"\n\n[depo bakımı: ekler kısaltıldı ({len(ek)} karakterden {EK_BAKIM_KALAN}); neden: {neden}]\n")
+            with open(yol, "w", encoding="utf-8") as f:
+                f.write(yeni)
+            kisalan += 1
+            kazanc += len(icerik.encode("utf-8")) - len(yeni.encode("utf-8"))
+    if kisalan:
+        log(f"[bakım] {kisalan} kaydın ekleri kısaltıldı (~{kazanc // 1048576} MB)")
 
 
 def eskileri_isaretle():
@@ -1694,6 +1791,10 @@ def main():
         eskileri_isaretle()
     except Exception as e:
         log(f"[eleme] beklenmeyen hata: {e!r}")
+    try:
+        ekleri_kisalt()
+    except Exception as e:
+        log(f"[bakım] beklenmeyen hata: {e!r}")
     acik_sayi = acik_ilanlari_yaz()
     try:
         saglik_yaz(acik_sayi, durum)
