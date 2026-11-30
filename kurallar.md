@@ -92,6 +92,16 @@ Bunlardan biri varsa ilan bildirilmez:
   - Yabancı dil puanı isteniyor.
   - Yükseköğretimde ders verme, sektör, proje, yayın ya da sertifika şartı var.
 
+## Matematik kelime araması (30 Kasım 2026, LogiX: "asıl tarz bunlar")
+
+- `acik_ilanlar.md` dosyasının EN ÜSTÜNDE iki bölüm var: metninde (OCR/PDF dahil) "Matematik" geçen ve
+  bölüm şartsız lisans ifadesi ("herhangi bir lisans", "bölüm ayrımı yapılmaksızın", 4001 vb.) geçen açık ya da
+  tarihsiz ilanlar, her birinin yanında kısa alıntıyla. Her çalışmada bu iki bölümdeki ilanların HEPSİNİ
+  tek tek değerlendir; başlığa bakıp eleme. Alıntı menü/kenar çubuğu gibi ilgisiz bir yerden geliyorsa geç.
+- Ayrıca her çalışmada WebSearch'ü allowed_domains=['ilan.gov.tr'] ile "Matematik" sorgusuyla da çalıştır.
+  LogiX'in bilgisayar okuyucusu da ilan.gov.tr'de "Matematik", "öğretim görevlisi" ve "öğretmen"
+  aramalarını yapıyor (kaynak adı `ilangovtr-matematik-pc` vb.).
+
 ## Güncellik (29 Kasım 2026)
 
 Kurum siteleri ilk kez tarandığında sayfadaki eski duyurular da depoya düşer (ör. 2021 memur ilanı,

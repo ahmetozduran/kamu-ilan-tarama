@@ -1086,6 +1086,17 @@ def yerel_kurumlar(durum):
 
 
 # ---------------------------------------------------------------- raporlar
+_MATEMATIK = re.compile(r"matemati[kğ]")
+_DUZ_LISANS = re.compile(r"herhangi bir (?:lisans|bölüm|alan|fakülte|yükseköğretim)|"
+                         r"bölüm (?:ayrımı|şartı) (?:yapılmaksızın|gözetilmeksizin|aranmaksızın|aranmamaktadır|yoktur)|"
+                         r"tüm lisans (?:programlarından|bölümlerinden)|her lisans programından|\b4001\b")
+
+
+def _alinti(metin, bas, son, pay=90):
+    """Eşleşmenin çevresinden tek satırlık kısa alıntı (geri izlemeli düzenli ifade kullanmadan)."""
+    return " ".join(metin[max(0, bas - pay):son + pay].split())
+
+
 def acik_ilanlari_yaz():
     """index.jsonl'dan son başvurusu geçmemiş ya da tarihi okunamamış (son 60 gün) kayıtlar."""
     if not os.path.exists(INDEX_DOSYASI):
@@ -1107,8 +1118,36 @@ def acik_ilanlari_yaz():
             elif not sb and k.get("tarih", "") >= sinir:
                 belirsiz.append(k)
     acik.sort(key=lambda k: k["son_basvuru_iso"])
+    # LogiX 30.11.2026: "Matematik" kelime araması asıl yöntem. Açık/belirsiz her ilanın tam metninde
+    # (OCR ve PDF dahil) Matematik ve bölüm şartsız lisans ifadeleri aranır; bulunanlar dosyanın en üstüne.
+    matematik, duz_lisans = [], []
+    for k in acik + belirsiz:
+        yol = os.path.join(KOK, k.get("dosya", ""))
+        if not os.path.exists(yol):
+            continue
+        with open(yol, encoding="utf-8") as f:
+            metin = f.read()
+        km = kucuk(metin)
+        m = _MATEMATIK.search(km)
+        if m:
+            matematik.append((k, _alinti(km, m.start(), m.end())))
+        m = _DUZ_LISANS.search(km)
+        if m:
+            duz_lisans.append((k, _alinti(km, m.start(), m.end())))
     with open(ACIK_DOSYASI, "w", encoding="utf-8") as f:
         f.write(f"# Açık ilanlar — {bugun_s}\n\n")
+        f.write("Her taramada önce aşağıdaki iki bölüme bak: metninde (OCR/PDF dahil) 'Matematik' ya da bölüm "
+                "şartsız lisans ifadesi geçen açık/tarihsiz ilanlar. Alıntı yalnızca ipucudur; kararı ilan "
+                "metninden ver.\n\n")
+        f.write(f"## Metninde 'Matematik' geçenler ({len(matematik)})\n\n")
+        for k, alinti in matematik:
+            f.write(f"- {k.get('son_basvuru_iso') or 'tarih yok'} · {k.get('il') or '-'} · {k.get('tur')} · "
+                    f"{k['baslik']} · {k['adres']} (`{k['dosya']}`)\n  > {alinti}\n")
+        f.write(f"\n## Metninde bölüm şartsız lisans ifadesi geçenler ({len(duz_lisans)})\n\n")
+        for k, alinti in duz_lisans:
+            f.write(f"- {k.get('son_basvuru_iso') or 'tarih yok'} · {k.get('il') or '-'} · {k.get('tur')} · "
+                    f"{k['baslik']} · {k['adres']} (`{k['dosya']}`)\n  > {alinti}\n")
+        f.write("\n")
         f.write(f"## Son başvurusu geçmemiş ({len(acik)})\n\n")
         for k in acik:
             f.write(f"- {k['son_basvuru_iso']} · {k.get('il') or '-'} · {k.get('tur')} · "
