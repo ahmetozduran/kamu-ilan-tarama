@@ -490,6 +490,69 @@ def son_tarih_ara(metin):
     return ""
 
 
+# Bitiş bildiren bağlamlar: "... 31 Aralık 2026 ... sona erecek", "başlayıp 31.12.2026", "tarihine kadar" vb.
+_BITIS_ONCE = r"(?:ba[şs]lay[ıi]p|ba[şs]layarak|ile|ila|-|–)\s*(?:[a-zçğıöşü]+\s+)?"
+_BITIS_SONRA = r"[^.\n]{0,40}?(?:sona erecek|sona erer|bitecek|biter|tarihine kadar|tarihleri aras[ıi]nda|mesai bitimine kadar)"
+
+
+def bitis_tarihleri(metin):
+    """Metindeki başvuru BİTİŞ tarihlerini (ISO) döndürür; son başvuru tarihini düzeltmek için."""
+    k = kucuk(metin or "")
+    bulunan = set()
+
+    def basvuru_baglami(bas):
+        # Tarihten önceki 150 karakterde 'başvuru' geçmeli; ondan sonra sınav/mülakat sözü geçmemeli
+        # (sınav tarih aralıkları başvuru bitişi sanılmasın).
+        onu = k[max(0, bas - 150):bas]
+        i = max(onu.rfind("başvur"), onu.rfind("basvur"), onu.rfind("müracaat"))
+        return i >= 0 and not re.search(r"s[ıi]nav|m[üu]lakat|s[öo]zl[üu]|yaz[ıi]l[ıi]|tebli[ğg]|ilan edilecek", onu[i:])
+
+    for m in re.finditer(_TARIH + _BITIS_SONRA, k):
+        t = tarih_iso(m.group(1))
+        if t and basvuru_baglami(m.start()):
+            bulunan.add(t)
+    for m in re.finditer(_BITIS_ONCE + _TARIH + r"[^.\n]{0,40}?(?:sona|bit|kadar|aras[ıi]nda)", k):
+        t = tarih_iso(m.group(1))
+        if t and basvuru_baglami(m.start()):
+            bulunan.add(t)
+    return sorted(bulunan)
+
+
+def son_tarihleri_duzelt():
+    """Kaynağın verdiği son başvuru tarihi (ör. memurlar.net başlığı) ilan metnindeki bitiş tarihinden
+    ERKENSE metindeki tarihi esas alır. Örnek: Sağlık Bakanlığı 35 müfettiş yardımcısı — başlık
+    '12 Aralık', metin 'başvurular 21 Aralık'ta başlayıp 31 Aralık'ta sona erecektir'. Erken tarih
+    ilanı vaktinden önce 'kapandı' saydırıp kaçırır; geç tarih yalnızca ilanı listede tutar."""
+    if not os.path.exists(INDEX_DOSYASI):
+        return
+    with open(INDEX_DOSYASI, encoding="utf-8") as f:
+        satirlar = [json.loads(x) for x in f if x.strip()]
+    degisen = 0
+    for k in satirlar:
+        sb = k.get("son_basvuru_iso")
+        if not sb or k.get("son_basvuru_metin_kontrol"):
+            continue
+        yol = k.get("dosya") and (k["dosya"] if os.path.isabs(k["dosya"]) else os.path.join(KOK, k["dosya"]))
+        if not yol or not os.path.exists(yol):
+            continue
+        with open(yol, encoding="utf-8") as f:
+            metin = f.read()
+        govde = metin.split("## Metin", 1)[-1]
+        sinir = (dt.date.fromisoformat(sb) + dt.timedelta(days=60)).isoformat()
+        adaylar = [t for t in bitis_tarihleri(govde) if sb < t <= sinir]
+        k["son_basvuru_metin_kontrol"] = 1
+        if adaylar:
+            k["son_basvuru_kaynak_tarihi"] = sb
+            k["son_basvuru_iso"] = adaylar[-1]
+            degisen += 1
+            log(f"[tarih] {k.get('baslik', '')[:60]}: {sb} -> {adaylar[-1]} (ilan metninden)")
+    with open(INDEX_DOSYASI, "w", encoding="utf-8") as f:
+        for k in satirlar:
+            f.write(json.dumps(k, ensure_ascii=False) + "\n")
+    if degisen:
+        log(f"[tarih] {degisen} kaydın son başvuru tarihi metne göre ileri alındı")
+
+
 def kucuk(s):
     return s.replace("I", "ı").replace("İ", "i").lower()
 
@@ -1210,6 +1273,10 @@ def main():
         durumu_yaz(durum)
 
     pc_gorevlerini_yaz()
+    try:
+        son_tarihleri_duzelt()
+    except Exception as e:
+        log(f"[tarih] beklenmeyen hata: {e!r}")
     try:
         eskileri_isaretle()
     except Exception as e:

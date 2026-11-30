@@ -103,6 +103,10 @@ Kurum siteleri ilk kez tarandığında sayfadaki eski duyurular da depoya düşe
   30 günden eskiyse ilanı bildirme.
 - Tarih hiç yoksa ve başka her şey uyuyorsa yalnızca "emin olamadım" satırına girer; neden:
   "tarih yok, güncel olup olmadığı bilinmiyor".
+- Kayıtta `son_basvuru_kaynak_tarihi` alanı varsa: kaynağın (ör. memurlar.net başlığı) verdiği tarih ile ilan metnindeki
+  başvuru bitişi farklı çıkmış ve metindeki daha geç tarih `son_basvuru_iso`'ya yazılmıştır (ör. Gündoğmuş Belediyesi:
+  başlık 19 Kasım, metin "başvurular 21/12/2026-05/01/2027"). Bildirmeden önce ilan metnindeki başvuru başlangıç ve
+  bitişini kendin oku ve onu yaz; online başvuru ile belge teslim tarihleri ayrıysa ikisini de yaz.
 - Başvurusu açık bir ilanın yedek çağrısı, sonuç, mülakat ya da sınav listesi duyuruları başvuru ilanı değildir.
 
 ## Doğrulama (29 Kasım 2026, iki yanlış alarmdan sonra)
