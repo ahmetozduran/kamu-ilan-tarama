@@ -132,7 +132,12 @@ diğer siteler. Kaynak adı `-pc` ile biten kayıtlar bilgisayardan gelir.
 - Depodaki `saglik.json` sistemin kendi sağlık raporudur. `zaman` alanı 12 saatten eskiyse GitHub taraması
   durmuştur: bunu LogiX'e bildir ("GitHub taraması N saattir çalışmıyor"). `uyarilar` içinde `"bildir": true`
   olanları da kısa bir satırla bildir (token süresi, bilgisayar okuyucusu günlerdir veri göndermiyor,
-  memurlar.net okunamıyor). `bildir: false` olanları yalnızca haftalık raporların KAYNAK SATIRI'nda an.
+  memurlar.net okunamıyor; ayrıca sessiz arıza denetimleri: `memurlar-durgun` memurlar.net 36 saattir yeni
+  numara vermiyor, `yeni-kayit-yok` 2 gündür hiçbir kaynaktan kayıt gelmedi, `kk-bos` Kariyer Kapısı 0 ilan
+  döndürdü). `bildir: false` olanları yalnızca haftalık raporların KAYNAK SATIRI'nda an.
+- Takip listesi dokümanındaki "Hatırlatılacaklar" bölümü doğrulanmış (başvurulabilir) ilanların açılış ve
+  son gün hatırlatmaları içindir: görevler yeni başvurulabilir ilanı oraya ekler, günlük alarm hatırlatır.
+  LogiX bir satırı silerse o ilan bir daha hatırlatılmaz ve yeniden eklenmez.
 - Yeni ilan yalnızca son 24 saatte `alındı` olan kayıt değildir: index.jsonl'da `guncellendi` zamanı son
   24 saatte olan kayıtlar da yeniymiş gibi değerlendirilir (tarihi metinden düzeltilen ya da kadro tablosu
   sonradan okunan ilanlar; acik_ilanlar.md'de "GÜNCELLENDİ" işaretli).

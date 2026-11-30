@@ -61,3 +61,10 @@ Kaldırma: `irm https://raw.githubusercontent.com/ahmetozduran/kamu-ilan-tarama/
   bölümü var. Görevler doğrulanmış (başvurulabilir) ilanları oraya yazar; günlük alarm başvurunun açıldığı gün
   ve son günden bir önceki akşam hatırlatır, süresi geçeni Kapananlar'a taşır. Satırı silmek hatırlatmayı
   durdurur. İlk satır: MEB Akademi hazırlık eğitimi (başvuru 9–15 Aralık 2026 16:00).
+- **Sessiz arıza denetimleri:** `saglik.json` artık memurlar.net 36 saattir ilerlemiyorsa, 2 gündür hiçbir
+  kaynaktan kayıt gelmediyse ve Kariyer Kapısı 0 ilan döndürdüyse de uyarır (site yapısı değişince tarama hata
+  vermeden "ilan yok" sanabiliyordu).
+- **Depo bakımı:** ekler yalnızca sayfanın ana içeriğinden okunur; haber sayfalarında eklere girilmez; görsel/PDF
+  sayısı ve uzunluğu sınırlıdır; memurlar.net kapak görseli OCR'lanmaz. Kapanmış, elenmiş ya da ilan olmayan
+  kayıtların ekleri her çalışmada kısaltılır (`ekleri_kisalt`). 1 Aralık 2026'da `ilanlar/` 347 MB'tan 67 MB'a
+  indi; derin olmayan klon 4 saniye sürüyor.
