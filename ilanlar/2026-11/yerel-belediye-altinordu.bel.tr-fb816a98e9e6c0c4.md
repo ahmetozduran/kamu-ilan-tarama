@@ -79,18 +79,12 @@ YARDIMCI LİNKLER
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): https://www.altinordu.bel.tr/Content/images/site-images/yuvarlak3.png
-—
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: yerel-belediye-altinordu.bel.tr-81de267d27c03a41.md): https://www.altinordu.bel.tr/Content/images/site-images/yuvarlak3.png
 
---- GÖRSEL (OCR, kalite 0.0): https://www.altinordu.bel.tr/Content/images/site-images/yuvarlak2.png
-A
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: yerel-belediye-altinordu.bel.tr-81de267d27c03a41.md): https://www.altinordu.bel.tr/Content/images/site-images/yuvarlak2.png
 
---- GÖRSEL (OCR, kalite 0.0): https://www.altinordu.bel.tr/Content/images/site-images/yuvarlak1.png
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: yerel-belediye-altinordu.bel.tr-81de267d27c03a41.md): https://www.altinordu.bel.tr/Content/images/site-images/yuvarlak1.png
 
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: yerel-belediye-altinordu.bel.tr-81de267d27c03a41.md): https://www.altinordu.bel.tr/Content/images/site-images/lock-bottom.png
 
---- GÖRSEL (OCR, kalite 0.0): https://www.altinordu.bel.tr/Content/images/site-images/lock-bottom.png
-( A
-vw. od
-
---- GÖRSEL (OCR, kalite 0.0): https://www.altinordu.bel.tr/content/images/pattern/slogan.png
-
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: yerel-belediye-altinordu.bel.tr-81de267d27c03a41.md): https://www.altinordu.bel.tr/content/images/pattern/slogan.png

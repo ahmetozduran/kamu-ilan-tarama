@@ -57,56 +57,13 @@ Y 7 Ne
 ii j el ) a ; 4%
 ; | 4 x # & re © ah. z ; K ry
 
---- GÖRSEL (OCR, kalite 0.0): https://image.posta.com.tr/i/posta/75/0x350/6b0948f2375f4df6d14bd235.jpg
-ESİR
-N , Sows
-q ee 7
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: posta-8606665d435436d2.md): https://image.posta.com.tr/i/posta/75/0x350/6b0948f2375f4df6d14bd235.jpg
 
---- GÖRSEL (OCR, kalite 0.0): https://image.posta.com.tr/i/posta/75/0x350/6b09452f375f4df6d14bd221.jpg
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: posta-8606665d435436d2.md): https://image.posta.com.tr/i/posta/75/0x350/6b09452f375f4df6d14bd221.jpg
 
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: posta-8606665d435436d2.md): https://image.posta.com.tr/i/posta/75/0x350/6b094480725e36b744617b03.jpg
 
---- GÖRSEL (OCR, kalite 0.28): https://image.posta.com.tr/i/posta/75/0x350/6b094480725e36b744617b03.jpg
-~~ Ya mz” e
-YARİ a YAA SH
-< Tet NN Sane ar ZA A a
-© Sora Ae Ee) Come Sh, e = fe
-: army, : < >, Ni h SEN Ge de ee a7 EN TOS
-* ae a : ‘ Sie > SY SBS Oe ® rsa) et a
-N a E>, Bea Aes oh ae m - 7
-SA On Vi \ PRESS SSA ee Figen ht ~ os
-= i « : NN a} Nİ, b
-K > İNN ha (Z
-ğ - eS - 0) e EN d Ne, ye ey | .. 4 ~
-, —i 7 , “ee . 19
-See bele ağ SY” vi Bare any e
-z imi ———¥ @ ! eb g RT Sac a,
-ee ae A . & OO. PRES
-= eee. @ fe “ae es eee RUS: N
-bei lam, © e e e Me
-ert at sc coe MA A e 0 Se Sa ME Nİ
-İZ NN ¥ ? 0 A YAYAN EM a ai hes
-BSE EN öm GAYE o e 9 YA NR emaye rye Mis ze SS
-eb one Sy AR nh + ty . ae ee
-co ; *.
-
---- GÖRSEL (OCR, kalite 0.17): https://image.posta.com.tr/i/posta/75/0x350/6b093909422816d172372396.jpg
-a. m e ao
-e & LS m TES
-J ih: Ki vi - Le We TUR “il
-a 2 , fi 5; re
-kp de > ge ae © Lames =
-> =~ =
-eS a ee m
-Ni © b ya a oP " / ~~ Fe + : 2
-: Eği Swe ee
-my. Ci a —
-7 3 cae a
-= hye ~ el a ne Ye
-4 > ad pe 1 “ AN ‘ we
-ai Mi o *% bb >
-Sk. Mw >
-7 ge ya a, © e” pe
-i. a )
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: posta-8606665d435436d2.md): https://image.posta.com.tr/i/posta/75/0x350/6b093909422816d172372396.jpg
 
 --- GÖRSEL (OCR, kalite 0.19): https://image.posta.com.tr/i/posta/75/0x350/6b09342e725e36b744617ad8.jpg
 > “

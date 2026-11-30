@@ -34,5 +34,4 @@ keyboard_arrow_up
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): https://iste.edu.tr/front/assets/img/iste_tr.png
-NİVERSİTESİ
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-iste.edu.tr-77f0da1c49c32219.md): https://iste.edu.tr/front/assets/img/iste_tr.png

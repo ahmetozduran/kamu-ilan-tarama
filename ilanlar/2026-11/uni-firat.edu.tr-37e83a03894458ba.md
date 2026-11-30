@@ -409,80 +409,12 @@ FÜSEM Manevi Danışmanlık ve Rehberlik Eğitimi Sertifika Programı Duyurusu
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): https://www.firat.edu.tr/front/images/futext.png
-Kırat Üniversitesi
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-firat.edu.tr-138fd7096d6c558c.md): https://www.firat.edu.tr/front/images/futext.png
 
---- GÖRSEL (OCR, kalite 0.0): https://www.firat.edu.tr/front/images/menu_back.png
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-firat.edu.tr-138fd7096d6c558c.md): https://www.firat.edu.tr/front/images/menu_back.png
 
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-firat.edu.tr-138fd7096d6c558c.md): https://www.firat.edu.tr/front/images/firat_orj_b.png
 
---- GÖRSEL (OCR, kalite 0.29): https://www.firat.edu.tr/front/images/firat_orj_b.png
-7
-ğ
-, g
-Ni
-v a
-” ge
- N ğ
-.
-”
-..:
-,
-+
-¥
-:
-:
-il
-.
-7
-‘ss 4
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-firat.edu.tr-138fd7096d6c558c.md): https://www.firat.edu.tr/images/akredite.png
 
---- GÖRSEL (OCR, kalite 0.33): https://www.firat.edu.tr/images/akredite.png
-; 7 E
-3 4
-| (5)
-% Sx a yy
-N SO yon of
-
---- PDF (kalite 1.0): https://www.firat.edu.tr/documents/637e1ffe2d40a16692101100.pdf
-FIRAT ÜNİVERSİTESİ VPN KURULUM ADIMLARI
-
-
-https://vpn.firat.edu.tr:10443/ web adresini tarayıcınızda açınız.
-
-
-
-
-Gelen ekranda “Gelişmiş” butonuna tıklayınız.
-Gelen ekrandaki “vpn.firat.edu.tr adresine devam edin” linkini tıklayınız.
-
-
-
-
-Gelen ekranda “Username” kısmına kullanıcı adınızı, “Password” kısmına şifrenizi yazarak
-Login butonuna tıklayınız. (Not: Kullanıcı adı/şifre Fırat Üniversitesi hesabınız ile aynıdır.)
-
-
-
-
-Gelen ekrandan “Download FortiClient” seçeneğinden cihazınız için uygun sürümü seçiniz.
-“İndirilenler” klasörüne indirdiğiniz dosyayı sağ tıklayarak “Yönetici olarak çalıştır” seçeneğini
-seçiniz. Gelen ekranda “Evet” seçeneğini seçiniz. Program kurulmaya başlayacaktır.
-
-
-
-
-FortiClient isntaller bittikten sonra FortiClient VPN Setup sayfası karşınıza çıkacaktır.
-Finish butonuna tıklayarak kurulumu tamamlayınız.
-Başlat menüsüne “FortiClient VPN” yazarak yüklediğiniz programı açınız.
-Açılan programda “Configure VPN” seçeneğini seçiniz.
-Gelen ekranda VPN ayarlarını yapınız. “Username” kısmına EBYS yada OBS kullanıcı adınızı
-giriniz ve “Save” butonuna tıklayınız. (Not: Kullanıcı adı/şifre Fırat Üniversitesi hesabınız ile
-aynıdır.)
-
-
-
-
-Gelen ekranda “Password” kısmına şifrenizi yazınız ve “Connect” butonuna tıklayınız.
-Gelen güvenlik uyarısı penceresinden Evet seçeneğini tıklayınız.
-VPN kurulum adımlarınız tamamlanmıştır. Fırat üniversitesi ağına bağlı durumdasınız.
-Fırat Üniversitesi Bilgi İşlem Daire Başkanlığı 2022
+--- PDF (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-firat.edu.tr-138fd7096d6c558c.md): https://www.firat.edu.tr/documents/637e1ffe2d40a16692101100.pdf

@@ -74,34 +74,15 @@ Belediye Akademisi Uzaktan Eğitim Portalı
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): https://www.mersin.bel.tr/assets/site/img/bayrak.png
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: yerel-belediye-mersin.bel.tr-751d06deedc0ead2.md): https://www.mersin.bel.tr/assets/site/img/bayrak.png
 
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: yerel-belediye-mersin.bel.tr-751d06deedc0ead2.md): https://www.mersin.bel.tr/assets/site/img/bayrak-yeni.png
 
---- GÖRSEL (OCR, kalite 0.0): https://www.mersin.bel.tr/assets/site/img/bayrak-yeni.png
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: yerel-belediye-mersin.bel.tr-751d06deedc0ead2.md): https://www.mersin.bel.tr/assets/site/img/headerright.png
 
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: yerel-belediye-mersin.bel.tr-751d06deedc0ead2.md): https://www.mersin.bel.tr/assets/site/img/headerbg.jpg
 
---- GÖRSEL (OCR, kalite 0.0): https://www.mersin.bel.tr/assets/site/img/headerright.png
-ala
-
---- GÖRSEL (OCR, kalite 0.3): https://www.mersin.bel.tr/assets/site/img/headerbg.jpg
-q
-- ~~.
-| NN gi 4 liği kilit ME Fea! Ee bd ota! Mi
-Lin) 7 li Herc ig be meli i ie Spir stint Mie Re) ae PO:
-1 | 7 mr La e EREN Mg Çe MM e
-a F ! oi Ğİ Zem ke aes ie ae ee, eS
-oe it q Sy & a TO = . İN - VE R YE e ee bat 7 7 j GL Mİ
-L re EL GTS 1% ğ Diri A 3 pe palm GELİ) cez e ae KB er
-Me e & feat ee aE İn ea 7
-ir 4 3 = Ge «= Be inate | Ayes Z Git
-Rehr pt, e Çi e lost a
-a ela, amam =o ze
-ee ee #
-
---- GÖRSEL (OCR, kalite 0.0): https://www.mersin.bel.tr/assets/site/img/indir.png
-T tek
-4, sil
-Gi >.
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: yerel-belediye-mersin.bel.tr-751d06deedc0ead2.md): https://www.mersin.bel.tr/assets/site/img/indir.png
 
 --- PDF (kalite 0.79): https://www.mersin.bel.tr/uploads/files/guncelilan4sayfa13149547-246237.pdf
 ie

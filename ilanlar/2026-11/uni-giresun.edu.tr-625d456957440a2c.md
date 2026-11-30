@@ -126,5 +126,4 @@ Giresun Üniversitesi Memnuniyet Anketleri Yayınlanmıştır
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): https://giresun.edu.tr/Files/Images/_giresun-universitesi-log-1229.png
-W©Y ÜNİVERSİTESİ
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-giresun.edu.tr-104b466ca1af98f3.md): https://giresun.edu.tr/Files/Images/_giresun-universitesi-log-1229.png

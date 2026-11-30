@@ -77,7 +77,4 @@ Yeni
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): https://personel.erdogan.edu.tr/Files/Images/personel_tr-882024142228.png
-RECEP TAYYİP ERDOĞAN ÜNİVERSİTESİ
-PERSONEL DAİRE BAŞKANLIĞI
-N
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-erdogan.edu.tr-cfdc09ff5d7b464b.md): https://personel.erdogan.edu.tr/Files/Images/personel_tr-882024142228.png

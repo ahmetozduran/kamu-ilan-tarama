@@ -87,5 +87,4 @@ Kabul Et
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): https://www.gorele.bel.tr/assets/images/uzumnet-beyaz.png
-SUÜZÜMNEİ
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: yerel-belediye-gorele.bel.tr-a31d0c7e1e194bc1.md): https://www.gorele.bel.tr/assets/images/uzumnet-beyaz.png

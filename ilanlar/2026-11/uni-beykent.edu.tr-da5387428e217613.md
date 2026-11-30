@@ -43,45 +43,13 @@ Tümünü Kabul Et
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): https://www.beykent.edu.tr/images/default-source/2026-beykent/beykent-adayogrenci.png
-1 il | .» i)
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-beykent.edu.tr-f044d55c29c4cba2.md): https://www.beykent.edu.tr/images/default-source/2026-beykent/beykent-adayogrenci.png
 
---- GÖRSEL (OCR, kalite 0.0): https://www.beykent.edu.tr/images/default-source/2026-beykent/beykent-akademiktakvim.png
-=
-7
-r
-\ yi
-N
-— il
-j
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-beykent.edu.tr-f044d55c29c4cba2.md): https://www.beykent.edu.tr/images/default-source/2026-beykent/beykent-akademiktakvim.png
 
---- GÖRSEL (OCR, kalite 0.11): https://www.beykent.edu.tr/images/default-source/2026-beykent/beykent-obs.png
-j
-i
-i
-|
-;
-i
-j
-;
-/
-;
-= j
-aS -— = s_ |
-LSS
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-beykent.edu.tr-f044d55c29c4cba2.md): https://www.beykent.edu.tr/images/default-source/2026-beykent/beykent-obs.png
 
---- GÖRSEL (OCR, kalite 0.34): https://www.beykent.edu.tr/images/default-source/2026-beykent/beykent-kampus.png
-_ we =
-y na
-=
-AURA as le NAL LİG ~
-bea ari p ris UNREST EER Uo a EE
-ER ets oe ; i i
-DİANE Lei bps &
-5 ; _ N .
-or es m”
-:
-Ss
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-beykent.edu.tr-f044d55c29c4cba2.md): https://www.beykent.edu.tr/images/default-source/2026-beykent/beykent-kampus.png
 
 --- GÖRSEL (OCR, kalite 0.13): https://www.beykent.edu.tr/images/default-source/news/1920x400.jpg?sfvrsn=90bdb45c_2
 —_— “ MN AA — v af DF « f fA Ma 0 ER ME a

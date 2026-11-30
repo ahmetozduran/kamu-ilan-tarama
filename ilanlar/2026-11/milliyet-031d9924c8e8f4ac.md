@@ -94,47 +94,12 @@ a e ‘
 = — ee z Si m
 d J ea i ie as = m .
 
---- GÖRSEL (OCR, kalite 0.52): https://image.milimaj.com/i/milliyet/75/300x170/6b09094fd314da6ed517b9fe.jpg
-BA date vali Bre erd ie
-—— Mp EN F eh ter
-Soap GALE YEN CHES FINE RK EE
-: GAS ait =
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: milliyet-a664c98f1a77a1d4.md): https://image.milimaj.com/i/milliyet/75/300x170/6b09094fd314da6ed517b9fe.jpg
 
---- GÖRSEL (OCR, kalite 0.35): https://image.milimaj.com/i/milliyet/75/300x170/6b088434d314da6ed517b87e.jpg
-z 2 % 7 mS 0) A
-i < = pe 4 4. a 4 td v
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: milliyet-a664c98f1a77a1d4.md): https://image.milimaj.com/i/milliyet/75/300x170/6b088434d314da6ed517b87e.jpg
 
---- GÖRSEL (OCR, kalite 0.24): https://image.milimaj.com/i/milliyet/75/300x170/6b090dabc00aca18cb4b1e5f.jpg
-_—— ee Mp
-..— o = ea ~~ _
-—. dv =— . > ¥ - su ön
-Mi. =. - - — — . - . . =
-- ". - 3.
-7 ors yw ai fo) 3 . i
-e = Jal wi e - — .. mi . — >. — — : 4
-A : eet yn “a - ~~! Bis
-pa a e a
-. m a üm wi — m m >
-— . " gi a a -
-« >. » ~~, -
-. ız —= Dy Ma el
-. 7 » —
-> , Ae <a >i —
-"| . 4 . | ~ = ¥ -
-e _ v — ve -—
-> ae a =
-— —. — > ".
-= ee ~
-ong =. tn p Ne: — ~ =~"
-> > 5% : —
-— — - mi — a
-— — ——
-ee - " ——— Aİ : —
-me ğer;
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: milliyet-a664c98f1a77a1d4.md): https://image.milimaj.com/i/milliyet/75/300x170/6b090dabc00aca18cb4b1e5f.jpg
 
---- GÖRSEL (OCR, kalite 0.0): https://image.milimaj.com/i/milliyet/75/300x170/6b091112c00aca18cb4b1e6c.jpg
-ir.
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: milliyet-a664c98f1a77a1d4.md): https://image.milimaj.com/i/milliyet/75/300x170/6b091112c00aca18cb4b1e6c.jpg
 
---- GÖRSEL (OCR, kalite 0.0): https://image.milimaj.com/i/milliyet/75/90x90/5f2956d95542811db0e213d9.jpg
-©
-< Bi
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: milliyet-a664c98f1a77a1d4.md): https://image.milimaj.com/i/milliyet/75/90x90/5f2956d95542811db0e213d9.jpg

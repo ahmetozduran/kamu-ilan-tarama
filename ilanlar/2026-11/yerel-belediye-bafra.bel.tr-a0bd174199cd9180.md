@@ -40,8 +40,7 @@ ATM KİRA İHALE İLANI
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): https://www.bafra.bel.tr/lib/img/ust-ico/araic.png
-
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: yerel-belediye-bafra.bel.tr-a4c4ebe72050ad6c.md): https://www.bafra.bel.tr/lib/img/ust-ico/araic.png
 
 --- PDF (kalite 1.0): https://www.bafra.bel.tr/Uploads/Resimler/Sayfalar/2021/9/BAFRA-BELEDIYESINE-ILK-DEFA-ATANMAK-UZERE-MEMUR-ALIM-ILANI/Orj-2781615310d6fdcac1017c8c0a89.pdf
 BAFRA BELEDİYESİNE İLK DEFA ATANMAK ÜZERE

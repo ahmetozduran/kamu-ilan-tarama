@@ -10,7 +10,7 @@
 - son_basvuru_iso: 2026-09-14
 - kategori: ler
 - kaynak_notu: İşkur
-- ocr_kalite: dusuk
+- ocr_kalite: iyi
 - gorseller: https://ilan.memurlar.net/common/job/images/86301/manisa-besot-5-isci-alacak.jpg https://ilan.memurlar.net/common/job/advert/documents/86301/besot-3_000001.jpg https://ilan.memurlar.net/common/job/advert/documents/86301/besot-3_000002.jpg https://ilan.memurlar.net/common/job/advert/documents/86301/besot-3_000003.jpg https://ilan.memurlar.net/common/job/advert/documents/86301/besot-3_000004.jpg https://ilan.memurlar.net/common/job/advert/documents/86301/besot-3_000005.jpg
 - il: Manisa
 - tur: isci

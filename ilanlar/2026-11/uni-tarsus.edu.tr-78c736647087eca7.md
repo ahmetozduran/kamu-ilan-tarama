@@ -124,59 +124,17 @@ Yabancı Uyruklu Personel Alımı ile İlgili Esaslar ve YÖK Yazıları
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): https://personel.tarsus.edu.tr/Files/Images/turkuaz-ve-mor-modern-kit...-22052026095505.png
-FAALİYET
-DERGİSİ
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-tarsus.edu.tr-073f2029cf2f21b1.md): https://personel.tarsus.edu.tr/Files/Images/turkuaz-ve-mor-modern-kit...-22052026095505.png
 
---- GÖRSEL (OCR, kalite 0.0): https://personel.tarsus.edu.tr/Files/Images/turkuaz-ve-mor-modern-kit...-22052026100954.png
-Ga
-fore) RAPORLARI
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-tarsus.edu.tr-073f2029cf2f21b1.md): https://personel.tarsus.edu.tr/Files/Images/turkuaz-ve-mor-modern-kit...-22052026100954.png
 
---- GÖRSEL (OCR, kalite 0.0): https://personel.tarsus.edu.tr/Files/Images/turkuaz-ve-mor-modern-kit...-22052026101807.png
-AKADEMİK VE
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-tarsus.edu.tr-073f2029cf2f21b1.md): https://personel.tarsus.edu.tr/Files/Images/turkuaz-ve-mor-modern-kit...-22052026101807.png
 
-İDARİ PERSONEL
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-tarsus.edu.tr-073f2029cf2f21b1.md): https://personel.tarsus.edu.tr/Files/Images/turkuaz-ve-mor-modern-kit...-22052026114508.png
 
-ORYANTASYON
-EL KİTAPLARI
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-tarsus.edu.tr-073f2029cf2f21b1.md): https://personel.tarsus.edu.tr/Files/Images/turkuaz-ve-mor-modern-kit...-22052026115232.png
 
---- GÖRSEL (OCR, kalite 0.0): https://personel.tarsus.edu.tr/Files/Images/turkuaz-ve-mor-modern-kit...-22052026114508.png
-SOSYAL
-MEDYA
-
---- GÖRSEL (OCR, kalite 0.0): https://personel.tarsus.edu.tr/Files/Images/turkuaz-ve-mor-modern-kit...-22052026115232.png
-AKADEMİK
-İLAN BAŞVURU
-SÜREÇLERİ
-
---- PDF (kalite 0.86): http://kalite.tarsus.edu.tr/Files/ckFiles/kalite-tarsus-edu-tr/ORGAN%C4%B0ZASYON%20%C5%9EEMALARI/%C4%B0DAR%C4%B0/PERSONEL%20DA%C4%B0RE%20BA%C5%9EKANLI%C4%9EI.pdf
-PERSONEL DAİRE BAŞKANLIĞI ORGANİZASYON ŞEMASI
-
-
-
-
-PDB-OŞ-0001                                                   Rev: 00/16.03.2021
-ÜNİVERSİTESİ
-PERSONEL DAİRE BAŞKANLIĞI ORGANİZASYON ŞEMASI
-Tahakkuk, lin ister
-dari Personel Şub Akademik Personel özleşmeli Perii Disip “ İş çi
-üdürlüğü ube Müdürlüğü ve İşçi Şube Hizmetiçi eğiti
-üdürlüğü Müdürlüğü ube Müdürlüğ
-lemleri Sorumlus Bm Sinaia Disiplin işlemleri
-Sorumlusu
-Görevlendirme Sözleşmeli
-Görevlendirme İşlemleri Personel İşlemler 7 Mi
-lemleri Sorumlus orumlusu Sorumlusu Hizmetiçi Eğiti
-Sorumlusu
-— Maaş/Mutemetli
-, <meklilik İşlemle i 3
-Emeklilik İşlemleri — İşlemleri Aday Memur
-Sorumlusu Sorumlusu Eğitimleri
-Sorumlusu
-Yabancı Uyruklu Tahakkuk Ayniyat
-Personel Islemle Satınalma
-Sorumlusu Sorumlusu
-PDB-O$-0001 Rev: 00/16.03.2021
+--- PDF (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-tarsus.edu.tr-073f2029cf2f21b1.md): http://kalite.tarsus.edu.tr/Files/ckFiles/kalite-tarsus-edu-tr/ORGAN%C4%B0ZASYON%20%C5%9EEMALARI/%C4%B0DAR%C4%B0/PERSONEL%20DA%C4%B0RE%20BA%C5%9EKANLI%C4%9EI.pdf
 
 --- PDF (kalite 0.87): https://personel.tarsus.edu.tr/Files/Images/13-10-2009-9268-32906_yab...-18062020163428.pdf
 Te

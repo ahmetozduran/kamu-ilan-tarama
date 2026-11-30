@@ -158,5 +158,4 @@ Yapay zekâya sor
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): https://acibadem.edu.tr/sites/default/files/2025-06/WhatsApp.png
-
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-acibadem.edu.tr-712dee4b23241c7b.md): https://acibadem.edu.tr/sites/default/files/2025-06/WhatsApp.png

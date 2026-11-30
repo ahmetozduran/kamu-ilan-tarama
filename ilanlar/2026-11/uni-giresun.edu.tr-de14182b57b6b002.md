@@ -159,7 +159,4 @@ Giresun Valiliği
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): https://pdb.giresun.edu.tr/Files/Images/_daire-baskanliklari_pers-5383.png
-Spat.
-G Personel
-‘= > DaireBaşkanlığı
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-giresun.edu.tr-8e6ada2cc75f3bf5.md): https://pdb.giresun.edu.tr/Files/Images/_daire-baskanliklari_pers-5383.png

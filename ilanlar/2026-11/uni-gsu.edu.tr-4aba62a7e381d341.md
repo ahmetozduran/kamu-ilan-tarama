@@ -470,5 +470,4 @@ Ofis No
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): https://gsu.edu.tr/img/preloader.gif
-
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-gsu.edu.tr-7c332e7cc933028c.md): https://gsu.edu.tr/img/preloader.gif

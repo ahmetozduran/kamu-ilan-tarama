@@ -83,8 +83,7 @@ Paylaş
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): https://cdn.comu.edu.tr/cms/tema/ortak/img/loader.gif
-
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-comu.edu.tr-bd06f85dabc04148.md): https://cdn.comu.edu.tr/cms/tema/ortak/img/loader.gif
 
 --- PDF (kalite 1.0): https://cdn.comu.edu.tr/cms/personel/files/1141-209-personel-kimlik-karti-talep-formu.pdf
 EK-2

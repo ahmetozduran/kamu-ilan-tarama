@@ -13,9 +13,7 @@
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): https://pdb.itu.edu.tr/images/librariesprovider175/default-album/personel-daire-başkanlığı.png?sfvrsn=0
-a ae ren PERSONEL
-| | | | ee
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-itu.edu.tr-084f41edd4705b88.md): https://pdb.itu.edu.tr/images/librariesprovider175/default-album/personel-daire-başkanlığı.png?sfvrsn=0
 
 --- GÖRSEL (OCR, kalite 0.0): https://pdb.itu.edu.tr/images/librariesprovider68/default-album/imkanlar.jpg?sfvrsn=4
 SİK >

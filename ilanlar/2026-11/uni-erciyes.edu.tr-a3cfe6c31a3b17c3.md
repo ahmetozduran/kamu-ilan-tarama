@@ -377,29 +377,14 @@ Ayarları Sıfırla
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): https://www.erciyes.edu.tr/images/MainMenu/1e8449e0-910b-4262-95bb-c2c07b5cb0f6.png
-Ge ;
-e AVESİS
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-erciyes.edu.tr-346779738461d4e5.md): https://www.erciyes.edu.tr/images/MainMenu/1e8449e0-910b-4262-95bb-c2c07b5cb0f6.png
 
---- GÖRSEL (OCR, kalite 0.0): https://www.erciyes.edu.tr/images/MainMenu/d96eac21-0a41-4f3d-bfdc-8598d4ab9ee4.png
-Bütünleşik Kalite Yönetim Sistemi
-ees | | ee
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-erciyes.edu.tr-346779738461d4e5.md): https://www.erciyes.edu.tr/images/MainMenu/d96eac21-0a41-4f3d-bfdc-8598d4ab9ee4.png
 
---- GÖRSEL (OCR, kalite 0.0): https://www.erciyes.edu.tr/images/MainMenu/54f7114c-db81-4b49-866e-a252e86ca3b2.png
-is
-S
-SAR
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-erciyes.edu.tr-346779738461d4e5.md): https://www.erciyes.edu.tr/images/MainMenu/54f7114c-db81-4b49-866e-a252e86ca3b2.png
 
-"3
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-erciyes.edu.tr-346779738461d4e5.md): https://www.erciyes.edu.tr/images/MainMenu/723aeaa1-91a7-4a67-a8a5-a3a1979b73e4.png
 
---- GÖRSEL (OCR, kalite 0.0): https://www.erciyes.edu.tr/images/MainMenu/723aeaa1-91a7-4a67-a8a5-a3a1979b73e4.png
-al
-ei
-1001110
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-erciyes.edu.tr-346779738461d4e5.md): https://www.erciyes.edu.tr/images/MainMenu/5a5c3402-40fb-47f5-a23b-400a67863f6e.png
 
---- GÖRSEL (OCR, kalite 0.0): https://www.erciyes.edu.tr/images/MainMenu/5a5c3402-40fb-47f5-a23b-400a67863f6e.png
-
-
---- GÖRSEL (OCR, kalite 0.0): https://www.erciyes.edu.tr/images/MainMenu/67fee0e8-cf42-4b09-a141-ac3ffa97fcc4.png
-Sy
-1975
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-erciyes.edu.tr-346779738461d4e5.md): https://www.erciyes.edu.tr/images/MainMenu/67fee0e8-cf42-4b09-a141-ac3ffa97fcc4.png

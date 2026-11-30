@@ -75,8 +75,7 @@ Telefon:
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): https://www.iste.edu.tr/front/assets/img/iste_tr.png
-NİVERSİTESİ
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-iste.edu.tr-d72248ec6377fd7b.md): https://www.iste.edu.tr/front/assets/img/iste_tr.png
 
 --- PDF (kalite 1.0): https://egitim.yok.gov.tr/documentFiles/17866061441.7592-sayili_kanun-2547-sayili-kanunun-madde-85-usul-ve-esaslari.pdf
 7592 SAYILI KANUN İLE 2547 SAYILI KANUNA EKLENEN GEÇİCİ MADDE 85

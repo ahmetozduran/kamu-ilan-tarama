@@ -82,14 +82,11 @@ Facebook
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): https://personel.hitit.edu.tr/images/study.png
-ype
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-hitit.edu.tr-80358694b311ccdc.md): https://personel.hitit.edu.tr/images/study.png
 
---- GÖRSEL (OCR, kalite 0.0): https://personel.hitit.edu.tr/images/ilangovtr.png
-iLAN GP
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-hitit.edu.tr-80358694b311ccdc.md): https://personel.hitit.edu.tr/images/ilangovtr.png
 
---- GÖRSEL (OCR, kalite 0.0): https://personel.hitit.edu.tr/images/footer.png
-
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-hitit.edu.tr-80358694b311ccdc.md): https://personel.hitit.edu.tr/images/footer.png
 
 --- PDF (kalite 1.0): http://cdn.hitit.edu.tr/kalite/files/21632_1810041434840.pdf
 HİTİT ÜNİVERSİTESİ

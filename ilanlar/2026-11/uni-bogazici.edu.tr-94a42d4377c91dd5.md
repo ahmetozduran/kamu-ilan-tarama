@@ -93,13 +93,9 @@ fatma.sahin1@bogazici.edu.tr
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): https://mediastore.cc.bogazici.edu.tr/web/template/bogazici/images/aminus.png
-A
-p
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-bogazici.edu.tr-15fbb94577d4cd55.md): https://mediastore.cc.bogazici.edu.tr/web/template/bogazici/images/aminus.png
 
---- GÖRSEL (OCR, kalite 0.0): https://mediastore.cc.bogazici.edu.tr/web/template/bogazici/images/aplus.png
-K
-p
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-bogazici.edu.tr-15fbb94577d4cd55.md): https://mediastore.cc.bogazici.edu.tr/web/template/bogazici/images/aplus.png
 
 --- GÖRSEL (OCR, kalite 0.33): https://mediastore.cc.bogazici.edu.tr/web/template/bogazici/images/user.webp
 N . <> pi -
@@ -112,19 +108,7 @@ w 2 li : ,
 in ee MY iğ nimel
 al - 7 . >
 
---- GÖRSEL (OCR, kalite 0.72): https://mediastore.cc.bogazici.edu.tr/web/userfiles/images/bogaziciunv_ilkyardim.jpg
-ACİL BİR DURUMDA
-IF IT’S AN EMERGENCY
-
-<5
-
-1100
-
-dahili extension
-
-O 212 911 60 60
-
-harici external
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-bogazici.edu.tr-15fbb94577d4cd55.md): https://mediastore.cc.bogazici.edu.tr/web/userfiles/images/bogaziciunv_ilkyardim.jpg
 
 --- PDF (kalite 1.0): https://mediastore.cc.bogazici.edu.tr/web/userfiles/files/bogazici_universitesi_personel_akademisi_yonergesi.pdf
 T.C.

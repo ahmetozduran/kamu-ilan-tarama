@@ -476,33 +476,6 @@ Kapat
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.8): https://www.ktu.edu.tr/dosyalar/tr_80a8c.jpg
-Yükseköğretim
-| / Kalite Kurulu
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-ktu.edu.tr-58f7c0fdad75a153.md): https://www.ktu.edu.tr/dosyalar/tr_80a8c.jpg
 
-KURUMSAL AKREDİTASYON BELGESİ
-
-KARADENİZ TEKNİK ÜNİVERSİTESİ
-
-Yükseköğretim Kalite Kurulu (YOKAK) tarafından yürütülen 2022 Yılı Kurumsal Akreditasyon Programı
-kapsamında 5 (beş) yıl süreyle akreditasyon almaya hak kazanmıştır.
-
-Yükseköğretim Kalité Kurulu Başkanı
-
-Belge: YEAB24154B16E07048879BF000880EEEE - KAI FOESDAD99 90834 5F 7439F BF FABDFFCS
-
---- GÖRSEL (OCR, kalite 0.93): https://www.ktu.edu.tr/dosyalar/personel_JXBfOt.jpg
-İnsan Kaynakları Politikamız
-
-Görevlerin etkin ve verimli bir şekilde yerine
-getirebilmesini sağlayacak insan kaynaklarının
-planlanması, istihdam edilen personelin vasıflarına
-uygun birimlerde görevlendirilmesi, yetkinliklerinin
-geliştirilmesi, özlük işlerinin takibi ve insan
-kaynaklarına ilişkin görev tanımlarının
-güncellenmesi, hizmet içi eğitim planlaması,
-performans yönetimi gibi çalışmaların tarafsızlık,
-yeterlilik/liyakat, verimlilik, güvence, açıklık, insana
-saygı ve gizlilik ilkeleri doğrultusunda
-
-gerçekleştirilmesini sağlamak.
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-ktu.edu.tr-92d3ce2aaa68ad96.md): https://www.ktu.edu.tr/dosyalar/personel_JXBfOt.jpg

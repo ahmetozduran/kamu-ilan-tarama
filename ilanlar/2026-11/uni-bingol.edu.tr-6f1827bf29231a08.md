@@ -165,18 +165,12 @@ ARABIC
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): https://www.bingol.edu.tr/templates/gorseller/tasarim/iknfacebook.png
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-bingol.edu.tr-87296a86b8e0a57d.md): https://www.bingol.edu.tr/templates/gorseller/tasarim/iknfacebook.png
 
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-bingol.edu.tr-87296a86b8e0a57d.md): https://www.bingol.edu.tr/templates/gorseller/tasarim/ikntwitterx.png
 
---- GÖRSEL (OCR, kalite 0.0): https://www.bingol.edu.tr/templates/gorseller/tasarim/ikntwitterx.png
-OX
-a
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-bingol.edu.tr-87296a86b8e0a57d.md): https://www.bingol.edu.tr/templates/gorseller/tasarim/iknyoutube.png
 
---- GÖRSEL (OCR, kalite 0.0): https://www.bingol.edu.tr/templates/gorseller/tasarim/iknyoutube.png
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-bingol.edu.tr-87296a86b8e0a57d.md): https://www.bingol.edu.tr/templates/gorseller/tasarim/ikninstagram.png
 
-
---- GÖRSEL (OCR, kalite 0.0): https://www.bingol.edu.tr/templates/gorseller/tasarim/ikninstagram.png
-
-
---- GÖRSEL (OCR, kalite 0.0): https://www.bingol.edu.tr/templates/gorseller/tasarim/iknfotogaleri.png
-
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-bingol.edu.tr-87296a86b8e0a57d.md): https://www.bingol.edu.tr/templates/gorseller/tasarim/iknfotogaleri.png

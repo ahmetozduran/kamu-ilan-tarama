@@ -40,5 +40,4 @@ ATM KİRA İHALE İLANI
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): https://www.bafra.bel.tr/lib/img/ust-ico/araic.png
-
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: yerel-belediye-bafra.bel.tr-a4c4ebe72050ad6c.md): https://www.bafra.bel.tr/lib/img/ust-ico/araic.png

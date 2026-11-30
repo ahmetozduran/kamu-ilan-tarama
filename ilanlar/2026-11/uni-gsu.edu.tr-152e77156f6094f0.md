@@ -186,8 +186,7 @@ Kapat
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): https://gsu.edu.tr/img/preloader.gif
-
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-gsu.edu.tr-7c332e7cc933028c.md): https://gsu.edu.tr/img/preloader.gif
 
 --- PDF (kalite 1.0): https://dosya2.gsu.edu.tr/announce/2026/11/27/1-ka171-2026-projesi-personel-ders-verme_egitim-alma-1cagri-ilani-50.pdf
 ERASMUS+ KA171 (ICM)

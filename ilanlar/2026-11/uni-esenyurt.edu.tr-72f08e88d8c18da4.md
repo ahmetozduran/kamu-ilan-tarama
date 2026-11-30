@@ -78,5 +78,4 @@ ADAY ÖĞRENCİ
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): https://www.esenyurt.edu.tr/assets/frontend/images/crclecon-project-222x60px.jpg
-CRCLEcon Project A
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-esenyurt.edu.tr-3e4773125c86b67c.md): https://www.esenyurt.edu.tr/assets/frontend/images/crclecon-project-222x60px.jpg

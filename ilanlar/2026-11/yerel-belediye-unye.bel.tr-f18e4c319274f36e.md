@@ -630,25 +630,4 @@ Kişisel verisi işlenen ge
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.29): https://www.unye.bel.tr/wp-content/themes/unyebel/assets/img/online-menu-img.png
-ui a - cor e
-Be oe : ü KE Ome oe or: ver St
-=; p . ; 3
-Cire & ağ kane jk — a, Ego sın ‘Ely si 5
-Lb eme lg EN OS ee OER! Bh ga ha e vege! RIS MT” eas pie
-- a ME Ço İİ co Pim Ör
-a, 5 ee BS ie ee İN
-=a . hi ğ D . =. ese ; a e eğik:
-> e. Ani — = .— <5 rig ~» ie i —— eid, = 77.
-senet OE OEE OO ee Se 7 İN LOSES < Ee, âli Se we İş Say eer Sui
-- 5” m pe Kare e ~ 3 oh teat =x e = x 3
-> PRO a m İZ O İY ry > F.
-= > a Gİ A ae N
-- sc ON ae . ; Mx +8) os . et AERIS , 0 SAS Tae ens > 23: Z
-‘Se PN CO Beem et Pe Pre. 5 iv Seis, ;
-ke. = Ke ToS <a Pe a e, TES e
-i ~~ İNE da. e 4. .
-z a en He My el Y eal .4 4
-Be. “si : eS Sa ewe Sue...
-2 ” e be . 2 TOS ee ee
-Lod oT a” > S - J. Pr oe AS A a a “Cal
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: yerel-belediye-unye.bel.tr-c3de4ad741c24c60.md): https://www.unye.bel.tr/wp-content/themes/unyebel/assets/img/online-menu-img.png

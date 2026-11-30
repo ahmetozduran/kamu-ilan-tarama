@@ -46,29 +46,7 @@ EKİ GÖRÜNTÜLE
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.22): https://www.kirklareli.bel.tr/images/atatr.png
-a EŞ m —
-sesi AŞ
-roe —
-4 >
-ği >
-wa x, .
-, >,
-f xs
-7 X
-: \
-/ ( :
-; \
-{
-| İh. }
-| |
-|
-‘ of /
-, dj
-k > <3 N #
-N . 4
-GE 3 wl
-ii e =
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: yerel-belediye-kirklareli.bel.tr-57e66800957dff37.md): https://www.kirklareli.bel.tr/images/atatr.png
 
 --- PDF (kalite 1.0): https://www.kirklareli.bel.tr/storage/announcements/01M8E02QRQK7G35CM7FSVF4V6M.pdf
 Örnek No:53*

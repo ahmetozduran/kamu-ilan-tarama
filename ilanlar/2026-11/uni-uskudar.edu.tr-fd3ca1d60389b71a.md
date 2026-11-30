@@ -232,15 +232,10 @@ Sizi Arayalım
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): https://uskudar.edu.tr/filistin-baris-simgesi.png
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-uskudar.edu.tr-86114f211f2b228c.md): https://uskudar.edu.tr/filistin-baris-simgesi.png
 
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-uskudar.edu.tr-86114f211f2b228c.md): https://uskudar.edu.tr/badge/google-play.png
 
---- GÖRSEL (OCR, kalite 0.0): https://uskudar.edu.tr/badge/google-play.png
-7 > Google Play
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-uskudar.edu.tr-86114f211f2b228c.md): https://uskudar.edu.tr/badge/app-store.png
 
---- GÖRSEL (OCR, kalite 0.0): https://uskudar.edu.tr/badge/app-store.png
-Gi App Store'dan
-
---- GÖRSEL (OCR, kalite 0.0): https://uskudar.edu.tr/badge/app-gallery.png
-©) AppGallery
-ile KEŞFEDİN
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-uskudar.edu.tr-86114f211f2b228c.md): https://uskudar.edu.tr/badge/app-gallery.png

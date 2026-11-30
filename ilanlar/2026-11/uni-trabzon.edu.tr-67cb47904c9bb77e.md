@@ -138,49 +138,23 @@ Kapat
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): https://personel.trabzon.edu.tr/Images/footer/osym.png
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-trabzon.edu.tr-07a0f9826c11790a.md): https://personel.trabzon.edu.tr/Images/footer/osym.png
 
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-trabzon.edu.tr-07a0f9826c11790a.md): https://personel.trabzon.edu.tr/Images/footer/tubitak.png
 
---- GÖRSEL (OCR, kalite 0.0): https://personel.trabzon.edu.tr/Images/footer/tubitak.png
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-trabzon.edu.tr-07a0f9826c11790a.md): https://personel.trabzon.edu.tr/Images/footer/resmi.png
 
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-trabzon.edu.tr-07a0f9826c11790a.md): https://personel.trabzon.edu.tr/Images/footer/meb.png
 
---- GÖRSEL (OCR, kalite 0.0): https://personel.trabzon.edu.tr/Images/footer/resmi.png
-PC.
-RESMI
-GAZETE
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-trabzon.edu.tr-07a0f9826c11790a.md): https://personel.trabzon.edu.tr/Images/footer/yok.png
 
---- GÖRSEL (OCR, kalite 0.28): https://personel.trabzon.edu.tr/Images/footer/meb.png
-. *4 - > . 3 " .
-> — . Ley be
-” im p == ky = ' #
-- mi e — ~ a -|
-. ! . :
-e - — " +
-2 ” = ai! ” = a ee =
-m ğ e. a
-hai “o; gi. ow -
-4 Li
-" J
-> 8
-= .
-— .
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-trabzon.edu.tr-07a0f9826c11790a.md): https://personel.trabzon.edu.tr/Images/footer/sifir.png
 
---- GÖRSEL (OCR, kalite 0.0): https://personel.trabzon.edu.tr/Images/footer/yok.png
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-trabzon.edu.tr-07a0f9826c11790a.md): https://personel.trabzon.edu.tr/Images/footer/study.png
 
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-trabzon.edu.tr-07a0f9826c11790a.md): https://personel.trabzon.edu.tr/Images/footer/ilan.png
 
---- GÖRSEL (OCR, kalite 0.0): https://personel.trabzon.edu.tr/Images/footer/sifir.png
-
-
---- GÖRSEL (OCR, kalite 0.0): https://personel.trabzon.edu.tr/Images/footer/study.png
-
-
---- GÖRSEL (OCR, kalite 0.0): https://personel.trabzon.edu.tr/Images/footer/ilan.png
-m
-bd
-llan.gov.tr
-
---- GÖRSEL (OCR, kalite 0.0): https://personel.trabzon.edu.tr/Images/footer/teknofest.png
-TEKNÖFESİ
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-trabzon.edu.tr-07a0f9826c11790a.md): https://personel.trabzon.edu.tr/Images/footer/teknofest.png
 
 --- PDF (kalite 1.0): https://personel.trabzon.edu.tr/Files/ckFiles/personel-trabzon-edu-tr/07-11-2018-tarihli-yurutme-kurulu-karari-norm-kadro-yonetmeligi-hk.pdf
 T.C.

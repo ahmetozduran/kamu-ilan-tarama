@@ -171,26 +171,6 @@ Oku
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.12): https://personel.hku.edu.tr/wp-content/themes/hku-merkez/assets/img/hku-mark-white.png
-a
-P CS >
-# 4
-gö se
-eo 3
-a y a
-3
-ce v4 7
-ik i İ b;
-a
-a “a
-a si
-a
-ra
-a a "
-a
-N
-b.
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-hku.edu.tr-c4e4efc2646cb0a1.md): https://personel.hku.edu.tr/wp-content/themes/hku-merkez/assets/img/hku-mark-white.png
 
---- GÖRSEL (OCR, kalite 0.0): https://personel.hku.edu.tr/wp-content/mu-plugins/hku-mobil-rozet/assets/google-play-badge-tr.png
-f İNDİRİN ]
-¢ Google Play -
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-hku.edu.tr-c4e4efc2646cb0a1.md): https://personel.hku.edu.tr/wp-content/mu-plugins/hku-mobil-rozet/assets/google-play-badge-tr.png

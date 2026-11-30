@@ -211,12 +211,8 @@ Paylaş
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): https://www.cag.edu.tr/assets/img/mag-net-w-o.png
-mag-net web
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-cag.edu.tr-752fa17e7d29d74f.md): https://www.cag.edu.tr/assets/img/mag-net-w-o.png
 
---- GÖRSEL (OCR, kalite 0.0): https://www.cag.edu.tr/assets/img/badge-apple-tr.png
-ge Store'dan
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-cag.edu.tr-752fa17e7d29d74f.md): https://www.cag.edu.tr/assets/img/badge-apple-tr.png
 
---- GÖRSEL (OCR, kalite 0.0): https://www.cag.edu.tr/assets/img/badge-google-tr.png
->> Google Play
-| > "DEN AUN
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-cag.edu.tr-752fa17e7d29d74f.md): https://www.cag.edu.tr/assets/img/badge-google-tr.png

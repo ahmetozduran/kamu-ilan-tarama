@@ -59,6 +59,4 @@ Son güncelleme :
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): https://www.akdeniz.edu.tr/assets/images/yokak_akdeniz_footer.png
-(5S
-SY,
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-akdeniz.edu.tr-97030a2ae68ac252.md): https://www.akdeniz.edu.tr/assets/images/yokak_akdeniz_footer.png

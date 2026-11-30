@@ -15,22 +15,7 @@
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.17): https://www.fatsa.bel.tr/public/site-v1/img/mayor-cover.jpg
-: al M - e we 6h dg on il ‘ ül, A 64 e m nee : j 1 hu
-1) ey Se Cad - eo | wi — - de |
-Me N | | , 2 { H } ‘ J \ : * oe
-Ğ il gen =e | L>
-pa Dk gi 79 | \
-SAS UP << x = — AE ie a
-sy iğ ot ee Wi ~ Sy ~
-\ mH <b>: a — | ata) z Se
-TAN Pe? .* L — 2d |
-AY See: C ee Lat i
-- i \ \ “
-r : = > > ~| es
-— 7 = = j ? a — mi = — i m
-—— - - i . = ene HF Zi
-a com ee ae =
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: yerel-belediye-fatsa.bel.tr-a3283314df77c9cf.md): https://www.fatsa.bel.tr/public/site-v1/img/mayor-cover.jpg
 
 --- PDF (kalite 1.0): https://www.fatsa.bel.tr/upload/documents/bahceler-ve-kosebucagi-mahalleleri-jeolojik-etut-raporu-ve-yapi-tahliye-oluru-aski-ilani/bahceler-ve-kosebucagi-mahalleleri-jeolojik-etut-raporu-ve-yapi-tahliye-oluru-aski-ilani_4885.pdf
 T.C.

@@ -30,7 +30,4 @@ eğitim ve öğretim faaliyetlerine
 devam edilecektir.
 Öğrenci ve akademisyenlerimize önemle duyurulur.
 
---- GÖRSEL (OCR, kalite 0.0): https://www.medeniyet.edu.tr/documents/file/foto/sosyal_medya/instagram.png
-,
-(o)
-J
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-medeniyet.edu.tr-5dc6349f742a8088.md): https://www.medeniyet.edu.tr/documents/file/foto/sosyal_medya/instagram.png

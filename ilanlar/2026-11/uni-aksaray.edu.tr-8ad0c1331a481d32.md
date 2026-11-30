@@ -51,34 +51,23 @@ EYL
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): https://ogris.aksaray.edu.tr/tema/2/images/bolum-facebook.png
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-aksaray.edu.tr-d2591beff19ba73e.md): https://ogris.aksaray.edu.tr/tema/2/images/bolum-facebook.png
 
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-aksaray.edu.tr-d2591beff19ba73e.md): https://ogris.aksaray.edu.tr/tema/2/images/bolum-twitter.png
 
---- GÖRSEL (OCR, kalite 0.0): https://ogris.aksaray.edu.tr/tema/2/images/bolum-twitter.png
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-aksaray.edu.tr-d2591beff19ba73e.md): https://ogris.aksaray.edu.tr/tema/2/images/bolum-instagram.png
 
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-aksaray.edu.tr-d2591beff19ba73e.md): https://ogris.aksaray.edu.tr/tema/2/images/bolum-youtube.png
 
---- GÖRSEL (OCR, kalite 0.0): https://ogris.aksaray.edu.tr/tema/2/images/bolum-instagram.png
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-aksaray.edu.tr-d2591beff19ba73e.md): https://ogris.aksaray.edu.tr/tema/basic/img/r1.png
 
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-aksaray.edu.tr-d2591beff19ba73e.md): https://ogris.aksaray.edu.tr/tema/basic/img/f.png
 
---- GÖRSEL (OCR, kalite 0.0): https://ogris.aksaray.edu.tr/tema/2/images/bolum-youtube.png
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-aksaray.edu.tr-d2591beff19ba73e.md): https://ogris.aksaray.edu.tr/tema/basic/img/x.png
 
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-aksaray.edu.tr-d2591beff19ba73e.md): https://ogris.aksaray.edu.tr/tema/basic/img/i.png
 
---- GÖRSEL (OCR, kalite 0.22): https://ogris.aksaray.edu.tr/tema/basic/img/r1.png
-ae ğ e | = ee Tİ
-: | . |
-: . i .. NM i . | i - ; «
-
---- GÖRSEL (OCR, kalite 0.0): https://ogris.aksaray.edu.tr/tema/basic/img/f.png
-
-
---- GÖRSEL (OCR, kalite 0.0): https://ogris.aksaray.edu.tr/tema/basic/img/x.png
-
-
---- GÖRSEL (OCR, kalite 0.0): https://ogris.aksaray.edu.tr/tema/basic/img/i.png
-
-
---- GÖRSEL (OCR, kalite 0.0): https://ogris.aksaray.edu.tr/tema/basic/img/y.png
-
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-aksaray.edu.tr-d2591beff19ba73e.md): https://ogris.aksaray.edu.tr/tema/basic/img/y.png
 
 --- PDF (kalite 1.0): https://ogris.aksaray.edu.tr/indir/e229500d-84a9-491a-aacd-b9940f13f650.pdf
 2026-2027 EĞİTİM-ÖĞRETİM YILI GÜZ DÖNEMİ

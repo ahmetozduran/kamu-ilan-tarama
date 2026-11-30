@@ -141,6 +141,4 @@ Nt ic = VR
 : 4 . Uh 4 .
 — , / e“ e
 
---- GÖRSEL (OCR, kalite 0.0): https://image.milimaj.com/i/milliyet/75/90x90/5f2956d95542811db0e213d9.jpg
-©
-< Bi
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: milliyet-a664c98f1a77a1d4.md): https://image.milimaj.com/i/milliyet/75/90x90/5f2956d95542811db0e213d9.jpg

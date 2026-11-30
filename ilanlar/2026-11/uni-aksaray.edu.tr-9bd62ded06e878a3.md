@@ -70,34 +70,23 @@ Vefat ve Taziye
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): https://personel.aksaray.edu.tr/tema/2/images/bolum-facebook.png
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-aksaray.edu.tr-4aa5f3bfe3191a22.md): https://personel.aksaray.edu.tr/tema/2/images/bolum-facebook.png
 
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-aksaray.edu.tr-4aa5f3bfe3191a22.md): https://personel.aksaray.edu.tr/tema/2/images/bolum-twitter.png
 
---- GÖRSEL (OCR, kalite 0.0): https://personel.aksaray.edu.tr/tema/2/images/bolum-twitter.png
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-aksaray.edu.tr-4aa5f3bfe3191a22.md): https://personel.aksaray.edu.tr/tema/2/images/bolum-instagram.png
 
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-aksaray.edu.tr-4aa5f3bfe3191a22.md): https://personel.aksaray.edu.tr/tema/2/images/bolum-youtube.png
 
---- GÖRSEL (OCR, kalite 0.0): https://personel.aksaray.edu.tr/tema/2/images/bolum-instagram.png
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-aksaray.edu.tr-4aa5f3bfe3191a22.md): https://personel.aksaray.edu.tr/tema/basic/img/r1.png
 
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-aksaray.edu.tr-4aa5f3bfe3191a22.md): https://personel.aksaray.edu.tr/tema/basic/img/f.png
 
---- GÖRSEL (OCR, kalite 0.0): https://personel.aksaray.edu.tr/tema/2/images/bolum-youtube.png
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-aksaray.edu.tr-4aa5f3bfe3191a22.md): https://personel.aksaray.edu.tr/tema/basic/img/x.png
 
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-aksaray.edu.tr-4aa5f3bfe3191a22.md): https://personel.aksaray.edu.tr/tema/basic/img/i.png
 
---- GÖRSEL (OCR, kalite 0.22): https://personel.aksaray.edu.tr/tema/basic/img/r1.png
-ae ğ e | = ee Tİ
-: | . |
-: . i .. NM i . | i - ; «
-
---- GÖRSEL (OCR, kalite 0.0): https://personel.aksaray.edu.tr/tema/basic/img/f.png
-
-
---- GÖRSEL (OCR, kalite 0.0): https://personel.aksaray.edu.tr/tema/basic/img/x.png
-
-
---- GÖRSEL (OCR, kalite 0.0): https://personel.aksaray.edu.tr/tema/basic/img/i.png
-
-
---- GÖRSEL (OCR, kalite 0.0): https://personel.aksaray.edu.tr/tema/basic/img/y.png
-
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-aksaray.edu.tr-4aa5f3bfe3191a22.md): https://personel.aksaray.edu.tr/tema/basic/img/y.png
 
 --- PDF (kalite 1.0): https://personel.aksaray.edu.tr/indir/44278501-3659-4df9-9236-306be1549c9e.pdf
 SÖZLEŞMELİ PERSONEL (4/B) DESTEK PERSONELİ (KADIN) (DP01) 7. YEDEK LİSTE

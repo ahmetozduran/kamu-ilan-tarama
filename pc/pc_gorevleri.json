@@ -127,6 +127,32 @@
    "oncelik": 1
   },
   {
+   "anahtar": "kamuilan-sbb",
+   "url": [
+    "https://kamuilan.sbb.gov.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(al[ıi]m|alacak|al[ıi]nacak|personel|memur|s[öo]zle[şs]meli|uzman|kadro|ilan|[öo]ğretim|ara[şs]t[ıi]rma g[öo]revlisi|bili[şs]im|m[üu]fetti[şs]|denetç)",
+   "haric": "",
+   "limit": 20,
+   "ek": {},
+   "tum_url": false,
+   "oncelik": 1
+  },
+  {
+   "anahtar": "memuralimilanlari",
+   "url": [
+    "https://memuralimilanlari.com/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(al[ıi]m|alacak|al[ıi]nacak|personel|memur|s[öo]zle[şs]meli|uzman|kadro|ilan|[öo]ğretim|ara[şs]t[ıi]rma g[öo]revlisi|bili[şs]im|m[üu]fetti[şs]|denetç)",
+   "haric": "",
+   "limit": 20,
+   "ek": {},
+   "tum_url": false,
+   "oncelik": 1
+  },
+  {
    "anahtar": "yerel:mem:ulubey.meb.gov.tr",
    "url": [
     "https://www.ulubey.meb.gov.tr/",
@@ -416,32 +442,6 @@
    },
    "tum_url": true,
    "oncelik": 3
-  },
-  {
-   "anahtar": "kamuilan-sbb",
-   "url": [
-    "https://kamuilan.sbb.gov.tr/"
-   ],
-   "href_deseni": "",
-   "baglanti_deseni": "(al[ıi]m|alacak|al[ıi]nacak|personel|memur|s[öo]zle[şs]meli|uzman|kadro|ilan|[öo]ğretim|ara[şs]t[ıi]rma g[öo]revlisi|bili[şs]im|m[üu]fetti[şs]|denetç)",
-   "haric": "",
-   "limit": 20,
-   "ek": {},
-   "tum_url": false,
-   "oncelik": 5
-  },
-  {
-   "anahtar": "memuralimilanlari",
-   "url": [
-    "https://memuralimilanlari.com/"
-   ],
-   "href_deseni": "",
-   "baglanti_deseni": "(al[ıi]m|alacak|al[ıi]nacak|personel|memur|s[öo]zle[şs]meli|uzman|kadro|ilan|[öo]ğretim|ara[şs]t[ıi]rma g[öo]revlisi|bili[şs]im|m[üu]fetti[şs]|denetç)",
-   "haric": "",
-   "limit": 20,
-   "ek": {},
-   "tum_url": false,
-   "oncelik": 5
   },
   {
    "anahtar": "yerel:ozelidare:agriozelidare.gov.tr",

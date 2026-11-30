@@ -47,8 +47,7 @@ hizmet sunulmaktadır.
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): https://amasyahem.meb.k12.tr/tema/tema/6/assets/images/ataturk.png
-/ if
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: yerel-hem-amasyahem.meb.k12.tr-904e8dd4f955f55e.md): https://amasyahem.meb.k12.tr/tema/tema/6/assets/images/ataturk.png
 
 --- GÖRSEL (OCR, kalite 0.77): https://amasyahem.meb.k12.tr/meb_iys_dosyalar/05/01/117474/resimler/2026_07/k_d9267612f36f5d5e4f90a28c0c2eb962.jpg
 ——— MAMİ —
@@ -130,5 +129,4 @@ KURSLARIN AÇILMA SÜRECİNDEKİ İŞ VE İŞLEMLER — uğ
 ————— Ahmet TASOVA Semai zamn
 Amasya Şehit Mehmet Gök Halk Eğitimi Merkezi Müdürü
 
---- GÖRSEL (OCR, kalite 0.0): https://amasyahem.meb.k12.tr/tema/tema/6/assets/images/footer-map.png
-
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: yerel-hem-amasyahem.meb.k12.tr-904e8dd4f955f55e.md): https://amasyahem.meb.k12.tr/tema/tema/6/assets/images/footer-map.png

@@ -47,7 +47,4 @@ ONLİNE ÖDEME
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): https://www.kabaduz.bel.tr/themes/Kabaduz/img/ataturkweb.png
-: ~-—
-; |
-fem
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: yerel-belediye-kabaduz.bel.tr-df2767361322202b.md): https://www.kabaduz.bel.tr/themes/Kabaduz/img/ataturkweb.png

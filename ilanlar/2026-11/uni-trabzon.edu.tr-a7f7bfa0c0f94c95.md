@@ -184,46 +184,20 @@ Kapat
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): https://trabzon.edu.tr/Images/footer/osym.png
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-trabzon.edu.tr-0dd898e8b17ab077.md): https://trabzon.edu.tr/Images/footer/osym.png
 
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-trabzon.edu.tr-0dd898e8b17ab077.md): https://trabzon.edu.tr/Images/footer/tubitak.png
 
---- GÖRSEL (OCR, kalite 0.0): https://trabzon.edu.tr/Images/footer/tubitak.png
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-trabzon.edu.tr-0dd898e8b17ab077.md): https://trabzon.edu.tr/Images/footer/resmi.png
 
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-trabzon.edu.tr-0dd898e8b17ab077.md): https://trabzon.edu.tr/Images/footer/meb.png
 
---- GÖRSEL (OCR, kalite 0.0): https://trabzon.edu.tr/Images/footer/resmi.png
-PC.
-RESMI
-GAZETE
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-trabzon.edu.tr-0dd898e8b17ab077.md): https://trabzon.edu.tr/Images/footer/yok.png
 
---- GÖRSEL (OCR, kalite 0.28): https://trabzon.edu.tr/Images/footer/meb.png
-. *4 - > . 3 " .
-> — . Ley be
-” im p == ky = ' #
-- mi e — ~ a -|
-. ! . :
-e - — " +
-2 ” = ai! ” = a ee =
-m ğ e. a
-hai “o; gi. ow -
-4 Li
-" J
-> 8
-= .
-— .
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-trabzon.edu.tr-0dd898e8b17ab077.md): https://trabzon.edu.tr/Images/footer/sifir.png
 
---- GÖRSEL (OCR, kalite 0.0): https://trabzon.edu.tr/Images/footer/yok.png
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-trabzon.edu.tr-0dd898e8b17ab077.md): https://trabzon.edu.tr/Images/footer/study.png
 
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-trabzon.edu.tr-0dd898e8b17ab077.md): https://trabzon.edu.tr/Images/footer/ilan.png
 
---- GÖRSEL (OCR, kalite 0.0): https://trabzon.edu.tr/Images/footer/sifir.png
-
-
---- GÖRSEL (OCR, kalite 0.0): https://trabzon.edu.tr/Images/footer/study.png
-
-
---- GÖRSEL (OCR, kalite 0.0): https://trabzon.edu.tr/Images/footer/ilan.png
-m
-bd
-llan.gov.tr
-
---- GÖRSEL (OCR, kalite 0.0): https://trabzon.edu.tr/Images/footer/teknofest.png
-TEKNÖFESİ
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-trabzon.edu.tr-0dd898e8b17ab077.md): https://trabzon.edu.tr/Images/footer/teknofest.png

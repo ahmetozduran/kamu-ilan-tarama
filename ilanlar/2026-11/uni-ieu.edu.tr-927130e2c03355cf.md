@@ -315,89 +315,29 @@ https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2022.pdf
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.27): https://ieu.edu.tr/images/kampus35.jpg
-AM er NSP Sao ae Sire EE gS rd Site Ae 4 537 öğe x3 OP RO BEŞE nae ig Ree ars
-Ma OS mE e a Me re İĞ Bir seeks Pİ e SOL: ir = is > e IS in eği gr a ire Te, a V-
-‘ çağ ip Yİ a PRIA = Psy e vu, yeli > e EY
-Öğ EZ a eee a RE yee | ğe va e — Ti m rag aie
-çe Aİ Salat SSS > aL JER ss il ço ae LEİLA dg
-e as a OYA, ee pe .. EY Ya ça EĞ | sorası =. = kel
-: <= . et SS ~~ = ce = oa oe - pe ‘i ] e iğ ; Zi
-N hee ee <a < a) et oes a —s {= Hi woees tia ge —
-Ng > ——_—- <a = Ah =e ~ di 5 aşmam J ai
-Y mi SS j ~ pa. <a EEE ~ OSE
-- ii di e d uz TERKİ m > a ;
-> — ie 25 . as a İNİ cone soe faa li . Li
-m , ve a > Nİ app 1 ase a ose TİM e LEE =
-4 > ~ | q i! .. Faire ies Att. let — Fy i ‘A 7 ’
-J j N x | is ” : 4 . OF
-= $ KS ey Mg gt gk Mati > dp Se > h A dd Far ay
-- Tiel io | 5 jailing 77 .
-a m > g e — G7 — Dy ee
-Binh DE Sk yy, > ES eM gee 04 . a N ay 9 . > P
-VR OPS veee" ot “ig ” A =, <> > » Se et
-otis “ruts 4 6 iz is jo a a» , i ; . 2” ae, N =
-a , hee — wy 2 e x N
-Mm “ ” si , *
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-ieu.edu.tr-4cfa47851dc6ce3c.md): https://ieu.edu.tr/images/kampus35.jpg
 
---- GÖRSEL (OCR, kalite 0.0): https://www.ieu.edu.tr/assets/media/paydaslar/cmu.png
-Community
-OND of Mediterranean
-Universities
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-ieu.edu.tr-4cfa47851dc6ce3c.md): https://www.ieu.edu.tr/assets/media/paydaslar/cmu.png
 
---- GÖRSEL (OCR, kalite 0.0): https://www.ieu.edu.tr/assets/media/paydaslar/eua.png
-EUROPEAN
-UNIVERSITY
-ASSOCIATION
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-ieu.edu.tr-4cfa47851dc6ce3c.md): https://www.ieu.edu.tr/assets/media/paydaslar/eua.png
 
---- GÖRSEL (OCR, kalite 0.0): https://www.ieu.edu.tr/assets/media/paydaslar/iau.png
-| VA 9
-INTERNATIONAL
-ASSOCIATION OF
-UNIVERSITIES
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-ieu.edu.tr-4cfa47851dc6ce3c.md): https://www.ieu.edu.tr/assets/media/paydaslar/iau.png
 
---- GÖRSEL (OCR, kalite 0.0): https://www.ieu.edu.tr/assets/media/paydaslar/mcu.png
-MCU:
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-ieu.edu.tr-4cfa47851dc6ce3c.md): https://www.ieu.edu.tr/assets/media/paydaslar/mcu.png
 
---- GÖRSEL (OCR, kalite 0.0): https://www.ieu.edu.tr/assets/media/paydaslar/myk.png
-> 'd MESLEKİ YETERLİLİK
-KURUMU
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-ieu.edu.tr-4cfa47851dc6ce3c.md): https://www.ieu.edu.tr/assets/media/paydaslar/myk.png
 
---- GÖRSEL (OCR, kalite 0.28): https://www.ieu.edu.tr/assets/media/paydaslar/nice.png
-ry VW vig « İs
-Sr A vig
-il | Fi
-New Initiativ gn qd
-Challenges !" Pe
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-ieu.edu.tr-4cfa47851dc6ce3c.md): https://www.ieu.edu.tr/assets/media/paydaslar/nice.png
 
---- GÖRSEL (OCR, kalite 0.0): https://www.ieu.edu.tr/assets/media/paydaslar/qs.png
-WORLD —
-SS UNIVERSITY
-RANKINGS {>
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-ieu.edu.tr-4cfa47851dc6ce3c.md): https://www.ieu.edu.tr/assets/media/paydaslar/qs.png
 
---- GÖRSEL (OCR, kalite 0.67): https://www.ieu.edu.tr/assets/media/paydaslar/sdsn.png
-hm
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-ieu.edu.tr-4cfa47851dc6ce3c.md): https://www.ieu.edu.tr/assets/media/paydaslar/sdsn.png
 
-SUSTAINABLE DEVELOPMENT
-\\ SOLUTIONS NETWORK
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-ieu.edu.tr-4cfa47851dc6ce3c.md): https://www.ieu.edu.tr/assets/media/paydaslar/the-impact.png
 
-A GLOBAL INITIATIVE FOR THE UNITED NATIONS
-N —
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-ieu.edu.tr-4cfa47851dc6ce3c.md): https://www.ieu.edu.tr/assets/media/paydaslar/the-wur.png
 
---- GÖRSEL (OCR, kalite 0.0): https://www.ieu.edu.tr/assets/media/paydaslar/the-impact.png
-> Xa (imes Higher Education
-VY) Sustainability
-<4 Impact Ratings
-
---- GÖRSEL (OCR, kalite 0.0): https://www.ieu.edu.tr/assets/media/paydaslar/the-wur.png
-WORLD
-1 |2glUNIVERSITY
-| İEMİRANKINGS
-
---- GÖRSEL (OCR, kalite 0.0): https://www.ieu.edu.tr/assets/media/paydaslar/tyc.png
-V 4m, ürkiye
-_ Yeterlilikler
-Çerçevesi
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-ieu.edu.tr-4cfa47851dc6ce3c.md): https://www.ieu.edu.tr/assets/media/paydaslar/tyc.png
 
 --- PDF (kalite 1.0): https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2022.pdf
 65 YAŞINI DOLDURMUŞ MUHTAÇ, GÜÇSÜZ VE KİMSESİZ TÜRK

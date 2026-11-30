@@ -52,6 +52,4 @@ Ayarları Sıfırla
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): https://akdeniz.edu.tr/assets/images/yokak_akdeniz_footer.png
-(5S
-SY,
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-akdeniz.edu.tr-fa591c21f64970c8.md): https://akdeniz.edu.tr/assets/images/yokak_akdeniz_footer.png

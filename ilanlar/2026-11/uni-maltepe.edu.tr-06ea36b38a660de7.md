@@ -225,132 +225,15 @@ BtnLoadMoreAnnouncements
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): https://maltepe.edu.tr/Content/MainWebsite/img/get-it-on-google-play.png
-9)
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-maltepe.edu.tr-9535e96a790e9604.md): https://maltepe.edu.tr/Content/MainWebsite/img/get-it-on-google-play.png
 
---- GÖRSEL (OCR, kalite 0.0): https://maltepe.edu.tr/Content/MainWebsite/img/download-on-app-store.png
-£ Download on the
-« App Store
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-maltepe.edu.tr-9535e96a790e9604.md): https://maltepe.edu.tr/Content/MainWebsite/img/download-on-app-store.png
 
---- GÖRSEL (OCR, kalite 0.48): https://maltepe.edu.tr/Content/MainWebsite/img/diploma-supplement-label.jpg
-xX
-* *
-* *
-X X
-ky k
-Diploma Supplement Label
-2012 — 2015
-Awarded by the European Commission to
-Maltepe Universitesi
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-maltepe.edu.tr-9535e96a790e9604.md): https://maltepe.edu.tr/Content/MainWebsite/img/diploma-supplement-label.jpg
 
---- GÖRSEL (OCR, kalite 0.43): https://maltepe.edu.tr/Content/MainWebsite/img/ects-label.jpg
-Kİ Xx
-* *
-* *
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-maltepe.edu.tr-9535e96a790e9604.md): https://maltepe.edu.tr/Content/MainWebsite/img/ects-label.jpg
 
-Os *
-* yk
-
-ECTS Label
-
-2012 — 2015
-Awarded by the European Commission to
-
-Maltepe Universitesi
-
---- GÖRSEL (OCR, kalite 0.0): https://maltepe.edu.tr/Content/MainWebsite/img/birlikte-buyumek.png
-.
-
---- PDF (kalite 1.0): https://maltepe.edu.tr/Content/Media/TopMenu/16112026035152967-Maltepe Universitesi - 2026 Organizasyon Semasi.pdf
-Maltepe Üniversitesi Organizasyon Şeması
-                                                                                                                                         Mütevelli Heyeti Başkanlığı
-
-                                                                                                                                                                                                              Hukuk Müşavirliği
-
-
-
-
-                                                                                                                        Senato                         Rektör                                            Üniversite Yönetim Kurulu
-
-
-
-
-                                                                                                                Rektör Yardımcısı                                                                                                                                                  Rektör Yardımcısı
-
-
-
-
-                                                                                                                                                                                                                                                                                                            Genel Sekreterlik
-
-      Akademik Birimler                                                                    Merkezler                                                                Kurul ve Komisyonlar                                             Rektörlüğe Bağlı Bölüm ve Birimler
-
-                                                                                                                                                                                                                                                                                                               İdari Birimler
-            Lisansüstü Eğitim Enstitüsü                                                                   Atatürk İlkeleri ve İnkılap      Akademik Performans                                                                                 Arama Kurtarma Birliği
-                                                                                                             Tarihi Araştırma ve         Değerlendirme Komisyonu
-                                                                                                             Uygulama Merkezi                                                            Bağımlılıkla Mücadele
-                                                                Çevre ve Enerji                                                                                                               Komisyonu                                                                              Araç Büro Amirliği
-                     Fakülteler                            Teknolojileri Uygulama ve                                                    Bilimsel Araştırma Projeleri                                                                      Atatürk İlkeleri ve İnkılap Tarihi
-                                                               Araştırma Merkezi                                                             Komisyonu (MÜAR)                                                                                          Bölümü                                                              Basın, Halkla İlişkiler ve Tanıtım
-                                                                                                              Deney Hayvanları                                                                                                                                                                                                     Daire Başkanlığı
-                                                                                                            Uygulama ve Araştırma                                                     Bilimsel Araştırma ve Yayın
-                                                                                                                  Merkezi                                                                   Etiği Komisyonu                                                                     Bilgi İşlem Daire Başkanlığı
-                                        Eğitim             Girişimcilik ve İş Geliştirme                                                     Eğitim Komisyonu                                                                                      Bilişim Bölümü
-                                                                      Merkezi                                                                                                         Girişimsel Olmayan Bilimsel                                                                                                                  Güvenlik Müdürlüğü
-  Güzel Sanatlar
-                                                                                                       İnsan Hakları Araştırma ve                                                        Araştırma Etik Kurulu                                                                 Kütüphane ve Dökümantasyon
-                                          Hukuk                                                            Uygulama Merkezi                  Kalite Komisyonu                                                                                  Engelli Öğrenci Birimi                Daire Başkanlığı
-                                                           İnsan ve Toplum Bilimleri                                                                                                                                                                                                                                            Mali İşler Daire Başkanlığı
-     İletişim                                               Araştırma ve Uygulama                                                                                                          Mevzuat Komisyonu
-                                   İnsan ve Toplum                  Merkezi                               Kadın ve Aile Çalışmaları                                                                                                                                                     Kurum Arşivi Birimi
-                                                                                                                                        Ön Değerlendirme Komisyonu                                                                            Erasmus Koordinatörlüğü
-                                       Bilimleri                                                           Uygulama ve Araştırma
-İşletme ve Yönetim                                                                                                                                                                                                                                                                                                                    Satın Alma Müdürlüğü
-                                                              Kanser ve Kök Hücre                                 Merkezi                                                            Satın Alma ve İhale Komisyonu
-      Bilimleri                                                                                                                                                                                                                             Genel Eğitim Dersleri (GED)
-                                  Mimarlık ve Tasarım        Uygulama ve Araştırma                                                          Tanıtım ve Kültürel                                                                                                                Öğrenci İşleri Daire Başkanlığı
-                                                                    Merkezi                                 Mezunlarla İletişim ve         Etkinlikler Komisyonu                                                                                 Koordinatörlüğü
-  Mühendislik ve                                                                                                                                                                       Trafik Güvenliği ile Güveni                                                                                                                Personel ve İdari İşler
-                                                                                                            Kariyer Uygulama ve                                                            Artırma Komisyonu                                                                                                                         Daire Başkanlığı
-  Doğa Bilimleri                                                                                             Araştırma Merkezi
-                                           Tıp                Öğrenme ve Öğretme                                                        Üniversite Arşiv Ayıklama ve                                                                            IB Koordinatörlüğü                        Uluslararası Ofis
-                                                             Uygulama ve Araştırma                                                           İmha Komisyonu
-                                                                                                                                                                                      Üniversite - Sanayi İşbirliği                                                                                                                     Destek Hizmetleri
-                                                                   Merkezi                                      Sağlık Hukuku                                                                 Komisyonu
-                                                                                                            Araştırma ve Uygulama                                                                                                            Maltepe Gençlik Akademisi             Sağlık, Kültür ve Spor
-                                                                                                                    Merkezi                  Yayın Komisyonu                                                                                                                         Daire Başkanlığı
-                   Yüksekokullar                           Sokakta Yaşayan ve Çalışan
-                                                           Çocuklar için Uygulama ve                                                                                                                                                                                                                                               Sosyal Medya Birimi
-                                                               Araştırma Merkezi                                Sürekli Eğitim                                                                                                                    Türk Dili Bölümü                     Rehberlik ve Psikolojik
-                                                                                                            Araştırma ve Uygulama                                    Koordinatörlükler                                                                                                   Danışmanlık Birimi
-    Hemşirelik                                                                                                                                                                                                                                                                                                                  Yapı İşleri ve Teknik İşler
-                                                           Teknoloji ve İnsan İlişkileri                            Merkezi
-                                    Sağlık Bilimleri                                                                                                                                                                                                                                                                                Daire Başkanlığı
-                                                             Uygulama ve Araştırma                                                         Kalite Koordinatörlüğü                    Toplumsal Katkı Koordinatörlüğü                                                               Yazı İşleri Müdürlüğü
-  Yabancı Diller                                                     Merkezi                           Teknoloji ve Fikri Mülkiyet
-                                                                                                         Hukuku Uygulama ve                                                                                                                                                                                                Yazılım Geliştirme Koordinatörlüğü
-                                                                Türkçe Öğretimi                            Araştırma Merkezi
-                                                             Uygulama ve Araştırma                                                                                         Ofisler
-                   Konservatuvar                                    Merkezi                                    Uzaktan Eğitim
-                                                                                                            Uygulama ve Araştırma
-                                                                 Yüksek Öğretim                                   Merkezi                   Bilim İletişimi Ofisi
-                                                            Çalışmaları Uygulama ve
-                 Meslek Yüksekokulu                            Araştırma Merkezi                                                                                                           Sürdürülebilirlik Ofisi
-                                                                                                                                          Teknoloji Transfer Ofisi
-                                                                                                                                                MayaTTO
-                                                                                                                                                                                                 Sosyopark
-                                                                                       UNESCO Kürsüleri
-
-
-                                                                UNESCO Felsefe ve                             UNESCO Toplumsal
-                                                              İnsan Hakları Kürsüsü                           Cinsiyet Eşitliği ve
-                                                                                                                Kültür Kürsüsü
-
-
-                                                                                      Araştırma Birimleri
-
-
-                                                                                   Cerebral Palsy Akademik
-                                                                                      Araştırmalar Birimi
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-maltepe.edu.tr-9535e96a790e9604.md): https://maltepe.edu.tr/Content/MainWebsite/img/birlikte-buyumek.png
 
 --- PDF (kalite 1.0): https://maltepe.edu.tr/Content/Media/Announcement/02112026095207353-26dgs.pdf
 2026 DİKEY GEÇİŞ

@@ -69,10 +69,4 @@ HIZLI MENÜ
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): http://ikizce.bel.tr/templates/belediye/images/baskan2.jpg
-b f
-bk <a R z
-SS a /
-
->
-\
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: yerel-belediye-ikizce.bel.tr-35c9477e76cca7b9.md): http://ikizce.bel.tr/templates/belediye/images/baskan2.jpg

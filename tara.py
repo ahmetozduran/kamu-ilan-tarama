@@ -337,13 +337,14 @@ PC_GOREVLERI.append({"anahtar": "kariyerkapisi-detay", "url": ["https://isealimk
                      "baglanti_deseni": "", "haric": "", "limit": 15, "ek": {}, "oncelik": 1})
 
 
-def pc_gorev_ekle(anahtar, urller, desen, haric, limit, ek=None, tum_url=False):
+def pc_gorev_ekle(anahtar, urller, desen, haric, limit, ek=None, tum_url=False, oncelik=None):
     if kaynak[anahtar]["robots"]:
         return   # robots.txt gerçekten yasaklıyorsa bilgisayardan da açılmaz
     if any(g["anahtar"] == anahtar for g in PC_GOREVLERI):
         return
     il = (ek or {}).get("il", "")
-    oncelik = 2 if il == "Ordu" else (3 if il in KARADENIZ_IL_ADLARI else 5)
+    if oncelik is None:
+        oncelik = 2 if il == "Ordu" else (3 if il in KARADENIZ_IL_ADLARI else 5)
     PC_GOREVLERI.append({"anahtar": anahtar, "url": urller, "href_deseni": "", "baglanti_deseni": desen,
                          "haric": haric or "", "limit": limit, "ek": ek or {}, "tum_url": tum_url,
                          "oncelik": oncelik})
@@ -724,6 +725,9 @@ def pdf_metin(icerik):
 GORSEL_ATTR = ("data-src", "data-original", "data-lazy-src", "src")
 GORSEL_RE = re.compile(r"\.(jpe?g|png|gif|webp)(\?|$)", re.I)
 ATLA_RE = re.compile(r"(headline|thumb|logo|icon|avatar|banner|reklam|ads?/|sprite)", re.I)
+# memurlar.net kapak görseli: ilan metni içermez (1.12.2026: 790 kaydın hiçbirinde okunur metin vermedi, 164 kaydın
+# OCR kalitesini yalnızca o "düşük" gösteriyordu). Kadro tabloları /common/job/advert/documents/<no>/ altında.
+KAPAK_RE = re.compile(r"/common/job/images/\d+/", re.I)
 
 
 def gorsel_adresleri(soup, sayfa_url, anahtar=None):
@@ -739,7 +743,7 @@ def gorsel_adresleri(soup, sayfa_url, anahtar=None):
             adresler.append(urljoin(sayfa_url, a["href"]))
     sonuc, gorulen = [], set()
     for u in adresler:
-        if u in gorulen or not GORSEL_RE.search(u) or ATLA_RE.search(u):
+        if u in gorulen or not GORSEL_RE.search(u) or ATLA_RE.search(u) or KAPAK_RE.search(u):
             continue
         if anahtar and anahtar not in u:
             continue
@@ -1077,7 +1081,7 @@ def liste_sayfalari(durum):
         r = getir(ana, ad)
         if r is None or r.status_code != 200:
             kaynak[ad]["not"] = kaynak[ad]["not"] or "liste sayfası açılmadı"
-            pc_gorev_ekle(ad, [ana], desen, haric, 20)
+            pc_gorev_ekle(ad, [ana], desen, haric, 20, oncelik=1)   # ulusal liste kaynağı: tek sayfada çok ilan
             continue
         soup = BeautifulSoup(r.text, "html.parser")
         kok_alan = kurum_alani(urlparse(r.url).hostname or "")

@@ -48,27 +48,17 @@ Ortak Zorunlu Yabancı Dil Dersi Muafiyet Sınavı
 
 ## Ekler (görsel/PDF metni)
 
---- GÖRSEL (OCR, kalite 0.0): https://www.aksaray.edu.tr/images/73f03882-3365-4ce5-9eb5-40c8d5152c56.png
-gu
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-aksaray.edu.tr-7b3f35cea48c99a7.md): https://www.aksaray.edu.tr/images/73f03882-3365-4ce5-9eb5-40c8d5152c56.png
 
---- GÖRSEL (OCR, kalite 0.0): https://www.aksaray.edu.tr/tema/basic/img/f.png
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-aksaray.edu.tr-7b3f35cea48c99a7.md): https://www.aksaray.edu.tr/tema/basic/img/f.png
 
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-aksaray.edu.tr-7b3f35cea48c99a7.md): https://www.aksaray.edu.tr/tema/basic/img/x.png
 
---- GÖRSEL (OCR, kalite 0.0): https://www.aksaray.edu.tr/tema/basic/img/x.png
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-aksaray.edu.tr-7b3f35cea48c99a7.md): https://www.aksaray.edu.tr/tema/basic/img/i.png
 
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-aksaray.edu.tr-7b3f35cea48c99a7.md): https://www.aksaray.edu.tr/tema/basic/img/y.png
 
---- GÖRSEL (OCR, kalite 0.0): https://www.aksaray.edu.tr/tema/basic/img/i.png
-
-
---- GÖRSEL (OCR, kalite 0.0): https://www.aksaray.edu.tr/tema/basic/img/y.png
-
-
---- GÖRSEL (OCR, kalite 0.0): https://www.aksaray.edu.tr/images/d551b623-3b04-411b-ad97-8623753d0c0c.png
-UNIV
-« S
-<7 a
-4 4
-ww i
+--- GÖRSEL (site genelinde tekrarlanan ek, metni ilk kayıtta: uni-aksaray.edu.tr-7b3f35cea48c99a7.md): https://www.aksaray.edu.tr/images/d551b623-3b04-411b-ad97-8623753d0c0c.png
 
 --- GÖRSEL (OCR, kalite 0.87): https://www.aksaray.edu.tr/resimler/300/b011298c-a67d-46da-8380-c8b725a2fb39.png
 İŞKUR GENÇLİK PROGRAMI NS
