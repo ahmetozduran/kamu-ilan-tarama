@@ -406,7 +406,22 @@ if ($s) { try { $eski = @(($s.metin | ConvertFrom-Json).kayitlar) } catch { } }
 $sinir = (Get-Date).AddDays(-14).ToString("s")
 $hepsi = @($eski | Where-Object { $_.zaman -ge $sinir }) + $yeniKayitlar
 if ($hepsi.Count -gt 300) { $hepsi = $hepsi | Select-Object -Last 300 }
+# Tek seferlik kapatma isteği (LogiX "işin bitince bilgisayarı kapat" deyince): pc/kapat.json =
+# {"tarih":"2026-12-01","bas_en_erken":"12:58","bas_en_gec":"13:08"}. Bilgisayar yalnızca bu çalışma o gün o saat
+# aralığında BAŞLADIYSA (zamanlanmış saatte, kimse başında değilken) ve sonuçlar yüklendiyse kapanır; 60 sn uyarı
+# verir, "shutdown /a" ile iptal edilir. Aralık dışında (ör. akşam uykudan uyanınca kaçırılan çalışma) hiçbir şey yapmaz.
+$Kapat = $false
+try {
+    $kapatDosya = GhOku "pc/kapat.json"
+    if ($kapatDosya) {
+        $kapatIstek = $kapatDosya.metin | ConvertFrom-Json
+        $baslaSaat = $Basla.ToString("HHmm"); $baslaGun = $Basla.ToString("yyyy-MM-dd")
+        if ($kapatIstek.tarih -eq $baslaGun -and $baslaSaat -ge ([string]$kapatIstek.bas_en_erken -replace ":", "") -and
+            $baslaSaat -le ([string]$kapatIstek.bas_en_gec -replace ":", "")) { $Kapat = $true }
+    }
+} catch { Yaz "Kapatma isteği okunamadı: $($_.Exception.Message)" }
 $sonucJson = [ordered]@{ zaman = (Get-Date).ToString("s"); surum = 3; edge = [bool]$Edge; acilan_sayfa = $AcilanSayfa
+                         kapatma = $(if ($Kapat) { "okuma bitince 60 sn uyarıyla kapatma komutu verildi" } else { "" })
                          sure_dk = [Math]::Round(((Get-Date) - $Basla).TotalMinutes, 1); ic_sinir_dk = $SureSiniriDk
                          gorev_siniri = $GorevSiniri
                          gorevler = $gorevDurumu; kayitlar = @($hepsi) } | ConvertTo-Json -Depth 8
@@ -414,4 +429,8 @@ if (GhYaz "pc/pc_sonuclar.json" $sonucJson "pc: sayfa okuması $(Get-Date -Forma
     foreach ($k in $yeniKayitlar) { Add-Content -Path $GorulenDosya -Value $k.url -Encoding UTF8 }
     Yaz "Sayfa okuması GitHub'a yüklendi: $(@($yeniKayitlar).Count) yeni sayfa, $AcilanSayfa sayfa açıldı."
     (Get-Date).ToString("o") | Set-Content -Path $SonCalisma
+    if ($Kapat) {
+        Yaz "Kapatma isteği (pc/kapat.json): bilgisayar 60 saniye içinde kapanıyor."
+        & shutdown.exe /s /t 60 /c "Kamu ilan okuyucu isini bitirdi; LogiX'in istegiyle bilgisayar 1 dakika icinde kapaniyor. Iptal icin: shutdown /a"
+    }
 } else { Yaz "Sayfa okuması yüklenemedi; bir sonraki çalışmada tekrar denenecek."; exit 1 }
