@@ -413,7 +413,7 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
 - tarih yok · Batman · kamu · Dicle Kalkınma Ajansı Personel Alım İlanı · https://www.ilan.gov.tr/ilan/2292490/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-dicle-kalkinma-ajansi-personel-alim-ilani (`ilanlar/2026-12/ilangovtr-matematik-pc-ee510edf14733dc3.md`)
   > sınava katılmaya hak kazanacaktır. 3. uzman personel adayları için aranan özel şartlar a) en az dört yıllık lisans eğitimi veren yükseköğretim kurumlarının veya bunlara denkliği yükseköğretim kurulunca (y
 
-## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (73 ilan)
+## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (74 ilan)
 
 Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücretli öğretmenlik, SYDV).
 
@@ -520,6 +520,8 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
   > ık kadrolarında görev yapan doktora veya daha üst akademik ünvana sahip olanlar ile uzman öğretmen veya başöğretmen ünvanına sahip olanlar arasından sözleşmeli eğitim personeli istihdam ed
 - tarih yok · Tekirdağ · kamu · T.C. MİLLİ EĞİTİM · https://tekirdag.meb.gov.tr/www/milli-egitim-akademisine-sozlesmeli-egitim-personeli-alimi-icin-kilavuz-yayimlandi/icerik/8440/tr (`ilanlar/2026-12/yerel-mem-tekirdag.meb.gov.tr-f9c1f513fd479452.md`)
   > ık kadrolarında görev yapan doktora veya daha üst akademik ünvana sahip olanlar ile uzman öğretmen veya başöğretmen ünvanına sahip olanlar arasından sözleşmeli eğitim personeli istihdam ed
+- tarih yok · Antalya · kamu · Antalya Sosyal Yardımlaşma ve Dayanışma Vakfı Başkanlığı Duyurusu · https://www.antalya.gov.tr/antalya-sosyal-yardimlasma-ve-dayanisma-vakfi-baskanligi-duyurusu (`ilanlar/2026-12/yerel-valilik-antalya.gov.tr-e3a57e0cad973aca.md`)
+  > antalya sosyal yardımlaşma ve dayanışma vakfı başkanlığı duyurusu modal content × t.c. içişleri bakanlığı web sitesi gizlilik ve çer
 - tarih yok · Çanakkale · isci · Çanakkale Başiskele Kentsel Dönüşüm Geçici 12 İşçi Alacak · https://ilan.memurlar.net/ilan/86864/ (`ilanlar/2026-11/memurlar-86864.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 - tarih yok · Ordu · isci · Ordu Fatsa Öğretmenevi  1 İşçi Alacak · https://ilan.memurlar.net/ilan/86866/ (`ilanlar/2026-11/memurlar-86866.md`)
@@ -565,7 +567,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-03 · Ardahan · isci · Ardahan İl Özel İdaresi Geçici 8 İşçi Alacak · https://ilan.memurlar.net/ilan/87142/ (`ilanlar/2026-12/memurlar-87142.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 
-## Son başvurusu geçmemiş (367)
+## Son başvurusu geçmemiş (368)
 
 - 2026-12-01 · - · kamu · Yıldız Teknik Üniversitesi 2 sözleşmeli personel alacak · ocr:iyi · https://ilan.memurlar.net/ilan/86854/ (`ilanlar/2026-11/memurlar-86854.md`)
 - 2026-12-01 · İstanbul · akademik · İstanbul Galata Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87007/ (`ilanlar/2026-11/memurlar-87007.md`)
@@ -866,6 +868,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-14 · Kütahya · akademik · Kütahya Sağlık Bilimleri Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı · ocr:- · https://www.ilan.gov.tr/ilan/2307904/kamu-akademik-personel-akademik-personel-alimlari-kutahya%C2%A0saglik%C2%A0bilimleri%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani (`ilanlar/2026-12/ilangovtr-pc-00147c9deb1b671e.md`)
 - 2026-12-14 · Kütahya · akademik · Kütahya Dumlupınar Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı · ocr:- · https://www.ilan.gov.tr/ilan/2307879/kamu-akademik-personel-akademik-personel-alimlari-kutahya%C2%A0dumlupinar%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani (`ilanlar/2026-12/ilangovtr-pc-76e83064b5ec7382.md`)
 - 2026-12-14 · Bartın · akademik · Bartın Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı · ocr:- · https://www.ilan.gov.tr/ilan/2307875/kamu-akademik-personel-akademik-personel-alimlari-bartin%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani (`ilanlar/2026-12/ilangovtr-pc-11125ae9c0e47ad1.md`)
+- 2026-12-14 · - · kamu · 01 Aralık 2026 Ulusal Staj Programı Öğrenci Bilgilendirme Toplantısı Duyurusu · ocr:dusuk · https://www.erciyes.edu.tr/tr/duyuru-detay/34318/ulusal-staj-programi-ogrenci-bilgilendirme-toplantisi-duyurusu (`ilanlar/2026-12/uni-erciyes.edu.tr-5c2b3812ce966063.md`)
 - 2026-12-15 · - · kamu · MEB 15 Bin Öğretmen Alımı Branş Dağılımı Açıklandı · ocr:iyi · https://kariyerbankasi.net/meb-15-bin-ogretmen-alimi-brans-dagilimi-aciklandi/ (`ilanlar/2026-11/kariyerbankasi-b4d937c4f9b5a212.md`)
 - 2026-12-15 · Balıkesir · kamu · Bandırma Onyedi Eylül Üni. 7 Destek Personeli Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/bandirma-onyedi-eylul-uni-7-destek-personeli-alimi (`ilanlar/2026-11/memurjet-7e115097b0d2a264.md`)
 - 2026-12-15 · - · kamu · Bandırma Onyedi Eylül Üniversitesi 7 Destek Personeli Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/bandirma-onyedi-eylul-universitesi-7-destek-personeli-alimi-2026 (`ilanlar/2026-11/memuralimilanlari-928a03a336c7c74e.md`)
@@ -935,7 +938,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-05-14 · - · kamu · SERMAYE PİYASASI KURULU BAŞKANLIĞI - YETİŞTİRİLMEK AMACIYLA 2027 YILINDA YURT DIŞINA GÖNDERİLECEK SPK PERSONELİ DUYURUSU · ocr:- · https://kariyerkapisi.gov.tr/isealim (`ilanlar/2026-12/kariyerkapisi-pc-9d784f37-317c-4daf-82c0-bbc483288d9f.md`)
 - 2027-12-11 · - · kamu · Erasmus+ Öğrenci Staj Hareketliliği Ek Başvuru İlanı (2025 Kmü Projesi) · ocr:iyi · https://kmu.edu.tr/erasmus/duyuru/49835/erasmus+-ogrenci-staj-hareketliligi-ek-basvuru-ilani-(2025-kmu-projesi)/tr (`ilanlar/2026-11/uni-kmu.edu.tr-78c71e425c991578.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1115)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1127)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · Merkez Bankası 9 Bilişim Uzman Yardımcısı alacak · https://ilan.memurlar.net/ilan/86490/ (`ilanlar/2026-11/memurlar-86490.md`)
@@ -2073,3 +2076,15 @@ Temin İlanı · https://www.munzur.edu.tr/duyurular/sosyal-tesisler-i-sletme-mu
 - 2026-12-01 · Aydın · kamu · Aydın Adnan Menderes Üniversitesi Ana Sayfa · https://haber.adu.edu.tr/duyuru/siber-guvenlik-tedbirleri-kapsaminda-bilgi-guvenligi-ve-parola-yenileme-duyurusu-300123170/ (`ilanlar/2026-12/uni-adu.edu.tr-f6438938b29e02e5.md`)
 - 2026-12-01 · - · kamu · KURUM İÇİ DUYURULAR · https://www.anadolu.edu.tr/duyurular/03-aralik-dunya-engelliler-gunu-ile-ilgili-universitemizde-gorev-yapan-tum-1796106582 (`ilanlar/2026-12/uni-anadolu.edu.tr-96a95225725c00ba.md`)
 - 2026-12-01 · - · kamu · KURUM İÇİ DUYURULAR · https://anadolu.edu.tr/duyurular/03-aralik-dunya-engelliler-gunu-ile-ilgili-universitemizde-gorev-yapan-tum-1796106582 (`ilanlar/2026-12/uni-anadolu.edu.tr-f8f54817f02a796b.md`)
+- 2026-12-01 · Antalya · kamu · Antalya Sosyal Yardımlaşma ve Dayanışma Vakfı Başkanlığı Duyurusu · https://www.antalya.gov.tr/antalya-sosyal-yardimlasma-ve-dayanisma-vakfi-baskanligi-duyurusu (`ilanlar/2026-12/yerel-valilik-antalya.gov.tr-e3a57e0cad973aca.md`)
+- 2026-12-01 · - · kamu · Necmettin Erbakan Üniversitesi Haber Merkezi · https://erbakan.edu.tr/tr/haberler (`ilanlar/2026-12/uni-erbakan.edu.tr-bbd320c078c6c42c.md`)
+- 2026-12-01 · - · kamu · 21 Temmuz 2026 Kaldırım Yenileme Çalışması Hakkında Duyuru · https://erciyes.edu.tr/tr/duyuru-detay/34179/kaldirim-yenileme-calismasi-hakkinda-duyuru (`ilanlar/2026-12/uni-erciyes.edu.tr-174f920fd2e5895b.md`)
+- 2026-12-01 · - · kamu · 14 Temmuz 2026 Yol Kapatma Duyuruları · https://erciyes.edu.tr/tr/duyuru-detay/34172/yol-kapatma-duyurulari (`ilanlar/2026-12/uni-erciyes.edu.tr-2da3a4c58a15bda8.md`)
+- 2026-12-01 · - · kamu · 07 Temmuz 2026 Kadriye San Çocuk Eğitim Merkezi 2026 Yılı Boş Kontenjan Yeniden Başvuru İlanı · https://erciyes.edu.tr/tr/duyuru-detay/34163/kadriye-san-cocuk-egitim-merkezi-2026-yili-bos-kontenjan-yeniden-basvuru-ilani (`ilanlar/2026-12/uni-erciyes.edu.tr-3f375d3e883a93fc.md`)
+- 2026-12-01 · - · kamu · 19 Haziran 2026 Sürekli Eğitim Merkezi (ERSEM) Kurs Duyurusu · https://erciyes.edu.tr/tr/duyuru-detay/34159/surekli-egitim-merkezi-ersem-kurs-duyurusu (`ilanlar/2026-12/uni-erciyes.edu.tr-941d89ec55a4c432.md`)
+- 2026-12-01 · - · kamu · 20 Mayıs 2026 Sürekli Eğitim Merkezi (ERSEM) Kurs Duyurusu · https://erciyes.edu.tr/tr/duyuru-detay/34138/surekli-egitim-merkezi-ersem-kurs-duyurusu (`ilanlar/2026-12/uni-erciyes.edu.tr-26cdda2042b6cce2.md`)
+- 2026-12-01 · - · kamu · 12 Mayıs 2026 Sürekli Eğitim Merkezi (ERSEM) Kurs Duyurusu · https://erciyes.edu.tr/tr/duyuru-detay/34135/surekli-egitim-merkezi-ersem-kurs-duyurusu (`ilanlar/2026-12/uni-erciyes.edu.tr-06f6feddda9198fb.md`)
+- 2026-12-01 · - · kamu · 05 Mayıs 2026 Sürekli Eğitim Merkezi (ERSEM) Kurs Duyurusu · https://erciyes.edu.tr/tr/duyuru-detay/34132/surekli-egitim-merkezi-ersem-kurs-duyurusu (`ilanlar/2026-12/uni-erciyes.edu.tr-1a73ee00c8df726f.md`)
+- 2026-12-01 · - · kamu · 20 Nisan 2026 Proje Başvuru Süreçlerinde Üretken Yapay Zekâ Kullanımı ve Etik Hususlar Hakkında Önemli Duyuru · https://erciyes.edu.tr/tr/duyuru-detay/34121/proje-basvuru-sureclerinde-uretken-yapay-zek-kullanimi-ve-etik-hususlar-hakkinda-onemli-duyuru (`ilanlar/2026-12/uni-erciyes.edu.tr-4894f2fa899988bf.md`)
+- 2026-12-01 · - · akademik · Üniversitemiz Öğretim Elemanı Kadına Yönelik Şiddetle Mücadele Farkındalık Programına Katıldı · https://www.hakkari.edu.tr/haber/3391/universitemiz-ogretim-elemani-kadina-yonelik-siddetle-mucadele-farkindalik-programina-katildi (`ilanlar/2026-12/uni-hakkari.edu.tr-45c25d8e6784a4f9.md`)
+- 2026-12-01 · - · akademik · Üniversitemiz Öğretim Elemanı Kadına Yönelik Şiddetle Mücadele Farkındalık Programına Katıldı · https://hakkari.edu.tr/haber/3391/universitemiz-ogretim-elemani-kadina-yonelik-siddetle-mucadele-farkindalik-programina-katildi (`ilanlar/2026-12/uni-hakkari.edu.tr-e5d756419a426822.md`)
