@@ -4,7 +4,7 @@
 
 Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF dahil) yapılan kelime taramasıdır; başlığa bakılmaz. Her taramada üç ağdaki ilanların HEPSİ tek tek değerlendirilir. Alıntı yalnızca ipucudur (menü/kenar çubuğundan gelebilir); kararı ilan metninden ver. Aynı ilanın başka sitelerdeki kopyaları 'kopyalar' satırında; ilk satır resmî metni en iyi veren kopyadır.
 
-## AĞ 1 — Metninde 'Matematik' geçenler (124 ilan)
+## AĞ 1 — Metninde 'Matematik' geçenler (125 ilan)
 
 İşçi statüsündekiler dahil (belediye şirketi/İŞKUR öğretmen talepleri). '[şart bağlamında]' işaretliler (Matematik, lisans/mezun/kadro/şart sözcüklerinin yanında geçiyor) en üstte.
 
@@ -274,8 +274,10 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
 - tarih yok · Edirne · kamu · T.C. MİLLİ EĞİTİM · https://edirne.meb.gov.tr/www/milli-egitim-akademisine-sozlesmeli-egitim-personeli-alimi-icin-kilavuz-yayimlandi/icerik/6383/tr (`ilanlar/2026-12/yerel-mem-edirne.meb.gov.tr-ef8b4233e369a0a5.md`)
   > de istatistik ve araştırma, eğitimde araştırma yöntemleri ve istatistik, matematik, matematik eğitimi, matematik öğretmenliği, ilköğretim matematik eğitimi, ilköğretim
+- tarih yok · Samsun · kamu · Haberler · https://www.isbilgileri.com/haber/mill-egitim-akademisi-sozlesmeli-egitim-personeli-alimi-basvuru-sartlari-takvim-ve-detaylar-1964.html (`ilanlar/2026-12/isbilgileri-1da2eb9fbdf4d10b.md`)
+  > mıştır. sözlü sınav konuları (ek-4); tarih, coğrafya, fen bilimleri, biyoloji, ilköğretim matematik, matematik, kimya, sosyal bilgiler, din kültürü ve ahlak bilgisi, sınıf öğretmenliği, öze
 
-## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (86 ilan)
+## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (87 ilan)
 
 'herhangi bir lisans', 'bölüm ayrımı yapılmaksızın', '4 yıllık lisans', 4001 vb.
 
@@ -459,8 +461,10 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > olmak. belgelendirmek kaydıyla avrupa birliğince desteklenen projelerde çalışmış olmak. 4 herhangi bir lisans programından mezun olmak. ilgili alanda en az 2 (iki) yıl tecrübeli olup. yükseköğretim k
 - tarih yok · Batman · kamu · Dicle Kalkınma Ajansı Personel Alım İlanı · https://www.ilan.gov.tr/ilan/2292490/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-dicle-kalkinma-ajansi-personel-alim-ilani (`ilanlar/2026-12/ilangovtr-matematik-pc-ee510edf14733dc3.md`)
   > sınava katılmaya hak kazanacaktır. 3. uzman personel adayları için aranan özel şartlar a) en az dört yıllık lisans eğitimi veren yükseköğretim kurumlarının veya bunlara denkliği yükseköğretim kurulunca (y
+- tarih yok · Samsun · kamu · Haberler · https://www.isbilgileri.com/haber/bursa-buyuksehir-belediyesi-zabita-memuru-alimi-1965.html (`ilanlar/2026-12/isbilgileri-6601bc926a9a0ae4.md`)
+  > etmeliği hükümleri çerçevesinde açıktan atama yoluyla toplam 9 zabıta memuru alınacaktır. herhangi bir lisans programından mezun kadın ve erkek adayların başvuru yapabileceği kadrolar için aranan nit
 
-## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (85 ilan)
+## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (86 ilan)
 
 Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücretli öğretmenlik, SYDV).
 
@@ -592,6 +596,8 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
   > ık kadrolarında görev yapan doktora veya daha üst akademik ünvana sahip olanlar ile uzman öğretmen veya başöğretmen ünvanına sahip olanlar arasından sözleşmeli eğitim personeli istihdam ed
 - tarih yok · - · kamu · Başvurusu Devam Eden Kamu Personel Alım İlanları · https://memuralimilanlari.com/ilanlar (`ilanlar/2026-12/memuralimilanlari-pc-7a03d87821815e54.md`)
   > ekli işçi geçici işçi uzman / müfettiş yardımcısı sağlık personeli polis, asker, güvenlik öğretmen kpss merkezi yerleştirme diğer tüm öğrenim düzeyleri ilköğretim lise (ortaöğretim) önlisa
+- tarih yok · Samsun · kamu · Haberler · https://www.isbilgileri.com/haber/mill-egitim-akademisi-sozlesmeli-egitim-personeli-alimi-basvuru-sartlari-takvim-ve-detaylar-1964.html (`ilanlar/2026-12/isbilgileri-1da2eb9fbdf4d10b.md`)
+  > yönetmeliği kapsamında sözleşmeli eğitim personeli istihdam edecektir. süreç, 7528 sayılı öğretmenlik mesleği kanunu ve ilgili mevzuat hükümleri doğrultusunda yürütülmektedir. başvuru tari
 - tarih yok · Çanakkale · isci · Çanakkale Başiskele Kentsel Dönüşüm Geçici 12 İşçi Alacak · https://ilan.memurlar.net/ilan/86864/ (`ilanlar/2026-11/memurlar-86864.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 - tarih yok · Ordu · isci · Ordu Fatsa Öğretmenevi  1 İşçi Alacak · https://ilan.memurlar.net/ilan/86866/ (`ilanlar/2026-11/memurlar-86866.md`)
@@ -1206,7 +1212,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-05-14 · - · kamu · Sermaye Piyasası Kurulu Yurt Dışına Gönderilecek Personel Duyurusu 2027 · ocr:- · https://memuralimilanlari.com/ilan/sermaye-piyasasi-kurulu-yurt-disina-gonderilecek-personel-duyurusu-2027 (`ilanlar/2026-12/memuralimilanlari-pc-99bbbd7994ab8873.md`)
 - 2027-12-11 · - · kamu · Erasmus+ Öğrenci Staj Hareketliliği Ek Başvuru İlanı (2025 Kmü Projesi) · ocr:iyi · https://kmu.edu.tr/erasmus/duyuru/49835/erasmus+-ogrenci-staj-hareketliligi-ek-basvuru-ilani-(2025-kmu-projesi)/tr (`ilanlar/2026-11/uni-kmu.edu.tr-78c71e425c991578.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1221)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1224)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · Merkez Bankası 9 Bilişim Uzman Yardımcısı alacak · https://ilan.memurlar.net/ilan/86490/ (`ilanlar/2026-11/memurlar-86490.md`)
@@ -2453,3 +2459,6 @@ Arşiv · https://kurumiciduyuru.afsu.edu.tr/ (`ilanlar/2026-12/uni-afsu.edu.tr-
 - 2026-12-01 · - · kamu · Kurum İçi Duyurular · https://avrasya.edu.tr/kurum-ici-duyurular/ (`ilanlar/2026-12/uni-avrasya.edu.tr-pc-5e955458a6369283.md`)
 - 2026-12-01 · - · kamu · Kurum Dışı Duyurular · https://avrasya.edu.tr/kurum-disi-duyurular/ (`ilanlar/2026-12/uni-avrasya.edu.tr-pc-d73b728c76d9c949.md`)
 - 2026-12-01 · - · kamu · SİSTEM ODASI FİZİKİ ALTYAPI YAPIMI İLE SUNUCU (SERVER) VE VERİ DEPOLAMA (STORAGE) SİSTEMLERİ ALIMI İŞİ · https://avrasya.edu.tr/2026/11/sistem-odasi-fiziki-altyapi-yapimi-ile-sunucu-server-ve-veri-depolama-storage-sistemleri-alimi-isi/ (`ilanlar/2026-12/uni-avrasya.edu.tr-pc-05493fac693cd62e.md`)
+- 2026-12-01 · - · kamu · Kpss ortaöğretim · https://www.memurjet.com/forum/b/qq5xb-kpss-ortaogretim (`ilanlar/2026-12/memurjet-9687ef21f8a74c60.md`)
+- 2026-12-01 · Samsun · kamu · Haberler · https://www.isbilgileri.com/haber/bursa-buyuksehir-belediyesi-zabita-memuru-alimi-1965.html (`ilanlar/2026-12/isbilgileri-6601bc926a9a0ae4.md`)
+- 2026-12-01 · Samsun · kamu · Haberler · https://www.isbilgileri.com/haber/mill-egitim-akademisi-sozlesmeli-egitim-personeli-alimi-basvuru-sartlari-takvim-ve-detaylar-1964.html (`ilanlar/2026-12/isbilgileri-1da2eb9fbdf4d10b.md`)
