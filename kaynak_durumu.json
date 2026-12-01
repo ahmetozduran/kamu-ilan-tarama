@@ -1,6 +1,6 @@
 {
  "tarih": "2026-12-01",
- "sure_dk": 37.1,
+ "sure_dk": 32.1,
  "memurlar_son": 87142,
  "kaynaklar": {
   "akademiktr": {
@@ -26,6 +26,26 @@
    "hata": 0,
    "not": "açıldı, yeni bağlantı yok",
    "durum": "açıldı"
+  },
+  "ilangovtr": {
+   "istek": 0,
+   "ok": 0,
+   "kayit": 24,
+   "kodlar": {},
+   "robots": 0,
+   "hata": 0,
+   "not": "GitHub'dan açılmadı; bilgisayardan okundu",
+   "durum": "açılmadı"
+  },
+  "ilangovtr-matematik": {
+   "istek": 0,
+   "ok": 0,
+   "kayit": 15,
+   "kodlar": {},
+   "robots": 0,
+   "hata": 0,
+   "not": "GitHub'dan açılmadı; bilgisayardan okundu",
+   "durum": "açılmadı"
   },
   "isbilgileri": {
    "istek": 1,
@@ -78,11 +98,11 @@
   "kariyerkapisi-pc": {
    "istek": 0,
    "ok": 1,
-   "kayit": 3,
+   "kayit": 0,
    "kodlar": {},
    "robots": 0,
    "hata": 0,
-   "not": "bilgisayar okuması 2026-12-01T07:45: 29 aktif ilan, 3 yeni kayıt",
+   "not": "bilgisayar okuması 2026-12-01T07:45: 29 aktif ilan, 0 yeni kayıt",
    "durum": "açıldı"
   },
   "maarif": {
@@ -200,7 +220,7 @@
    "kodlar": {},
    "robots": 0,
    "hata": 0,
-   "not": "bilgisayar okuması 2026-11-29T18:23: 6 görev, 0 yeni kayıt",
+   "not": "bilgisayar okuması 2026-12-01T07:59: 44 görev, 39 yeni kayıt; açılmayan: ilangovtr-ogretmen, odu-pdb, odu-fatsa-myo, odu-unye-myo, odu-ana, kariyerkapisi-detay, kamuilan-sbb, yerel:mem:ulubey.meb.gov.tr, uni:odu.edu.tr, yerel:ozelidare:giresunozelidare.gov.tr",
    "durum": "açıldı"
   },
   "posta": {
@@ -253,59 +273,6 @@
    "ulasilamadi": 2,
    "durum": "açıldı"
   },
-  "uni:bahcesehir.edu.tr": {
-   "istek": 2,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2
-   },
-   "robots": 0,
-   "hata": 2,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 2,
-   "durum": "açıldı"
-  },
-  "uni:bakircay.edu.tr": {
-   "istek": 5,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "403": 2,
-    "404": 1,
-    "200": 2
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
-  "uni:balikesir.edu.tr": {
-   "istek": 3,
-   "ok": 3,
-   "kayit": 0,
-   "kodlar": {
-    "200": 3
-   },
-   "robots": 0,
-   "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
-   "durum": "açıldı"
-  },
-  "uni:bandirma.edu.tr": {
-   "istek": 3,
-   "ok": 3,
-   "kayit": 0,
-   "kodlar": {
-    "200": 3
-   },
-   "robots": 0,
-   "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
-   "durum": "açıldı"
-  },
   "uni:bartin.edu.tr": {
    "istek": 3,
    "ok": 3,
@@ -315,32 +282,6 @@
    },
    "robots": 0,
    "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
-   "durum": "açıldı"
-  },
-  "uni:baskent.edu.tr": {
-   "istek": 3,
-   "ok": 3,
-   "kayit": 1,
-   "kodlar": {
-    "200": 3
-   },
-   "robots": 0,
-   "hata": 2,
-   "not": "",
-   "ulasilamadi": 2,
-   "durum": "açıldı"
-  },
-  "uni:batman.edu.tr": {
-   "istek": 3,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2
-   },
-   "robots": 0,
-   "hata": 2,
    "not": "açıldı, yeni duyuru yok",
    "ulasilamadi": 1,
    "durum": "açıldı"
@@ -358,133 +299,7 @@
    "ulasilamadi": 1,
    "durum": "açıldı"
   },
-  "uni:beu.edu.tr": {
-   "istek": 1,
-   "ok": 1,
-   "kayit": 0,
-   "kodlar": {
-    "200": 1
-   },
-   "robots": 0,
-   "hata": 3,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 3,
-   "durum": "açıldı"
-  },
   "uni:beun.edu.tr": {
-   "istek": 3,
-   "ok": 3,
-   "kayit": 0,
-   "kodlar": {
-    "200": 3
-   },
-   "robots": 0,
-   "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
-   "durum": "açıldı"
-  },
-  "uni:beykent.edu.tr": {
-   "istek": 2,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2
-   },
-   "robots": 0,
-   "hata": 2,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 2,
-   "durum": "açıldı"
-  },
-  "uni:bezmialem.edu.tr": {
-   "istek": 2,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2
-   },
-   "robots": 0,
-   "hata": 2,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 2,
-   "durum": "açıldı"
-  },
-  "uni:bilecik.edu.tr": {
-   "istek": 2,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2
-   },
-   "robots": 0,
-   "hata": 2,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 2,
-   "durum": "açıldı"
-  },
-  "uni:bilgi.edu.tr": {
-   "istek": 0,
-   "ok": 0,
-   "kayit": 0,
-   "kodlar": {},
-   "robots": 0,
-   "hata": 5,
-   "not": "ana/personel sayfası açılmadı",
-   "ulasilamadi": 5,
-   "durum": "açılmadı"
-  },
-  "uni:bilkent.edu.tr": {
-   "istek": 3,
-   "ok": 3,
-   "kayit": 0,
-   "kodlar": {
-    "200": 3
-   },
-   "robots": 0,
-   "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
-   "durum": "açıldı"
-  },
-  "uni:bingol.edu.tr": {
-   "istek": 3,
-   "ok": 3,
-   "kayit": 0,
-   "kodlar": {
-    "200": 3
-   },
-   "robots": 0,
-   "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
-   "durum": "açıldı"
-  },
-  "uni:biruni.edu.tr": {
-   "istek": 1,
-   "ok": 1,
-   "kayit": 0,
-   "kodlar": {
-    "200": 1
-   },
-   "robots": 0,
-   "hata": 3,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 3,
-   "durum": "açıldı"
-  },
-  "uni:bitlis.edu.tr": {
-   "istek": 0,
-   "ok": 0,
-   "kayit": 0,
-   "kodlar": {},
-   "robots": 0,
-   "hata": 5,
-   "not": "ana/personel sayfası açılmadı",
-   "ulasilamadi": 5,
-   "durum": "açılmadı"
-  },
-  "uni:bogazici.edu.tr": {
    "istek": 3,
    "ok": 3,
    "kayit": 0,
@@ -510,83 +325,6 @@
    "ulasilamadi": 2,
    "durum": "açıldı"
   },
-  "uni:btu.edu.tr": {
-   "istek": 3,
-   "ok": 3,
-   "kayit": 0,
-   "kodlar": {
-    "200": 3
-   },
-   "robots": 0,
-   "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
-   "durum": "açıldı"
-  },
-  "uni:cag.edu.tr": {
-   "istek": 2,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2
-   },
-   "robots": 0,
-   "hata": 2,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 2,
-   "durum": "açıldı"
-  },
-  "uni:cankaya.edu.tr": {
-   "istek": 7,
-   "ok": 7,
-   "kayit": 1,
-   "kodlar": {
-    "200": 7
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "",
-   "durum": "açıldı"
-  },
-  "uni:cbu.edu.tr": {
-   "istek": 3,
-   "ok": 0,
-   "kayit": 0,
-   "kodlar": {
-    "403": 3
-   },
-   "robots": 0,
-   "hata": 2,
-   "not": "ana/personel sayfası açılmadı",
-   "ulasilamadi": 2,
-   "durum": "açılmadı"
-  },
-  "uni:comu.edu.tr": {
-   "istek": 3,
-   "ok": 3,
-   "kayit": 0,
-   "kodlar": {
-    "200": 3
-   },
-   "robots": 0,
-   "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
-   "durum": "açıldı"
-  },
-  "uni:cu.edu.tr": {
-   "istek": 3,
-   "ok": 3,
-   "kayit": 0,
-   "kodlar": {
-    "200": 3
-   },
-   "robots": 0,
-   "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
-   "durum": "açıldı"
-  },
   "uni:cumhuriyet.edu.tr": {
    "istek": 1,
    "ok": 1,
@@ -598,58 +336,6 @@
    "hata": 3,
    "not": "açıldı, yeni duyuru yok",
    "ulasilamadi": 3,
-   "durum": "açıldı"
-  },
-  "uni:deu.edu.tr": {
-   "istek": 3,
-   "ok": 3,
-   "kayit": 0,
-   "kodlar": {
-    "200": 3
-   },
-   "robots": 0,
-   "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
-   "durum": "açıldı"
-  },
-  "uni:dicle.edu.tr": {
-   "istek": 3,
-   "ok": 3,
-   "kayit": 0,
-   "kodlar": {
-    "200": 3
-   },
-   "robots": 0,
-   "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
-   "durum": "açıldı"
-  },
-  "uni:dogus.edu.tr": {
-   "istek": 2,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2
-   },
-   "robots": 0,
-   "hata": 2,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 2,
-   "durum": "açıldı"
-  },
-  "uni:dpu.edu.tr": {
-   "istek": 3,
-   "ok": 3,
-   "kayit": 0,
-   "kodlar": {
-    "200": 3
-   },
-   "robots": 0,
-   "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
    "durum": "açıldı"
   },
   "uni:duzce.edu.tr": {
@@ -678,45 +364,6 @@
    "ulasilamadi": 1,
    "durum": "açıldı"
   },
-  "uni:ege.edu.tr": {
-   "istek": 2,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2
-   },
-   "robots": 0,
-   "hata": 2,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 2,
-   "durum": "açıldı"
-  },
-  "uni:erbakan.edu.tr": {
-   "istek": 3,
-   "ok": 3,
-   "kayit": 0,
-   "kodlar": {
-    "200": 3
-   },
-   "robots": 0,
-   "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
-   "durum": "açıldı"
-  },
-  "uni:erciyes.edu.tr": {
-   "istek": 29,
-   "ok": 29,
-   "kayit": 12,
-   "kodlar": {
-    "200": 29
-   },
-   "robots": 0,
-   "hata": 2,
-   "not": "",
-   "ulasilamadi": 2,
-   "durum": "açıldı"
-  },
   "uni:erdogan.edu.tr": {
    "istek": 3,
    "ok": 3,
@@ -728,159 +375,6 @@
    "hata": 1,
    "not": "açıldı, yeni duyuru yok",
    "ulasilamadi": 1,
-   "durum": "açıldı"
-  },
-  "uni:erzurum.edu.tr": {
-   "istek": 2,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2
-   },
-   "robots": 1,
-   "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
-   "durum": "açıldı"
-  },
-  "uni:esenyurt.edu.tr": {
-   "istek": 3,
-   "ok": 3,
-   "kayit": 0,
-   "kodlar": {
-    "200": 3
-   },
-   "robots": 0,
-   "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
-   "durum": "açıldı"
-  },
-  "uni:eskisehir.edu.tr": {
-   "istek": 0,
-   "ok": 0,
-   "kayit": 0,
-   "kodlar": {},
-   "robots": 0,
-   "hata": 5,
-   "not": "ana/personel sayfası açılmadı",
-   "ulasilamadi": 5,
-   "durum": "açılmadı"
-  },
-  "uni:etu.edu.tr": {
-   "istek": 2,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2
-   },
-   "robots": 0,
-   "hata": 2,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 2,
-   "durum": "açıldı"
-  },
-  "uni:fatihsultan.edu.tr": {
-   "istek": 4,
-   "ok": 4,
-   "kayit": 0,
-   "kodlar": {
-    "200": 4
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
-  "uni:fbu.edu.tr": {
-   "istek": 2,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2
-   },
-   "robots": 0,
-   "hata": 2,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 2,
-   "durum": "açıldı"
-  },
-  "uni:firat.edu.tr": {
-   "istek": 1,
-   "ok": 1,
-   "kayit": 0,
-   "kodlar": {
-    "200": 1
-   },
-   "robots": 0,
-   "hata": 3,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 3,
-   "durum": "açıldı"
-  },
-  "uni:gantep.edu.tr": {
-   "istek": 1,
-   "ok": 1,
-   "kayit": 0,
-   "kodlar": {
-    "200": 1
-   },
-   "robots": 0,
-   "hata": 4,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 4,
-   "durum": "açıldı"
-  },
-  "uni:gazi.edu.tr": {
-   "istek": 3,
-   "ok": 3,
-   "kayit": 0,
-   "kodlar": {
-    "200": 3
-   },
-   "robots": 0,
-   "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
-   "durum": "açıldı"
-  },
-  "uni:gedik.edu.tr": {
-   "istek": 2,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2
-   },
-   "robots": 0,
-   "hata": 2,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 2,
-   "durum": "açıldı"
-  },
-  "uni:gelisim.edu.tr": {
-   "istek": 3,
-   "ok": 3,
-   "kayit": 0,
-   "kodlar": {
-    "200": 3
-   },
-   "robots": 0,
-   "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
-   "durum": "açıldı"
-  },
-  "uni:gidatarim.edu.tr": {
-   "istek": 2,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2
-   },
-   "robots": 0,
-   "hata": 2,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 2,
    "durum": "açıldı"
   },
   "uni:giresun.edu.tr": {
@@ -909,32 +403,6 @@
    "ulasilamadi": 1,
    "durum": "açıldı"
   },
-  "uni:gsu.edu.tr": {
-   "istek": 2,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2
-   },
-   "robots": 0,
-   "hata": 3,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 3,
-   "durum": "açıldı"
-  },
-  "uni:gtu.edu.tr": {
-   "istek": 2,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2
-   },
-   "robots": 0,
-   "hata": 2,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 2,
-   "durum": "açıldı"
-  },
   "uni:gumushane.edu.tr": {
    "istek": 3,
    "ok": 3,
@@ -948,30 +416,43 @@
    "ulasilamadi": 1,
    "durum": "açıldı"
   },
-  "uni:hacettepe.edu.tr": {
-   "istek": 3,
-   "ok": 3,
+  "uni:halic.edu.tr": {
+   "istek": 2,
+   "ok": 2,
    "kayit": 0,
    "kodlar": {
-    "200": 3
+    "200": 2
    },
    "robots": 0,
-   "hata": 1,
+   "hata": 2,
    "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
+   "ulasilamadi": 2,
    "durum": "açıldı"
   },
-  "uni:hakkari.edu.tr": {
-   "istek": 4,
-   "ok": 3,
+  "uni:harran.edu.tr": {
+   "istek": 2,
+   "ok": 2,
    "kayit": 0,
    "kodlar": {
-    "200": 3,
-    "404": 1
+    "200": 2
    },
    "robots": 0,
-   "hata": 0,
+   "hata": 2,
    "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 2,
+   "durum": "açıldı"
+  },
+  "uni:hbv.edu.tr": {
+   "istek": 2,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2
+   },
+   "robots": 0,
+   "hata": 2,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 2,
    "durum": "açıldı"
   },
   "uni:hitit.edu.tr": {
@@ -987,6 +468,45 @@
    "ulasilamadi": 1,
    "durum": "açıldı"
   },
+  "uni:hku.edu.tr": {
+   "istek": 3,
+   "ok": 3,
+   "kayit": 0,
+   "kodlar": {
+    "200": 3
+   },
+   "robots": 0,
+   "hata": 1,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 1,
+   "durum": "açıldı"
+  },
+  "uni:hun.edu.tr": {
+   "istek": 1,
+   "ok": 1,
+   "kayit": 0,
+   "kodlar": {
+    "200": 1
+   },
+   "robots": 0,
+   "hata": 4,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 4,
+   "durum": "açıldı"
+  },
+  "uni:ibnhaldun.edu.tr": {
+   "istek": 4,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2,
+    "404": 2
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
   "uni:ibu.edu.tr": {
    "istek": 3,
    "ok": 3,
@@ -1000,6 +520,246 @@
    "ulasilamadi": 1,
    "durum": "açıldı"
   },
+  "uni:idu.edu.tr": {
+   "istek": 3,
+   "ok": 3,
+   "kayit": 0,
+   "kodlar": {
+    "200": 3
+   },
+   "robots": 0,
+   "hata": 1,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 1,
+   "durum": "açıldı"
+  },
+  "uni:ieu.edu.tr": {
+   "istek": 2,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2
+   },
+   "robots": 0,
+   "hata": 2,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 2,
+   "durum": "açıldı"
+  },
+  "uni:igdir.edu.tr": {
+   "istek": 3,
+   "ok": 3,
+   "kayit": 0,
+   "kodlar": {
+    "200": 3
+   },
+   "robots": 0,
+   "hata": 1,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 1,
+   "durum": "açıldı"
+  },
+  "uni:ikcu.edu.tr": {
+   "istek": 3,
+   "ok": 3,
+   "kayit": 0,
+   "kodlar": {
+    "200": 3
+   },
+   "robots": 0,
+   "hata": 1,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 1,
+   "durum": "açıldı"
+  },
+  "uni:iku.edu.tr": {
+   "istek": 2,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2
+   },
+   "robots": 0,
+   "hata": 2,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 2,
+   "durum": "açıldı"
+  },
+  "uni:inonu.edu.tr": {
+   "istek": 0,
+   "ok": 0,
+   "kayit": 0,
+   "kodlar": {},
+   "robots": 0,
+   "hata": 5,
+   "not": "ana/personel sayfası açılmadı",
+   "ulasilamadi": 5,
+   "durum": "açılmadı"
+  },
+  "uni:isikun.edu.tr": {
+   "istek": 2,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2
+   },
+   "robots": 0,
+   "hata": 2,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 2,
+   "durum": "açıldı"
+  },
+  "uni:isparta.edu.tr": {
+   "istek": 2,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2
+   },
+   "robots": 0,
+   "hata": 2,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 2,
+   "durum": "açıldı"
+  },
+  "uni:istanbul.edu.tr": {
+   "istek": 3,
+   "ok": 3,
+   "kayit": 0,
+   "kodlar": {
+    "200": 3
+   },
+   "robots": 0,
+   "hata": 1,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 1,
+   "durum": "açıldı"
+  },
+  "uni:istanbulticaret.edu.tr": {
+   "istek": 0,
+   "ok": 0,
+   "kayit": 0,
+   "kodlar": {},
+   "robots": 0,
+   "hata": 5,
+   "not": "ana/personel sayfası açılmadı",
+   "ulasilamadi": 5,
+   "durum": "açılmadı"
+  },
+  "uni:iste.edu.tr": {
+   "istek": 2,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2
+   },
+   "robots": 0,
+   "hata": 2,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 2,
+   "durum": "açıldı"
+  },
+  "uni:istiklal.edu.tr": {
+   "istek": 2,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2
+   },
+   "robots": 0,
+   "hata": 2,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 2,
+   "durum": "açıldı"
+  },
+  "uni:istinye.edu.tr": {
+   "istek": 2,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2
+   },
+   "robots": 0,
+   "hata": 2,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 2,
+   "durum": "açıldı"
+  },
+  "uni:iszu.edu.tr": {
+   "istek": 0,
+   "ok": 0,
+   "kayit": 0,
+   "kodlar": {},
+   "robots": 0,
+   "hata": 5,
+   "not": "ana/personel sayfası açılmadı",
+   "ulasilamadi": 5,
+   "durum": "açılmadı"
+  },
+  "uni:itu.edu.tr": {
+   "istek": 4,
+   "ok": 4,
+   "kayit": 0,
+   "kodlar": {
+    "200": 4
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
+  "uni:iuc.edu.tr": {
+   "istek": 3,
+   "ok": 3,
+   "kayit": 0,
+   "kodlar": {
+    "200": 3
+   },
+   "robots": 0,
+   "hata": 1,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 1,
+   "durum": "açıldı"
+  },
+  "uni:iyte.edu.tr": {
+   "istek": 3,
+   "ok": 3,
+   "kayit": 0,
+   "kodlar": {
+    "200": 3
+   },
+   "robots": 0,
+   "hata": 1,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 1,
+   "durum": "açıldı"
+  },
+  "uni:kafkas.edu.tr": {
+   "istek": 2,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2
+   },
+   "robots": 0,
+   "hata": 2,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 2,
+   "durum": "açıldı"
+  },
+  "uni:kapadokya.edu.tr": {
+   "istek": 2,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2
+   },
+   "robots": 0,
+   "hata": 2,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 2,
+   "durum": "açıldı"
+  },
   "uni:karabuk.edu.tr": {
    "istek": 0,
    "ok": 0,
@@ -1010,6 +770,32 @@
    "not": "ana/personel sayfası açılmadı",
    "ulasilamadi": 5,
    "durum": "açılmadı"
+  },
+  "uni:karatay.edu.tr": {
+   "istek": 2,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2
+   },
+   "robots": 0,
+   "hata": 2,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 2,
+   "durum": "açıldı"
+  },
+  "uni:karatekin.edu.tr": {
+   "istek": 3,
+   "ok": 3,
+   "kayit": 0,
+   "kodlar": {
+    "200": 3
+   },
+   "robots": 0,
+   "hata": 1,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 1,
+   "durum": "açıldı"
   },
   "uni:kastamonu.edu.tr": {
    "istek": 3,
@@ -1024,7 +810,233 @@
    "ulasilamadi": 1,
    "durum": "açıldı"
   },
+  "uni:kayseri.edu.tr": {
+   "istek": 2,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2
+   },
+   "robots": 0,
+   "hata": 2,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 2,
+   "durum": "açıldı"
+  },
+  "uni:kemerburgaz.edu.tr": {
+   "istek": 0,
+   "ok": 0,
+   "kayit": 0,
+   "kodlar": {},
+   "robots": 0,
+   "hata": 5,
+   "not": "ana/personel sayfası açılmadı",
+   "ulasilamadi": 5,
+   "durum": "açılmadı"
+  },
+  "uni:khas.edu.tr": {
+   "istek": 2,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2
+   },
+   "robots": 0,
+   "hata": 2,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 2,
+   "durum": "açıldı"
+  },
+  "uni:kilis.edu.tr": {
+   "istek": 3,
+   "ok": 3,
+   "kayit": 0,
+   "kodlar": {
+    "200": 3
+   },
+   "robots": 0,
+   "hata": 1,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 1,
+   "durum": "açıldı"
+  },
+  "uni:kirklareli.edu.tr": {
+   "istek": 0,
+   "ok": 0,
+   "kayit": 0,
+   "kodlar": {},
+   "robots": 0,
+   "hata": 5,
+   "not": "ana/personel sayfası açılmadı",
+   "ulasilamadi": 5,
+   "durum": "açılmadı"
+  },
+  "uni:kku.edu.tr": {
+   "istek": 3,
+   "ok": 3,
+   "kayit": 0,
+   "kodlar": {
+    "200": 3
+   },
+   "robots": 0,
+   "hata": 1,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 1,
+   "durum": "açıldı"
+  },
+  "uni:kmu.edu.tr": {
+   "istek": 2,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2
+   },
+   "robots": 0,
+   "hata": 2,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 2,
+   "durum": "açıldı"
+  },
+  "uni:konya.edu.tr": {
+   "istek": 0,
+   "ok": 0,
+   "kayit": 0,
+   "kodlar": {},
+   "robots": 0,
+   "hata": 5,
+   "not": "ana/personel sayfası açılmadı",
+   "ulasilamadi": 5,
+   "durum": "açılmadı"
+  },
+  "uni:kou.edu.tr": {
+   "istek": 0,
+   "ok": 0,
+   "kayit": 0,
+   "kodlar": {},
+   "robots": 0,
+   "hata": 5,
+   "not": "ana/personel sayfası açılmadı",
+   "ulasilamadi": 5,
+   "durum": "açılmadı"
+  },
+  "uni:ksbu.edu.tr": {
+   "istek": 3,
+   "ok": 3,
+   "kayit": 0,
+   "kodlar": {
+    "200": 3
+   },
+   "robots": 0,
+   "hata": 1,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 1,
+   "durum": "açıldı"
+  },
+  "uni:ksu.edu.tr": {
+   "istek": 3,
+   "ok": 3,
+   "kayit": 0,
+   "kodlar": {
+    "200": 3
+   },
+   "robots": 0,
+   "hata": 1,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 1,
+   "durum": "açıldı"
+  },
   "uni:ktu.edu.tr": {
+   "istek": 2,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2
+   },
+   "robots": 0,
+   "hata": 2,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 2,
+   "durum": "açıldı"
+  },
+  "uni:ktun.edu.tr": {
+   "istek": 2,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2
+   },
+   "robots": 0,
+   "hata": 2,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 2,
+   "durum": "açıldı"
+  },
+  "uni:ku.edu.tr": {
+   "istek": 3,
+   "ok": 0,
+   "kayit": 0,
+   "kodlar": {
+    "403": 3
+   },
+   "robots": 0,
+   "hata": 2,
+   "not": "ana/personel sayfası açılmadı",
+   "ulasilamadi": 2,
+   "durum": "açılmadı"
+  },
+  "uni:lokmanhekim.edu.tr": {
+   "istek": 2,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2
+   },
+   "robots": 0,
+   "hata": 2,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 2,
+   "durum": "açıldı"
+  },
+  "uni:maltepe.edu.tr": {
+   "istek": 2,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2
+   },
+   "robots": 0,
+   "hata": 2,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 2,
+   "durum": "açıldı"
+  },
+  "uni:marmara.edu.tr": {
+   "istek": 3,
+   "ok": 3,
+   "kayit": 0,
+   "kodlar": {
+    "200": 3
+   },
+   "robots": 0,
+   "hata": 1,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 1,
+   "durum": "açıldı"
+  },
+  "uni:medeniyet.edu.tr": {
+   "istek": 3,
+   "ok": 3,
+   "kayit": 0,
+   "kodlar": {
+    "200": 3
+   },
+   "robots": 0,
+   "hata": 1,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 1,
+   "durum": "açıldı"
+  },
+  "uni:medipol.edu.tr": {
    "istek": 2,
    "ok": 2,
    "kayit": 0,
@@ -1113,55 +1125,6 @@
    "ulasilamadi": 1,
    "durum": "açıldı"
   },
-  "yerel:belediye:adana.bel.tr": {
-   "istek": 3,
-   "ok": 3,
-   "kayit": 0,
-   "kodlar": {
-    "200": 3
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
-  "yerel:belediye:adiyaman.bel.tr": {
-   "istek": 3,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2,
-    "404": 1
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
-  "yerel:belediye:afyon.bel.tr": {
-   "istek": 3,
-   "ok": 3,
-   "kayit": 0,
-   "kodlar": {
-    "200": 3
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
-  "yerel:belediye:agri.bel.tr": {
-   "istek": 3,
-   "ok": 3,
-   "kayit": 0,
-   "kodlar": {
-    "200": 3
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
   "yerel:belediye:akcaabat.bel.tr": {
    "istek": 3,
    "ok": 1,
@@ -1182,19 +1145,6 @@
    "kodlar": {
     "200": 2,
     "404": 1
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
-  "yerel:belediye:aksaray.bel.tr": {
-   "istek": 3,
-   "ok": 1,
-   "kayit": 0,
-   "kodlar": {
-    "200": 1,
-    "404": 2
    },
    "robots": 0,
    "hata": 0,
@@ -1226,30 +1176,6 @@
    "not": "açıldı, yeni duyuru yok",
    "durum": "açıldı"
   },
-  "yerel:belediye:ankara.bel.tr": {
-   "istek": 3,
-   "ok": 3,
-   "kayit": 0,
-   "kodlar": {
-    "200": 3
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
-  "yerel:belediye:antalya.bel.tr": {
-   "istek": 3,
-   "ok": 3,
-   "kayit": 0,
-   "kodlar": {
-    "200": 3
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
   "yerel:belediye:arakli.bel.tr": {
    "istek": 3,
    "ok": 3,
@@ -1262,38 +1188,12 @@
    "not": "açıldı, yeni duyuru yok",
    "durum": "açıldı"
   },
-  "yerel:belediye:ardahan.bel.tr": {
-   "istek": 3,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2,
-    "404": 1
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
   "yerel:belediye:ardesen.bel.tr": {
    "istek": 3,
    "ok": 3,
    "kayit": 0,
    "kodlar": {
     "200": 3
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
-  "yerel:belediye:artvin.bel.tr": {
-   "istek": 3,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2,
-    "404": 1
    },
    "robots": 0,
    "hata": 0,
@@ -1324,17 +1224,6 @@
    "not": "açıldı, yeni duyuru yok",
    "durum": "açıldı"
   },
-  "yerel:belediye:aydin.bel.tr": {
-   "istek": 0,
-   "ok": 0,
-   "kayit": 0,
-   "kodlar": {},
-   "robots": 0,
-   "hata": 2,
-   "not": "site açılmadı (alan adı yanlış olabilir)",
-   "ulasilamadi": 2,
-   "durum": "açılmadı"
-  },
   "yerel:belediye:bafra.bel.tr": {
    "istek": 3,
    "ok": 1,
@@ -1348,7 +1237,20 @@
    "not": "açıldı, yeni duyuru yok",
    "durum": "açıldı"
   },
-  "yerel:belediye:balikesir.bel.tr": {
+  "yerel:belediye:bartin.bel.tr": {
+   "istek": 3,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2,
+    "404": 1
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
+  "yerel:belediye:batman.bel.tr": {
    "istek": 3,
    "ok": 3,
    "kayit": 0,
@@ -1361,6 +1263,56 @@
    "durum": "açıldı"
   },
   "yerel:belediye:bayburt.bel.tr": {
+   "istek": 3,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2,
+    "404": 1
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
+  "yerel:belediye:bilecik.bel.tr": {
+   "istek": 3,
+   "ok": 3,
+   "kayit": 0,
+   "kodlar": {
+    "200": 3
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
+  "yerel:belediye:bingol.bel.tr": {
+   "istek": 3,
+   "ok": 1,
+   "kayit": 0,
+   "kodlar": {
+    "200": 1,
+    "404": 2
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
+  "yerel:belediye:bitlis.bel.tr": {
+   "istek": 2,
+   "ok": 0,
+   "kayit": 0,
+   "kodlar": {
+    "403": 2
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "site açılmadı (alan adı yanlış olabilir)",
+   "durum": "açılmadı"
+  },
+  "yerel:belediye:bolu.bel.tr": {
    "istek": 3,
    "ok": 2,
    "kayit": 0,
@@ -1398,6 +1350,32 @@
    "not": "açıldı, yeni duyuru yok",
    "durum": "açıldı"
   },
+  "yerel:belediye:burdur.bel.tr": {
+   "istek": 3,
+   "ok": 1,
+   "kayit": 0,
+   "kodlar": {
+    "200": 1,
+    "404": 2
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
+  "yerel:belediye:bursa.bel.tr": {
+   "istek": 3,
+   "ok": 1,
+   "kayit": 0,
+   "kodlar": {
+    "200": 1,
+    "404": 2
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
   "yerel:belediye:camas.bel.tr": {
    "istek": 3,
    "ok": 3,
@@ -1410,7 +1388,32 @@
    "not": "açıldı, yeni duyuru yok",
    "durum": "açıldı"
   },
+  "yerel:belediye:canakkale.bel.tr": {
+   "istek": 3,
+   "ok": 3,
+   "kayit": 0,
+   "kodlar": {
+    "200": 3
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
   "yerel:belediye:canik.bel.tr": {
+   "istek": 3,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2,
+    "404": 1
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
+  "yerel:belediye:cankiri.bel.tr": {
    "istek": 3,
    "ok": 2,
    "kayit": 0,
@@ -1484,6 +1487,70 @@
    "not": "site açılmadı (alan adı yanlış olabilir)",
    "durum": "açılmadı"
   },
+  "yerel:belediye:denizli.bel.tr": {
+   "istek": 3,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2,
+    "404": 1
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
+  "yerel:belediye:diyarbakir.bel.tr": {
+   "istek": 3,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2,
+    "404": 1
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
+  "yerel:belediye:duzce.bel.tr": {
+   "istek": 3,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2,
+    "404": 1
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
+  "yerel:belediye:edirne.bel.tr": {
+   "istek": 3,
+   "ok": 1,
+   "kayit": 0,
+   "kodlar": {
+    "200": 1,
+    "404": 2
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
+  "yerel:belediye:elazig.bel.tr": {
+   "istek": 2,
+   "ok": 0,
+   "kayit": 0,
+   "kodlar": {
+    "403": 2
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "site açılmadı (alan adı yanlış olabilir)",
+   "durum": "açılmadı"
+  },
   "yerel:belediye:erbaa.bel.tr": {
    "istek": 3,
    "ok": 3,
@@ -1495,6 +1562,43 @@
    "hata": 0,
    "not": "açıldı, yeni duyuru yok",
    "durum": "açıldı"
+  },
+  "yerel:belediye:erzincan.bel.tr": {
+   "istek": 3,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2,
+    "404": 1
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
+  "yerel:belediye:erzurum.bel.tr": {
+   "istek": 3,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2,
+    "404": 1
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
+  "yerel:belediye:eskisehir.bel.tr": {
+   "istek": 0,
+   "ok": 0,
+   "kayit": 0,
+   "kodlar": {},
+   "robots": 0,
+   "hata": 2,
+   "not": "site açılmadı (alan adı yanlış olabilir)",
+   "ulasilamadi": 2,
+   "durum": "açılmadı"
   },
   "yerel:belediye:espiye.bel.tr": {
    "istek": 2,
@@ -1514,6 +1618,19 @@
    "kayit": 0,
    "kodlar": {
     "200": 3
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
+  "yerel:belediye:gaziantep.bel.tr": {
+   "istek": 3,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2,
+    "404": 1
    },
    "robots": 0,
    "hata": 0,
@@ -1888,19 +2005,6 @@
    "not": "açıldı, yeni duyuru yok",
    "durum": "açıldı"
   },
-  "yerel:belediye:sirnak.bel.tr": {
-   "istek": 3,
-   "ok": 1,
-   "kayit": 0,
-   "kodlar": {
-    "200": 1,
-    "500": 2
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
   "yerel:belediye:sivas.bel.tr": {
    "istek": 0,
    "ok": 0,
@@ -1937,19 +2041,6 @@
    "durum": "açılmadı"
   },
   "yerel:belediye:susehri.bel.tr": {
-   "istek": 3,
-   "ok": 1,
-   "kayit": 0,
-   "kodlar": {
-    "200": 1,
-    "404": 2
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
-  "yerel:belediye:tekirdag.bel.tr": {
    "istek": 3,
    "ok": 1,
    "kayit": 0,
@@ -1999,16 +2090,14 @@
    "durum": "açıldı"
   },
   "yerel:belediye:tokat.bel.tr": {
-   "istek": 4,
-   "ok": 3,
+   "istek": 2,
+   "ok": 0,
    "kayit": 0,
-   "kodlar": {
-    "200": 3
-   },
+   "kodlar": {},
    "robots": 0,
-   "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
+   "hata": 2,
+   "not": "site açılmadı (alan adı yanlış olabilir)",
+   "durum": "açılmadı"
   },
   "yerel:belediye:trabzon.bel.tr": {
    "istek": 3,
@@ -2021,19 +2110,6 @@
    "hata": 0,
    "not": "açıldı, yeni duyuru yok",
    "durum": "açıldı"
-  },
-  "yerel:belediye:tunceli.bel.tr": {
-   "istek": 1,
-   "ok": 0,
-   "kayit": 0,
-   "kodlar": {
-    "503": 1
-   },
-   "robots": 0,
-   "hata": 1,
-   "not": "site açılmadı (alan adı yanlış olabilir)",
-   "ulasilamadi": 1,
-   "durum": "açılmadı"
   },
   "yerel:belediye:turhal.bel.tr": {
    "istek": 2,
@@ -2073,19 +2149,6 @@
    "not": "açıldı, yeni duyuru yok",
    "durum": "açıldı"
   },
-  "yerel:belediye:usak.bel.tr": {
-   "istek": 3,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2,
-    "404": 1
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
   "yerel:belediye:vakfikebir.bel.tr": {
    "istek": 3,
    "ok": 3,
@@ -2098,36 +2161,12 @@
    "not": "açıldı, yeni duyuru yok",
    "durum": "açıldı"
   },
-  "yerel:belediye:van.bel.tr": {
-   "istek": 0,
-   "ok": 0,
-   "kayit": 0,
-   "kodlar": {},
-   "robots": 0,
-   "hata": 2,
-   "not": "site açılmadı (alan adı yanlış olabilir)",
-   "ulasilamadi": 2,
-   "durum": "açılmadı"
-  },
   "yerel:belediye:vezirkopru.bel.tr": {
    "istek": 3,
    "ok": 3,
    "kayit": 0,
    "kodlar": {
     "200": 3
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
-  "yerel:belediye:yalova.bel.tr": {
-   "istek": 3,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2,
-    "404": 1
    },
    "robots": 0,
    "hata": 0,
@@ -2147,16 +2186,6 @@
    "not": "açıldı, yeni duyuru yok",
    "durum": "açıldı"
   },
-  "yerel:belediye:yozgat.bel.tr": {
-   "istek": 0,
-   "ok": 0,
-   "kayit": 0,
-   "kodlar": {},
-   "robots": 2,
-   "hata": 0,
-   "not": "site açılmadı (alan adı yanlış olabilir)",
-   "durum": "robots engeli"
-  },
   "yerel:belediye:zile.bel.tr": {
    "istek": 0,
    "ok": 0,
@@ -2167,19 +2196,6 @@
    "not": "site açılmadı (alan adı yanlış olabilir)",
    "ulasilamadi": 2,
    "durum": "açılmadı"
-  },
-  "yerel:belediye:zonguldak.bel.tr": {
-   "istek": 3,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2,
-    "404": 1
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
   },
   "yerel:hem:akkushem.meb.k12.tr": {
    "istek": 3,
@@ -2843,77 +2859,7 @@
    "not": "açıldı, yeni duyuru yok",
    "durum": "açıldı"
   },
-  "yerel:mem:adana.meb.gov.tr": {
-   "istek": 3,
-   "ok": 1,
-   "kayit": 0,
-   "kodlar": {
-    "200": 1,
-    "404": 2
-   },
-   "robots": 0,
-   "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
-   "durum": "açıldı"
-  },
-  "yerel:mem:adiyaman.meb.gov.tr": {
-   "istek": 3,
-   "ok": 1,
-   "kayit": 0,
-   "kodlar": {
-    "200": 1,
-    "404": 2
-   },
-   "robots": 0,
-   "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
-   "durum": "açıldı"
-  },
-  "yerel:mem:afyon.meb.gov.tr": {
-   "istek": 3,
-   "ok": 1,
-   "kayit": 0,
-   "kodlar": {
-    "200": 1,
-    "404": 2
-   },
-   "robots": 0,
-   "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
-   "durum": "açıldı"
-  },
-  "yerel:mem:agri.meb.gov.tr": {
-   "istek": 3,
-   "ok": 1,
-   "kayit": 0,
-   "kodlar": {
-    "200": 1,
-    "404": 2
-   },
-   "robots": 0,
-   "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
-   "durum": "açıldı"
-  },
   "yerel:mem:akkus.meb.gov.tr": {
-   "istek": 3,
-   "ok": 1,
-   "kayit": 0,
-   "kodlar": {
-    "200": 1,
-    "404": 2
-   },
-   "robots": 0,
-   "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
-   "durum": "açıldı"
-  },
-  "yerel:mem:aksaray.meb.gov.tr": {
    "istek": 3,
    "ok": 1,
    "kayit": 0,
@@ -2955,63 +2901,6 @@
    "ulasilamadi": 1,
    "durum": "açıldı"
   },
-  "yerel:mem:ankara.meb.gov.tr": {
-   "istek": 3,
-   "ok": 1,
-   "kayit": 0,
-   "kodlar": {
-    "200": 1,
-    "404": 2
-   },
-   "robots": 0,
-   "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
-   "durum": "açıldı"
-  },
-  "yerel:mem:antalya.meb.gov.tr": {
-   "istek": 3,
-   "ok": 1,
-   "kayit": 0,
-   "kodlar": {
-    "200": 1,
-    "404": 2
-   },
-   "robots": 0,
-   "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
-   "durum": "açıldı"
-  },
-  "yerel:mem:ardahan.meb.gov.tr": {
-   "istek": 3,
-   "ok": 1,
-   "kayit": 0,
-   "kodlar": {
-    "200": 1,
-    "403": 1,
-    "404": 1
-   },
-   "robots": 0,
-   "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
-   "durum": "açıldı"
-  },
-  "yerel:mem:artvin.meb.gov.tr": {
-   "istek": 3,
-   "ok": 1,
-   "kayit": 0,
-   "kodlar": {
-    "200": 1,
-    "404": 2
-   },
-   "robots": 0,
-   "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
-   "durum": "açıldı"
-  },
   "yerel:mem:aybasti.meb.gov.tr": {
    "istek": 3,
    "ok": 1,
@@ -3026,13 +2915,40 @@
    "ulasilamadi": 1,
    "durum": "açıldı"
   },
-  "yerel:mem:aydin.meb.gov.tr": {
+  "yerel:mem:balikesir.meb.gov.tr": {
    "istek": 3,
    "ok": 1,
    "kayit": 0,
    "kodlar": {
     "200": 1,
     "404": 2
+   },
+   "robots": 0,
+   "hata": 1,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 1,
+   "durum": "açıldı"
+  },
+  "yerel:mem:bartin.meb.gov.tr": {
+   "istek": 3,
+   "ok": 1,
+   "kayit": 0,
+   "kodlar": {
+    "200": 1,
+    "404": 2
+   },
+   "robots": 0,
+   "hata": 1,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 1,
+   "durum": "açıldı"
+  },
+  "yerel:mem:batman.meb.gov.tr": {
+   "istek": 3,
+   "ok": 3,
+   "kayit": 0,
+   "kodlar": {
+    "200": 3
    },
    "robots": 0,
    "hata": 1,
@@ -3054,7 +2970,119 @@
    "ulasilamadi": 1,
    "durum": "açıldı"
   },
+  "yerel:mem:bilecik.meb.gov.tr": {
+   "istek": 3,
+   "ok": 1,
+   "kayit": 0,
+   "kodlar": {
+    "200": 1,
+    "404": 2
+   },
+   "robots": 0,
+   "hata": 1,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 1,
+   "durum": "açıldı"
+  },
+  "yerel:mem:bingol.meb.gov.tr": {
+   "istek": 3,
+   "ok": 1,
+   "kayit": 0,
+   "kodlar": {
+    "200": 1,
+    "404": 2
+   },
+   "robots": 0,
+   "hata": 1,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 1,
+   "durum": "açıldı"
+  },
+  "yerel:mem:bitlis.meb.gov.tr": {
+   "istek": 3,
+   "ok": 1,
+   "kayit": 0,
+   "kodlar": {
+    "200": 1,
+    "404": 2
+   },
+   "robots": 0,
+   "hata": 1,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 1,
+   "durum": "açıldı"
+  },
+  "yerel:mem:bolu.meb.gov.tr": {
+   "istek": 3,
+   "ok": 1,
+   "kayit": 0,
+   "kodlar": {
+    "200": 1,
+    "404": 2
+   },
+   "robots": 0,
+   "hata": 1,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 1,
+   "durum": "açıldı"
+  },
+  "yerel:mem:burdur.meb.gov.tr": {
+   "istek": 3,
+   "ok": 1,
+   "kayit": 0,
+   "kodlar": {
+    "200": 1,
+    "404": 2
+   },
+   "robots": 0,
+   "hata": 1,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 1,
+   "durum": "açıldı"
+  },
+  "yerel:mem:bursa.meb.gov.tr": {
+   "istek": 10,
+   "ok": 8,
+   "kayit": 1,
+   "kodlar": {
+    "200": 8,
+    "404": 2
+   },
+   "robots": 0,
+   "hata": 1,
+   "not": "",
+   "ulasilamadi": 1,
+   "durum": "açıldı"
+  },
   "yerel:mem:camas.meb.gov.tr": {
+   "istek": 3,
+   "ok": 1,
+   "kayit": 0,
+   "kodlar": {
+    "200": 1,
+    "404": 2
+   },
+   "robots": 0,
+   "hata": 1,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 1,
+   "durum": "açıldı"
+  },
+  "yerel:mem:canakkale.meb.gov.tr": {
+   "istek": 3,
+   "ok": 1,
+   "kayit": 0,
+   "kodlar": {
+    "200": 1,
+    "404": 2
+   },
+   "robots": 0,
+   "hata": 1,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 1,
+   "durum": "açıldı"
+  },
+  "yerel:mem:cankiri.meb.gov.tr": {
    "istek": 3,
    "ok": 1,
    "kayit": 0,
@@ -3097,6 +3125,118 @@
    "durum": "açıldı"
   },
   "yerel:mem:corum.meb.gov.tr": {
+   "istek": 3,
+   "ok": 1,
+   "kayit": 0,
+   "kodlar": {
+    "200": 1,
+    "404": 2
+   },
+   "robots": 0,
+   "hata": 1,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 1,
+   "durum": "açıldı"
+  },
+  "yerel:mem:denizli.meb.gov.tr": {
+   "istek": 3,
+   "ok": 1,
+   "kayit": 0,
+   "kodlar": {
+    "200": 1,
+    "404": 2
+   },
+   "robots": 0,
+   "hata": 1,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 1,
+   "durum": "açıldı"
+  },
+  "yerel:mem:diyarbakir.meb.gov.tr": {
+   "istek": 3,
+   "ok": 1,
+   "kayit": 0,
+   "kodlar": {
+    "200": 1,
+    "404": 2
+   },
+   "robots": 0,
+   "hata": 1,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 1,
+   "durum": "açıldı"
+  },
+  "yerel:mem:duzce.meb.gov.tr": {
+   "istek": 3,
+   "ok": 1,
+   "kayit": 0,
+   "kodlar": {
+    "200": 1,
+    "404": 2
+   },
+   "robots": 0,
+   "hata": 1,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 1,
+   "durum": "açıldı"
+  },
+  "yerel:mem:edirne.meb.gov.tr": {
+   "istek": 3,
+   "ok": 1,
+   "kayit": 0,
+   "kodlar": {
+    "200": 1,
+    "404": 2
+   },
+   "robots": 0,
+   "hata": 1,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 1,
+   "durum": "açıldı"
+  },
+  "yerel:mem:elazig.meb.gov.tr": {
+   "istek": 3,
+   "ok": 1,
+   "kayit": 0,
+   "kodlar": {
+    "200": 1,
+    "404": 2
+   },
+   "robots": 0,
+   "hata": 1,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 1,
+   "durum": "açıldı"
+  },
+  "yerel:mem:erzincan.meb.gov.tr": {
+   "istek": 3,
+   "ok": 1,
+   "kayit": 0,
+   "kodlar": {
+    "200": 1,
+    "404": 2
+   },
+   "robots": 0,
+   "hata": 1,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 1,
+   "durum": "açıldı"
+  },
+  "yerel:mem:erzurum.meb.gov.tr": {
+   "istek": 3,
+   "ok": 1,
+   "kayit": 0,
+   "kodlar": {
+    "200": 1,
+    "404": 2
+   },
+   "robots": 0,
+   "hata": 1,
+   "not": "açıldı, yeni duyuru yok",
+   "ulasilamadi": 1,
+   "durum": "açıldı"
+  },
+  "yerel:mem:eskisehir.meb.gov.tr": {
    "istek": 3,
    "ok": 1,
    "kayit": 0,
@@ -3334,20 +3474,6 @@
    "ulasilamadi": 1,
    "durum": "açıldı"
   },
-  "yerel:mem:siirt.meb.gov.tr": {
-   "istek": 3,
-   "ok": 1,
-   "kayit": 0,
-   "kodlar": {
-    "200": 1,
-    "404": 2
-   },
-   "robots": 0,
-   "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
-   "durum": "açıldı"
-  },
   "yerel:mem:sinop.meb.gov.tr": {
    "istek": 3,
    "ok": 1,
@@ -3362,35 +3488,7 @@
    "ulasilamadi": 1,
    "durum": "açıldı"
   },
-  "yerel:mem:sirnak.meb.gov.tr": {
-   "istek": 3,
-   "ok": 1,
-   "kayit": 0,
-   "kodlar": {
-    "200": 1,
-    "404": 2
-   },
-   "robots": 0,
-   "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
-   "durum": "açıldı"
-  },
   "yerel:mem:sivas.meb.gov.tr": {
-   "istek": 3,
-   "ok": 1,
-   "kayit": 0,
-   "kodlar": {
-    "200": 1,
-    "404": 2
-   },
-   "robots": 0,
-   "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
-   "durum": "açıldı"
-  },
-  "yerel:mem:tekirdag.meb.gov.tr": {
    "istek": 3,
    "ok": 1,
    "kayit": 0,
@@ -3419,30 +3517,16 @@
    "durum": "açıldı"
   },
   "yerel:mem:trabzon.meb.gov.tr": {
-   "istek": 3,
-   "ok": 1,
-   "kayit": 0,
+   "istek": 11,
+   "ok": 9,
+   "kayit": 1,
    "kodlar": {
-    "200": 1,
+    "200": 9,
     "404": 2
    },
    "robots": 0,
    "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
-   "durum": "açıldı"
-  },
-  "yerel:mem:tunceli.meb.gov.tr": {
-   "istek": 3,
-   "ok": 1,
-   "kayit": 0,
-   "kodlar": {
-    "200": 1,
-    "404": 2
-   },
-   "robots": 0,
-   "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
+   "not": "",
    "ulasilamadi": 1,
    "durum": "açıldı"
   },
@@ -3471,126 +3555,6 @@
    "ulasilamadi": 1,
    "durum": "açıldı"
   },
-  "yerel:mem:usak.meb.gov.tr": {
-   "istek": 3,
-   "ok": 1,
-   "kayit": 0,
-   "kodlar": {
-    "200": 1,
-    "404": 2
-   },
-   "robots": 0,
-   "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
-   "durum": "açıldı"
-  },
-  "yerel:mem:van.meb.gov.tr": {
-   "istek": 3,
-   "ok": 1,
-   "kayit": 0,
-   "kodlar": {
-    "200": 1,
-    "404": 2
-   },
-   "robots": 0,
-   "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
-   "durum": "açıldı"
-  },
-  "yerel:mem:yalova.meb.gov.tr": {
-   "istek": 3,
-   "ok": 1,
-   "kayit": 0,
-   "kodlar": {
-    "200": 1,
-    "404": 2
-   },
-   "robots": 0,
-   "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
-   "durum": "açıldı"
-  },
-  "yerel:mem:yozgat.meb.gov.tr": {
-   "istek": 3,
-   "ok": 1,
-   "kayit": 0,
-   "kodlar": {
-    "200": 1,
-    "404": 2
-   },
-   "robots": 0,
-   "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
-   "durum": "açıldı"
-  },
-  "yerel:mem:zonguldak.meb.gov.tr": {
-   "istek": 3,
-   "ok": 1,
-   "kayit": 0,
-   "kodlar": {
-    "200": 1,
-    "404": 2
-   },
-   "robots": 0,
-   "hata": 1,
-   "not": "açıldı, yeni duyuru yok",
-   "ulasilamadi": 1,
-   "durum": "açıldı"
-  },
-  "yerel:ozelidare:adiyamanozelidare.gov.tr": {
-   "istek": 3,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2,
-    "404": 1
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
-  "yerel:ozelidare:afyonozelidare.gov.tr": {
-   "istek": 3,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2,
-    "404": 1
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
-  "yerel:ozelidare:agriozelidare.gov.tr": {
-   "istek": 0,
-   "ok": 0,
-   "kayit": 0,
-   "kodlar": {},
-   "robots": 0,
-   "hata": 2,
-   "not": "site açılmadı (alan adı yanlış olabilir)",
-   "ulasilamadi": 2,
-   "durum": "açılmadı"
-  },
-  "yerel:ozelidare:aksarayozelidare.gov.tr": {
-   "istek": 3,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2,
-    "404": 1
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
   "yerel:ozelidare:amasyaozelidare.gov.tr": {
    "istek": 3,
    "ok": 2,
@@ -3604,7 +3568,7 @@
    "not": "açıldı, yeni duyuru yok",
    "durum": "açıldı"
   },
-  "yerel:ozelidare:ardahanozelidare.gov.tr": {
+  "yerel:ozelidare:bartinozelidare.gov.tr": {
    "istek": 3,
    "ok": 2,
    "kayit": 0,
@@ -3617,7 +3581,7 @@
    "not": "açıldı, yeni duyuru yok",
    "durum": "açıldı"
   },
-  "yerel:ozelidare:artvinozelidare.gov.tr": {
+  "yerel:ozelidare:batmanozelidare.gov.tr": {
    "istek": 3,
    "ok": 2,
    "kayit": 0,
@@ -3643,6 +3607,91 @@
    "not": "açıldı, yeni duyuru yok",
    "durum": "açıldı"
   },
+  "yerel:ozelidare:bilecikozelidare.gov.tr": {
+   "istek": 3,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2,
+    "404": 1
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
+  "yerel:ozelidare:bingolozelidare.gov.tr": {
+   "istek": 3,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2,
+    "404": 1
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
+  "yerel:ozelidare:bitlisozelidare.gov.tr": {
+   "istek": 3,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2,
+    "404": 1
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
+  "yerel:ozelidare:boluozelidare.gov.tr": {
+   "istek": 0,
+   "ok": 0,
+   "kayit": 0,
+   "kodlar": {},
+   "robots": 0,
+   "hata": 2,
+   "not": "site açılmadı (alan adı yanlış olabilir)",
+   "ulasilamadi": 2,
+   "durum": "açılmadı"
+  },
+  "yerel:ozelidare:burdurozelidare.gov.tr": {
+   "istek": 0,
+   "ok": 0,
+   "kayit": 0,
+   "kodlar": {},
+   "robots": 0,
+   "hata": 2,
+   "not": "site açılmadı (alan adı yanlış olabilir)",
+   "ulasilamadi": 2,
+   "durum": "açılmadı"
+  },
+  "yerel:ozelidare:canakkaleozelidare.gov.tr": {
+   "istek": 0,
+   "ok": 0,
+   "kayit": 0,
+   "kodlar": {},
+   "robots": 0,
+   "hata": 2,
+   "not": "site açılmadı (alan adı yanlış olabilir)",
+   "ulasilamadi": 2,
+   "durum": "açılmadı"
+  },
+  "yerel:ozelidare:cankiriozelidare.gov.tr": {
+   "istek": 3,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2,
+    "404": 1
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
   "yerel:ozelidare:corumozelidare.gov.tr": {
    "istek": 3,
    "ok": 2,
@@ -3655,6 +3704,52 @@
    "hata": 0,
    "not": "açıldı, yeni duyuru yok",
    "durum": "açıldı"
+  },
+  "yerel:ozelidare:duzceozelidare.gov.tr": {
+   "istek": 0,
+   "ok": 0,
+   "kayit": 0,
+   "kodlar": {},
+   "robots": 0,
+   "hata": 2,
+   "not": "site açılmadı (alan adı yanlış olabilir)",
+   "ulasilamadi": 2,
+   "durum": "açılmadı"
+  },
+  "yerel:ozelidare:edirneozelidare.gov.tr": {
+   "istek": 3,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2,
+    "404": 1
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
+  "yerel:ozelidare:elazigozelidare.gov.tr": {
+   "istek": 0,
+   "ok": 0,
+   "kayit": 0,
+   "kodlar": {},
+   "robots": 0,
+   "hata": 2,
+   "not": "site açılmadı (alan adı yanlış olabilir)",
+   "ulasilamadi": 2,
+   "durum": "açılmadı"
+  },
+  "yerel:ozelidare:erzincanozelidare.gov.tr": {
+   "istek": 0,
+   "ok": 0,
+   "kayit": 0,
+   "kodlar": {},
+   "robots": 0,
+   "hata": 2,
+   "not": "site açılmadı (alan adı yanlış olabilir)",
+   "ulasilamadi": 2,
+   "durum": "açılmadı"
   },
   "yerel:ozelidare:giresunozelidare.gov.tr": {
    "istek": 0,
@@ -3692,31 +3787,7 @@
    "not": "açıldı, yeni duyuru yok",
    "durum": "açıldı"
   },
-  "yerel:ozelidare:siirtozelidare.gov.tr": {
-   "istek": 0,
-   "ok": 0,
-   "kayit": 0,
-   "kodlar": {},
-   "robots": 0,
-   "hata": 2,
-   "not": "site açılmadı (alan adı yanlış olabilir)",
-   "ulasilamadi": 2,
-   "durum": "açılmadı"
-  },
   "yerel:ozelidare:sinopozelidare.gov.tr": {
-   "istek": 3,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2,
-    "404": 1
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
-  "yerel:ozelidare:sirnakozelidare.gov.tr": {
    "istek": 3,
    "ok": 2,
    "kayit": 0,
@@ -3751,134 +3822,6 @@
    "ulasilamadi": 2,
    "durum": "açılmadı"
   },
-  "yerel:ozelidare:tunceliozelidare.gov.tr": {
-   "istek": 3,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2,
-    "404": 1
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
-  "yerel:ozelidare:usakozelidare.gov.tr": {
-   "istek": 0,
-   "ok": 0,
-   "kayit": 0,
-   "kodlar": {},
-   "robots": 0,
-   "hata": 2,
-   "not": "site açılmadı (alan adı yanlış olabilir)",
-   "ulasilamadi": 2,
-   "durum": "açılmadı"
-  },
-  "yerel:ozelidare:yalovaozelidare.gov.tr": {
-   "istek": 3,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2,
-    "404": 1
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
-  "yerel:ozelidare:yozgatozelidare.gov.tr": {
-   "istek": 3,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2,
-    "404": 1
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
-  "yerel:ozelidare:zonguldakozelidare.gov.tr": {
-   "istek": 3,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2,
-    "404": 1
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
-  "yerel:valilik:adana.gov.tr": {
-   "istek": 3,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2,
-    "404": 1
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
-  "yerel:valilik:adiyaman.gov.tr": {
-   "istek": 3,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2,
-    "404": 1
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
-  "yerel:valilik:afyonkarahisar.gov.tr": {
-   "istek": 3,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2,
-    "404": 1
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
-  "yerel:valilik:agri.gov.tr": {
-   "istek": 3,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2,
-    "404": 1
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
-  "yerel:valilik:aksaray.gov.tr": {
-   "istek": 3,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2,
-    "404": 1
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
   "yerel:valilik:amasya.gov.tr": {
    "istek": 3,
    "ok": 2,
@@ -3892,7 +3835,7 @@
    "not": "açıldı, yeni duyuru yok",
    "durum": "açıldı"
   },
-  "yerel:valilik:ankara.gov.tr": {
+  "yerel:valilik:bartin.gov.tr": {
    "istek": 3,
    "ok": 2,
    "kayit": 0,
@@ -3905,59 +3848,7 @@
    "not": "açıldı, yeni duyuru yok",
    "durum": "açıldı"
   },
-  "yerel:valilik:antalya.gov.tr": {
-   "istek": 3,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2,
-    "404": 1
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
-  "yerel:valilik:ardahan.gov.tr": {
-   "istek": 3,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2,
-    "404": 1
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
-  "yerel:valilik:artvin.gov.tr": {
-   "istek": 3,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2,
-    "404": 1
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
-  "yerel:valilik:aydin.gov.tr": {
-   "istek": 3,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2,
-    "404": 1
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
-  "yerel:valilik:balikesir.gov.tr": {
+  "yerel:valilik:batman.gov.tr": {
    "istek": 3,
    "ok": 2,
    "kayit": 0,
@@ -3983,7 +3874,226 @@
    "not": "açıldı, yeni duyuru yok",
    "durum": "açıldı"
   },
+  "yerel:valilik:bilecik.gov.tr": {
+   "istek": 3,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2,
+    "404": 1
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
+  "yerel:valilik:bingol.gov.tr": {
+   "istek": 3,
+   "ok": 3,
+   "kayit": 0,
+   "kodlar": {
+    "200": 3
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
+  "yerel:valilik:bitlis.gov.tr": {
+   "istek": 3,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2,
+    "404": 1
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
+  "yerel:valilik:bolu.gov.tr": {
+   "istek": 3,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2,
+    "404": 1
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
+  "yerel:valilik:burdur.gov.tr": {
+   "istek": 3,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2,
+    "404": 1
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
+  "yerel:valilik:bursa.gov.tr": {
+   "istek": 3,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2,
+    "404": 1
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
+  "yerel:valilik:canakkale.gov.tr": {
+   "istek": 3,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2,
+    "404": 1
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
+  "yerel:valilik:cankiri.gov.tr": {
+   "istek": 3,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2,
+    "404": 1
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
   "yerel:valilik:corum.gov.tr": {
+   "istek": 3,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2,
+    "404": 1
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
+  "yerel:valilik:denizli.gov.tr": {
+   "istek": 3,
+   "ok": 3,
+   "kayit": 0,
+   "kodlar": {
+    "200": 3
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
+  "yerel:valilik:diyarbakir.gov.tr": {
+   "istek": 3,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2,
+    "404": 1
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
+  "yerel:valilik:duzce.gov.tr": {
+   "istek": 3,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2,
+    "404": 1
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
+  "yerel:valilik:edirne.gov.tr": {
+   "istek": 3,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2,
+    "404": 1
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
+  "yerel:valilik:elazig.gov.tr": {
+   "istek": 3,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2,
+    "404": 1
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
+  "yerel:valilik:erzincan.gov.tr": {
+   "istek": 3,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2,
+    "404": 1
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
+  "yerel:valilik:erzurum.gov.tr": {
+   "istek": 3,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2,
+    "404": 1
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
+  "yerel:valilik:eskisehir.gov.tr": {
+   "istek": 3,
+   "ok": 2,
+   "kayit": 0,
+   "kodlar": {
+    "200": 2,
+    "404": 1
+   },
+   "robots": 0,
+   "hata": 0,
+   "not": "açıldı, yeni duyuru yok",
+   "durum": "açıldı"
+  },
+  "yerel:valilik:gaziantep.gov.tr": {
    "istek": 3,
    "ok": 2,
    "kayit": 0,
@@ -4073,33 +4183,7 @@
    "not": "açıldı, yeni duyuru yok",
    "durum": "açıldı"
   },
-  "yerel:valilik:sirnak.gov.tr": {
-   "istek": 3,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2,
-    "404": 1
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
   "yerel:valilik:sivas.gov.tr": {
-   "istek": 3,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2,
-    "404": 1
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
-  "yerel:valilik:tekirdag.gov.tr": {
    "istek": 3,
    "ok": 2,
    "kayit": 0,
@@ -4126,84 +4210,6 @@
    "durum": "açıldı"
   },
   "yerel:valilik:trabzon.gov.tr": {
-   "istek": 3,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2,
-    "404": 1
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
-  "yerel:valilik:tunceli.gov.tr": {
-   "istek": 3,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2,
-    "404": 1
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
-  "yerel:valilik:usak.gov.tr": {
-   "istek": 3,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2,
-    "404": 1
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
-  "yerel:valilik:van.gov.tr": {
-   "istek": 3,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2,
-    "404": 1
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
-  "yerel:valilik:yalova.gov.tr": {
-   "istek": 3,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2,
-    "404": 1
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
-  "yerel:valilik:yozgat.gov.tr": {
-   "istek": 3,
-   "ok": 2,
-   "kayit": 0,
-   "kodlar": {
-    "200": 2,
-    "404": 1
-   },
-   "robots": 0,
-   "hata": 0,
-   "not": "açıldı, yeni duyuru yok",
-   "durum": "açıldı"
-  },
-  "yerel:valilik:zonguldak.gov.tr": {
    "istek": 3,
    "ok": 2,
    "kayit": 0,
