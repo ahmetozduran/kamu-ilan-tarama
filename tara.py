@@ -301,7 +301,7 @@ YEREL_ALT_YOLLAR = ["", "duyurular", "ilanlar"]
 def _ILANGOV_ARAMA(sorgu, ad, limit):
     return {"anahtar": f"ilangovtr-{ad}", "url": [f"https://www.ilan.gov.tr/ilan/tum-ilanlar?q={sorgu}"],
             "href_deseni": r"/ilan/\d{6,}/", "baglanti_deseni": "",
-            "haric": r"tebligat|ihale|kiralama|sat[ıi][şs]|icra|acente|kira|arsa|ta[şs][ıi]nmaz",
+            "haric": r"tebligat|ihale|kiralama|sat[ıi][şs]|icra|acente|kira|arsa|ta[şs][ıi]nmaz|alacakl|konkordato|iflas|tasfiye",
             "limit": limit, "ek": {},
             "liste_sayfa_deseni": r"tum-ilanlar.*[?&](p|page|sayfa|currentpage|pagenumber|pageindex)=\d+",
             "liste_sayfa_sayisi": 2}
@@ -310,7 +310,7 @@ def _ILANGOV_ARAMA(sorgu, ad, limit):
 PC_GOREVLERI = [{
     "anahtar": "ilangovtr", "url": ["https://www.ilan.gov.tr/ilan/tum-ilanlar/personel-alimi?ats=5"],
     "href_deseni": r"/ilan/\d{6,}/", "baglanti_deseni": "",
-    "haric": r"tebligat|ihale|kiralama|sat[ıi][şs]|icra|acente", "limit": 40, "ek": {},
+    "haric": r"tebligat|ihale|kiralama|sat[ıi][şs]|icra|acente|alacakl|konkordato|iflas|tasfiye", "limit": 40, "ek": {},
     "liste_sayfa_deseni": r"personel-alimi.*[?&](p|page|sayfa|currentpage|pagenumber|pageindex)=\d+",
     "liste_sayfa_sayisi": 3}, {
     # LogiX 30.11.2026: ilan.gov.tr'de anahtar kelime aramaları (tüm kategoriler; ihale/icra vb. elenir).
@@ -332,12 +332,14 @@ for _ad, _url in ODU_BIRIMLERI:
                          "limit": 10, "ek": {"il": "Ordu"}, "oncelik": 1})
 # Kariyer Kapısı ilan ayrıntıları (liste API'si yalnızca başlık ve tarih veriyor): ana sayfadaki "İlana Git"
 # bağlantıları Edge ile açılır. Bağlantı biçimi bilinmediği için GUID içeren her bağlantı denenir.
-PC_GOREVLERI.append({"anahtar": "kariyerkapisi-detay", "url": ["https://isealimkariyerkapisi.cbiko.gov.tr/"],
-                     "href_deseni": r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}",
-                     "baglanti_deseni": "", "haric": "", "limit": 15, "ek": {}, "oncelik": 1})
+# Kariyer Kapısı ilan ayrıntı sayfaları: robots.txt izin vermiyor (1.12.2026, bilgisayar okuyucusu); görev kaldırıldı.
+# İlan listesi (başlık, kurum, tarihler) bilgisayar okuyucusunun Kariyer Kapısı API okumasından gelmeye devam ediyor.
+# Ayrıntı sayfası oturuma bağlı olan, ama liste satırı kurum/kadro/tarih bilgisini taşıyan kaynaklar: sayfa açılmaz,
+# satır metni kayıt olur (kamuilan.sbb.gov.tr 'ilanDetay.aspx?kod=...' yeni oturumda 404 veriyor).
+YALNIZ_LISTE_KAYNAKLARI = {"kamuilan-sbb"}
 
 
-def pc_gorev_ekle(anahtar, urller, desen, haric, limit, ek=None, tum_url=False, oncelik=None):
+def pc_gorev_ekle(anahtar, urller, desen, haric, limit, ek=None, tum_url=False, oncelik=None, yalniz_liste=False):
     if kaynak[anahtar]["robots"]:
         return   # robots.txt gerçekten yasaklıyorsa bilgisayardan da açılmaz
     if any(g["anahtar"] == anahtar for g in PC_GOREVLERI):
@@ -347,7 +349,7 @@ def pc_gorev_ekle(anahtar, urller, desen, haric, limit, ek=None, tum_url=False, 
         oncelik = 2 if il == "Ordu" else (3 if il in KARADENIZ_IL_ADLARI else 5)
     PC_GOREVLERI.append({"anahtar": anahtar, "url": urller, "href_deseni": "", "baglanti_deseni": desen,
                          "haric": haric or "", "limit": limit, "ek": ek or {}, "tum_url": tum_url,
-                         "oncelik": oncelik})
+                         "oncelik": oncelik, **({"yalniz_liste": True} if yalniz_liste else {})})
 
 ILLER = ["Adana", "Adıyaman", "Afyonkarahisar", "Ağrı", "Aksaray", "Amasya", "Ankara", "Antalya",
          "Ardahan", "Artvin", "Aydın", "Balıkesir", "Bartın", "Batman", "Bayburt", "Bilecik",
@@ -1081,7 +1083,9 @@ def liste_sayfalari(durum):
         r = getir(ana, ad)
         if r is None or r.status_code != 200:
             kaynak[ad]["not"] = kaynak[ad]["not"] or "liste sayfası açılmadı"
-            pc_gorev_ekle(ad, [ana], desen, haric, 20, oncelik=1)   # ulusal liste kaynağı: tek sayfada çok ilan
+            yl = ad in YALNIZ_LISTE_KAYNAKLARI
+            pc_gorev_ekle(ad, [ana], desen, haric, 200 if yl else 20, oncelik=1,   # ulusal liste kaynağı
+                          yalniz_liste=yl)
             continue
         soup = BeautifulSoup(r.text, "html.parser")
         kok_alan = kurum_alani(urlparse(r.url).hostname or "")
@@ -1608,6 +1612,26 @@ def kariyerkapisi_pc(durum):
     log(f"[{ad}] {kaynak[ad]['not']}")
 
 
+_YILSIZ_ARALIK = re.compile(r"(\d{1,2})\s+([a-zçğıöşü]+)\s*[-–]\s*(\d{1,2})\s+([a-zçğıöşü]+)")
+_HATA_SAYFASI = re.compile(r"(\b404\b|sayfa bulunamad|aradığınız sayfa|page not found|not found|eri[şs]im engellendi|"
+                           r"access denied|forbidden|503 service)")
+
+
+def _yilsiz_bitis(metin, referans):
+    """'9 Kasım - 3 Aralık' gibi yılsız başvuru aralığının bitişi (ISO); yıl, okunduğu tarihe göre
+    (Aralık'ta okunan '13 Ocak - 20 Ocak' gelecek yıl sayılır)."""
+    mt = _YILSIZ_ARALIK.search(kucuk(metin or ""))
+    if not mt or not AYLAR.get(mt.group(2)) or not AYLAR.get(mt.group(4)):
+        return ""
+    ay = AYLAR[mt.group(4)]
+    try:
+        ref = dt.date.fromisoformat((referans or "")[:10])
+    except ValueError:
+        ref = bugun()
+    yil = ref.year + (1 if ay < ref.month - 6 else (-1 if ay > ref.month + 6 else 0))
+    return _gun_yap(yil, ay, int(mt.group(3)))
+
+
 def pc_sonuclari(durum):
     """Bilgisayar okuyucusunun Edge ile açtığı sayfaları (pc/pc_sonuclar.json) index'e ekler."""
     ad = "pc-sayfalar"
@@ -1628,12 +1652,21 @@ def pc_sonuclari(durum):
         gorulen.add(h)
         anahtar = k.get("anahtar") or "pc"
         ek = k.get("ek") or {}
+        # Hata sayfası (404, erişim engeli) kayıt yapılmaz (1.12.2026: kamuilan ayrıntı bağlantıları 404 döndü)
+        if not k.get("yalniz_liste") and _HATA_SAYFASI.search(kucuk((k.get("baslik") or "") + " " + (k.get("metin") or "")[:300])):
+            log(f"[pc-sayfalar] hata sayfası atlandı: {url[:90]}")
+            continue
         kaynak_adi = re.sub(r"[^a-z0-9.]+", "-", kucuk(anahtar)).strip("-") + "-pc"
         meta = {"bilgisayardan": k.get("zaman", ""), "liste": k.get("liste", "")}
         if ek.get("il"):
             meta["il"] = ek["il"]
         if ek.get("kurum_turu"):
             meta["kurum_turu"] = ek["kurum_turu"]
+        if k.get("yalniz_liste"):
+            bit = _yilsiz_bitis(k.get("baglanti_yazisi") or k.get("metin") or "", k.get("zaman") or "")
+            if bit:
+                meta["son_basvuru"] = bit
+                meta["son_basvuru_iso"] = bit
         kaydet(kaynak_adi, h, url, k.get("baslik") or k.get("baglanti_yazisi") or url,
                (k.get("metin") or "")[:60000], "", meta, sayac=anahtar)
         if anahtar in kaynak and not kaynak[anahtar]["ok"]:
