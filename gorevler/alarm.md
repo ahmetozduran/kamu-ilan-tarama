@@ -34,6 +34,9 @@ iletmek.
    saatte olan kayıtları al. `tarih`e göre gelenlerde `dosya` alanındaki .md dosyasının başındaki
    `- alındı: <UTC zaman>` satırını oku ve yalnızca SON 24 SAATTE alınmış olanları tut (bir önceki alarmla
    çakışmasın). `elendi` alanı dolu olanları atla.
+   GEÇİŞ (yalnızca 2 Aralık 2026 sabahki çalışma): alarm 1 Aralık'ta akşam 19:37'den sabah 09:37'ye alındı; arada
+   boşluk kalmasın diye bu çalışmada pencere 30 Kasım 2026 19:37'den (TR) başlar (tarih alanında 30 Kasım'ı da al).
+   Sonraki günlerde bu satırı yok say.
 3. İçlerinden son_basvuru_iso bugün ya da sonrası olan veya BOŞ olanları değerlendir (boşsa
    son_basvuru_tahmini alanına ve metne bak). Başlığa göre açıkça uygun olmayanları ele: ön lisans/lise,
    sağlık, yalnızca mühendislik, işçi (`kurallar.md`'deki İSTİSNALAR hariç: SYDV, ücretli öğretmen, belediye
