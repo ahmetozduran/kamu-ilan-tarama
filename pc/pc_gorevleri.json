@@ -9,7 +9,7 @@
    ],
    "href_deseni": "/ilan/\\d{6,}/",
    "baglanti_deseni": "",
-   "haric": "tebligat|ihale|kiralama|sat[ıi][şs]|icra|acente",
+   "haric": "tebligat|ihale|kiralama|sat[ıi][şs]|icra|acente|alacakl|konkordato|iflas|tasfiye",
    "limit": 40,
    "ek": {},
    "liste_sayfa_deseni": "personel-alimi.*[?&](p|page|sayfa|currentpage|pagenumber|pageindex)=\\d+",
@@ -23,7 +23,7 @@
    ],
    "href_deseni": "/ilan/\\d{6,}/",
    "baglanti_deseni": "",
-   "haric": "tebligat|ihale|kiralama|sat[ıi][şs]|icra|acente|kira|arsa|ta[şs][ıi]nmaz",
+   "haric": "tebligat|ihale|kiralama|sat[ıi][şs]|icra|acente|kira|arsa|ta[şs][ıi]nmaz|alacakl|konkordato|iflas|tasfiye",
    "limit": 20,
    "ek": {},
    "liste_sayfa_deseni": "tum-ilanlar.*[?&](p|page|sayfa|currentpage|pagenumber|pageindex)=\\d+",
@@ -37,7 +37,7 @@
    ],
    "href_deseni": "/ilan/\\d{6,}/",
    "baglanti_deseni": "",
-   "haric": "tebligat|ihale|kiralama|sat[ıi][şs]|icra|acente|kira|arsa|ta[şs][ıi]nmaz",
+   "haric": "tebligat|ihale|kiralama|sat[ıi][şs]|icra|acente|kira|arsa|ta[şs][ıi]nmaz|alacakl|konkordato|iflas|tasfiye",
    "limit": 15,
    "ek": {},
    "liste_sayfa_deseni": "tum-ilanlar.*[?&](p|page|sayfa|currentpage|pagenumber|pageindex)=\\d+",
@@ -51,7 +51,7 @@
    ],
    "href_deseni": "/ilan/\\d{6,}/",
    "baglanti_deseni": "",
-   "haric": "tebligat|ihale|kiralama|sat[ıi][şs]|icra|acente|kira|arsa|ta[şs][ıi]nmaz",
+   "haric": "tebligat|ihale|kiralama|sat[ıi][şs]|icra|acente|kira|arsa|ta[şs][ıi]nmaz|alacakl|konkordato|iflas|tasfiye",
    "limit": 15,
    "ek": {},
    "liste_sayfa_deseni": "tum-ilanlar.*[?&](p|page|sayfa|currentpage|pagenumber|pageindex)=\\d+",
@@ -115,18 +115,6 @@
    "oncelik": 1
   },
   {
-   "anahtar": "kariyerkapisi-detay",
-   "url": [
-    "https://isealimkariyerkapisi.cbiko.gov.tr/"
-   ],
-   "href_deseni": "[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}",
-   "baglanti_deseni": "",
-   "haric": "",
-   "limit": 15,
-   "ek": {},
-   "oncelik": 1
-  },
-  {
    "anahtar": "kamuilan-sbb",
    "url": [
     "https://kamuilan.sbb.gov.tr/"
@@ -134,10 +122,11 @@
    "href_deseni": "",
    "baglanti_deseni": "(al[ıi]m|alacak|al[ıi]nacak|personel|memur|s[öo]zle[şs]meli|uzman|kadro|ilan|[öo]ğretim|ara[şs]t[ıi]rma g[öo]revlisi|bili[şs]im|m[üu]fetti[şs]|denetç)",
    "haric": "",
-   "limit": 20,
+   "limit": 200,
    "ek": {},
    "tum_url": false,
-   "oncelik": 1
+   "oncelik": 1,
+   "yalniz_liste": true
   },
   {
    "anahtar": "memuralimilanlari",
