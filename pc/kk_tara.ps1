@@ -25,6 +25,10 @@ if ($env:KK_TARA_BASLA) { try { $Basla = [datetime]::Parse($env:KK_TARA_BASLA, [
 $env:KK_TARA_BASLA = $Basla.ToString("o")
 $SayfaSiniri = 100
 $SureSiniriDk = 20
+# Bir görev bir çalışmada en fazla bu kadar ayrıntı sayfası açar; kalanlar sonraki çalışmada (görülmedikleri için) alınır.
+# İlk günlerde biriken ilan.gov.tr bağlantıları bütün süreyi yiyip Ordu Üniversitesi/Kariyer Kapısı/kamuilan sırasını kaçırmasın.
+$GorevTurSiniri = 8
+$GorevSiniri = ""
 New-Item -ItemType Directory -Force -Path $Klasor | Out-Null
 
 function Yaz($m) {
@@ -70,6 +74,7 @@ try {
         Yaz "Zamanlanmış görev saatleri güncellendi: açılış + $($istenen -join ', ')"
     }
     $sinir = [string]$gorev.Settings.ExecutionTimeLimit
+    $GorevSiniri = $sinir
     if ($sinir -and $sinir -ne "PT30M" -and $sinir -ne "PT0S") {
         # Bu çalışma eski sınırla başladı (yeni sınır bir sonraki çalışmada geçerli): iç sınırı ona göre kıs
         try {
@@ -79,6 +84,7 @@ try {
         $ayar = $gorev.Settings
         $ayar.ExecutionTimeLimit = "PT30M"
         Set-ScheduledTask -TaskName "Kamu ilan okuyucu" -Settings $ayar | Out-Null
+        $GorevSiniri = "PT30M (önceki $sinir, bu çalışma eski sınırla)"
         Yaz "Zamanlanmış görevin süre sınırı 30 dakikaya çıkarıldı (önceki: $sinir)."
     }
 } catch { Yaz "Zamanlanmış görev saatleri denetlenemedi: $($_.Exception.Message)" }
@@ -375,6 +381,7 @@ foreach ($gv in $gorevler) {
         $adaylar += $b
     }
     $limit = if ($gv.limit) { [int]$gv.limit } else { 8 }
+    $limit = [Math]::Min($limit, $GorevTurSiniri)
     $alinan = 0
     foreach ($b in ($adaylar | Select-Object -First $limit)) {
         if ($AcilanSayfa -ge $SayfaSiniri -or ((Get-Date) - $Basla).TotalMinutes -gt $SureSiniriDk) { break }
@@ -400,6 +407,8 @@ $sinir = (Get-Date).AddDays(-14).ToString("s")
 $hepsi = @($eski | Where-Object { $_.zaman -ge $sinir }) + $yeniKayitlar
 if ($hepsi.Count -gt 300) { $hepsi = $hepsi | Select-Object -Last 300 }
 $sonucJson = [ordered]@{ zaman = (Get-Date).ToString("s"); surum = 3; edge = [bool]$Edge; acilan_sayfa = $AcilanSayfa
+                         sure_dk = [Math]::Round(((Get-Date) - $Basla).TotalMinutes, 1); ic_sinir_dk = $SureSiniriDk
+                         gorev_siniri = $GorevSiniri
                          gorevler = $gorevDurumu; kayitlar = @($hepsi) } | ConvertTo-Json -Depth 8
 if (GhYaz "pc/pc_sonuclar.json" $sonucJson "pc: sayfa okuması $(Get-Date -Format 'yyyy-MM-dd HH:mm') ($(@($yeniKayitlar).Count) yeni)") {
     foreach ($k in $yeniKayitlar) { Add-Content -Path $GorulenDosya -Value $k.url -Encoding UTF8 }
