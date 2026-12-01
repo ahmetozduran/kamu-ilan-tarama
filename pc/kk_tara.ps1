@@ -23,11 +23,12 @@ $Basla   = Get-Date
 # Kendini güncelleyince yeni sürüm alt süreçte başlar; süre sınırı ana sürecin başladığı andan sayılsın
 if ($env:KK_TARA_BASLA) { try { $Basla = [datetime]::Parse($env:KK_TARA_BASLA, [Globalization.CultureInfo]::InvariantCulture, [Globalization.DateTimeStyles]::RoundtripKind) } catch { } }
 $env:KK_TARA_BASLA = $Basla.ToString("o")
-$SayfaSiniri = 100
-$SureSiniriDk = 20
+# Günde bir okuma (1.12.2026, LogiX'in önerisi): tek okuma her şeyi kapsasın diye sınırlar geniş
+$SayfaSiniri = 250
+$SureSiniriDk = 30
 # Bir görev bir çalışmada en fazla bu kadar ayrıntı sayfası açar; kalanlar sonraki çalışmada (görülmedikleri için) alınır.
 # İlk günlerde biriken ilan.gov.tr bağlantıları bütün süreyi yiyip Ordu Üniversitesi/Kariyer Kapısı/kamuilan sırasını kaçırmasın.
-$GorevTurSiniri = 8
+$GorevTurSiniri = 25
 $GorevSiniri = ""
 New-Item -ItemType Directory -Force -Path $Klasor | Out-Null
 
@@ -62,12 +63,14 @@ for ($i = 0; $i -lt 10; $i++) {
 }
 if (-not $bagli) { Yaz "İnternet yok; çıkıldı."; exit 0 }
 
-# Zamanlanmış görevin saatlerini güncel tut: oturum açılışı + 09:00, 13:00, 17:00, 21:00
+# Zamanlanmış görevin saatlerini güncel tut: oturum açılışı + 17:00 (günde bir okuma; sonuç 19:37 alarmından önce
+# GitHub'da işlenmiş olur; 3 saat kuralı açılış okumasıyla çakışmayı önler)
 try {
     $gorev = Get-ScheduledTask -TaskName "Kamu ilan okuyucu" -ErrorAction Stop
     $saatler = @($gorev.Triggers | Where-Object { $_.StartBoundary } | ForEach-Object { ([datetime]$_.StartBoundary).ToString("HH:mm") })
-    $istenen = @("09:00", "13:00", "17:00", "21:00")
-    if (@($istenen | Where-Object { $saatler -notcontains $_ }).Count -gt 0) {
+    $istenen = @("17:00")
+    if ((@($istenen | Where-Object { $saatler -notcontains $_ }).Count -gt 0) -or
+        (@($saatler | Where-Object { $istenen -notcontains $_ }).Count -gt 0)) {
         $t1 = New-ScheduledTaskTrigger -AtLogOn -User "$env:USERDOMAIN\$env:USERNAME"; $t1.Delay = "PT2M"
         $tetik = @($t1) + @($istenen | ForEach-Object { New-ScheduledTaskTrigger -Daily -At $_ })
         Set-ScheduledTask -TaskName "Kamu ilan okuyucu" -Trigger $tetik | Out-Null
@@ -75,17 +78,17 @@ try {
     }
     $sinir = [string]$gorev.Settings.ExecutionTimeLimit
     $GorevSiniri = $sinir
-    if ($sinir -and $sinir -ne "PT30M" -and $sinir -ne "PT0S") {
+    if ($sinir -and $sinir -ne "PT45M" -and $sinir -ne "PT0S") {
         # Bu çalışma eski sınırla başladı (yeni sınır bir sonraki çalışmada geçerli): iç sınırı ona göre kıs
         try {
             $eskiDk = ([Xml.XmlConvert]::ToTimeSpan($sinir)).TotalMinutes
-            if ($eskiDk -gt 0 -and $eskiDk -lt 30) { $SureSiniriDk = [Math]::Max(5, [int]$eskiDk - 4) }
+            if ($eskiDk -gt 0 -and $eskiDk -lt 45) { $SureSiniriDk = [Math]::Max(5, [Math]::Min($SureSiniriDk, [int]$eskiDk - 6)) }
         } catch { }
         $ayar = $gorev.Settings
-        $ayar.ExecutionTimeLimit = "PT30M"
+        $ayar.ExecutionTimeLimit = "PT45M"
         Set-ScheduledTask -TaskName "Kamu ilan okuyucu" -Settings $ayar | Out-Null
-        $GorevSiniri = "PT30M (önceki $sinir, bu çalışma eski sınırla)"
-        Yaz "Zamanlanmış görevin süre sınırı 30 dakikaya çıkarıldı (önceki: $sinir)."
+        $GorevSiniri = "PT45M (önceki $sinir, bu çalışma eski sınırla)"
+        Yaz "Zamanlanmış görevin süre sınırı 45 dakikaya çıkarıldı (önceki: $sinir)."
     }
 } catch { Yaz "Zamanlanmış görev saatleri denetlenemedi: $($_.Exception.Message)" }
 

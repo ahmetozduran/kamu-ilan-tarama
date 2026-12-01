@@ -24,8 +24,8 @@ Elle çalıştırmak için: **Actions** sekmesinde **ilan-tarama**'yı aç, **Ru
 ## Bilgisayar okuyucusu (Kariyer Kapısı)
 
 Kariyer Kapısı'nın ilan servisi yurt dışından (GitHub sunucuları) yanıt vermiyor. Bu yüzden LogiX'in
-Windows bilgisayarında `pc/kk_tara.ps1` çalışıyor (oturum açılışında ve her gün 09:00/18:00, en sık
-4 saatte bir). Kamu işe alım sayfasının herkese açık ilan listesini bir kez okuyup `pc/kariyerkapisi.json`
+Windows bilgisayarında `pc/kk_tara.ps1` çalışıyor (oturum açılışında ve her gün 17:00'de; en sık 3 saatte
+bir; 1 Aralık 2026'dan beri günde bir okuma, tek okumada görev başına 25, toplam 250 sayfa, 30 dk). Kamu işe alım sayfasının herkese açık ilan listesini bir kez okuyup `pc/kariyerkapisi.json`
 olarak buraya yükler; `tara.py` bunu `kariyerkapisi-pc` kaynağıyla index'e ekler.
 Sürüm 2'den itibaren ayrıca `pc/pc_gorevleri.json`'daki sayfaları (ilan.gov.tr personel listesi her zaman,
 artı o gün GitHub'dan açılamayan ve robots.txt yasağı olmayan üniversite/yerel/liste sayfaları) Edge'i

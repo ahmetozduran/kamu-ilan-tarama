@@ -27,14 +27,11 @@ $eylem = New-ScheduledTaskAction -Execute "powershell.exe" `
     -Argument "-NoProfile -WindowStyle Hidden -ExecutionPolicy Bypass -File `"$Betik`""
 $t1 = New-ScheduledTaskTrigger -AtLogOn -User "$env:USERDOMAIN\$env:USERNAME"
 $t1.Delay = "PT2M"
-$t2 = New-ScheduledTaskTrigger -Daily -At "09:00"
-$t3 = New-ScheduledTaskTrigger -Daily -At "13:00"
-$t4 = New-ScheduledTaskTrigger -Daily -At "17:00"
-$t5 = New-ScheduledTaskTrigger -Daily -At "21:00"
+$t2 = New-ScheduledTaskTrigger -Daily -At "17:00"   # günde bir okuma (+ oturum açılışı)
 $ayar = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries `
-    -ExecutionTimeLimit (New-TimeSpan -Minutes 15) -MultipleInstances IgnoreNew
+    -ExecutionTimeLimit (New-TimeSpan -Minutes 45) -MultipleInstances IgnoreNew
 $kim = New-ScheduledTaskPrincipal -UserId "$env:USERDOMAIN\$env:USERNAME" -LogonType Interactive -RunLevel Limited
-Register-ScheduledTask -TaskName "Kamu ilan okuyucu" -Action $eylem -Trigger @($t1, $t2, $t3, $t4, $t5) `
+Register-ScheduledTask -TaskName "Kamu ilan okuyucu" -Action $eylem -Trigger @($t1, $t2) `
     -Settings $ayar -Principal $kim -Force | Out-Null
 Write-Host "      Tamam: 'Kamu ilan okuyucu' gorevi kuruldu."
 
