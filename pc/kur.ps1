@@ -27,7 +27,7 @@ $eylem = New-ScheduledTaskAction -Execute "powershell.exe" `
     -Argument "-NoProfile -WindowStyle Hidden -ExecutionPolicy Bypass -File `"$Betik`""
 $t1 = New-ScheduledTaskTrigger -AtLogOn -User "$env:USERDOMAIN\$env:USERNAME"
 $t1.Delay = "PT2M"
-$t2 = New-ScheduledTaskTrigger -Daily -At "17:00"   # günde bir okuma (+ oturum açılışı)
+$t2 = New-ScheduledTaskTrigger -Daily -At "22:00"   # günde bir, gece okuma (+ oturum açılışı)
 $ayar = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries `
     -ExecutionTimeLimit (New-TimeSpan -Minutes 45) -MultipleInstances IgnoreNew
 $kim = New-ScheduledTaskPrincipal -UserId "$env:USERDOMAIN\$env:USERNAME" -LogonType Interactive -RunLevel Limited

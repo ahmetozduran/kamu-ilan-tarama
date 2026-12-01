@@ -24,8 +24,8 @@ Elle çalıştırmak için: **Actions** sekmesinde **ilan-tarama**'yı aç, **Ru
 ## Bilgisayar okuyucusu (Kariyer Kapısı)
 
 Kariyer Kapısı'nın ilan servisi yurt dışından (GitHub sunucuları) yanıt vermiyor. Bu yüzden LogiX'in
-Windows bilgisayarında `pc/kk_tara.ps1` çalışıyor (oturum açılışında ve her gün 17:00'de; en sık 3 saatte
-bir; 1 Aralık 2026'dan beri günde bir okuma, tek okumada görev başına 25, toplam 250 sayfa, 30 dk). Kamu işe alım sayfasının herkese açık ilan listesini bir kez okuyup `pc/kariyerkapisi.json`
+Windows bilgisayarında `pc/kk_tara.ps1` çalışıyor (oturum açılışında ve her gün 22:00'de; en sık 3 saatte
+bir; 1 Aralık 2026'dan beri günde bir, gece okuma; tek okumada görev başına 25, toplam 250 sayfa, 30 dk). Kamu işe alım sayfasının herkese açık ilan listesini bir kez okuyup `pc/kariyerkapisi.json`
 olarak buraya yükler; `tara.py` bunu `kariyerkapisi-pc` kaynağıyla index'e ekler.
 Sürüm 2'den itibaren ayrıca `pc/pc_gorevleri.json`'daki sayfaları (ilan.gov.tr personel listesi her zaman,
 artı o gün GitHub'dan açılamayan ve robots.txt yasağı olmayan üniversite/yerel/liste sayfaları) Edge'i
@@ -54,12 +54,13 @@ Kaldırma: `irm https://raw.githubusercontent.com/ahmetozduran/kamu-ilan-tarama/
   alınır; kapanmış sanılıp tablosu okunmamış ilanların tabloları yeniden OCR'lanır. Değişen kayıtlar
   `guncellendi` alanı alır ve alarm onları yeni gibi değerlendirir.
 - **Bilgisayar okuyucusu (sürüm 3):** token süresini GitHub'a bildirir (süresi dolarsa masaüstüne uyarı dosyası
-  bırakır), üniversite görevlerinde ana sayfa + personel sayfalarının hepsini okur, çalışma başına 100 sayfa /
-  20 dakika, zamanlanmış görev süre sınırı 30 dakika. `ps-denetim` iş akışı her değişiklikte betiği Windows
+  bırakır), üniversite görevlerinde ana sayfa + personel sayfalarının hepsini okur, çalışma başına 250 sayfa /
+  30 dakika (görev başına 25 sayfa), zamanlanmış görev süre sınırı 45 dakika; günde bir, gece (açılış + 22:00). `ps-denetim` iş akışı her değişiklikte betiği Windows
   PowerShell 5.1 ile sözdizimi denetiminden geçirir.
 - **Son gün hatırlatmaları:** Claude Docs'taki "İlan takip listesi (otomatik)" notunda "Hatırlatılacaklar"
-  bölümü var. Görevler doğrulanmış (başvurulabilir) ilanları oraya yazar; günlük alarm başvurunun açıldığı gün
-  ve son günden bir önceki akşam hatırlatır, süresi geçeni Kapananlar'a taşır. Satırı silmek hatırlatmayı
+  bölümü var. Görevler doğrulanmış (başvurulabilir) ilanları oraya yazar; günlük alarm (her sabah 09:37)
+  başvurunun açıldığı gün, son günden bir önceki gün ve saati geçmediyse son gün hatırlatır, süresi geçeni
+  Kapananlar'a taşır. Satırı silmek hatırlatmayı
   durdurur. İlk satır: MEB Akademi hazırlık eğitimi (başvuru 9–15 Aralık 2026 16:00).
 - **Sessiz arıza denetimleri:** `saglik.json` artık memurlar.net 36 saattir ilerlemiyorsa, 2 gündür hiçbir
   kaynaktan kayıt gelmediyse ve Kariyer Kapısı 0 ilan döndürdüyse de uyarır (site yapısı değişince tarama hata

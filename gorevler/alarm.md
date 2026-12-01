@@ -1,7 +1,7 @@
-# Görev: GÜNLÜK YENİ İLAN ALARMI (her akşam)
+# Görev: GÜNLÜK YENİ İLAN ALARMI (her sabah)
 
-Bu dosya, "Günlük yeni ilan alarmı" zamanlanmış görevinin tam talimatıdır. Görev her gün 19:37'de (Türkiye
-saati) yeni bir oturumda çalışır, depoyu `/tmp/ilan` klasörüne klonlar ve bu dosyayı okur. LogiX'in profili ve
+Bu dosya, "Günlük yeni ilan alarmı" zamanlanmış görevinin tam talimatıdır. Görev her gün 09:37'de (Türkiye
+saati; 1.12.2026'dan beri sabah: bilgisayar gece okur, rapor gündüz gelir) yeni bir oturumda çalışır, depoyu `/tmp/ilan` klasörüne klonlar ve bu dosyayı okur. LogiX'in profili ve
 uygunluk kuralları `kurallar.md` dosyasındadır: ÖNCE onu baştan sona oku ve kararlarını YALNIZCA ona göre ver.
 Bugünün tarihini ve saatini sistemden al (Türkiye saati).
 

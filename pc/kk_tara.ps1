@@ -63,12 +63,12 @@ for ($i = 0; $i -lt 10; $i++) {
 }
 if (-not $bagli) { Yaz "İnternet yok; çıkıldı."; exit 0 }
 
-# Zamanlanmış görevin saatlerini güncel tut: oturum açılışı + 17:00 (günde bir okuma; sonuç 19:37 alarmından önce
-# GitHub'da işlenmiş olur; 3 saat kuralı açılış okumasıyla çakışmayı önler)
+# Zamanlanmış görevin saatlerini güncel tut: oturum açılışı + 22:00 (günde bir, gece okuma: LogiX bilgisayarı
+# ~21:00'de açar; sonuç sabah 09:37 alarmından önce GitHub'da işlenmiş olur; 3 saat kuralı açılışla çakışmayı önler)
 try {
     $gorev = Get-ScheduledTask -TaskName "Kamu ilan okuyucu" -ErrorAction Stop
     $saatler = @($gorev.Triggers | Where-Object { $_.StartBoundary } | ForEach-Object { ([datetime]$_.StartBoundary).ToString("HH:mm") })
-    $istenen = @("17:00")
+    $istenen = @("22:00")
     if ((@($istenen | Where-Object { $saatler -notcontains $_ }).Count -gt 0) -or
         (@($saatler | Where-Object { $istenen -notcontains $_ }).Count -gt 0)) {
         $t1 = New-ScheduledTaskTrigger -AtLogOn -User "$env:USERDOMAIN\$env:USERNAME"; $t1.Delay = "PT2M"

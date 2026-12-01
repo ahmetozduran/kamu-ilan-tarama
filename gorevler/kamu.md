@@ -45,7 +45,7 @@ gider. Bir şeyi anlamadıysan ya da emin olamadıysan bunu açıkça söyle ("B
   puan üstünlüğüyle; adaylar yalnızca bir alana başvurabilir; mezuniyetin alana kaynak teşkil etmesi (TTK'nın
   20.02.2014 tarih ve 9 sayılı kararı; Fen-Edebiyat Matematik bölümü formasyon şartıyla "Matematik" alanına
   kaynaktır) gerekir: kılavuzun ekinden teyit et, teyit edemezsen bunu notta yarım cümleyle söyle. Takip
-  listesinin "Hatırlatılacaklar" bölümünde satırı var (alarm 9 Aralık'ta ve 14 Aralık akşamı hatırlatır).
+  listesinin "Hatırlatılacaklar" bölümünde satırı var (alarm 9, 14 ve 15 Aralık sabahı hatırlatır).
   Rapor bloğunda etiket: [MEB Akademi: AGS P2-08 67,68, sıra 3.934/10.575] ve tek kısa not: kontenjan sayısı
   ve "yerleştirme puan sırasıyla; sıran kontenjana göre yüksek, şans düşük ama başvuru ücretsiz" gibi
   gerçekçi bir ifade; eğitim merkezi kılavuzda yazıyorsa yarım cümleyle ekle. Başvuru dönemi geçtiyse anma.
