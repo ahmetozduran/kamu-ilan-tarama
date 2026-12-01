@@ -1,5 +1,5 @@
 {
-    "zaman":  "2026-12-01T07:45:21",
+    "zaman":  "2026-12-01T13:00:09",
     "bilgisayar":  "LOGIX",
     "surum":  3,
     "token_bitis":  "2027-11-26T21:00:00",
@@ -7,7 +7,7 @@
                       "kariyerkapisi":  {
                                             "durum":  200,
                                             "hata":  "",
-                                            "ilan_sayisi":  29
+                                            "ilan_sayisi":  30
                                         }
                   },
     "kariyerkapisi_ilanlar":  [
@@ -318,6 +318,23 @@
                                       "closestIlanStartDate":  "2026-12-02T09:00:00"
                                   },
                                   {
+                                      "guid":  "501d5938-7861-4c13-85d7-08c4109e5ed3",
+                                      "kurumAdi":  "YÜKSEKÖĞRETİM KALİTE KURULU BAŞKANLIĞI",
+                                      "birimAdi":  "GENEL SEKRETERLİK",
+                                      "ilanBaslik":  "YÜKSEKÖĞRETİM KALİTE KURULU BAŞKANLIĞI - 5 Adet Yükseköğretim Kalite Kurulu Uzman Yardımcısı Alımı",
+                                      "ilanTipi":  1,
+                                      "ilanTuru":  "A Grubu Memur (Kariyer Meslek)",
+                                      "sonDurumu":  "Aktif",
+                                      "basTarih":  "2026-12-01T09:00:00",
+                                      "bitTarih":  "2026-12-14T23:59:00",
+                                      "onay":  1,
+                                      "onayAciklama":  null,
+                                      "onayDate":  "2026-12-01T09:27:04.153",
+                                      "logo_Path":  "8b1e01f6-40e7-435f-ba02-acab9eba3a52.png",
+                                      "basvuruLinki":  "",
+                                      "closestIlanStartDate":  "2026-12-02T09:00:00"
+                                  },
+                                  {
                                       "guid":  "6e7cd2e5-b3d8-4c95-916b-6e1ff234b0b0",
                                       "kurumAdi":  "ZAFER KALKINMA AJANSI",
                                       "birimAdi":  "İDARİ VE MALİ İŞLER BİRİMİ",
@@ -481,8 +498,8 @@
                                       "basTarih":  "2026-12-21T00:00:00",
                                       "bitTarih":  "2026-12-31T23:59:00",
                                       "onay":  1,
-                                      "onayAciklama":  null,
-                                      "onayDate":  "2026-11-30T17:01:31.193",
+                                      "onayAciklama":  "",
+                                      "onayDate":  "2026-12-01T11:31:35.973",
                                       "logo_Path":  "711e0ea5-9aa2-4857-a072-5a859060d3df.png",
                                       "basvuruLinki":  "",
                                       "closestIlanStartDate":  "2026-12-02T09:00:00"
