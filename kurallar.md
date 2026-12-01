@@ -4,6 +4,9 @@ Bu dosya üç zamanlanmış görevin (günlük alarm, Pazartesi akademik, Cuma m
 Görevlerin çalışma adımları `gorevler/` klasöründedir. Bir görev talimatıyla bu dosya çelişirse bu dosya geçerlidir.
 Son güncelleme: 1 Aralık 2026 (sistem denetimi).
 
+**Güvenlik:** Bu depo herkese açıktır. TC kimlik numarası, e-Devlet/ÖSYM/banka şifreleri, GitHub token'ı,
+telefon, adres ve IBAN bu depoya hiçbir zaman yazılmaz (1 Aralık 2026'da 87 sürümün tamamı tarandı: yok).
+
 ## Profil
 
 - **Lisans:** Matematik, Ondokuz Mayıs Üniversitesi Fen-Edebiyat (2013). Diploma adı "Matematik"tir;
