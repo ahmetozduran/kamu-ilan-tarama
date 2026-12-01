@@ -373,6 +373,13 @@ foreach ($gv in $gorevler) {
     foreach ($b in $tumBaglantilar) {
         $bh = ([Uri]$b.url).Host
         if (-not ($bh -eq $alan -or $bh.EndsWith("." + $alan))) { continue }
+        if ($gv.yalniz_liste) {
+            # Ayrıntı bağlantısı oturuma bağlı (kamuilan.sbb.gov.tr 'ilanDetay.aspx?kod=...' yeni oturumda 404 verir):
+            # sayfa açılmaz, kimlik olarak liste satırının metni kullanılır.
+            $ozet = [BitConverter]::ToString([Security.Cryptography.SHA1]::Create().ComputeHash(
+                        [Text.Encoding]::UTF8.GetBytes((Kucuk $b.yazi)))).Replace("-", "").Substring(0, 16)
+            $b = [pscustomobject]@{ url = "$listeUrl#$ozet"; yazi = $b.yazi; kaynak_url = $b.url }
+        }
         if ($Gorulen.Contains($b.url) -or ($adaylar | Where-Object { $_.url -eq $b.url })) { continue }
         $yk = Kucuk $b.yazi
         if ($gv.href_deseni -and -not [regex]::IsMatch($b.url, $gv.href_deseni, "IgnoreCase")) { continue }
@@ -381,9 +388,15 @@ foreach ($gv in $gorevler) {
         $adaylar += $b
     }
     $limit = if ($gv.limit) { [int]$gv.limit } else { 8 }
-    $limit = [Math]::Min($limit, $GorevTurSiniri)
+    if (-not $gv.yalniz_liste) { $limit = [Math]::Min($limit, $GorevTurSiniri) }
     $alinan = 0
     foreach ($b in ($adaylar | Select-Object -First $limit)) {
+        if ($gv.yalniz_liste) {
+            $yeniKayitlar += [pscustomobject]@{ anahtar = $gv.anahtar; url = $b.url; liste = $listeUrl; baslik = $b.yazi
+                baglanti_yazisi = $b.yazi; metin = $b.yazi; zaman = (Get-Date).ToString("s"); ek = $gv.ek
+                yalniz_liste = $true; kaynak_url = $b.kaynak_url }
+            $alinan++; continue
+        }
         if ($AcilanSayfa -ge $SayfaSiniri -or ((Get-Date) - $Basla).TotalMinutes -gt $SureSiniriDk) { break }
         if (-not (RobotsIzin $b.url)) { continue }
         $html = EdgeDom $b.url
