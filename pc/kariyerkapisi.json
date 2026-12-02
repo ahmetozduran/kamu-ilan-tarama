@@ -1,5 +1,5 @@
 {
-    "zaman":  "2026-12-01T22:00:08",
+    "zaman":  "2026-12-02T08:04:23",
     "bilgisayar":  "LOGIX",
     "surum":  3,
     "token_bitis":  "2027-11-26T21:00:00",
@@ -7,27 +7,10 @@
                       "kariyerkapisi":  {
                                             "durum":  200,
                                             "hata":  "",
-                                            "ilan_sayisi":  30
+                                            "ilan_sayisi":  29
                                         }
                   },
     "kariyerkapisi_ilanlar":  [
-                                  {
-                                      "guid":  "a1ba338b-81ac-4dfb-9cc3-dc53c4c438cd",
-                                      "kurumAdi":  "YILDIZ TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-                                      "birimAdi":  "PERSONEL DAİRE BAŞKANLIĞI",
-                                      "ilanBaslik":  "YILDIZ TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ - YILDIZ TEKNİK ÜNİVERSİTESİ SÖZLEŞMELİ BİLİŞİM PERSONELİ İLANI (2026/2)",
-                                      "ilanTipi":  1,
-                                      "ilanTuru":  "Sözleşmeli Personel İlanları",
-                                      "sonDurumu":  "Aktif",
-                                      "basTarih":  "2026-11-02T08:00:00",
-                                      "bitTarih":  "2026-12-01T23:59:00",
-                                      "onay":  1,
-                                      "onayAciklama":  null,
-                                      "onayDate":  "2026-11-02T11:01:45.077",
-                                      "logo_Path":  "0ea172bd-08f7-4482-835f-2711c50a6173.png",
-                                      "basvuruLinki":  "",
-                                      "closestIlanStartDate":  "2026-12-02T09:00:00"
-                                  },
                                   {
                                       "guid":  "4850e095-8b16-4aba-9956-555740a41146",
                                       "kurumAdi":  "ORTA ANADOLU KALKINMA AJANSI",
