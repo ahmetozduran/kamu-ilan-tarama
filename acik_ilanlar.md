@@ -4,7 +4,7 @@
 
 Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF dahil) yapılan kelime taramasıdır; başlığa bakılmaz. Her taramada üç ağdaki ilanların HEPSİ tek tek değerlendirilir. Alıntı yalnızca ipucudur (menü/kenar çubuğundan gelebilir); kararı ilan metninden ver. Aynı ilanın başka sitelerdeki kopyaları 'kopyalar' satırında; ilk satır resmî metni en iyi veren kopyadır.
 
-## AĞ 1 — Metninde 'Matematik' geçenler (134 ilan)
+## AĞ 1 — Metninde 'Matematik' geçenler (136 ilan)
 
 İşçi statüsündekiler dahil (belediye şirketi/İŞKUR öğretmen talepleri). '[şart bağlamında]' işaretliler (Matematik, lisans/mezun/kadro/şart sözcüklerinin yanında geçiyor) en üstte.
 
@@ -295,6 +295,10 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
 - tarih yok · - · kamu · BİLİMSEL ANKET RAPORUNUN DUYURULMASI · https://www.trakya.edu.tr/haber/bilimsel-anket-raporunun-duyurulmasi (`ilanlar/2026-12/uni-trakya.edu.tr-b38bb61d1163f70b.md`)
   > 122 8 alanı 2 fen bilimleri ve matematik temel alanı 1952 4 108 7 3 meslek
+- tarih yok · Karabük · kamu · PERSONEL DAİRE BAŞKANLIĞI · https://personel.karabuk.edu.tr/icerikGoster.aspx?K=E&id=3231&BA=index.aspx (`ilanlar/2026-12/uni-karabuk.edu.tr-2ba27ac0a4c1fcec.md`)
+  > vb.) başvuru formunda başlıca eser olarak belirtmiş olması, d) fen bilimleri ve matematik temel alanı, mühendislik temel alanı, sosyal, beşeri ve idari bilimler temel alanı, s
+- tarih yok · Bilecik · kamu · 3 Aralık Dünya Engelliler Günü İdari İzin Duyurusu · https://www.bilecik.edu.tr/main/Icerik/3-aralik-dunya-engelliler-gunu-dari-zin-duyurusu (`ilanlar/2026-12/uni-bilecik.edu.tr-1648ff69ccc36baf.md`)
+  > ı* tek yazarlı makalelerde yazar tam puan alır. iki yazarlı makalelerde fen bilimleri ve matematik, başlıca yazar tam puanın 0.8'ini, ikinci yazar 0.5'ini alır. üç ve daha mühendislik bili
 
 ## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (81 ilan)
 
@@ -1260,7 +1264,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-05-14 · - · kamu · Sermaye Piyasası Kurulu Yurt Dışına Gönderilecek Personel Duyurusu 2027 · ocr:- · https://memuralimilanlari.com/ilan/sermaye-piyasasi-kurulu-yurt-disina-gonderilecek-personel-duyurusu-2027 (`ilanlar/2026-12/memuralimilanlari-pc-99bbbd7994ab8873.md`)
 - 2027-12-11 · - · kamu · Erasmus+ Öğrenci Staj Hareketliliği Ek Başvuru İlanı (2025 Kmü Projesi) · ocr:iyi · https://kmu.edu.tr/erasmus/duyuru/49835/erasmus+-ogrenci-staj-hareketliligi-ek-basvuru-ilani-(2025-kmu-projesi)/tr (`ilanlar/2026-11/uni-kmu.edu.tr-78c71e425c991578.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1260)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1270)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · Merkez Bankası 9 Bilişim Uzman Yardımcısı alacak · https://ilan.memurlar.net/ilan/86490/ (`ilanlar/2026-11/memurlar-86490.md`)
@@ -2546,3 +2550,13 @@ Arşiv · https://kurumiciduyuru.afsu.edu.tr/ (`ilanlar/2026-12/uni-afsu.edu.tr-
 - 2026-12-02 · - · akademik · 02 Aralık 2026 Tarihli ve 33448 Resmi Gazetede Yayımlanan Öğretim Elemanı İlanı · https://www.yalova.edu.tr/Page/Duyuru/02-aralik-2026-tarihli-ve-33448-resmi-gazetede-yayimlanan-ogretim-elemani-ilani (`ilanlar/2026-12/uni-yalova.edu.tr-18422561997c1190.md`)
 - 2026-12-02 · - · akademik · 02 Aralık 2026 Tarihli ve 33448 Resmi Gazetede Yayımlanan Öğretim Elemanı İlanı · https://yalova.edu.tr/Page/Duyuru/02-aralik-2026-tarihli-ve-33448-resmi-gazetede-yayimlanan-ogretim-elemani-ilani (`ilanlar/2026-12/uni-yalova.edu.tr-44f9b5314b8269f8.md`)
 - 2026-12-02 · Adıyaman · kamu · ADIYAMAN ÜNİVERSİTESİ Bilimle Yüksel, Geleceğe Yön Ver! · https://adiyaman.edu.tr/tr/duyurular/2026/12/02/sempozyum-duyurusu-4th-isedir (`ilanlar/2026-12/uni-adiyaman.edu.tr-d2fcf7548bb89743.md`)
+- 2026-12-02 · Denizli · kamu · İtfaiye İlk Müdahale Aracı ve İtfaiye Öncü Aracı Satın Alınacaktır · https://www.denizli.bel.tr/haber-detay-25768?tip=ihale (`ilanlar/2026-12/yerel-belediye-denizli.bel.tr-d325a36b0f0bf13a.md`)
+- 2026-12-02 · Karabük · kamu · PERSONEL DAİRE BAŞKANLIĞI · https://personel.karabuk.edu.tr/icerikGoster.aspx?K=E&id=3231&BA=index.aspx (`ilanlar/2026-12/uni-karabuk.edu.tr-2ba27ac0a4c1fcec.md`)
+- 2026-12-02 · Aydın · kamu · Aydın Adnan Menderes Üniversitesi Ana Sayfa · https://haber.adu.edu.tr/duyuru/2026-yili-3-donem-sozlesmeli-eczaci-atama-belge-teslim-duyurusu-300123175/ (`ilanlar/2026-12/uni-adu.edu.tr-a8d3b86464ceed92.md`)
+- 2026-12-02 · Kırşehir · kamu · Paralimpik Spor Branşlarının Tanıtımı (3 Aralık Dünya Engelliler Günü) · https://www.ahievran.edu.tr/arsiv-etkinlikler/10262-paralimpik-spor-branslarinin-tanitimi-3-aralik-dunya-kadinlar-gunu (`ilanlar/2026-12/uni-ahievran.edu.tr-8517564ddfac1393.md`)
+- 2026-12-02 · Kırşehir · kamu · Paralimpik Spor Branşlarının Tanıtımı (3 Aralık Dünya Engelliler Günü) · https://ahievran.edu.tr/arsiv-etkinlikler/10262-paralimpik-spor-branslarinin-tanitimi-3-aralik-dunya-kadinlar-gunu (`ilanlar/2026-12/uni-ahievran.edu.tr-8ae830c754872a69.md`)
+- 2026-12-02 · Eskişehir · akademik · Öğretim Görevlisi Dr. Gökhan Evecen’e sinema alanında ödül · https://www.akdeniz.edu.tr/tr/haber/ogretim_gorevlisi_dr__gokhan_evecen%E2%80%99e_sinema_alaninda_odul-4566 (`ilanlar/2026-12/uni-akdeniz.edu.tr-60b928c55ca5b316.md`)
+- 2026-12-02 · Eskişehir · akademik · Öğretim Görevlisi Dr. Gökhan Evecen’e sinema alanında ödül · https://akdeniz.edu.tr/tr/haber/ogretim_gorevlisi_dr__gokhan_evecen%E2%80%99e_sinema_alaninda_odul-4566 (`ilanlar/2026-12/uni-akdeniz.edu.tr-449ec4d3558fd585.md`)
+- 2026-12-02 · Batman · kamu · 02 Aralık 2026 12.500 Adet Öğrenci Kimlik Kartı Alımı · https://batman.edu.tr/ihaleler/12500-adet-ogrenci-kimlik-karti-alimi/20021 (`ilanlar/2026-12/uni-batman.edu.tr-e210e522d0a22e32.md`)
+- 2026-12-02 · Bilecik · kamu · 3 Aralık Dünya Engelliler Günü İdari İzin Duyurusu · https://www.bilecik.edu.tr/main/Icerik/3-aralik-dunya-engelliler-gunu-dari-zin-duyurusu (`ilanlar/2026-12/uni-bilecik.edu.tr-1648ff69ccc36baf.md`)
+- 2026-12-02 · Bilecik · kamu · 3 Aralık Dünya Engelliler Günü İdari İzin Duyurusu · https://bilecik.edu.tr/main/Icerik/3-aralik-dunya-engelliler-gunu-dari-zin-duyurusu (`ilanlar/2026-12/uni-bilecik.edu.tr-885797cefcbe7e32.md`)
