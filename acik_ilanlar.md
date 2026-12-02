@@ -1306,7 +1306,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-05-14 · - · kamu · Sermaye Piyasası Kurulu Yurt Dışına Gönderilecek Personel Duyurusu 2027 · ocr:- · https://memuralimilanlari.com/ilan/sermaye-piyasasi-kurulu-yurt-disina-gonderilecek-personel-duyurusu-2027 (`ilanlar/2026-12/memuralimilanlari-pc-99bbbd7994ab8873.md`)
 - 2027-12-11 · - · kamu · Erasmus+ Öğrenci Staj Hareketliliği Ek Başvuru İlanı (2025 Kmü Projesi) · ocr:iyi · https://kmu.edu.tr/erasmus/duyuru/49835/erasmus+-ogrenci-staj-hareketliligi-ek-basvuru-ilani-(2025-kmu-projesi)/tr (`ilanlar/2026-11/uni-kmu.edu.tr-78c71e425c991578.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1283)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1286)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · Merkez Bankası 9 Bilişim Uzman Yardımcısı alacak · https://ilan.memurlar.net/ilan/86490/ (`ilanlar/2026-11/memurlar-86490.md`)
@@ -2616,3 +2616,6 @@ sana göre. · https://memuralimilanlari.com/indir?k=site-yan (`ilanlar/2026-12/
 - 2026-12-02 · İstanbul · kamu · 7592 SAYILI AF KANUNU HAKKINDA DUYURU · https://bilgi.edu.tr/tr/haber/13837/7592-sayili-af-kanunu-hakkinda-duyuru/ (`ilanlar/2026-12/uni-bilgi.edu.tr-pc-40b606008c8aeaad.md`)
 - 2026-12-02 · İstanbul · kamu · Duyurular / Etkinlikler | Haberler / Duyurular Arşivi | İstanbul Bilgi Üniversitesi · https://bilgi.edu.tr/tr/yasam/duyurular-etkinlikler/ (`ilanlar/2026-12/uni-bilgi.edu.tr-pc-672ba7aacc15e409.md`)
 - 2026-12-02 · - · kamu · Psikolojik Danışmanlık · https://pdb.bilgi.edu.tr/tr/yasam/duyurular-etkinlikler/ (`ilanlar/2026-12/uni-bilgi.edu.tr-pc-8451fbf8926766d8.md`)
+- 2026-12-02 · Konya · kamu · Önemli Duyuru · https://www.karatay.edu.tr/tr/duyuru/2026/12/02/onemli-duyuru (`ilanlar/2026-12/uni-karatay.edu.tr-735b5a3785b5082c.md`)
+- 2026-12-02 · - · akademik · 18 Aralık 2026 Cuma Akademik Personele Yönelik Öğretimsel Uyarlamalar -- 14:30 Seminer · https://www.mu.edu.tr/tr/etkinlik/akademik-personele-yonelik-ogretimsel-uyarlamalar-4765 (`ilanlar/2026-12/uni-mu.edu.tr-ca6dbf319d32b6c3.md`)
+- 2026-12-02 · Tekirdağ · kamu · Tartışmalı İlmi Toplantılar V Paneli - Bir Bilgi Kaynağı Olarak Rüya: İmkân ve Sınırları - Duyuru · https://bhi.nku.edu.tr/haberler/tartismali-ilmi-toplantilar-v-paneli-bir-bilgi-kaynagi-olarak-ruya-imkan-ve-sinirlari-duyuru/s/72753 (`ilanlar/2026-12/uni-nku.edu.tr-65a8d3453de5c776.md`)
