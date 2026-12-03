@@ -4,7 +4,7 @@
 
 Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF dahil) yapılan kelime taramasıdır; başlığa bakılmaz. Her taramada üç ağdaki ilanların HEPSİ tek tek değerlendirilir. Alıntı yalnızca ipucudur (menü/kenar çubuğundan gelebilir); kararı ilan metninden ver. Aynı ilanın başka sitelerdeki kopyaları 'kopyalar' satırında; ilk satır resmî metni en iyi veren kopyadır.
 
-## AĞ 1 — Metninde 'Matematik' geçenler (141 ilan)
+## AĞ 1 — Metninde 'Matematik' geçenler (144 ilan)
 
 İşçi statüsündekiler dahil (belediye şirketi/İŞKUR öğretmen talepleri). '[şart bağlamında]' işaretliler (Matematik, lisans/mezun/kadro/şart sözcüklerinin yanında geçiyor) en üstte.
 
@@ -143,6 +143,8 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > [şart bağlamında] tim üyesi 3 1 lisans, yüksek lisans ve doktorasını endüstri mühendisliğinde yapmış olmak. matematiksel programlama ve ayrıştırma yöntemleri üzerine uluslararası endeksli dergilerde yayınlar
 - tarih yok · - · kamu · Duyurular · https://msgsu.edu.tr/genel-duyurular/erasmus-programi-ingilizce-yabanci-dil-sinavi-duyurusu/ (`ilanlar/2026-12/uni-msgsu.edu.tr-6b63bc11d93aba55.md`)
   > [şart bağlamında] isans 439 matematik
+- tarih yok · Ağrı · kamu · Üniversitemizde Bulunan On Bir (11) Taşınmazın Kiralanmasına Ait İlan · https://www.agri.edu.tr/detail.aspx?id=66972&bid=1&tid=17 (`ilanlar/2026-12/uni-agri.edu.tr-4873a145709e1772.md`)
+  > [şart bağlamında] nsüstü eğitim enstitüsü bünyesinde bulunan beden eğitimi ve spor, coğrafya, fizik, kimya, matematik, matematik ve fen bilimleri, temel islam bilimleri, türk dili ve edebiyatı ile türkçe ve
 - tarih yok · - · isci · Kamuya 1632 personel alımı yapılacak! Yazılı ve sözlü sınav olmaksızın işçi alımı... · https://uzmanpara.milliyet.com.tr/uzmanpara/galeri/kamuya-1632-personel-alimi-yapilacak-yazili-ve-sozlu-sinav-olmaksizin-isci-alimi-da-yapilacak-7670815 (`ilanlar/2026-11/milliyet-a5576365cb45ad81.md`)
   > [şart bağlamında] emur alımı 3 itfaiye eri alımı yapacak. adayların lisans düzeyinde istatistik, ilköğretim matematik öğretmenliği veya işletme programlarının birinden mezun olması gerekiyor. kpss p3 puan tü
 - 2026-12-04 · Ordu · kamu · Milli Eğitim Bakanlığı 450 Sözleşmeli Eğitim Personeli Alımı 2026 · https://memuralimilanlari.com/ilan/milli-egitim-bakanligi-450-sozlesmeli-egitim-personeli-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-d8bc97b8082027af.md`)
@@ -309,6 +311,10 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
 - tarih yok · - · kamu · 03 Aralık Perşembe BİM Mağazası Açılışı Hakkında Duyuru Az Önce 01 · https://www.kafkas.edu.tr/kau/tr/duyuru2/BiM-Magazasi-Acilisi-Hakkinda-Duyuru--29298 (`ilanlar/2026-12/uni-kafkas.edu.tr-f7c99eeed3969ccd.md`)
   > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
+- tarih yok · - · kamu · Ocak 2027 Zamlı Memur Maaşları Hesaplandı! İşte Meslek Meslek Yeni Maaş Tablosu · https://kariyerbankasi.net/ocak-2027-zamli-memur-maaslari-hesaplandi-iste-meslek-meslek-yeni-maas-tablosu/ (`ilanlar/2026-12/kariyerbankasi-3a3760b4494777fe.md`)
+  > %1,50 %9,06 %11,13 %2 %9,59 %11,68 %2,50 %10,13 %12,23 %3 %10,67 %12,77 tablodaki oranlar matematiksel senaryolardır; resmî enflasyon tahmini veya kesinleşmiş zam oranı değildir. ocak 2027
+- tarih yok · - · kamu · SEMPOZYUM DUYURUSU (4TH ISEDIR) · https://www.trakya.edu.tr/haber/sempozyum-duyurusu-4th-isedir1 (`ilanlar/2026-12/uni-trakya.edu.tr-1853ccc202807191.md`)
+  > 122 8 alanı 2 fen bilimleri ve matematik temel alanı 1952 4 108 7 3 meslek
 
 ## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (81 ilan)
 
@@ -486,7 +492,7 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
 - tarih yok · Samsun · kamu · Günün Yemeği · https://www.omu.edu.tr/tr/icerik/duyuru/kamuoyu-duyurusu-2 (`ilanlar/2026-12/uni-omu.edu.tr-722f0badab0e19af.md`)
   > i ders kayıt tarihinden önce sisteme tanımlanacaktır.) l muafiyet başvurusu daha önce herhangi bir yükseköğretim kurumunda alıp başarılı olduğu dersleri bulunan öğrencilerin müfredatlarında var olan i
 
-## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (86 ilan)
+## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (88 ilan)
 
 Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücretli öğretmenlik, SYDV).
 
@@ -628,6 +634,10 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
   > bakanlığı kadrolarındaki doktora veya üzeri akademik unvana sahip kişiler ile uzman ve başöğretmenler için 355, profesör, doçent ve doktor öğretim üyesi unvanlı adaylar için ise 95 kontenj
 - tarih yok · - · kamu · Erişilebilirlik · https://www.meb.gov.tr/2026-yili-1416-burslari-icin-basvurular-basladi/haber/42757/tr (`ilanlar/2026-12/meb-haber-3a4f87eafee66483.md`)
   > başvurularına ilişkin duyuru, yayımlandı millî eğitim akademisinde beden eğitimi alanında öğretmenlik mesleğine hazırlık eğitimine alınacak millî sporculara yönelik [...] 01 aralık 2026 21
+- tarih yok · - · kamu · Üniversitemizde Paralimpik Spor Branşlarının Tanıtımı Etkinliği Düzenlendi · https://www.ahievran.edu.tr/arsiv-haberler/10264-universitemizde-paralimpik-spor-branslarinin-tanitimi-etkinligi-duzenlendi (`ilanlar/2026-12/uni-ahievran.edu.tr-19374322e60fcd0b.md`)
+  > tlu bir olgudur.” dedi. daha sonra söz alan prof. dr. erol güngör ortaokulu beden eğitimi öğretmeni ve üniversitemiz yüksek lisans öğrencisi mustafa kaya söz alarak bir konuşma yaptı. kaya
+- tarih yok · - · kamu · Üniversitemizde Paralimpik Spor Branşlarının Tanıtımı Etkinliği Düzenlendi · https://ahievran.edu.tr/arsiv-haberler/10264-universitemizde-paralimpik-spor-branslarinin-tanitimi-etkinligi-duzenlendi (`ilanlar/2026-12/uni-ahievran.edu.tr-6f2ecf0b07114766.md`)
+  > tlu bir olgudur.” dedi. daha sonra söz alan prof. dr. erol güngör ortaokulu beden eğitimi öğretmeni ve üniversitemiz yüksek lisans öğrencisi mustafa kaya söz alarak bir konuşma yaptı. kaya
 - tarih yok · Çanakkale · isci · Çanakkale Başiskele Kentsel Dönüşüm Geçici 12 İşçi Alacak · https://ilan.memurlar.net/ilan/86864/ (`ilanlar/2026-11/memurlar-86864.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 - tarih yok · Ordu · isci · Ordu Fatsa Öğretmenevi  1 İşçi Alacak · https://ilan.memurlar.net/ilan/86866/ (`ilanlar/2026-11/memurlar-86866.md`)
@@ -667,7 +677,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-03 · Ardahan · isci · Ardahan İl Özel İdaresi Geçici 8 İşçi Alacak · https://ilan.memurlar.net/ilan/87142/ (`ilanlar/2026-12/memurlar-87142.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 
-## Son başvurusu geçmemiş (661)
+## Son başvurusu geçmemiş (662)
 
 - 2026-12-03 · Kayseri · kamu · Orta Anadolu Kalkınma Ajansı 7 Personel Alacak · ocr:iyi · https://ilan.memurlar.net/ilan/86748/ (`ilanlar/2026-11/memurlar-86748.md`)
 - 2026-12-03 · Samsun · kamu · Samsun Asarcık Belediyesi 1 Memur Alacak · ocr:orta · https://ilan.memurlar.net/ilan/86820/ (`ilanlar/2026-11/memurlar-86820.md`)
@@ -931,6 +941,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-11 · - · kamu · İçişleri Bakanlığı 1170 Sözleşmeli Personel Alımı 2026 · ocr:- · https://memuralimilanlari.com/ilan/icisleri-bakanligi-1170-sozlesmeli-personel-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-pc-4fd37a984c9a61bd.md`)
 - 2026-12-11 · Tokat · kamu · Gaziosmanpaşa Belediyesi 36 Zabıta Memuru Alımı 2026 · ocr:- · https://memuralimilanlari.com/ilan/gaziosmanpasa-belediyesi-36-zabita-memuru-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-pc-1d4c11e725887058.md`)
 - 2026-12-11 · Tokat · kamu · Gaziosmanpaşa Belediyesi 36 Memur Alacak! Başvurular Başlıyor · ocr:- · https://kariyerbankasi.net/gaziosmanpasa-belediyesi-36-memur-alacak-basvurular-basliyor/ (`ilanlar/2026-12/kariyerbankasi-b7256670c34a022e.md`)
+- 2026-12-11 · - · kamu · 112 Acil Çağrı Merkezlerine 280 Personel Alınacak · ocr:- · https://kariyerbankasi.net/112-acil-cagri-merkezlerine-280-personel-alinacak/ (`ilanlar/2026-12/kariyerbankasi-2add1e162119227a.md`)
 - 2026-12-12 · Aydın · akademik · Fenerbahçe Üniversitesi Öğretim Üyesi Alım İlanı · ocr:orta · https://ilan.memurlar.net/ilan/87104/ (`ilanlar/2026-11/memurlar-87104.md`)
 - 2026-12-12 · - · akademik · İhsan Doğramacı Bilkent Üniversitesi Öğretim Üyesi Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87105/ (`ilanlar/2026-11/memurlar-87105.md`)
 - 2026-12-13 · İstanbul · akademik · İSTANBUL TEKNİK ÜNİVERSİTESİ 45 ÖĞRETİM ÜYESİ ALACAK ( 29 Kasım - 13 Aralık) · ocr:- · https://kamuilan.sbb.gov.tr/#DB0DB41C50C69539 (`ilanlar/2026-12/kamuilan-sbb-pc-c75f43c69a34aed9.md`)
@@ -1331,7 +1342,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-05-14 · - · kamu · Sermaye Piyasası Kurulu Yurt Dışına Gönderilecek Personel Duyurusu 2027 · ocr:- · https://memuralimilanlari.com/ilan/sermaye-piyasasi-kurulu-yurt-disina-gonderilecek-personel-duyurusu-2027 (`ilanlar/2026-12/memuralimilanlari-pc-99bbbd7994ab8873.md`)
 - 2027-12-11 · - · kamu · Erasmus+ Öğrenci Staj Hareketliliği Ek Başvuru İlanı (2025 Kmü Projesi) · ocr:iyi · https://kmu.edu.tr/erasmus/duyuru/49835/erasmus+-ogrenci-staj-hareketliligi-ek-basvuru-ilani-(2025-kmu-projesi)/tr (`ilanlar/2026-11/uni-kmu.edu.tr-78c71e425c991578.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1307)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1315)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · Merkez Bankası 9 Bilişim Uzman Yardımcısı alacak · https://ilan.memurlar.net/ilan/86490/ (`ilanlar/2026-11/memurlar-86490.md`)
@@ -2664,3 +2675,11 @@ sana göre. · https://memuralimilanlari.com/indir?k=site-yan (`ilanlar/2026-12/
 - 2026-12-03 · - · kamu · 2026 Yılı 1416 bursları başvuru duyurusu · https://www.mehmetakif.edu.tr/content/13735/1/2026-yili-1416-burslari-basvuru-duyurusu (`ilanlar/2026-12/uni-mehmetakif.edu.tr-23e8cb25dbd07883.md`)
 - 2026-12-03 · - · kamu · 2026 Yılı 1416 bursları başvuru duyurusu · https://mehmetakif.edu.tr/content/13735/1/2026-yili-1416-burslari-basvuru-duyurusu (`ilanlar/2026-12/uni-mehmetakif.edu.tr-b3c6b67ff36ec18d.md`)
 - 2026-12-03 · - · kamu · Duyurular · https://msgsu.edu.tr/genel-duyurular/erasmus-programi-ingilizce-yabanci-dil-sinavi-duyurusu/ (`ilanlar/2026-12/uni-msgsu.edu.tr-6b63bc11d93aba55.md`)
+- 2026-12-03 · - · kamu · Ocak 2027 Zamlı Memur Maaşları Hesaplandı! İşte Meslek Meslek Yeni Maaş Tablosu · https://kariyerbankasi.net/ocak-2027-zamli-memur-maaslari-hesaplandi-iste-meslek-meslek-yeni-maas-tablosu/ (`ilanlar/2026-12/kariyerbankasi-3a3760b4494777fe.md`)
+- 2026-12-03 · Gaziantep · kamu · GAZİANTEP BÜYÜKŞEHİR, 41 NOKTADA ÇORBA İKRAMI HİZMETİ SUNUYOR · https://gaziantep.bel.tr/tr/haberler/gaziantep-buyuksehir-41-noktada-corba-ikrami-hizmeti-sunuyor (`ilanlar/2026-12/yerel-belediye-gaziantep.bel.tr-1205165ae0c4687d.md`)
+- 2026-12-03 · Mersin · kamu · Tarsus Üniversitesi’nin temelleri 1992 yılında Mersin Üniversitesi’ne bağlı olarak kurulan  Tarsus Meslek Yüksekokulu ile atılmıştır. 2001 yılında Tarsus Teknik Eğitim Fakültesi, 2005 yılında Uygulamalı Teknoloji ve İşletmecilik Yüksekokulu kurulmasıyla eğitim faaliyetlerini genişletmiştir.Bugün itibari ile 4 fakülte, 1 enstitü, 1 yüksekokul ve 2 meslek yüksekokulu ile faaliyetlerini sürdürmektedir. · https://www.tarsus.edu.tr/Website/Duyurular/30544/1/milli-egitim-bakanligi-1416-burs-programi-duyurusu (`ilanlar/2026-12/uni-tarsus.edu.tr-2c89c68ef81ce6cc.md`)
+- 2026-12-03 · Mersin · kamu · Tarsus Üniversitesi’nin temelleri 1992 yılında Mersin Üniversitesi’ne bağlı olarak kurulan  Tarsus Meslek Yüksekokulu ile atılmıştır. 2001 yılında Tarsus Teknik Eğitim Fakültesi, 2005 yılında Uygulamalı Teknoloji ve İşletmecilik Yüksekokulu kurulmasıyla eğitim faaliyetlerini genişletmiştir.Bugün itibari ile 4 fakülte, 1 enstitü, 1 yüksekokul ve 2 meslek yüksekokulu ile faaliyetlerini sürdürmektedir. · https://tarsus.edu.tr/Website/Duyurular/30544/1/milli-egitim-bakanligi-1416-burs-programi-duyurusu (`ilanlar/2026-12/uni-tarsus.edu.tr-20736136cd02a89e.md`)
+- 2026-12-03 · - · kamu · SEMPOZYUM DUYURUSU (4TH ISEDIR) · https://www.trakya.edu.tr/haber/sempozyum-duyurusu-4th-isedir1 (`ilanlar/2026-12/uni-trakya.edu.tr-1853ccc202807191.md`)
+- 2026-12-03 · Ağrı · kamu · Üniversitemizde Bulunan On Bir (11) Taşınmazın Kiralanmasına Ait İlan · https://www.agri.edu.tr/detail.aspx?id=66972&bid=1&tid=17 (`ilanlar/2026-12/uni-agri.edu.tr-4873a145709e1772.md`)
+- 2026-12-03 · - · kamu · Üniversitemizde Paralimpik Spor Branşlarının Tanıtımı Etkinliği Düzenlendi · https://www.ahievran.edu.tr/arsiv-haberler/10264-universitemizde-paralimpik-spor-branslarinin-tanitimi-etkinligi-duzenlendi (`ilanlar/2026-12/uni-ahievran.edu.tr-19374322e60fcd0b.md`)
+- 2026-12-03 · - · kamu · Üniversitemizde Paralimpik Spor Branşlarının Tanıtımı Etkinliği Düzenlendi · https://ahievran.edu.tr/arsiv-haberler/10264-universitemizde-paralimpik-spor-branslarinin-tanitimi-etkinligi-duzenlendi (`ilanlar/2026-12/uni-ahievran.edu.tr-6f2ecf0b07114766.md`)
