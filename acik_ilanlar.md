@@ -492,7 +492,7 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
 - tarih yok · Samsun · kamu · Günün Yemeği · https://www.omu.edu.tr/tr/icerik/duyuru/kamuoyu-duyurusu-2 (`ilanlar/2026-12/uni-omu.edu.tr-722f0badab0e19af.md`)
   > i ders kayıt tarihinden önce sisteme tanımlanacaktır.) l muafiyet başvurusu daha önce herhangi bir yükseköğretim kurumunda alıp başarılı olduğu dersleri bulunan öğrencilerin müfredatlarında var olan i
 
-## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (88 ilan)
+## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (89 ilan)
 
 Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücretli öğretmenlik, SYDV).
 
@@ -638,6 +638,8 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
   > tlu bir olgudur.” dedi. daha sonra söz alan prof. dr. erol güngör ortaokulu beden eğitimi öğretmeni ve üniversitemiz yüksek lisans öğrencisi mustafa kaya söz alarak bir konuşma yaptı. kaya
 - tarih yok · - · kamu · Üniversitemizde Paralimpik Spor Branşlarının Tanıtımı Etkinliği Düzenlendi · https://ahievran.edu.tr/arsiv-haberler/10264-universitemizde-paralimpik-spor-branslarinin-tanitimi-etkinligi-duzenlendi (`ilanlar/2026-12/uni-ahievran.edu.tr-6f2ecf0b07114766.md`)
   > tlu bir olgudur.” dedi. daha sonra söz alan prof. dr. erol güngör ortaokulu beden eğitimi öğretmeni ve üniversitemiz yüksek lisans öğrencisi mustafa kaya söz alarak bir konuşma yaptı. kaya
+- tarih yok · - · kamu · Doğa Koruma ve Milli Parklar Genel Müdürlüğü (DKMP) 500 personel alımı ne zaman yapılacak, başvuru tarihi belli oldu mu? · https://www.posta.com.tr/egitim-kariyer/doga-koruma-ve-milli-parklar-genel-mudurlugu-dkmp-500-personel-alimi-ne-zaman-yapilacak-basvuru-tarihi-belli-oldu-mu-3071508 (`ilanlar/2026-12/posta-530b29fa284acc20.md`)
+  > viren 12 türk markasına ödül! işte türkiye'nin yüzyıllık markaları son dakika: meb 15 bin öğretmen adayı için alan bazında kontenjan dağılımını açıkladı! başvurular 9-15 aralık'ta
 - tarih yok · Çanakkale · isci · Çanakkale Başiskele Kentsel Dönüşüm Geçici 12 İşçi Alacak · https://ilan.memurlar.net/ilan/86864/ (`ilanlar/2026-11/memurlar-86864.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 - tarih yok · Ordu · isci · Ordu Fatsa Öğretmenevi  1 İşçi Alacak · https://ilan.memurlar.net/ilan/86866/ (`ilanlar/2026-11/memurlar-86866.md`)
@@ -1342,7 +1344,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-05-14 · - · kamu · Sermaye Piyasası Kurulu Yurt Dışına Gönderilecek Personel Duyurusu 2027 · ocr:- · https://memuralimilanlari.com/ilan/sermaye-piyasasi-kurulu-yurt-disina-gonderilecek-personel-duyurusu-2027 (`ilanlar/2026-12/memuralimilanlari-pc-99bbbd7994ab8873.md`)
 - 2027-12-11 · - · kamu · Erasmus+ Öğrenci Staj Hareketliliği Ek Başvuru İlanı (2025 Kmü Projesi) · ocr:iyi · https://kmu.edu.tr/erasmus/duyuru/49835/erasmus+-ogrenci-staj-hareketliligi-ek-basvuru-ilani-(2025-kmu-projesi)/tr (`ilanlar/2026-11/uni-kmu.edu.tr-78c71e425c991578.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1315)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1318)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · Merkez Bankası 9 Bilişim Uzman Yardımcısı alacak · https://ilan.memurlar.net/ilan/86490/ (`ilanlar/2026-11/memurlar-86490.md`)
@@ -2683,3 +2685,6 @@ sana göre. · https://memuralimilanlari.com/indir?k=site-yan (`ilanlar/2026-12/
 - 2026-12-03 · Ağrı · kamu · Üniversitemizde Bulunan On Bir (11) Taşınmazın Kiralanmasına Ait İlan · https://www.agri.edu.tr/detail.aspx?id=66972&bid=1&tid=17 (`ilanlar/2026-12/uni-agri.edu.tr-4873a145709e1772.md`)
 - 2026-12-03 · - · kamu · Üniversitemizde Paralimpik Spor Branşlarının Tanıtımı Etkinliği Düzenlendi · https://www.ahievran.edu.tr/arsiv-haberler/10264-universitemizde-paralimpik-spor-branslarinin-tanitimi-etkinligi-duzenlendi (`ilanlar/2026-12/uni-ahievran.edu.tr-19374322e60fcd0b.md`)
 - 2026-12-03 · - · kamu · Üniversitemizde Paralimpik Spor Branşlarının Tanıtımı Etkinliği Düzenlendi · https://ahievran.edu.tr/arsiv-haberler/10264-universitemizde-paralimpik-spor-branslarinin-tanitimi-etkinligi-duzenlendi (`ilanlar/2026-12/uni-ahievran.edu.tr-6f2ecf0b07114766.md`)
+- 2026-12-03 · - · kamu · Doğa Koruma ve Milli Parklar Genel Müdürlüğü (DKMP) 500 personel alımı ne zaman yapılacak, başvuru tarihi belli oldu mu? · https://www.posta.com.tr/egitim-kariyer/doga-koruma-ve-milli-parklar-genel-mudurlugu-dkmp-500-personel-alimi-ne-zaman-yapilacak-basvuru-tarihi-belli-oldu-mu-3071508 (`ilanlar/2026-12/posta-530b29fa284acc20.md`)
+- 2026-12-03 · Ankara · kamu · Ankara Büyükşehir Belediyesi KPSS Şartsız 32 Personel Alacak! · https://kariyerbankasi.net/ankara-buyuksehir-belediyesi-kpss-sartsiz-32-personel-alacak/ (`ilanlar/2026-12/kariyerbankasi-5ba65732a78bd949.md`)
+- 2026-12-03 · İstanbul · kamu · 03 Aralık 2026 İstanbul Üniversitesi Açıköğretim Fakültesi (AUZEF) Görev Talep Duyurusu · https://batman.edu.tr/duyurular/istanbul-universitesi-acikogretim-fakultesi-auzef-gorev-talep-duyurusu/20029 (`ilanlar/2026-12/uni-batman.edu.tr-276c59b91f18a55f.md`)
