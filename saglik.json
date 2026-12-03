@@ -1,7 +1,7 @@
 {
- "zaman": "2026-12-03T05:42:12+00:00",
- "sure_dk": 31.4,
- "acik_ilan": 641,
+ "zaman": "2026-12-03T06:50:00+00:00",
+ "sure_dk": 67.0,
+ "acik_ilan": 646,
  "memurlar": "güncel: en yeni ilan 87157, sonrası henüz yayımlanmamış",
  "pc_son_okuma_gun": 0,
  "token_bitis": "2027-11-26T21:00:00",
@@ -9,7 +9,7 @@
   {
    "kod": "ordu-siteler",
    "seviye": "bilgi",
-   "mesaj": "GitHub'dan açılmayan Ordu siteleri (bilgisayar okuyucusuna devredildi): ulubey.meb.gov.tr",
+   "mesaj": "GitHub'dan açılmayan Ordu siteleri (bilgisayar okuyucusuna devredildi): akkus.meb.gov.tr, altinordu.meb.gov.tr, aybasti.meb.gov.tr, camas.meb.gov.tr, catalpinar.meb.gov.tr, caybasi.meb.gov.tr, fatsa.meb.gov.tr, golkoy.meb.gov.tr, gulyali.meb.gov.tr, gurgentepe.meb.gov.tr, ikizce.meb.gov.tr, kabaduz.meb.gov.tr, kabatas.meb.gov.tr, korgan.meb.gov.tr, kumru.meb.gov.tr",
    "bildir": false
   }
  ]
