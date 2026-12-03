@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-02T21:50:42+00:00",
+ "zaman": "2026-12-03T02:43:05+00:00",
  "aciklama": "GitHub taramasının açamadığı (robots engeli olmayan) sayfalar; bilgisayar okuyucusu açar.",
  "gorevler": [
   {
@@ -141,23 +141,6 @@
    "ek": {
     "il": "Ordu",
     "kurum_turu": "mem"
-   },
-   "tum_url": false,
-   "oncelik": 2
-  },
-  {
-   "anahtar": "yerel:belediye:camas.bel.tr",
-   "url": [
-    "https://www.camas.bel.tr/",
-    "https://camas.bel.tr/"
-   ],
-   "href_deseni": "",
-   "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
-   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
-   "limit": 8,
-   "ek": {
-    "il": "Ordu",
-    "kurum_turu": "belediye"
    },
    "tum_url": false,
    "oncelik": 2
@@ -352,103 +335,120 @@
    "oncelik": 3
   },
   {
-   "anahtar": "yerel:ozelidare:agriozelidare.gov.tr",
+   "anahtar": "yerel:ozelidare:duzceozelidare.gov.tr",
    "url": [
-    "https://www.agriozelidare.gov.tr/",
-    "https://agriozelidare.gov.tr/"
+    "https://www.duzceozelidare.gov.tr/",
+    "https://duzceozelidare.gov.tr/"
    ],
    "href_deseni": "",
    "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
    "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
    "limit": 8,
    "ek": {
-    "il": "Ağrı",
+    "il": "Düzce",
     "kurum_turu": "ozelidare"
    },
    "tum_url": false,
    "oncelik": 5
   },
   {
-   "anahtar": "yerel:belediye:aydin.bel.tr",
+   "anahtar": "yerel:belediye:elazig.bel.tr",
    "url": [
-    "https://www.aydin.bel.tr/",
-    "https://aydin.bel.tr/"
+    "https://www.elazig.bel.tr/",
+    "https://elazig.bel.tr/"
    ],
    "href_deseni": "",
    "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
    "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
    "limit": 8,
    "ek": {
-    "il": "Aydın",
+    "il": "Elazığ",
     "kurum_turu": "belediye"
    },
    "tum_url": false,
    "oncelik": 5
   },
   {
-   "anahtar": "yerel:belediye:bitlis.bel.tr",
+   "anahtar": "yerel:ozelidare:elazigozelidare.gov.tr",
    "url": [
-    "https://www.bitlis.bel.tr/",
-    "https://bitlis.bel.tr/"
+    "https://www.elazigozelidare.gov.tr/",
+    "https://elazigozelidare.gov.tr/"
    ],
    "href_deseni": "",
    "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
    "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
    "limit": 8,
    "ek": {
-    "il": "Bitlis",
+    "il": "Elazığ",
+    "kurum_turu": "ozelidare"
+   },
+   "tum_url": false,
+   "oncelik": 5
+  },
+  {
+   "anahtar": "yerel:ozelidare:erzincanozelidare.gov.tr",
+   "url": [
+    "https://www.erzincanozelidare.gov.tr/",
+    "https://erzincanozelidare.gov.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Erzincan",
+    "kurum_turu": "ozelidare"
+   },
+   "tum_url": false,
+   "oncelik": 5
+  },
+  {
+   "anahtar": "yerel:belediye:eskisehir.bel.tr",
+   "url": [
+    "https://www.eskisehir.bel.tr/",
+    "https://eskisehir.bel.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Eskişehir",
     "kurum_turu": "belediye"
    },
    "tum_url": false,
    "oncelik": 5
   },
   {
-   "anahtar": "yerel:ozelidare:boluozelidare.gov.tr",
+   "anahtar": "yerel:belediye:hakkari.bel.tr",
    "url": [
-    "https://www.boluozelidare.gov.tr/",
-    "https://boluozelidare.gov.tr/"
+    "https://www.hakkari.bel.tr/",
+    "https://hakkari.bel.tr/"
    ],
    "href_deseni": "",
    "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
    "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
    "limit": 8,
    "ek": {
-    "il": "Bolu",
-    "kurum_turu": "ozelidare"
+    "il": "Hakkari",
+    "kurum_turu": "belediye"
    },
    "tum_url": false,
    "oncelik": 5
   },
   {
-   "anahtar": "yerel:ozelidare:burdurozelidare.gov.tr",
+   "anahtar": "yerel:mem:kahramanmaras.meb.gov.tr",
    "url": [
-    "https://www.burdurozelidare.gov.tr/",
-    "https://burdurozelidare.gov.tr/"
+    "https://www.kahramanmaras.meb.gov.tr/",
+    "https://kahramanmaras.meb.gov.tr/"
    ],
    "href_deseni": "",
-   "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "baglanti_deseni": "([üu]cretli [öo]ğretmen|s[öo]zle[şs]meli [öo]ğretmen|usta [öo]ğretici|^(?=.*(matematik|[öo]ğretmen|personel|e[ğg]itmen))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
    "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
    "limit": 8,
    "ek": {
-    "il": "Burdur",
-    "kurum_turu": "ozelidare"
-   },
-   "tum_url": false,
-   "oncelik": 5
-  },
-  {
-   "anahtar": "yerel:ozelidare:canakkaleozelidare.gov.tr",
-   "url": [
-    "https://www.canakkaleozelidare.gov.tr/",
-    "https://canakkaleozelidare.gov.tr/"
-   ],
-   "href_deseni": "",
-   "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
-   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
-   "limit": 8,
-   "ek": {
-    "il": "Çanakkale",
-    "kurum_turu": "ozelidare"
+    "il": "Kahramanmaraş",
+    "kurum_turu": "mem"
    },
    "tum_url": false,
    "oncelik": 5
@@ -472,12 +472,12 @@
    "oncelik": 5
   },
   {
-   "anahtar": "uni:ozu.edu.tr",
+   "anahtar": "uni:ahap.edu.tr",
    "url": [
-    "https://www.ozu.edu.tr/",
-    "https://ozu.edu.tr/",
-    "https://personel.ozu.edu.tr/",
-    "https://pdb.ozu.edu.tr/"
+    "https://www.ahap.edu.tr/",
+    "https://ahap.edu.tr/",
+    "https://personel.ahap.edu.tr/",
+    "https://pdb.ahap.edu.tr/"
    ],
    "href_deseni": "",
    "baglanti_deseni": "(ilan|al[ıi]m|[öo]ğretim (g[öo]revlisi|eleman|[üu]yesi)|akademik personel|s[öo]zle[şs]meli|personel al|kadro|duyuru)",
@@ -488,12 +488,12 @@
    "oncelik": 5
   },
   {
-   "anahtar": "uni:sanko.edu.tr",
+   "anahtar": "uni:alanyaaku.edu.tr",
    "url": [
-    "https://www.sanko.edu.tr/",
-    "https://sanko.edu.tr/",
-    "https://personel.sanko.edu.tr/",
-    "https://pdb.sanko.edu.tr/"
+    "https://www.alanyaaku.edu.tr/",
+    "https://alanyaaku.edu.tr/",
+    "https://personel.alanyaaku.edu.tr/",
+    "https://pdb.alanyaaku.edu.tr/"
    ],
    "href_deseni": "",
    "baglanti_deseni": "(ilan|al[ıi]m|[öo]ğretim (g[öo]revlisi|eleman|[üu]yesi)|akademik personel|s[öo]zle[şs]meli|personel al|kadro|duyuru)",
@@ -504,12 +504,12 @@
    "oncelik": 5
   },
   {
-   "anahtar": "uni:sau.edu.tr",
+   "anahtar": "uni:ankaramedipol.edu.tr",
    "url": [
-    "https://www.sau.edu.tr/",
-    "https://sau.edu.tr/",
-    "https://personel.sau.edu.tr/",
-    "https://pdb.sau.edu.tr/"
+    "https://www.ankaramedipol.edu.tr/",
+    "https://ankaramedipol.edu.tr/",
+    "https://personel.ankaramedipol.edu.tr/",
+    "https://pdb.ankaramedipol.edu.tr/"
    ],
    "href_deseni": "",
    "baglanti_deseni": "(ilan|al[ıi]m|[öo]ğretim (g[öo]revlisi|eleman|[üu]yesi)|akademik personel|s[öo]zle[şs]meli|personel al|kadro|duyuru)",
@@ -520,12 +520,12 @@
    "oncelik": 5
   },
   {
-   "anahtar": "uni:tau.edu.tr",
+   "anahtar": "uni:avrasya.edu.tr",
    "url": [
-    "https://www.tau.edu.tr/",
-    "https://tau.edu.tr/",
-    "https://personel.tau.edu.tr/",
-    "https://pdb.tau.edu.tr/"
+    "https://www.avrasya.edu.tr/",
+    "https://avrasya.edu.tr/",
+    "https://personel.avrasya.edu.tr/",
+    "https://pdb.avrasya.edu.tr/"
    ],
    "href_deseni": "",
    "baglanti_deseni": "(ilan|al[ıi]m|[öo]ğretim (g[öo]revlisi|eleman|[üu]yesi)|akademik personel|s[öo]zle[şs]meli|personel al|kadro|duyuru)",
@@ -536,12 +536,12 @@
    "oncelik": 5
   },
   {
-   "anahtar": "uni:thk.edu.tr",
+   "anahtar": "uni:aydin.edu.tr",
    "url": [
-    "https://www.thk.edu.tr/",
-    "https://thk.edu.tr/",
-    "https://personel.thk.edu.tr/",
-    "https://pdb.thk.edu.tr/"
+    "https://www.aydin.edu.tr/",
+    "https://aydin.edu.tr/",
+    "https://personel.aydin.edu.tr/",
+    "https://pdb.aydin.edu.tr/"
    ],
    "href_deseni": "",
    "baglanti_deseni": "(ilan|al[ıi]m|[öo]ğretim (g[öo]revlisi|eleman|[üu]yesi)|akademik personel|s[öo]zle[şs]meli|personel al|kadro|duyuru)",
@@ -552,12 +552,12 @@
    "oncelik": 5
   },
   {
-   "anahtar": "uni:yasar.edu.tr",
+   "anahtar": "uni:bilgi.edu.tr",
    "url": [
-    "https://www.yasar.edu.tr/",
-    "https://yasar.edu.tr/",
-    "https://personel.yasar.edu.tr/",
-    "https://pdb.yasar.edu.tr/"
+    "https://www.bilgi.edu.tr/",
+    "https://bilgi.edu.tr/",
+    "https://personel.bilgi.edu.tr/",
+    "https://pdb.bilgi.edu.tr/"
    ],
    "href_deseni": "",
    "baglanti_deseni": "(ilan|al[ıi]m|[öo]ğretim (g[öo]revlisi|eleman|[üu]yesi)|akademik personel|s[öo]zle[şs]meli|personel al|kadro|duyuru)",
@@ -568,12 +568,12 @@
    "oncelik": 5
   },
   {
-   "anahtar": "uni:ybu.edu.tr",
+   "anahtar": "uni:bitlis.edu.tr",
    "url": [
-    "https://www.ybu.edu.tr/",
-    "https://ybu.edu.tr/",
-    "https://personel.ybu.edu.tr/",
-    "https://pdb.ybu.edu.tr/"
+    "https://www.bitlis.edu.tr/",
+    "https://bitlis.edu.tr/",
+    "https://personel.bitlis.edu.tr/",
+    "https://pdb.bitlis.edu.tr/"
    ],
    "href_deseni": "",
    "baglanti_deseni": "(ilan|al[ıi]m|[öo]ğretim (g[öo]revlisi|eleman|[üu]yesi)|akademik personel|s[öo]zle[şs]meli|personel al|kadro|duyuru)",
@@ -584,60 +584,12 @@
    "oncelik": 5
   },
   {
-   "anahtar": "uni:yeditepe.edu.tr",
+   "anahtar": "uni:cbu.edu.tr",
    "url": [
-    "https://www.yeditepe.edu.tr/",
-    "https://yeditepe.edu.tr/",
-    "https://personel.yeditepe.edu.tr/",
-    "https://pdb.yeditepe.edu.tr/"
-   ],
-   "href_deseni": "",
-   "baglanti_deseni": "(ilan|al[ıi]m|[öo]ğretim (g[öo]revlisi|eleman|[üu]yesi)|akademik personel|s[öo]zle[şs]meli|personel al|kadro|duyuru)",
-   "haric": "(yeme[ğk]|men[üu]|sat[ıi]n alma|ihale|kiralama|i[şs]g[üu]c[üu] uyum|sonu[çc]|kazanan|mezuniyet t[öo]ren|kutla|tebrik)",
-   "limit": 12,
-   "ek": {},
-   "tum_url": true,
-   "oncelik": 5
-  },
-  {
-   "anahtar": "uni:yuksekihtisasuniversitesi.edu.tr",
-   "url": [
-    "https://www.yuksekihtisasuniversitesi.edu.tr/",
-    "https://yuksekihtisasuniversitesi.edu.tr/",
-    "https://personel.yuksekihtisasuniversitesi.edu.tr/",
-    "https://pdb.yuksekihtisasuniversitesi.edu.tr/"
-   ],
-   "href_deseni": "",
-   "baglanti_deseni": "(ilan|al[ıi]m|[öo]ğretim (g[öo]revlisi|eleman|[üu]yesi)|akademik personel|s[öo]zle[şs]meli|personel al|kadro|duyuru)",
-   "haric": "(yeme[ğk]|men[üu]|sat[ıi]n alma|ihale|kiralama|i[şs]g[üu]c[üu] uyum|sonu[çc]|kazanan|mezuniyet t[öo]ren|kutla|tebrik)",
-   "limit": 12,
-   "ek": {},
-   "tum_url": true,
-   "oncelik": 5
-  },
-  {
-   "anahtar": "uni:zonguldak.edu.tr",
-   "url": [
-    "https://www.zonguldak.edu.tr/",
-    "https://zonguldak.edu.tr/",
-    "https://personel.zonguldak.edu.tr/",
-    "https://pdb.zonguldak.edu.tr/"
-   ],
-   "href_deseni": "",
-   "baglanti_deseni": "(ilan|al[ıi]m|[öo]ğretim (g[öo]revlisi|eleman|[üu]yesi)|akademik personel|s[öo]zle[şs]meli|personel al|kadro|duyuru)",
-   "haric": "(yeme[ğk]|men[üu]|sat[ıi]n alma|ihale|kiralama|i[şs]g[üu]c[üu] uyum|sonu[çc]|kazanan|mezuniyet t[öo]ren|kutla|tebrik)",
-   "limit": 12,
-   "ek": {},
-   "tum_url": true,
-   "oncelik": 5
-  },
-  {
-   "anahtar": "uni:afsu.edu.tr",
-   "url": [
-    "https://www.afsu.edu.tr/",
-    "https://afsu.edu.tr/",
-    "https://personel.afsu.edu.tr/",
-    "https://pdb.afsu.edu.tr/"
+    "https://www.cbu.edu.tr/",
+    "https://cbu.edu.tr/",
+    "https://personel.cbu.edu.tr/",
+    "https://pdb.cbu.edu.tr/"
    ],
    "href_deseni": "",
    "baglanti_deseni": "(ilan|al[ıi]m|[öo]ğretim (g[öo]revlisi|eleman|[üu]yesi)|akademik personel|s[öo]zle[şs]meli|personel al|kadro|duyuru)",
