@@ -1,108 +1,50 @@
 {
-    "zaman":  "2026-12-02T22:09:26",
+    "zaman":  "2026-12-03T08:17:35",
     "surum":  3,
     "edge":  true,
-    "acilan_sayfa":  93,
+    "acilan_sayfa":  33,
     "kapatma":  "",
-    "sure_dk":  9.4,
+    "sure_dk":  7.3,
     "ic_sinir_dk":  30,
     "gorev_siniri":  "PT45M",
     "gorevler":  {
-                     "ilangovtr":  "açıldı: 12 yeni bağlantı, 12 sayfa alındı",
-                     "ilangovtr-matematik":  "açıldı: 2 yeni bağlantı, 2 sayfa alındı",
-                     "ilangovtr-ogretim-gorevlisi":  "açıldı: 5 yeni bağlantı, 5 sayfa alındı",
-                     "ilangovtr-ogretmen":  "açıldı: 3 yeni bağlantı, 3 sayfa alındı",
+                     "ilangovtr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "ilangovtr-matematik":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "ilangovtr-ogretim-gorevlisi":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "ilangovtr-ogretmen":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "odu-pdb":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "odu-fatsa-myo":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "odu-unye-myo":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "odu-ana":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "kamuilan-sbb":  "açıldı: 4 yeni bağlantı, 4 sayfa alındı",
-                     "memuralimilanlari":  "açıldı: 17 yeni bağlantı, 16 sayfa alındı",
                      "yerel:mem:ulubey.meb.gov.tr":  "robots.txt izin vermiyor",
                      "uni:odu.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "yerel:ozelidare:giresunozelidare.gov.tr":  "robots.txt izin vermiyor",
                      "yerel:belediye:espiye.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "yerel:belediye:vezirkopru.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "yerel:belediye:arakli.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "yerel:belediye:suluova.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "yerel:belediye:tokat.bel.tr":  "sayfa açılmadı",
                      "yerel:ozelidare:tokatozelidare.gov.tr":  "robots.txt izin vermiyor",
                      "yerel:belediye:zile.bel.tr":  "robots.txt izin vermiyor",
-                     "yerel:belediye:boyabat.bel.tr":  "robots.txt izin vermiyor",
+                     "yerel:belediye:cayeli.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "yerel:belediye:sivas.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "yerel:ozelidare:sivasozelidare.gov.tr":  "robots.txt izin vermiyor",
                      "yerel:belediye:corum.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "yerel:belediye:sungurlu.bel.tr":  "robots.txt izin vermiyor",
                      "uni:samsun.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "yerel:belediye:bitlis.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "yerel:ozelidare:boluozelidare.gov.tr":  "robots.txt izin vermiyor",
-                     "yerel:ozelidare:burdurozelidare.gov.tr":  "robots.txt izin vermiyor",
-                     "yerel:ozelidare:canakkaleozelidare.gov.tr":  "robots.txt izin vermiyor",
-                     "yerel:ozelidare:duzceozelidare.gov.tr":  "robots.txt izin vermiyor",
-                     "yerel:belediye:elazig.bel.tr":  "robots.txt izin vermiyor",
-                     "yerel:ozelidare:elazigozelidare.gov.tr":  "robots.txt izin vermiyor",
-                     "yerel:ozelidare:erzincanozelidare.gov.tr":  "robots.txt izin vermiyor",
-                     "yerel:belediye:eskisehir.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "yerel:belediye:hakkari.bel.tr":  "robots.txt izin vermiyor",
-                     "uni:artvin.edu.tr":  "açıldı: 1 yeni bağlantı, 1 sayfa alındı",
-                     "uni:afsu.edu.tr":  "açıldı: 1 yeni bağlantı, 0 sayfa alındı",
-                     "uni:ahap.edu.tr":  "robots.txt izin vermiyor",
-                     "uni:alanyaaku.edu.tr":  "robots.txt izin vermiyor",
-                     "uni:ankaramedipol.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "uni:avrasya.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "uni:aydin.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "uni:bilgi.edu.tr":  "açıldı: 7 yeni bağlantı, 7 sayfa alındı",
-                     "uni:bitlis.edu.tr":  "robots.txt izin vermiyor",
-                     "uni:cbu.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı"
+                     "yerel:ozelidare:kirikkaleozelidare.gov.tr":  "robots.txt izin vermiyor",
+                     "yerel:ozelidare:kirklareliozelidare.gov.tr":  "robots.txt izin vermiyor",
+                     "yerel:ozelidare:kutahyaozelidare.gov.tr":  "robots.txt izin vermiyor",
+                     "yerel:belediye:malatya.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "yerel:belediye:mugla.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "yerel:belediye:mus.bel.tr":  "robots.txt izin vermiyor",
+                     "yerel:ozelidare:musozelidare.gov.tr":  "robots.txt izin vermiyor",
+                     "yerel:ozelidare:siirtozelidare.gov.tr":  "robots.txt izin vermiyor",
+                     "uni:artvin.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "uni:eskisehir.edu.tr":  "robots.txt izin vermiyor",
+                     "uni:inonu.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "uni:istanbulticaret.edu.tr":  "robots.txt izin vermiyor",
+                     "uni:iszu.edu.tr":  "robots.txt izin vermiyor"
                  },
     "kayitlar":  [
-                     {
-                         "anahtar":  "uni:samsun.edu.tr",
-                         "url":  "https://samsun.edu.tr/ogretim-elemanlarimizdan-tubitak-proje-basarisi/",
-                         "liste":  "https://www.samsun.edu.tr/",
-                         "baslik":  "Öğretim Elemanlarımızdan TÜBİTAK Proje Başarısı",
-                         "baglanti_yazisi":  "Öğretim Elemanlarımızdan TÜBİTAK Proje Başarısı Üniversitemiz Özdemir Bayraktar Havacılık Ve Uzay Bilimleri Fakültesi Öğretim Elemanımız Arş. Gör. Mehmet Talha TINASTEPE\u0027nin yürütücüsü, 08 Ekim 2026 Per",
-                         "metin":  "Üniversitemiz\nYönetim\nRektör\nRektör Yardımcıları\nGenel Sekreter\nRektör Danışmanları\nYönetim Kurulu\nSenato Üyeleri\nGenel\nRektörden\nTarihçe\nMisyon ve Vizyon\nMevzuat\nKurumsal Kimlik\nKurul ve Komisyonlar\nAkademik Teşvik Düzenleme, Denetleme ve İtiraz Komisyonu\nBağımlılıkla Mücadele Komisyonu\nBologna Eşgüdüm Komisyonu\nEğitim Komisyonu\nEtik Kurulu\nHobi Bahçesi Tahsis Komisyonu\nKalite Komisyonu\nKurum İdari Kurulu\nİş Sağlığı ve Güvenliği Kurulu\nMevzuat Komisyonu\nAtık Yönetimi Yürütme Kurulu\nUZEM İzleme ve Koordinasyon Kurulu\n--\u003e\nOfisler\nAraştırma Koordinatörlüğü\nAtık Yönetimi Koordinatörlüğü\nErasmus Ofisi\nFarabi Ofisi\nİş Sağlığı ve Güvenliği Koordinatörlüğü\nKalite Koordinatörlüğü\nKurumsal İletişim Ofisi\nMevlana Koordinatörlüğü\nProje Ofisi\nSürdürülebilirlik Ofisi\nUluslararası İlişkiler Ofisi\nAkademik\nEnstitüler\nLisansüstü Eğitim Enstitüsü\nYüksekokullar\nSivil Havacılık Yüksekokulu\nYabancı Diller Yüksekokulu\nKoordinatörlükler\nMezunlar Koordinatörlüğü\nFakülteler\nBilgisayar ve Bilişim Bilimleri Fakültesi\nİlahiyat Fakültesi\nİnsan ve Toplum Bilimleri Fakültesi\nMimarlık ve Tasarım Fakültesi\nMühendislik ve Doğa Bilimleri Fakültesi\nÖzdemir Bayraktar Havacılık ve Uzay Bilimleri Fakültesi\nSiyasal Bilgiler Fakültesi\nTıp Fakültesi\nMeslek Yüksek Okulları\nKavak Meslek Yüksekokulu\nTeknik Bilimler Meslek Yüksekokulu\nRektörlüğe Bağlı Birimler\nBeden Eğitimi ve Spor Bölümü\nOrtak Dersler Bölümü\nTürk Dili Bölümü\nUygulama ve Araştırma Merkezleri\nDüşünce ve Sanat Çalışmaları\nHavacılık ve Uzay Teknolojileri\nKariyer Geliştirme ve Planlama\nPsikoloji\nSosyal İnovasyon\nSürekli Eğitim\nTasarım, Mimarlık ve Şehir Çalışmaları\nTeknoloji Transfer Ofisi\nTürkçe ve Yabancı Dil Öğretimi\nUzaktan Eğitim\nİdari\nDaire Başkanlıkları\nBilgi İşlem Daire Başkanlığı\nİdari ve Mali İşler Daire Başkanlığı\nKütüphane ve Dokümantasyon Daire Başkanlığı\nÖğrenci İşleri Daire Başkanlığı\nPersonel Daire Başkanlığı\nSağlık, Kültür ve Spor Daire Başkanlığı\nStrateji Geliştirme Daire Başkanlığı\nYapı İşleri ve Teknik Daire Başkanlığı\nGenel\nGenel Sekreterlik\nHukuk Müşavirliği\nMüdürlükler\nDestek Hizmetleri Şube Müdürlüğü\nDöner Sermaye İşletme Müdürlüğü\nKoruma ve Güvenlik Hizmetleri Şube Müdürlüğü\nYazı İşleri ve Arşiv Şube Müdürlüğü\nÖğrenci\nAkademik Takvim\nBilgi Paketi\nUluslararası Öğrenciler\nLisansüstü Eğitim Enstitüsü\nÖğrenci Bilgi Sistemi\nÖğrenci İşleri Daire Başkanlığı\nUçuş Akademisi\nİletişim\nAVESİS\nVARSİS\nEBYS\nVPYS\nE-Posta\nTR EN\nÇeviri tarafından desteklenmektedir\nAnasayfa\nAkademik Başarılar\nÖğretim Elemanlarımızdan TÜBİTAK Proje Başarısı\nÖğretim Elemanlarımızdan TÜBİTAK Proje Başarısı\nAkademik Başarılar\n- 08 Ekim 2026 Per\nÜniversitemiz Özdemir Bayraktar Havacılık Ve Uzay Bilimleri Fakültesi Öğretim Elemanımız Arş. Gör. Mehmet Talha TINASTEPE ‘nin yürütücüsü, Öğretim Üyemiz Doç. Dr. Kadir DÖNMEZ ve Doç. Dr. Muammer TÜRKOĞLU ‘nun araştırmacı ve Prof. Dr. Erdem Emin MARAŞ ‘ın danışmanı olduğu “Uçak Bakım Operasyonları için Dron Tabanlı Hasar Tespit Platformunun Geliştirilmesi” başlıklı projeleri “1501 Sanayi Ar-Ge Projeleri Destekleme Programı” kapsamında desteklenmeye değer bulundu. Hocalarımızı tebrik ediyor, başarılarının devamını diliyorum.\nProf. Dr. Mahmut AYDIN\nRektör\n« Öğretim Elemanımız Arş. Gör. Dr. Hilal Memiş Kamacı\u0027ya \"En İyi Doktora Tezi\" Ödülü\nÖğretim Üyelerimizden TÜBİTAK Proje Başarısı »\nHaberler\nTümünü gör\nÖğretim Elemanlarımızdan Patent Başarısı\n27 Kasım 2026 Cum\nKurumsal İletişim Koordinatörlüğümüz Bilim İletişimi Podcast Serisi Proje Sorumlusu Burcu Avcı Türkoğlu’nun Açık Erişim Podcast Projesi Türkiye’den Kabul Alan Tek Proje Oldu\n19 Kasım 2026 Per\nÖğretim Üyemiz Dr. Öğr. Üyesi Ömer Ünal Dünyanın En Saygın Bilimsel Onur Topluluklarından Sigma Xi, The Scientific Research Honor Society’e Tam Üye Seçildi\n19 Kasım 2026 Per\nÖğretim Üyemiz Prof. Dr. Erkan Hirik’ten TÜBİTAK Proje Başarısı\n13 Kasım 2026 Cum\nÖğretim Elemanımız Öğr. Gör. Dr. Meryem Durmuş’tan TÜBİTAK Proje Başarısı\n13 Kasım 2026 Cum\nDuyurular\nTümünü gör\nVefat ve Taziye\n24 Kasım 2026 Sal\nVefat ve Taziye\n18 Kasım 2026 Çar\nİŞKUR Gençlik Programı Kura Sonuçları\n10 Kasım 2026 Sal\n2026/9 Öğretim Üyesi Alım İlanı (5 Kasım 2026 tarihli ve 33421 sayılı Resmî Gazete)\n05 Kasım 2026 Per\nVefat ve Taziye\n03 Kasım 2026 Sal\nBağlantı Kısalt\nDijital Araçlar\nMerhaba\nAramıza Hoşgeldin! 👋\n✕\nDers kayıtları, oryantasyon, kampüs hayatı ve daha fazlası için hemen anında sor. 💬\nCanlı Destek\nBu site çerezleri kullanır. Devam ederek kabul etmiş olursunuz. Daha fazla bilgi\nAnladım!\n--\u003e",
-                         "zaman":  "2026-12-01T13:05:05",
-                         "ek":  {
-                                    "il":  "Samsun"
-                                }
-                     },
-                     {
-                         "anahtar":  "uni:samsun.edu.tr",
-                         "url":  "https://samsun.edu.tr/ogretim-elemanimiz-ogr-gor-dr-ebru-busra-yilmazdan-uluslararasi-calismalara-katki/",
-                         "liste":  "https://www.samsun.edu.tr/",
-                         "baslik":  "Öğretim Elemanımız Öğr. Gör. Dr. Ebru Büşra Yılmaz’dan Uluslararası Çalışmalara Katkı",
-                         "baglanti_yazisi":  "Öğretim Elemanımız Öğr. Gör. Dr. Ebru Büşra Yılmaz’dan Uluslararası Çalışmalara Katkı Üniversitemiz Uzaktan Eğitim Uygulama ve Araştırma Merkezi Öğretim Elemanımız Öğr. Gör. Dr. Ebru Büşra YILMAZ Avrupa Komisyonu (AB) çatısı 02 Ekim 2026 Cum",
-                         "metin":  "Üniversitemiz\nYönetim\nRektör\nRektör Yardımcıları\nGenel Sekreter\nRektör Danışmanları\nYönetim Kurulu\nSenato Üyeleri\nGenel\nRektörden\nTarihçe\nMisyon ve Vizyon\nMevzuat\nKurumsal Kimlik\nKurul ve Komisyonlar\nAkademik Teşvik Düzenleme, Denetleme ve İtiraz Komisyonu\nBağımlılıkla Mücadele Komisyonu\nBologna Eşgüdüm Komisyonu\nEğitim Komisyonu\nEtik Kurulu\nHobi Bahçesi Tahsis Komisyonu\nKalite Komisyonu\nKurum İdari Kurulu\nİş Sağlığı ve Güvenliği Kurulu\nMevzuat Komisyonu\nAtık Yönetimi Yürütme Kurulu\nUZEM İzleme ve Koordinasyon Kurulu\n--\u003e\nOfisler\nAraştırma Koordinatörlüğü\nAtık Yönetimi Koordinatörlüğü\nErasmus Ofisi\nFarabi Ofisi\nİş Sağlığı ve Güvenliği Koordinatörlüğü\nKalite Koordinatörlüğü\nKurumsal İletişim Ofisi\nMevlana Koordinatörlüğü\nProje Ofisi\nSürdürülebilirlik Ofisi\nUluslararası İlişkiler Ofisi\nAkademik\nEnstitüler\nLisansüstü Eğitim Enstitüsü\nYüksekokullar\nSivil Havacılık Yüksekokulu\nYabancı Diller Yüksekokulu\nKoordinatörlükler\nMezunlar Koordinatörlüğü\nFakülteler\nBilgisayar ve Bilişim Bilimleri Fakültesi\nİlahiyat Fakültesi\nİnsan ve Toplum Bilimleri Fakültesi\nMimarlık ve Tasarım Fakültesi\nMühendislik ve Doğa Bilimleri Fakültesi\nÖzdemir Bayraktar Havacılık ve Uzay Bilimleri Fakültesi\nSiyasal Bilgiler Fakültesi\nTıp Fakültesi\nMeslek Yüksek Okulları\nKavak Meslek Yüksekokulu\nTeknik Bilimler Meslek Yüksekokulu\nRektörlüğe Bağlı Birimler\nBeden Eğitimi ve Spor Bölümü\nOrtak Dersler Bölümü\nTürk Dili Bölümü\nUygulama ve Araştırma Merkezleri\nDüşünce ve Sanat Çalışmaları\nHavacılık ve Uzay Teknolojileri\nKariyer Geliştirme ve Planlama\nPsikoloji\nSosyal İnovasyon\nSürekli Eğitim\nTasarım, Mimarlık ve Şehir Çalışmaları\nTeknoloji Transfer Ofisi\nTürkçe ve Yabancı Dil Öğretimi\nUzaktan Eğitim\nİdari\nDaire Başkanlıkları\nBilgi İşlem Daire Başkanlığı\nİdari ve Mali İşler Daire Başkanlığı\nKütüphane ve Dokümantasyon Daire Başkanlığı\nÖğrenci İşleri Daire Başkanlığı\nPersonel Daire Başkanlığı\nSağlık, Kültür ve Spor Daire Başkanlığı\nStrateji Geliştirme Daire Başkanlığı\nYapı İşleri ve Teknik Daire Başkanlığı\nGenel\nGenel Sekreterlik\nHukuk Müşavirliği\nMüdürlükler\nDestek Hizmetleri Şube Müdürlüğü\nDöner Sermaye İşletme Müdürlüğü\nKoruma ve Güvenlik Hizmetleri Şube Müdürlüğü\nYazı İşleri ve Arşiv Şube Müdürlüğü\nÖğrenci\nAkademik Takvim\nBilgi Paketi\nUluslararası Öğrenciler\nLisansüstü Eğitim Enstitüsü\nÖğrenci Bilgi Sistemi\nÖğrenci İşleri Daire Başkanlığı\nUçuş Akademisi\nİletişim\nAVESİS\nVARSİS\nEBYS\nVPYS\nE-Posta\nTR EN\nÇeviri tarafından desteklenmektedir\nAnasayfa\nAkademik Başarılar\nÖğretim Elemanımız Öğr. Gör. Dr. Ebru Büşra Yılmaz’dan Uluslararası Çalışmalara Katkı\nÖğretim Elemanımız Öğr. Gör. Dr. Ebru Büşra Yılmaz’dan Uluslararası Çalışmalara Katkı\nAkademik Başarılar\n- 02 Ekim 2026 Cum\nÜniversitemiz Uzaktan Eğitim Uygulama ve Araştırma Merkezi Öğretim Elemanımız Öğr. Gör. Dr. Ebru Büşra YILMAZ Avrupa Komisyonu (AB) çatısı altında faaliyet gösteren Electronic Platform for Adult Learning in Europe (EPALE) ile Inter agency Network for Education in Emergencies (INEE) Türkiye üyeliklerine kabul edilmiştir. Hocamızı tebrik ediyor, başarılarının devamını diliyorum.\nProf. Dr. Mahmut AYDIN\nRektör\n« Öğretim Üyemiz Dr. Öğr. Üyesi Süheyla Koç Uluslararası Ahşap Komitesi (IIWC) Başkanlığına Seçilen İlk Türk Akademisyen Oldu\nÖğretim Elemanlarımızdan Avrupa Birliği Erasmus+ KA153-YOU Programı Başarısı »\nHaberler\nTümünü gör\nÖğretim Elemanlarımızdan Patent Başarısı\n27 Kasım 2026 Cum\nKurumsal İletişim Koordinatörlüğümüz Bilim İletişimi Podcast Serisi Proje Sorumlusu Burcu Avcı Türkoğlu’nun Açık Erişim Podcast Projesi Türkiye’den Kabul Alan Tek Proje Oldu\n19 Kasım 2026 Per\nÖğretim Üyemiz Dr. Öğr. Üyesi Ömer Ünal Dünyanın En Saygın Bilimsel Onur Topluluklarından Sigma Xi, The Scientific Research Honor Society’e Tam Üye Seçildi\n19 Kasım 2026 Per\nÖğretim Üyemiz Prof. Dr. Erkan Hirik’ten TÜBİTAK Proje Başarısı\n13 Kasım 2026 Cum\nÖğretim Elemanımız Öğr. Gör. Dr. Meryem Durmuş’tan TÜBİTAK Proje Başarısı\n13 Kasım 2026 Cum\nDuyurular\nTümünü gör\nVefat ve Taziye\n24 Kasım 2026 Sal\nVefat ve Taziye\n18 Kasım 2026 Çar\nİŞKUR Gençlik Programı Kura Sonuçları\n10 Kasım 2026 Sal\n2026/9 Öğretim Üyesi Alım İlanı (5 Kasım 2026 tarihli ve 33421 sayılı Resmî Gazete)\n05 Kasım 2026 Per\nVefat ve Taziye\n03 Kasım 2026 Sal\nBağlantı Kısalt\nDijital Araçlar\nMerhaba\nAramıza Hoşgeldin! 👋\n✕\nDers kayıtları, oryantasyon, kampüs hayatı ve daha fazlası için hemen anında sor. 💬\nCanlı Destek\nBu site çerezleri kullanır. Devam ederek kabul etmiş olursunuz. Daha fazla bilgi\nAnladım!\n--\u003e",
-                         "zaman":  "2026-12-01T13:05:08",
-                         "ek":  {
-                                    "il":  "Samsun"
-                                }
-                     },
-                     {
-                         "anahtar":  "uni:samsun.edu.tr",
-                         "url":  "https://samsun.edu.tr/ogretim-elemanlarimizdan-avrupa-birligi-erasmus-ka153-you-programi-basarisi/",
-                         "liste":  "https://www.samsun.edu.tr/",
-                         "baslik":  "Öğretim Elemanlarımızdan Avrupa Birliği Erasmus+ KA153-YOU Programı Başarısı",
-                         "baglanti_yazisi":  "Öğretim Elemanlarımızdan Avrupa Birliği Erasmus+ KA153-YOU Programı Başarısı Üniversitemiz Yabancı Diller Yüksekokulu öğretim elemanımız Öğr. Gör. Zuhal KARDEŞLER ve Tasarım, Mimarlık ve Şehir Çalışmaları Uygulama ve 21 Eylül 2026 Pts",
-                         "metin":  "Üniversitemiz\nYönetim\nRektör\nRektör Yardımcıları\nGenel Sekreter\nRektör Danışmanları\nYönetim Kurulu\nSenato Üyeleri\nGenel\nRektörden\nTarihçe\nMisyon ve Vizyon\nMevzuat\nKurumsal Kimlik\nKurul ve Komisyonlar\nAkademik Teşvik Düzenleme, Denetleme ve İtiraz Komisyonu\nBağımlılıkla Mücadele Komisyonu\nBologna Eşgüdüm Komisyonu\nEğitim Komisyonu\nEtik Kurulu\nHobi Bahçesi Tahsis Komisyonu\nKalite Komisyonu\nKurum İdari Kurulu\nİş Sağlığı ve Güvenliği Kurulu\nMevzuat Komisyonu\nAtık Yönetimi Yürütme Kurulu\nUZEM İzleme ve Koordinasyon Kurulu\n--\u003e\nOfisler\nAraştırma Koordinatörlüğü\nAtık Yönetimi Koordinatörlüğü\nErasmus Ofisi\nFarabi Ofisi\nİş Sağlığı ve Güvenliği Koordinatörlüğü\nKalite Koordinatörlüğü\nKurumsal İletişim Ofisi\nMevlana Koordinatörlüğü\nProje Ofisi\nSürdürülebilirlik Ofisi\nUluslararası İlişkiler Ofisi\nAkademik\nEnstitüler\nLisansüstü Eğitim Enstitüsü\nYüksekokullar\nSivil Havacılık Yüksekokulu\nYabancı Diller Yüksekokulu\nKoordinatörlükler\nMezunlar Koordinatörlüğü\nFakülteler\nBilgisayar ve Bilişim Bilimleri Fakültesi\nİlahiyat Fakültesi\nİnsan ve Toplum Bilimleri Fakültesi\nMimarlık ve Tasarım Fakültesi\nMühendislik ve Doğa Bilimleri Fakültesi\nÖzdemir Bayraktar Havacılık ve Uzay Bilimleri Fakültesi\nSiyasal Bilgiler Fakültesi\nTıp Fakültesi\nMeslek Yüksek Okulları\nKavak Meslek Yüksekokulu\nTeknik Bilimler Meslek Yüksekokulu\nRektörlüğe Bağlı Birimler\nBeden Eğitimi ve Spor Bölümü\nOrtak Dersler Bölümü\nTürk Dili Bölümü\nUygulama ve Araştırma Merkezleri\nDüşünce ve Sanat Çalışmaları\nHavacılık ve Uzay Teknolojileri\nKariyer Geliştirme ve Planlama\nPsikoloji\nSosyal İnovasyon\nSürekli Eğitim\nTasarım, Mimarlık ve Şehir Çalışmaları\nTeknoloji Transfer Ofisi\nTürkçe ve Yabancı Dil Öğretimi\nUzaktan Eğitim\nİdari\nDaire Başkanlıkları\nBilgi İşlem Daire Başkanlığı\nİdari ve Mali İşler Daire Başkanlığı\nKütüphane ve Dokümantasyon Daire Başkanlığı\nÖğrenci İşleri Daire Başkanlığı\nPersonel Daire Başkanlığı\nSağlık, Kültür ve Spor Daire Başkanlığı\nStrateji Geliştirme Daire Başkanlığı\nYapı İşleri ve Teknik Daire Başkanlığı\nGenel\nGenel Sekreterlik\nHukuk Müşavirliği\nMüdürlükler\nDestek Hizmetleri Şube Müdürlüğü\nDöner Sermaye İşletme Müdürlüğü\nKoruma ve Güvenlik Hizmetleri Şube Müdürlüğü\nYazı İşleri ve Arşiv Şube Müdürlüğü\nÖğrenci\nAkademik Takvim\nBilgi Paketi\nUluslararası Öğrenciler\nLisansüstü Eğitim Enstitüsü\nÖğrenci Bilgi Sistemi\nÖğrenci İşleri Daire Başkanlığı\nUçuş Akademisi\nİletişim\nAVESİS\nVARSİS\nEBYS\nVPYS\nE-Posta\nTR EN\nÇeviri tarafından desteklenmektedir\nAnasayfa\nAkademik Başarılar\nÖğretim Elemanlarımızdan Avrupa Birliği Erasmus+ KA153-YOU Programı Başarısı\nÖğretim Elemanlarımızdan Avrupa Birliği Erasmus+ KA153-YOU Programı Başarısı\nAkademik Başarılar\n- 21 Eylül 2026 Pts\nÜniversitemiz Yabancı Diller Yüksekokulu öğretim elemanımız Öğr. Gör. Zuhal KARDEŞLER ve Tasarım, Mimarlık ve Şehir Çalışmaları Uygulama ve Araştırma Merkezi öğretim elemanımız Öğr. Gör. Müberra GENÇ ‘in “Gençlik Çalışmalarında Dijital ve Yeşil Dönüşüm için AI (DIGI-GREEN-YW)” başlıklı projeleri, Avrupa Birliği Erasmus+ KA153-YOU Programı kapsamında destek almaya hak kazanmıştır. Proje Ortaklarımız FusionLearnX, Tekno-Family, Ondokuz Mayıs Üniversitesi ve Mardin Artuklu Üniversitesi ortaklığıyla yürütülecek projede emeği geçen hocalarımızı ve tüm proje ortaklarını tebrik ediyor, başarılarının devamını diliyorum.\nProf. Dr. Mahmut AYDIN\nRektör\n« Öğretim Elemanımız Öğr. Gör. Dr. Ebru Büşra Yılmaz\u0027dan Uluslararası Çalışmalara Katkı\nÖğretim Elemanımız Doç. Dr. Mete Sipahioğlu\u0027ndan Avrupa Birliği Erasmus+ KA220-HED Programı Proje Başarısı »\nHaberler\nTümünü gör\nÖğretim Elemanlarımızdan Patent Başarısı\n27 Kasım 2026 Cum\nKurumsal İletişim Koordinatörlüğümüz Bilim İletişimi Podcast Serisi Proje Sorumlusu Burcu Avcı Türkoğlu’nun Açık Erişim Podcast Projesi Türkiye’den Kabul Alan Tek Proje Oldu\n19 Kasım 2026 Per\nÖğretim Üyemiz Dr. Öğr. Üyesi Ömer Ünal Dünyanın En Saygın Bilimsel Onur Topluluklarından Sigma Xi, The Scientific Research Honor Society’e Tam Üye Seçildi\n19 Kasım 2026 Per\nÖğretim Üyemiz Prof. Dr. Erkan Hirik’ten TÜBİTAK Proje Başarısı\n13 Kasım 2026 Cum\nÖğretim Elemanımız Öğr. Gör. Dr. Meryem Durmuş’tan TÜBİTAK Proje Başarısı\n13 Kasım 2026 Cum\nDuyurular\nTümünü gör\nVefat ve Taziye\n24 Kasım 2026 Sal\nVefat ve Taziye\n18 Kasım 2026 Çar\nİŞKUR Gençlik Programı Kura Sonuçları\n10 Kasım 2026 Sal\n2026/9 Öğretim Üyesi Alım İlanı (5 Kasım 2026 tarihli ve 33421 sayılı Resmî Gazete)\n05 Kasım 2026 Per\nVefat ve Taziye\n03 Kasım 2026 Sal\nBağlantı Kısalt\nDijital Araçlar\nMerhaba\nAramıza Hoşgeldin! 👋\n✕\nDers kayıtları, oryantasyon, kampüs hayatı ve daha fazlası için hemen anında sor. 💬\nCanlı Destek\nBu site çerezleri kullanır. Devam ederek kabul etmiş olursunuz. Daha fazla bilgi\nAnladım!\n--\u003e",
-                         "zaman":  "2026-12-01T13:05:10",
-                         "ek":  {
-                                    "il":  "Samsun"
-                                }
-                     },
-                     {
-                         "anahtar":  "uni:samsun.edu.tr",
-                         "url":  "https://samsun.edu.tr/akademik-personel/",
-                         "liste":  "https://www.samsun.edu.tr/",
-                         "baslik":  "Akademik Personel",
-                         "baglanti_yazisi":  "Akademik Personel",
-                         "metin":  "Üniversitemiz\nYönetim\nRektör\nRektör Yardımcıları\nGenel Sekreter\nRektör Danışmanları\nYönetim Kurulu\nSenato Üyeleri\nGenel\nRektörden\nTarihçe\nMisyon ve Vizyon\nMevzuat\nKurumsal Kimlik\nKurul ve Komisyonlar\nAkademik Teşvik Düzenleme, Denetleme ve İtiraz Komisyonu\nBağımlılıkla Mücadele Komisyonu\nBologna Eşgüdüm Komisyonu\nEğitim Komisyonu\nEtik Kurulu\nHobi Bahçesi Tahsis Komisyonu\nKalite Komisyonu\nKurum İdari Kurulu\nİş Sağlığı ve Güvenliği Kurulu\nMevzuat Komisyonu\nAtık Yönetimi Yürütme Kurulu\nUZEM İzleme ve Koordinasyon Kurulu\n--\u003e\nOfisler\nAraştırma Koordinatörlüğü\nAtık Yönetimi Koordinatörlüğü\nErasmus Ofisi\nFarabi Ofisi\nİş Sağlığı ve Güvenliği Koordinatörlüğü\nKalite Koordinatörlüğü\nKurumsal İletişim Ofisi\nMevlana Koordinatörlüğü\nProje Ofisi\nSürdürülebilirlik Ofisi\nUluslararası İlişkiler Ofisi\nAkademik\nEnstitüler\nLisansüstü Eğitim Enstitüsü\nYüksekokullar\nSivil Havacılık Yüksekokulu\nYabancı Diller Yüksekokulu\nKoordinatörlükler\nMezunlar Koordinatörlüğü\nFakülteler\nBilgisayar ve Bilişim Bilimleri Fakültesi\nİlahiyat Fakültesi\nİnsan ve Toplum Bilimleri Fakültesi\nMimarlık ve Tasarım Fakültesi\nMühendislik ve Doğa Bilimleri Fakültesi\nÖzdemir Bayraktar Havacılık ve Uzay Bilimleri Fakültesi\nSiyasal Bilgiler Fakültesi\nTıp Fakültesi\nMeslek Yüksek Okulları\nKavak Meslek Yüksekokulu\nTeknik Bilimler Meslek Yüksekokulu\nRektörlüğe Bağlı Birimler\nBeden Eğitimi ve Spor Bölümü\nOrtak Dersler Bölümü\nTürk Dili Bölümü\nUygulama ve Araştırma Merkezleri\nDüşünce ve Sanat Çalışmaları\nHavacılık ve Uzay Teknolojileri\nKariyer Geliştirme ve Planlama\nPsikoloji\nSosyal İnovasyon\nSürekli Eğitim\nTasarım, Mimarlık ve Şehir Çalışmaları\nTeknoloji Transfer Ofisi\nTürkçe ve Yabancı Dil Öğretimi\nUzaktan Eğitim\nİdari\nDaire Başkanlıkları\nBilgi İşlem Daire Başkanlığı\nİdari ve Mali İşler Daire Başkanlığı\nKütüphane ve Dokümantasyon Daire Başkanlığı\nÖğrenci İşleri Daire Başkanlığı\nPersonel Daire Başkanlığı\nSağlık, Kültür ve Spor Daire Başkanlığı\nStrateji Geliştirme Daire Başkanlığı\nYapı İşleri ve Teknik Daire Başkanlığı\nGenel\nGenel Sekreterlik\nHukuk Müşavirliği\nMüdürlükler\nDestek Hizmetleri Şube Müdürlüğü\nDöner Sermaye İşletme Müdürlüğü\nKoruma ve Güvenlik Hizmetleri Şube Müdürlüğü\nYazı İşleri ve Arşiv Şube Müdürlüğü\nÖğrenci\nAkademik Takvim\nBilgi Paketi\nUluslararası Öğrenciler\nLisansüstü Eğitim Enstitüsü\nÖğrenci Bilgi Sistemi\nÖğrenci İşleri Daire Başkanlığı\nUçuş Akademisi\nİletişim\nAVESİS\nVARSİS\nEBYS\nVPYS\nE-Posta\nTR EN\nÇeviri tarafından desteklenmektedir\nAkademik Personel\nÖğrenciler\nİdari Personel\nAkademik Personel\nAday Öğrenciler\nMezunlar\nAkademik Takvim\nEBYS\nOBS\nProfil\nRehber\nSİMER\nVPYS\nYemek Listesi\nDuyurular\nTüm duyurular\nSözleşmeli Personel Alımı 10. Yedek Aday Duyurusu (27.07.2026 Tarihli ve 33322 Sayılı Resmî Gazete)\nSözleşmeli Personel Alımı 9. Yedek Aday Duyurusu (27.07.2026 Tarihli ve 33322 Sayılı Resmî Gazete)\nSözleşmeli Personel Alımı 8. Yedek Aday Duyurusu (27.07.2026 Tarihli ve 33322 Sayılı Resmî Gazete)\n2026/9 Öğretim Üyesi Alım İlanı (5 Kasım 2026 tarihli ve 33421 sayılı Resmî Gazete)\nSözleşmeli Personel Alımı 7. Yedek Aday Duyurusu (27.07.2026 Tarihli ve 33322 Sayılı Resmî Gazete)\nSözleşmeli Personel Alımı 6. Yedek Aday Duyurusu (27.07.2026 Tarihli ve 33322 Sayılı Resmî Gazete)\nSözleşmeli Personel Alımı 5. Yedek Aday Duyurusu (27.07.2026 Tarihli ve 33322 Sayılı Resmî Gazete)\n2026/7 Öğretim Elemanı Alım İlanı Nihai Değerlendirme Sonuçları (11 Eylül 2026 tarihli ve 33367 sayılı Resmî Gazete)\n2026/8 Öğretim Üyesi Alım İlanı (3 Ekim 2026 tarihli ve 33389 sayılı Resmî Gazete)\n2026/7 Öğretim Elemanı Alım İlanı Ön Değerlendirme Sonuçları (11 Eylül 2026 tarihli ve 33367 sayılı Resmî Gazete)\nSözleşmeli Personel Alımı 4. Yedek Aday Duyurusu (27.07.2026 Tarihli ve 33322 Sayılı Resmî Gazete)\nSözleşmeli Personel Alımı 3. Yedek Aday Duyurusu (27.07.2026 Tarihli ve 33322 Sayılı Resmî Gazete)\nBilgi İşlem Daire Başkanlığı\nHukuk Müşavirliği\nİdari ve Mali İşler Daire Başkanlığı\nKütüphane ve Dokümantasyon Daire Başkanlığı\nPersonel Daire Başkanlığı\nSağlık, Kültür ve Spor Daire Başkanlığı\nStrateji Geliştirme Daire Başkanlığı\nYapı İşleri ve Teknik Daire Başkanlığı\nBilgi İşlem Daire Başkanlığı © 2026\nBağlantı Kısalt\nDijital Araçlar\nMerhaba\nAramıza Hoşgeldin! 👋\n✕\nDers kayıtları, oryantasyon, kampüs hayatı ve daha fazlası için hemen anında sor. 💬\nCanlı Destek\nBu site çerezleri kullanır. Devam ederek kabul etmiş olursunuz. Daha fazla bilgi\nAnladım!\n--\u003e",
-                         "zaman":  "2026-12-01T13:05:14",
-                         "ek":  {
-                                    "il":  "Samsun"
-                                }
-                     },
                      {
                          "anahtar":  "yerel:belediye:malatya.bel.tr",
                          "url":  "https://www.malatya.bel.tr/proje/istihdam-merkezi",
@@ -3986,6 +3928,62 @@
                          "ek":  {
 
                                 }
+                     },
+                     {
+                         "anahtar":  "kamuilan-sbb",
+                         "url":  "https://kamuilan.sbb.gov.tr/#25ED13A60184DD6B",
+                         "liste":  "https://kamuilan.sbb.gov.tr/",
+                         "baslik":  "KARAYOLLARI GENEL MÜDÜRLÜĞÜ 14 SÖZLEŞMELİ PERSONEL ALACAK 3 Aralık - 17 Aralık",
+                         "baglanti_yazisi":  "KARAYOLLARI GENEL MÜDÜRLÜĞÜ 14 SÖZLEŞMELİ PERSONEL ALACAK 3 Aralık - 17 Aralık",
+                         "metin":  "KARAYOLLARI GENEL MÜDÜRLÜĞÜ 14 SÖZLEŞMELİ PERSONEL ALACAK 3 Aralık - 17 Aralık",
+                         "zaman":  "2026-12-03T08:11:20",
+                         "ek":  {
+
+                                },
+                         "yalniz_liste":  true,
+                         "kaynak_url":  "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=LyD%2fn344bDgMP46J4DKUxAa39JNTikZ372evoVwJVrjzncYwqw7ZbWdG3xTAYzrqBTDRbs%2bw7JIZTTjHUUuA60ruXJI0eY9oKymJYIqPwWFAZY3QZ0uO4cT9dOF8RXkK"
+                     },
+                     {
+                         "anahtar":  "kamuilan-sbb",
+                         "url":  "https://kamuilan.sbb.gov.tr/#2727B517B8F3E825",
+                         "liste":  "https://kamuilan.sbb.gov.tr/",
+                         "baslik":  "KARAYOLLARI GENEL MÜDÜRLÜĞÜ 14 SÖZLEŞMELİ PERSONEL ALACAK ( 3 Aralık - 17 Aralık)",
+                         "baglanti_yazisi":  "KARAYOLLARI GENEL MÜDÜRLÜĞÜ 14 SÖZLEŞMELİ PERSONEL ALACAK ( 3 Aralık - 17 Aralık)",
+                         "metin":  "KARAYOLLARI GENEL MÜDÜRLÜĞÜ 14 SÖZLEŞMELİ PERSONEL ALACAK ( 3 Aralık - 17 Aralık)",
+                         "zaman":  "2026-12-03T08:11:20",
+                         "ek":  {
+
+                                },
+                         "yalniz_liste":  true,
+                         "kaynak_url":  "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=6KC9c4UElRdPQ1XDsX2XgjqtBrb6%2f%2bzuMU7FfwyovGuQ9hSLeJiohxdOnnSjcyoUCsmol7ffm5HRTEQfzerc8NZvf9TfgOfKJHDzlCKwJZxCl2AFof1fo0t9YG9Vq5Uu"
+                     },
+                     {
+                         "anahtar":  "kamuilan-sbb",
+                         "url":  "https://kamuilan.sbb.gov.tr/#4D8B5AC8579ED9A7",
+                         "liste":  "https://kamuilan.sbb.gov.tr/",
+                         "baslik":  "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ 16 ÖĞRETİM ÜYESİ ALACAK ( 3 Aralık - 17 Aralık)",
+                         "baglanti_yazisi":  "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ 16 ÖĞRETİM ÜYESİ ALACAK ( 3 Aralık - 17 Aralık)",
+                         "metin":  "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ 16 ÖĞRETİM ÜYESİ ALACAK ( 3 Aralık - 17 Aralık)",
+                         "zaman":  "2026-12-03T08:11:20",
+                         "ek":  {
+
+                                },
+                         "yalniz_liste":  true,
+                         "kaynak_url":  "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=dpV5jE4uxl69Hy89WoXBy3yvfBpa8KxxGqrdI3xyI4lhWa4y1Q2AqV%2fl31KneGgSAsYUhqqEn4rmMa8HDMEFWWrk28ED72wvS06dDRciOsKGTgmZnSNME6ePjgxa%2fiLI"
+                     },
+                     {
+                         "anahtar":  "kamuilan-sbb",
+                         "url":  "https://kamuilan.sbb.gov.tr/#78861352B47BDD71",
+                         "liste":  "https://kamuilan.sbb.gov.tr/",
+                         "baslik":  "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ 3 ÖĞRETİM ELEMANI ALACAK ( 3 Aralık - 17 Aralık)",
+                         "baglanti_yazisi":  "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ 3 ÖĞRETİM ELEMANI ALACAK ( 3 Aralık - 17 Aralık)",
+                         "metin":  "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ 3 ÖĞRETİM ELEMANI ALACAK ( 3 Aralık - 17 Aralık)",
+                         "zaman":  "2026-12-03T08:11:20",
+                         "ek":  {
+
+                                },
+                         "yalniz_liste":  true,
+                         "kaynak_url":  "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=EiXd70AV53IKvtJBapYYBFJM7d6slFUJYEOPFoi5oz0J2DdzEexE7CAwrdFUgkagW2karfMuwUz2nUPF%2b%2bkYhQVG3hLgeT7N88Iebhg5y3g2mxlFxAKIZJ8%2fXaOmeyRC"
                      }
                  ]
 }
