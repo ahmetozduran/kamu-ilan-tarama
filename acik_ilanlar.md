@@ -4,7 +4,7 @@
 
 Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF dahil) yapılan kelime taramasıdır; başlığa bakılmaz. Her taramada üç ağdaki ilanların HEPSİ tek tek değerlendirilir. Alıntı yalnızca ipucudur (menü/kenar çubuğundan gelebilir); kararı ilan metninden ver. Aynı ilanın başka sitelerdeki kopyaları 'kopyalar' satırında; ilk satır resmî metni en iyi veren kopyadır.
 
-## AĞ 1 — Metninde 'Matematik' geçenler (140 ilan)
+## AĞ 1 — Metninde 'Matematik' geçenler (141 ilan)
 
 İşçi statüsündekiler dahil (belediye şirketi/İŞKUR öğretmen talepleri). '[şart bağlamında]' işaretliler (Matematik, lisans/mezun/kadro/şart sözcüklerinin yanında geçiyor) en üstte.
 
@@ -141,6 +141,8 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > [şart bağlamında] ıdır inşaat mühendisliği bölümü bölümümüz öğrencileri eğitim sürecinde, temel matematik ve fizik derslerinin yanı sıra birçok alan dersi, mesleki ders ve seçmeli dersin bul
 - tarih yok · - · akademik · Çukurova Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı · https://www.ilan.gov.tr/ilan/2310997/kamu-akademik-personel-akademik-personel-alimlari-cukurova%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani (`ilanlar/2026-12/ilangovtr-pc-b096e0064a71ed7f.md`)
   > [şart bağlamında] tim üyesi 3 1 lisans, yüksek lisans ve doktorasını endüstri mühendisliğinde yapmış olmak. matematiksel programlama ve ayrıştırma yöntemleri üzerine uluslararası endeksli dergilerde yayınlar
+- tarih yok · - · kamu · Duyurular · https://msgsu.edu.tr/genel-duyurular/erasmus-programi-ingilizce-yabanci-dil-sinavi-duyurusu/ (`ilanlar/2026-12/uni-msgsu.edu.tr-6b63bc11d93aba55.md`)
+  > [şart bağlamında] isans 439 matematik
 - tarih yok · - · isci · Kamuya 1632 personel alımı yapılacak! Yazılı ve sözlü sınav olmaksızın işçi alımı... · https://uzmanpara.milliyet.com.tr/uzmanpara/galeri/kamuya-1632-personel-alimi-yapilacak-yazili-ve-sozlu-sinav-olmaksizin-isci-alimi-da-yapilacak-7670815 (`ilanlar/2026-11/milliyet-a5576365cb45ad81.md`)
   > [şart bağlamında] emur alımı 3 itfaiye eri alımı yapacak. adayların lisans düzeyinde istatistik, ilköğretim matematik öğretmenliği veya işletme programlarının birinden mezun olması gerekiyor. kpss p3 puan tü
 - 2026-12-04 · Ordu · kamu · Milli Eğitim Bakanlığı 450 Sözleşmeli Eğitim Personeli Alımı 2026 · https://memuralimilanlari.com/ilan/milli-egitim-bakanligi-450-sozlesmeli-egitim-personeli-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-d8bc97b8082027af.md`)
@@ -484,7 +486,7 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
 - tarih yok · Samsun · kamu · Günün Yemeği · https://www.omu.edu.tr/tr/icerik/duyuru/kamuoyu-duyurusu-2 (`ilanlar/2026-12/uni-omu.edu.tr-722f0badab0e19af.md`)
   > i ders kayıt tarihinden önce sisteme tanımlanacaktır.) l muafiyet başvurusu daha önce herhangi bir yükseköğretim kurumunda alıp başarılı olduğu dersleri bulunan öğrencilerin müfredatlarında var olan i
 
-## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (85 ilan)
+## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (86 ilan)
 
 Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücretli öğretmenlik, SYDV).
 
@@ -624,6 +626,8 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
   > bitak personel alım ilanları türk kızılayı personel alım ilanları lösev vakfı iş ilanları sosyal yardımlaşma ve dayanışma vakfı personel alım ilanları roketsan personel alım ilanları thy a.o. personel alım ilanları m
 - tarih yok · Ordu · kamu · MEB SÖZLEŞMELİ PERSONEL ALIMI BAŞVURU EKRANI! Milli Eğitim Akademisi sözleşmeli eğitim personeli başvuruları başladı mı, nereden, nasıl yapılır? · https://www.milliyet.com.tr/galeri/meb-sozlesmeli-personel-alimi-basvuru-ekrani-milli-egitim-akademisi-sozlesmeli-egitim-personeli-basvurulari-basladi-mi-nereden-7712683 (`ilanlar/2026-12/milliyet-2fe14f9a5b4890f5.md`)
   > bakanlığı kadrolarındaki doktora veya üzeri akademik unvana sahip kişiler ile uzman ve başöğretmenler için 355, profesör, doçent ve doktor öğretim üyesi unvanlı adaylar için ise 95 kontenj
+- tarih yok · - · kamu · Erişilebilirlik · https://www.meb.gov.tr/2026-yili-1416-burslari-icin-basvurular-basladi/haber/42757/tr (`ilanlar/2026-12/meb-haber-3a4f87eafee66483.md`)
+  > başvurularına ilişkin duyuru, yayımlandı millî eğitim akademisinde beden eğitimi alanında öğretmenlik mesleğine hazırlık eğitimine alınacak millî sporculara yönelik [...] 01 aralık 2026 21
 - tarih yok · Çanakkale · isci · Çanakkale Başiskele Kentsel Dönüşüm Geçici 12 İşçi Alacak · https://ilan.memurlar.net/ilan/86864/ (`ilanlar/2026-11/memurlar-86864.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 - tarih yok · Ordu · isci · Ordu Fatsa Öğretmenevi  1 İşçi Alacak · https://ilan.memurlar.net/ilan/86866/ (`ilanlar/2026-11/memurlar-86866.md`)
@@ -1327,7 +1331,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-05-14 · - · kamu · Sermaye Piyasası Kurulu Yurt Dışına Gönderilecek Personel Duyurusu 2027 · ocr:- · https://memuralimilanlari.com/ilan/sermaye-piyasasi-kurulu-yurt-disina-gonderilecek-personel-duyurusu-2027 (`ilanlar/2026-12/memuralimilanlari-pc-99bbbd7994ab8873.md`)
 - 2027-12-11 · - · kamu · Erasmus+ Öğrenci Staj Hareketliliği Ek Başvuru İlanı (2025 Kmü Projesi) · ocr:iyi · https://kmu.edu.tr/erasmus/duyuru/49835/erasmus+-ogrenci-staj-hareketliligi-ek-basvuru-ilani-(2025-kmu-projesi)/tr (`ilanlar/2026-11/uni-kmu.edu.tr-78c71e425c991578.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1298)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1307)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · Merkez Bankası 9 Bilişim Uzman Yardımcısı alacak · https://ilan.memurlar.net/ilan/86490/ (`ilanlar/2026-11/memurlar-86490.md`)
@@ -2651,3 +2655,12 @@ sana göre. · https://memuralimilanlari.com/indir?k=site-yan (`ilanlar/2026-12/
 - 2026-12-03 · - · kamu · Kamuoyuna Duyuru · https://gsu.edu.tr/tr/guncel/duyuru/kamuoyuna-duyuru/05d155ac (`ilanlar/2026-12/uni-gsu.edu.tr-b551064acca7478f.md`)
 - 2026-12-03 · - · kamu · 03 Aralık Perşembe BİM Mağazası Açılışı Hakkında Duyuru Az Önce 01 · https://www.kafkas.edu.tr/kau/tr/duyuru2/BiM-Magazasi-Acilisi-Hakkinda-Duyuru--29298 (`ilanlar/2026-12/uni-kafkas.edu.tr-f7c99eeed3969ccd.md`)
 - 2026-12-03 · - · kamu · 03 Aralık Perşembe BİM Mağazası Açılışı Hakkında Duyuru Az Önce 01 · https://kafkas.edu.tr/kau/tr/duyuru2/BiM-Magazasi-Acilisi-Hakkinda-Duyuru--29298 (`ilanlar/2026-12/uni-kafkas.edu.tr-d978b292a9f8f94b.md`)
+- 2026-12-03 · - · kamu · Erişilebilirlik · https://www.meb.gov.tr/2026-yili-1416-burslari-icin-basvurular-basladi/haber/42757/tr (`ilanlar/2026-12/meb-haber-3a4f87eafee66483.md`)
+- 2026-12-03 · Ordu · kamu · DKMP 406 Personel Alımı Yapacak! Kontenjanlar Belli Oldu · https://kariyerbankasi.net/dkmp-406-personel-alimi-yapacak-kontenjanlar-belli-oldu/ (`ilanlar/2026-12/kariyerbankasi-df968fb821ec89f9.md`)
+- 2026-12-03 · Bursa · kamu · Büyükşehir’in Engelsiz İstihdam Projesi'ne 'Ortak Yarınlar Ödülü' · https://www.bursa.bel.tr/haber/buyuksehirin-engelsiz-istihdam-projesine-ortak-yarinlar-odulu (`ilanlar/2026-12/yerel-belediye-bursa.bel.tr-837b5b03cfbd7d53.md`)
+- 2026-12-03 · - · kamu · Etkinlik Duyurusu (I. Uluslararası Orhun'dan Tuna'ya Türk Dili Kurultayı) · https://kku.edu.tr/Anasayfa/Duyuru/Index/40222 (`ilanlar/2026-12/uni-kku.edu.tr-d77b72415c8dc688.md`)
+- 2026-12-03 · İstanbul · kamu · Duyurular · https://www.medeniyet.edu.tr/tr/duyurular/03122026-tarihli-akademik-ilan-ogretim-uyesi-ve-ogretim-elemani-alim-ilani (`ilanlar/2026-12/uni-medeniyet.edu.tr-d4bd04b584ef04cb.md`)
+- 2026-12-03 · İstanbul · kamu · Duyurular · https://medeniyet.edu.tr/tr/duyurular/03122026-tarihli-akademik-ilan-ogretim-uyesi-ve-ogretim-elemani-alim-ilani (`ilanlar/2026-12/uni-medeniyet.edu.tr-5e45e7ced3569693.md`)
+- 2026-12-03 · - · kamu · 2026 Yılı 1416 bursları başvuru duyurusu · https://www.mehmetakif.edu.tr/content/13735/1/2026-yili-1416-burslari-basvuru-duyurusu (`ilanlar/2026-12/uni-mehmetakif.edu.tr-23e8cb25dbd07883.md`)
+- 2026-12-03 · - · kamu · 2026 Yılı 1416 bursları başvuru duyurusu · https://mehmetakif.edu.tr/content/13735/1/2026-yili-1416-burslari-basvuru-duyurusu (`ilanlar/2026-12/uni-mehmetakif.edu.tr-b3c6b67ff36ec18d.md`)
+- 2026-12-03 · - · kamu · Duyurular · https://msgsu.edu.tr/genel-duyurular/erasmus-programi-ingilizce-yabanci-dil-sinavi-duyurusu/ (`ilanlar/2026-12/uni-msgsu.edu.tr-6b63bc11d93aba55.md`)
