@@ -1,5 +1,5 @@
 {
-    "zaman":  "2026-12-03T08:10:22",
+    "zaman":  "2026-12-03T22:00:07",
     "bilgisayar":  "LOGIX",
     "surum":  3,
     "token_bitis":  "2027-11-26T21:00:00",
@@ -396,8 +396,8 @@
                                       "basTarih":  "2026-12-03T00:00:00",
                                       "bitTarih":  "2026-12-17T23:59:00",
                                       "onay":  1,
-                                      "onayAciklama":  null,
-                                      "onayDate":  "2026-12-02T17:08:39.81",
+                                      "onayAciklama":  "",
+                                      "onayDate":  "2026-12-03T11:24:28.74",
                                       "logo_Path":  "fe7cc207-c14d-4dcd-899a-c1e634c0a43e.png",
                                       "basvuruLinki":  "",
                                       "closestIlanStartDate":  "2026-12-04T08:00:00"
