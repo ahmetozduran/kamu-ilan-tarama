@@ -653,7 +653,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-03 · Ardahan · isci · Ardahan İl Özel İdaresi Geçici 8 İşçi Alacak · https://ilan.memurlar.net/ilan/87142/ (`ilanlar/2026-12/memurlar-87142.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 
-## Son başvurusu geçmemiş (640)
+## Son başvurusu geçmemiş (641)
 
 - 2026-12-03 · Kayseri · kamu · Orta Anadolu Kalkınma Ajansı 7 Personel Alacak · ocr:iyi · https://ilan.memurlar.net/ilan/86748/ (`ilanlar/2026-11/memurlar-86748.md`)
 - 2026-12-03 · Samsun · kamu · Samsun Asarcık Belediyesi 1 Memur Alacak · ocr:orta · https://ilan.memurlar.net/ilan/86820/ (`ilanlar/2026-11/memurlar-86820.md`)
@@ -1196,6 +1196,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-17 · - · akademik · Bandırma Onyedi Eylül Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87155/ (`ilanlar/2026-12/memurlar-87155.md`)
 - 2026-12-17 · İstanbul · akademik · İstanbul Medeniyet Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87156/ (`ilanlar/2026-12/memurlar-87156.md`)
 - 2026-12-17 · Mersin · akademik · Mersin Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · ocr:orta · https://ilan.memurlar.net/ilan/87157/ (`ilanlar/2026-12/memurlar-87157.md`)
+- 2026-12-17 · - · kamu · KARAYOLLARI GENEL MÜDÜRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIM - 14 ADET · ocr:- · https://kariyerkapisi.gov.tr/isealim (`ilanlar/2026-12/kariyerkapisi-pc-8b27a0d4-9c23-4999-92f2-90964dfa52f2.md`)
 - 2026-12-18 · Ordu · kamu · Karatay Belediyesi 9 Memur Alacak · ocr:orta · https://ilan.memurlar.net/ilan/86821/ (`ilanlar/2026-11/memurlar-86821.md`)
 - 2026-12-18 · Afyonkarahisar · kamu · Zafer Kalkınma Ajansı 2 uzman personel alacak · ocr:iyi · https://ilan.memurlar.net/ilan/86872/ (`ilanlar/2026-11/memurlar-86872.md`)
 - 2026-12-18 · Tokat · kamu · Tokat Tanoba Belediyesi 1 memur alacak · ocr:orta · https://ilan.memurlar.net/ilan/86899/ (`ilanlar/2026-11/memurlar-86899.md`)
@@ -1296,7 +1297,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-05-14 · - · kamu · Sermaye Piyasası Kurulu Yurt Dışına Gönderilecek Personel Duyurusu 2027 · ocr:- · https://memuralimilanlari.com/ilan/sermaye-piyasasi-kurulu-yurt-disina-gonderilecek-personel-duyurusu-2027 (`ilanlar/2026-12/memuralimilanlari-pc-99bbbd7994ab8873.md`)
 - 2027-12-11 · - · kamu · Erasmus+ Öğrenci Staj Hareketliliği Ek Başvuru İlanı (2025 Kmü Projesi) · ocr:iyi · https://kmu.edu.tr/erasmus/duyuru/49835/erasmus+-ogrenci-staj-hareketliligi-ek-basvuru-ilani-(2025-kmu-projesi)/tr (`ilanlar/2026-11/uni-kmu.edu.tr-78c71e425c991578.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1278)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1280)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · Merkez Bankası 9 Bilişim Uzman Yardımcısı alacak · https://ilan.memurlar.net/ilan/86490/ (`ilanlar/2026-11/memurlar-86490.md`)
@@ -2600,3 +2601,5 @@ sana göre. · https://memuralimilanlari.com/indir?k=site-yan (`ilanlar/2026-12/
 - 2026-12-03 · Aksaray · kamu · KAR TATİLİ DUYURUSU · https://aksaray.edu.tr/kar-tatili-duyurusu (`ilanlar/2026-12/uni-aksaray.edu.tr-678969756f28a55c.md`)
 - 2026-12-03 · Aksaray · kamu · KAR TATİLİ DUYURUSU · https://pdb.aksaray.edu.tr/kar-tatili-duyurusu (`ilanlar/2026-12/uni-aksaray.edu.tr-e4ce5006546787de.md`)
 - 2026-12-03 · - · akademik · 2201 Akademik Personel · https://erciyes.edu.tr/akademikpersonelsayilari/birimakademikpersonelsayilari (`ilanlar/2026-12/uni-erciyes.edu.tr-a433ba4e23f31fb6.md`)
+- 2026-12-03 · Samsun · kamu · Prof. Dr. Deniz SAY ŞAHİN ile Geleceğimizi Şimdiden Planlayalım: Nasıl Yaşlanacağız? · https://www.mehmetakif.edu.tr/content/13701/1/prof-dr-deniz-say-sahin-ile-gelecegimizi-simdiden-planlayalim-nasil-yaslanacagiz (`ilanlar/2026-12/uni-mehmetakif.edu.tr-7723f3bd0d90e4f8.md`)
+- 2026-12-03 · Samsun · kamu · Prof. Dr. Deniz SAY ŞAHİN ile Geleceğimizi Şimdiden Planlayalım: Nasıl Yaşlanacağız? · https://mehmetakif.edu.tr/content/13701/1/prof-dr-deniz-say-sahin-ile-gelecegimizi-simdiden-planlayalim-nasil-yaslanacagiz (`ilanlar/2026-12/uni-mehmetakif.edu.tr-4992a2c275d093d4.md`)
