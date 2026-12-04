@@ -1,0 +1,140 @@
+# 04 Aralık Doçentlik Sözlü Sınav Duyurusu
+
+- kaynak: uni-kayseri.edu.tr
+- adres: https://kayseri.edu.tr/tr/detay/duyuru/docentlik-sozlu-sinav-duyurusu_fm
+- alındı: 2026-12-04T11:16:56+00:00
+- gorseller: https://kayseri.edu.tr/images/empty-man-right.png https://kayseri.edu.tr/images/footer_siluet.jpg
+- tur: kamu
+
+## Metin
+
+ENG
+×
+ANASAYFA
+ÜNİVERSİTEMİZ
+Rektörden
+Tarihçemiz
+Misyon, Vizyon ve Temel Değerler
+Politikalarımız
+Stratejik Plan
+Yeşil Kampüs
+Kişisel Verilerin Korunması
+Tanıtım Filmi
+Organizasyon Şeması
+Kalite Komisyonu
+Senato
+Yönetim Kurulu
+Genel Sekreter
+Genel Sekreter Yardımcısı
+Danışma Kurulu
+Memnuniyet Yönetim Sistemi
+AKADEMİK
+Fakülteler
+Enstitüler
+Meslek Yüksekokulları
+İDARİ
+Genel Sekreterlik
+Hukuk Müşavirliği
+Daire Başkanlıkları
+Müdürlükler
+Koordinatörlükler
+Dış İlişkiler Ofisi Başkanlığı
+Birimler
+ÖĞRENCi
+Akademik Takvim
+Öğrenci Bilgi Sistemi(Ders Kayıt)
+Öğrenim Ücretleri
+Taban-Tavan Puanlar
+Öğrenci Duyuruları
+Sıkça Sorulan Sorular
+Ders Bilgi Paketi
+Bologna Süreci
+Diploma Eki
+Öğrenci İşleri Daire Başkanlığı
+Sağlık Hizmetleri
+Spor Tesisleri
+Beslenme
+Kültür ve Sanat
+Engelsiz Üniversite
+Kariyer Geliştirme Merkezi
+Yetenek Kapısı
+Uluslararası Öğrenci
+Erasmus
+Mevlana
+Farabi
+Mezun Bilgi Sistemi
+Kulüpler ve Topluluklar
+Öğrenci Faaliyetleri
+Kanunlar
+ARAŞTIRMA
+Bilimsel Araştırma Projeleri Koordinatörlüğü
+Üniversite Dergileri
+KAYÜ Etik Kurulu
+Aşçılık Akademisi
+Sanat Akademisi
+Gıda Üretim Akademisi
+Araştırma Uygulama Merkezleri
+İLETİŞİM
+REHBER
+DIŞ İLİŞKİLER
+ULUSLARARASI ÖĞRENCİ KOORDİNATÖRLÜĞÜ
+MEZUN
+KALİTE
+E-RANDEVU
+E-HİZMETLER
+ENG
+REHBER
+DIŞ İLİŞKİLER
+ULUSLARARASI ÖĞRENCİ KOORDİNATÖRLÜĞÜ
+MEZUN
+KALİTE
+E-RANDEVU
+E-HİZMETLER
+DUYURU
+HABERLER
+09
+Kas
+KAYÜ Rektörü Prof. Dr. Recep Ulucak’tan 10 Kasım Mesajı
+Haberin Devamı
+Doçentlik Sözlü Sınav Duyurusu
+-
+A
++
+Doçentlik Sözlü Sınav Duyurusu için
+tıklayınız.
+Adres
+Mevlana Mahallesi 15 Temmuz Yerleşkesi Kümeevler No:5 38280 Talas / KAYSERİ
+0 352 432 38 38
+0 352 504 38 37
+basinyayin@kayseri.edu.tr
+kayseriuni@hs01.kep.tr
+MEVZUAT
+Yükseköğretim Mevzuatı
+Yönetmelikler
+Yönergeler
+Protokoller
+HIZLI ERİŞİM
+Kütüphane
+Ulaşım
+Fotoğraf Galeri
+Video Galeri
+Öğrenci Platformları
+Web Mail
+KURUMSAL
+Tanıtım Filmi
+Sosyal Medya Hesapları
+Marka Tescil Belgeleri
+Üniversite Logosu
+Akademik Personel Sayıları
+Öğrenci Sayıları
+KVKK
+ISO 27001 Sertifikası
+ISO 50001 Sertifikası
+Copyright © 2018 - 2023 / Tasarım & Yazılım Geliştirme: Kayseri Üniversitesi Bilgi İşlem Daire Başkanlığı
+Bu siteye giriş yaparak, çerez kullanımını ve çerez politikamızı kabul etmiş sayılıyorsunuz.
+Çerez politikamız hakkında detaylı bilgi almak için
+tıklayın.
+Tamam
+Kişisel Verileri Koruma Kanunu (KVKK)
+Kapat ve Yeniden gösterme
+Kapat
