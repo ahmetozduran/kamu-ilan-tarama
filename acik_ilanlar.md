@@ -1379,7 +1379,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-05-14 · - · kamu · Sermaye Piyasası Kurulu Yurt Dışına Gönderilecek Personel Duyurusu 2027 · ocr:- · https://memuralimilanlari.com/ilan/sermaye-piyasasi-kurulu-yurt-disina-gonderilecek-personel-duyurusu-2027 (`ilanlar/2026-12/memuralimilanlari-pc-99bbbd7994ab8873.md`)
 - 2027-12-11 · - · kamu · Erasmus+ Öğrenci Staj Hareketliliği Ek Başvuru İlanı (2025 Kmü Projesi) · ocr:iyi · https://kmu.edu.tr/erasmus/duyuru/49835/erasmus+-ogrenci-staj-hareketliligi-ek-basvuru-ilani-(2025-kmu-projesi)/tr (`ilanlar/2026-11/uni-kmu.edu.tr-78c71e425c991578.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1325)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1328)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · Merkez Bankası 9 Bilişim Uzman Yardımcısı alacak · https://ilan.memurlar.net/ilan/86490/ (`ilanlar/2026-11/memurlar-86490.md`)
@@ -2730,3 +2730,6 @@ sana göre. · https://memuralimilanlari.com/indir?k=site-yan (`ilanlar/2026-12/
 - 2026-12-03 · İzmir · kamu · Düzeltme İlanı (İzmir İli Bergama Belediye Başkanlığı) · https://www.ilan.gov.tr/ilan/2312484/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-duzeltme-ilani-izmir-ili-bergama-belediye-baskanligi- (`ilanlar/2026-12/ilangovtr-pc-d0d83f1c4003d995.md`)
 - 2026-12-03 · Kırşehir · kamu · Kırşehir İli Mucur Belediye Başkanlığından Memur Alım İlanı · https://www.ilan.gov.tr/ilan/2312483/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kirsehir%C2%A0ili%C2%A0mucur%C2%A0belediye%C2%A0baskanligindan-memur-alim-ilani (`ilanlar/2026-12/ilangovtr-pc-ee53b0bf36383d34.md`)
 - 2026-12-03 · İstanbul · kamu · İstanbul Havalimanı Avrupa’nın Zirvesinde! Ekim Ayında 7,52 Milyon Yolcuya Hizmet Verdi · https://kariyerbankasi.net/istanbul-havalimani-avrupa-nin-zirvesinde-ekim-ayinda-7-52-milyon-yolcuya-hizmet-verdi/ (`ilanlar/2026-12/kariyerbankasi-e7be67ac43e1343b.md`)
+- 2026-12-04 · Giresun · akademik · Önemli 04.12.2026 Tarihli Öğretim Üyesi Alım İlanı · https://pdb.giresun.edu.tr/tr/news-detail/-04-12-2026-tarihli-ogretim-uyesi-alim-ilani/10743 (`ilanlar/2026-12/uni-giresun.edu.tr-36e217ccf512b181.md`)
+- 2026-12-04 · Trabzon · akademik · 04 Aralık 04.12.2026 Tarihli Öğretim Üyesi Alım İlanı Personel Daire Başkanlığı · https://www.ktu.edu.tr/personel/duyuru/04122026-tarihli-ogretim-uyesi-alim-ilani (`ilanlar/2026-12/uni-ktu.edu.tr-ba72fb0b3deff4d6.md`)
+- 2026-12-04 · Trabzon · akademik · 04 Aralık 04.12.2026 Tarihli Öğretim Üyesi Alım İlanı Personel Daire Başkanlığı · https://ktu.edu.tr/personel/duyuru/04122026-tarihli-ogretim-uyesi-alim-ilani (`ilanlar/2026-12/uni-ktu.edu.tr-6d0ab0e5f47917d9.md`)
