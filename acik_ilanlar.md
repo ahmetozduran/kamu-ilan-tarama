@@ -712,7 +712,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-09 · Erzurum · isci · Erzurum Oltu Belediyesi 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87141/ (`ilanlar/2026-12/memurlar-87141.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 
-## Son başvurusu geçmemiş (744)
+## Son başvurusu geçmemiş (748)
 
 - 2026-12-04 · Ankara · kamu · Ankara Büyükşehir Belediyesi 5 Müfettiş Yardımcısı Alacak · ocr:iyi · https://ilan.memurlar.net/ilan/86712/ (`ilanlar/2026-11/memurlar-86712.md`)
 - 2026-12-04 · Ordu · kamu · Karabağlar Belediyesi 2 sözleşmeli personel alacak · ocr:orta · https://ilan.memurlar.net/ilan/86741/ (`ilanlar/2026-11/memurlar-86741.md`) · GÜNCELLENDİ
@@ -1364,6 +1364,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-18 · Giresun · akademik · Giresun Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı · ocr:- · https://www.ilan.gov.tr/ilan/2314178/kamu-akademik-personel-akademik-personel-alimlari-giresun%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani (`ilanlar/2026-12/ilangovtr-pc-b4e8601e4d33d03b.md`)
 - 2026-12-18 · - · kamu · EMNİYET GENEL MÜDÜRLÜĞÜ 1 SÖZLEŞMELİ PİLOT ALACAK 14 Aralık - 18 Aralık · ocr:- · https://kamuilan.sbb.gov.tr/#9272DA3E5C34320B (`ilanlar/2026-12/kamuilan-sbb-pc-ae07c715329569e6.md`)
 - 2026-12-18 · - · kamu · EMNİYET GENEL MÜDÜRLÜĞÜ 1 SÖZLEŞMELİ PİLOT ALACAK ( 14 Aralık - 18 Aralık) · ocr:- · https://kamuilan.sbb.gov.tr/#79FC17D393CBC231 (`ilanlar/2026-12/kamuilan-sbb-pc-93b2343a24ad78e7.md`)
+- 2026-12-18 · - · kamu · Emniyet Genel Müdürlüğü 1 Ucak Pilotu Alacak · ocr:- · https://ilan.memurlar.net/ilan/87172/ (`ilanlar/2026-12/memurlar-87172.md`)
 - 2026-12-21 · Ordu · kamu · Savunma Sanayii Başkanlığı 26 sözleşmeli personel alacak · ocr:orta · https://ilan.memurlar.net/ilan/86963/ (`ilanlar/2026-11/memurlar-86963.md`)
 - 2026-12-21 · - · kamu · Rekabet Kurumu 55 Memur Alımı Yapacak · ocr:- · https://kariyerbankasi.net/rekabet-kurumu-55-memur-alimi-yapacak/ (`ilanlar/2026-11/kariyerbankasi-1a80387fca6a5198.md`)
 - 2026-12-21 · - · kamu · Rekabet Kurumu 55 Rekabet Uzman Yardımcısı Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/rekabet-kurumu-55-rekabet-uzman-yardimcisi-alimi-2026 (`ilanlar/2026-11/memuralimilanlari-5da6897b4d94af13.md`)
@@ -1410,6 +1411,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-25 · - · kamu · YURTDIŞI TÜRKLER VE AKRABA TOPLULUKLAR BAŞKANLIĞI 11 SÖZLEŞMELİ ALAN UZMANI ALACAK ( 2 Aralık - 25 Aralık) · ocr:- · https://kamuilan.sbb.gov.tr/#C9E71FAC0CA30C91 (`ilanlar/2026-12/kamuilan-sbb-pc-d14fa52d1cf659f4.md`)
 - 2026-12-25 · - · kamu · YTB 11 Alan Uzmanı Alımı 2026 · ocr:- · https://memuralimilanlari.com/ilan/ytb-11-alan-uzmani-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-pc-294f5084877eee6a.md`)
 - 2026-12-25 · İstanbul · kamu · İstanbul Üni.-Cerrahpaşa 59 Sözleşmeli Personel Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/istanbul-uni-cerrahpasa-59-sozlesmeli-personel-alimi (`ilanlar/2026-12/memurjet-ebde87572ccd5cd3.md`) · GÜNCELLENDİ
+- 2026-12-25 · İstanbul · kamu · İstanbul Üniversitesi-Cerrahpaşa 59 sözleşmeli personel alacak · ocr:orta · https://ilan.memurlar.net/ilan/87171/ (`ilanlar/2026-12/memurlar-87171.md`) · GÜNCELLENDİ
 - 2026-12-28 · İstanbul · kamu · İSKİ 5 Memur(Müfettiş Yardımıcısı) Alacak: Başvuru Şartları ve Sınav Tarihleri Açıklandı · ocr:- · https://kariyerbankasi.net/iski-5-memur-mufettis-yardimicisi-alacak-basvuru-sartlari-ve-sinav-tarihleri-aciklandi/ (`ilanlar/2026-11/kariyerbankasi-e79f6aca13b5a72b.md`)
 - 2026-12-28 · Ordu · kamu · İSKİ 5 Müfettiş Yardımcısı Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/iski-5-mufettis-yardimcisi-alimi-2026 (`ilanlar/2026-11/memuralimilanlari-cc3654ce3d5acb81.md`)
 - 2026-12-28 · İstanbul · kamu · İSTANBUL SU VE KANALİZASYON İDARESİ GENEL MÜDÜRLÜĞÜ 5 MÜFETTİŞ YARDIMCISI ALACAK ( 21 Aralık - 28 Aralık) · ocr:- · https://kamuilan.sbb.gov.tr/#6E0F5CBDD173EDA0 (`ilanlar/2026-12/kamuilan-sbb-pc-caedc555c6bbf6da.md`)
@@ -1447,12 +1449,14 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-01-13 · İstanbul · kamu · Zeytinburnu Belediye Başkanlığı 30 Zabıta Memuru Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/zeytinburnu-belediye-baskanligi-30-zabita-memuru-alimi (`ilanlar/2026-12/memurjet-7a1cc03a533a0a0f.md`)
 - 2027-01-13 · Ordu · kamu · Zeytinburnu Belediyesi 30 Memur Alımı Duyurusu Yayımlandı · ocr:- · https://kariyerbankasi.net/zeytinburnu-belediyesi-30-memur-alimi-duyurusu-yayimlandi/ (`ilanlar/2026-12/kariyerbankasi-393da1b47c9ffd5d.md`)
 - 2027-01-13 · - · kamu · ZEYTİNBURNU BELEDİYE BAŞKANLIĞI 30 ZABITA MEMURU ALACAK ( 11 Ocak - 13 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#F285A506F77A3FD8 (`ilanlar/2026-12/kamuilan-sbb-pc-a33e46811aa8d7db.md`)
+- 2027-01-13 · İstanbul · kamu · İstanbul Zeytinburnu Belediyesi 30 Zabıta Memuru Alacak · ocr:orta · https://ilan.memurlar.net/ilan/87174/ (`ilanlar/2026-12/memurlar-87174.md`)
 - 2027-01-14 · Çankırı · kamu · Kuzey Anadolu Kalkınma Ajansı 4 Personel Alacak · ocr:iyi · https://ilan.memurlar.net/ilan/87159/ (`ilanlar/2026-12/memurlar-87159.md`)
 - 2027-01-20 · Ankara · kamu · Gelir İdaresi 40 Devlet Gelir Uzman Yardımcısı Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/gelir-idaresi-40-devlet-gelir-uzman-yardimcisi-alimi (`ilanlar/2026-11/memurjet-e226da1a162df404.md`)
 - 2027-01-20 · - · kamu · GELİR İDARESİ BAŞKANLIĞI 40 DEVLET GELİR UZMAN YARDIMCISI ALACAK 13 Ocak - 20 Ocak · ocr:- · https://kamuilan.sbb.gov.tr/#B4CD48B6A77C7FE8 (`ilanlar/2026-12/kamuilan-sbb-pc-8e00e67141053805.md`)
 - 2027-01-20 · - · kamu · MUCUR BELEDİYE BAŞKANLIĞI 1 MEMUR ALACAK ( 18 Ocak - 20 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#3DE9D7C62A6DAB2D (`ilanlar/2026-12/kamuilan-sbb-pc-f2ae865e46d92eb5.md`)
 - 2027-01-20 · - · kamu · GELİR İDARESİ BAŞKANLIĞI 40 DEVLET GELİR UZMAN YARDIMCISI ALACAK ( 13 Ocak - 20 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#AC2E006893BEA77B (`ilanlar/2026-12/kamuilan-sbb-pc-6614ad10af5d3394.md`)
 - 2027-01-22 · - · kamu · Erasmus+ KA171 (ICM) Programla İlişkili Olmayan Üçüncü Ülkeler ile Doktora Öğrenim Hareketliliği 2026 Projesi İlanı · ocr:dusuk · https://gsu.edu.tr/tr/guncel/duyuru/erasmus-ka171-icm-programla-iliskili-olmayan-ucuncu-ulkeler-ile-doktora-ogrenim-hareketliligi-2026/75786970 (`ilanlar/2026-11/uni-gsu.edu.tr-b0071bacf6434b3d.md`)
+- 2027-01-27 · Ordu · kamu · Safranbolu Belediyesi 1 Sözleşmeli Alacak · ocr:orta · https://ilan.memurlar.net/ilan/87173/ (`ilanlar/2026-12/memurlar-87173.md`)
 - 2027-02-03 · - · kamu · Gelir İdaresi Başkanlığı 40 Uzman Yardımcısı Alacak · ocr:iyi · https://ilan.memurlar.net/ilan/87127/ (`ilanlar/2026-12/memurlar-87127.md`) · GÜNCELLENDİ
 - 2027-05-14 · - · kamu · Sermaye Piyasası Kurulu Yurt Dışına Gönderilecek Personel Duyurusu 2027 · ocr:- · https://memuralimilanlari.com/ilan/sermaye-piyasasi-kurulu-yurt-disina-gonderilecek-personel-duyurusu-2027 (`ilanlar/2026-11/memuralimilanlari-99bbbd7994ab8873.md`)
 - 2027-05-14 · - · kamu · SERMAYE PİYASASI KURULU BAŞKANLIĞI - YETİŞTİRİLMEK AMACIYLA 2027 YILINDA YURT DIŞINA GÖNDERİLECEK SPK PERSONELİ DUYURUSU · ocr:- · https://kariyerkapisi.gov.tr/isealim (`ilanlar/2026-12/kariyerkapisi-pc-9d784f37-317c-4daf-82c0-bbc483288d9f.md`)
