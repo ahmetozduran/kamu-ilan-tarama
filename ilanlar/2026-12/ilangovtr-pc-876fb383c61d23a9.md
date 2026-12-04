@@ -1,0 +1,119 @@
+# Alanya Üniversitesi Öğretim Üyesi Alım İlanı
+
+- kaynak: ilangovtr-pc
+- adres: https://www.ilan.gov.tr/ilan/2314203/kamu-akademik-personel-akademik-personel-alimlari-alanya-universitesi-ogretim-uyesi-alim-ilani
+- alındı: 2026-12-04T20:14:03+00:00
+- bilgisayardan: 2026-12-04T22:00:37
+- liste: https://www.ilan.gov.tr/ilan/tum-ilanlar/personel-alimi?ats=5
+- tur: akademik
+- son_basvuru: 18.12.2026
+- son_basvuru_iso: 2026-12-18
+
+## Metin
+
+Yardım
+Ana Sayfa
+Tüm İlanlar
+Kamu-Akademik Personel
+Akademik Personel Alımları
+Öğretim Üyesi Alımları (Prof., Doç., Dr. Öğretim Üyesi)
+Alanya Üniversitesi Öğretim Üyesi Alım İlanı
+İlan Metni | Tam Ekran
+Alanya Üniversitesi Rektörlüğünden
+ÖĞRETİM ÜYESİ ALIM İLANI
+Üniversitemizin aşağıda belirtilen birimlerine, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği çerçevesinde Öğretim Elemanı istihdam edilecektir.
+Öğretim Üyesi Kadrosuna Müracaat Edecek Adaylardan İstenen Evraklar
+1. 657 sayılı Devlet Memurları Kanununun 48. maddesinde belirtilen şartları taşımaları,
+2. Başvurulan kadroyu ve iletişim bilgilerini belirten başvuru dilekçesi ( https://hr.alanyauniversity.edu.tr/tr/akademik-personel adresinde mevcut),
+3. Profesör kadrosuna başvuracak adayların dilekçeleri ekinde YÖK formatlı özgeçmiş, kimlik fotokopisi, 2 adet fotoğraf, adli sicil kaydı, noterden tasdikli veya e-Devletten barkodlu alınan lisans, yüksek lisans, doktora belgesi (Yabancı ülkelerden alınmış olan diplomaların denklik belgesi), Doçentlik Belgesi, yayın listesi, bilimsel çalışma ve yayınları kapsayan dijital ortamda ve basılı 1 takım dosya,
+4. Doçent kadrosuna başvuracak adayların dilekçeleri ekinde YÖK formatlı özgeçmiş, kimlik fotokopisi, 2 adet fotoğraf, adli sicil kaydı, noterden tasdikli veya e-Devletten barkodlu alınan lisans, yüksek lisans, doktora belgesi (Yabancı ülkelerden alınmış olan diplomaların denklik belgesi), Doçentlik Belgesi, yayın listesi, bilimsel çalışma ve yayınları kapsayan dijital ortamda ve basılı 1 takım dosya,
+5. Doktor Öğretim Üyesi kadrosuna başvuracak adayların dilekçeleri ekinde YÖK formatlı özgeçmiş, kimlik fotokopisi, 2 adet fotoğraf, adli sicil kaydı, noterden tasdikli veya e-Devletten barkodlu alınan lisans, yüksek lisans, doktora belgesi (Yabancı ülkelerden alınmış olan diplomaların denklik belgesi), yayın listesi, bilimsel çalışma ve yayınları kapsayan dijital ortamda ve basılı 1 takım dosya,
+6. Eğitim dili İngilizce olan bölümlerimiz için Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik’in 8. maddesinin 7. fıkrasında yer alan yabancı dil ile ilgili şartları sağlamak,
+7. Üniversitemiz https://hr.alanyauniversity.edu.tr/tr/akademik-personel sayfasında yayımlanan değerlendirme ölçütleri formunun aday tarafından doldurulmuş ve imzalanmış hali ile birlikte ilgili akademik birime başvuru yapmaları gerekmektedir.
+Duyuru Başlama Tarihi : 04.12.2026
+Son Başvuru Tarihi : 18.12.2026
+Not: İdare gerekli gördüğü takdirde ilanın her aşamasında iptal ve/veya değişiklik yapma yetkisine sahiptir.
+Başvuru Şekli: Şahsen veya posta yolu ile
+Başvuru Adresi: Cikcilli Mah. Saraybeleni Cad. No: 7 Alanya Üniversitesi Alanya/ Antalya 07400
+Fakülte
+Bölüm
+Kadro Sayısı
+Ünvan
+İlan Şartları
+İktisadi İdari ve Sosyal Bilimler Fakültesi
+Yönetim Bilişim Sistemleri (İngilizce)
+1
+Profesör
+Endüstri Mühendisliği alanında lisans mezunu olmak. Kentleşme ve Çevre Sorunları alanında Doçentlik unvanına sahip olmak.
+Üniversitelerde en az 10 yıl çalışma deneyimine sahip olmak.
+İktisadi İdari ve Sosyal Bilimler
+Fakültesi
+İşletme
+1
+Profesör
+İşletme veya iktisat alanında doçentlik unvanını almış olmak.
+Sağlık Bilimleri
+Fakültesi
+Ebelik
+1
+Profesör
+Kadın hastalıkları ve doğum alanında doçentlik unvanına sahip olmak.
+Mühendislik ve Doğa Bilimleri Fakültesi
+Endüstriyel Tasarım
+1
+Doçent
+Mimarlık alanında Doçentlik unvanına sahip olmak. Üniversitelerde en az 5 yıl çalışma deneyimine sahip olmak. SSCI kapsamında taranan dergilerde yayınlanmış en az 5 bilimsel yayına sahip olmak.
+İktisadi İdari ve Sosyal Bilimler Fakültesi
+Yönetim Bilişim Sistemleri (İngilizce)
+1
+Doçent
+Doçentliğini İnşaat Mühendisliği alanında almış olmak. YDS’den en az 85 puan almak veya Yükseköğretim Kurulu Başkanlığı tarafından eşdeğerliği kabul edilen bir yabancı dil sınavından bu puana denk bir İngilizce puanına sahip olmak. SCI-Expanded kapsamında taranan dergilerde yayınlanmış en az 5 bilimsel yayına sahip olmak.
+İktisadi İdari ve Sosyal Bilimler Fakültesi
+İşletme
+1
+Doçent
+İşletme alanında doktora derecesine sahip olmak. Yönetim Bilişim Sistemleri alanında doçentlik ünvanına sahip olmak. SSCI
+kapsamında taranan dergilerde yayınlanmış en az 5 bilimsel yayına sahip olmak.
+İktisadi İdari ve Sosyal Bilimler Fakültesi
+Uluslararası Ticaret ve Lojistik (İngilizce)
+1
+Doktor Öğretim Üyesi
+İşletme Lisans, Yüksek Lisans ve Doktora derecesine sahip olmak. Üniversitelerde en az 5 yıl çalışma deneyimine sahip olmak. YDS’den en az 90 puan almak veya Yükseköğretim Kurulu Başkanlığı tarafından eşdeğerliği kabul edilen bir yabancı dil sınavından bu puana denk bir İngilizce puanına sahip olmak. Tr dizin kapsamında taranan dergilerde yayınlanmış en az 4 bilimsel yayına sahip olmak. Endüstri 5.0 alanında bilimsel çalışması olmak.
+Mühendislik ve Doğa Bilimleri
+Fakültesi
+Endüstriyel Tasarım
+1
+Doktor Öğretim Üyesi
+Endüstriyel Tasarım, Endüstri Ürünleri Tasarımı veya Grafik Tasarımı alanlarının birinde Sanatta yeterlik veya doktora derecesine
+sahip olmak.
+Sanat ve Tasarım Fakültesi
+Gastronomi ve Mutfak Sanatları (İngilizce)
+1
+Doktor Öğretim Üyesi
+Gıda Mühendisliği bölümünden Lisans ve Yüksek Lisans mezunu olmak. Gastronomi ve Mutfak Sanatları bölümünde Doktora
+derecesine sahip olmak. Üniversitelerde en az 5 yıl çalışma deneyimine sahip olmak. YDS’den en az 90 puan almak veya Yükseköğretim Kurulu Başkanlığı tarafından eşdeğerliği kabul edilen bir yabancı dil sınavından bu puana denk bir İngilizce puanına sahip olmak. Tr dizin
+kapsamında taranan dergilerde yayınlanmış en az 5 bilimsel yayına sahip olmak.
+Mühendislik ve Doğa Bilimleri
+Fakültesi
+Bilgisayar Mühendisliği (İngilizce)
+1
+Doktor Öğretim Üyesi
+Bilgisayar Mühendisliği alanında Doktora mezunu olmak.
+12475/1-1
+İlan Bilgileri
+İlan Sahibi
+T.C. ALANYA ÜNİVERSİTESİ REKTÖRLÜĞÜ
+İlan Numarası
+YOK853773
+Şehir
+ANTALYA
+İlan Türü
+PERSONEL ALIMI
+Resmî Gazete Yayım Tarihi
+04.12.2026
+Paylaş :
+Yazdır
+Hoşgeldiniz!
+İlan.gov.tr'ye hoş geldiniz! Resmi İlan Portalı
+Kapat
+-->
