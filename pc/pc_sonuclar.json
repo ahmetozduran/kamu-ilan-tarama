@@ -1,185 +1,48 @@
 {
-    "zaman":  "2026-12-03T22:07:57",
+    "zaman":  "2026-12-04T08:22:19",
     "surum":  3,
     "edge":  true,
-    "acilan_sayfa":  106,
+    "acilan_sayfa":  32,
     "kapatma":  "",
-    "sure_dk":  7.9,
+    "sure_dk":  3.9,
     "ic_sinir_dk":  30,
     "gorev_siniri":  "PT45M",
     "gorevler":  {
-                     "ilangovtr":  "açıldı: 18 yeni bağlantı, 18 sayfa alındı",
-                     "ilangovtr-matematik":  "açıldı: 4 yeni bağlantı, 4 sayfa alındı",
-                     "ilangovtr-ogretim-gorevlisi":  "açıldı: 8 yeni bağlantı, 8 sayfa alındı",
-                     "ilangovtr-ogretmen":  "açıldı: 3 yeni bağlantı, 3 sayfa alındı",
+                     "ilangovtr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "ilangovtr-matematik":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "ilangovtr-ogretim-gorevlisi":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "ilangovtr-ogretmen":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "odu-pdb":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "odu-fatsa-myo":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "odu-unye-myo":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "odu-ana":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "kamuilan-sbb":  "açıldı: 9 yeni bağlantı, 9 sayfa alındı",
-                     "memuralimilanlari":  "açıldı: 15 yeni bağlantı, 14 sayfa alındı",
                      "yerel:mem:ulubey.meb.gov.tr":  "robots.txt izin vermiyor",
                      "uni:odu.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "yerel:ozelidare:giresunozelidare.gov.tr":  "robots.txt izin vermiyor",
                      "yerel:belediye:espiye.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "yerel:belediye:vezirkopru.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "yerel:belediye:arakli.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "yerel:belediye:suluova.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "yerel:belediye:tokat.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "yerel:ozelidare:tokatozelidare.gov.tr":  "robots.txt izin vermiyor",
-                     "yerel:belediye:boyabat.bel.tr":  "robots.txt izin vermiyor",
+                     "yerel:belediye:cayeli.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "yerel:belediye:sivas.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "yerel:ozelidare:sivasozelidare.gov.tr":  "robots.txt izin vermiyor",
                      "yerel:belediye:corum.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "uni:samsun.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "yerel:ozelidare:duzceozelidare.gov.tr":  "robots.txt izin vermiyor",
-                     "yerel:belediye:elazig.bel.tr":  "robots.txt izin vermiyor",
-                     "yerel:ozelidare:elazigozelidare.gov.tr":  "robots.txt izin vermiyor",
-                     "yerel:ozelidare:erzincanozelidare.gov.tr":  "robots.txt izin vermiyor",
-                     "yerel:belediye:eskisehir.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "yerel:belediye:hakkari.bel.tr":  "robots.txt izin vermiyor",
-                     "yerel:mem:kahramanmaras.meb.gov.tr":  "robots.txt izin vermiyor",
-                     "uni:sanko.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "uni:sau.edu.tr":  "robots.txt izin vermiyor",
-                     "uni:selcuk.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "uni:tau.edu.tr":  "açıldı: 39 yeni bağlantı, 1 sayfa alındı",
-                     "uni:thk.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "uni:yasar.edu.tr":  "robots.txt izin vermiyor",
-                     "uni:ybu.edu.tr":  "robots.txt izin vermiyor",
-                     "uni:yeditepe.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "uni:yuksekihtisasuniversitesi.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "uni:zonguldak.edu.tr":  "robots.txt izin vermiyor",
-                     "uni:afsu.edu.tr":  "açıldı: 1 yeni bağlantı, 0 sayfa alındı",
-                     "uni:ahap.edu.tr":  "robots.txt izin vermiyor",
-                     "uni:alanyaaku.edu.tr":  "robots.txt izin vermiyor"
+                     "yerel:ozelidare:agriozelidare.gov.tr":  "robots.txt izin vermiyor",
+                     "yerel:belediye:aydin.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "yerel:belediye:bitlis.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "yerel:ozelidare:boluozelidare.gov.tr":  "robots.txt izin vermiyor",
+                     "yerel:ozelidare:burdurozelidare.gov.tr":  "robots.txt izin vermiyor",
+                     "uni:artvin.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "uni:inonu.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "uni:istanbulticaret.edu.tr":  "robots.txt izin vermiyor",
+                     "uni:iszu.edu.tr":  "robots.txt izin vermiyor",
+                     "uni:kemerburgaz.edu.tr":  "robots.txt izin vermiyor",
+                     "uni:kirklareli.edu.tr":  "robots.txt izin vermiyor",
+                     "uni:konya.edu.tr":  "robots.txt izin vermiyor",
+                     "uni:kou.edu.tr":  "robots.txt izin vermiyor"
                  },
     "kayitlar":  [
-                     {
-                         "anahtar":  "kamuilan-sbb",
-                         "url":  "https://kamuilan.sbb.gov.tr/#85694C38BC319F22",
-                         "liste":  "https://kamuilan.sbb.gov.tr/",
-                         "baslik":  "ORDU ÜNİVERSİTESİ 33 ÖĞRETİM ÜYESİ ALACAK ( 30 Kasım - 14 Aralık)",
-                         "baglanti_yazisi":  "ORDU ÜNİVERSİTESİ 33 ÖĞRETİM ÜYESİ ALACAK ( 30 Kasım - 14 Aralık)",
-                         "metin":  "ORDU ÜNİVERSİTESİ 33 ÖĞRETİM ÜYESİ ALACAK ( 30 Kasım - 14 Aralık)",
-                         "zaman":  "2026-12-01T17:33:34",
-                         "ek":  {
-
-                                },
-                         "yalniz_liste":  true,
-                         "kaynak_url":  "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Z1H8qWfGbo5jZTlGpG4Xl2Q0EOws0652ZgRis2gWhg8mIhTy5Axibg6GmgBUZKKXQnWG1p8aPEQvVXvTYg1swt2H%2fuN9cUNaujwzn8s0J3WSsJcmsNgwtlBFopHz%2bRxp"
-                     },
-                     {
-                         "anahtar":  "kamuilan-sbb",
-                         "url":  "https://kamuilan.sbb.gov.tr/#B00475735BBB20CC",
-                         "liste":  "https://kamuilan.sbb.gov.tr/",
-                         "baslik":  "BURDUR MEHMET AKİF ERSOY ÜNİVERSİTESİ 25 ÖĞRETİM ELEMANI ALACAK ( 30 Kasım - 14 Aralık)",
-                         "baglanti_yazisi":  "BURDUR MEHMET AKİF ERSOY ÜNİVERSİTESİ 25 ÖĞRETİM ELEMANI ALACAK ( 30 Kasım - 14 Aralık)",
-                         "metin":  "BURDUR MEHMET AKİF ERSOY ÜNİVERSİTESİ 25 ÖĞRETİM ELEMANI ALACAK ( 30 Kasım - 14 Aralık)",
-                         "zaman":  "2026-12-01T17:33:34",
-                         "ek":  {
-
-                                },
-                         "yalniz_liste":  true,
-                         "kaynak_url":  "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=z1DkI40Kw15bacvmCjT9pVKvURbobk2qjSyH7upup025Epkv7t%2bX73uiCaJykW3b4sWLmR%2bY6AQzcSt5cTJ1YyjKtdEfB8Llj6pOAY3as27IEEZJhYViyVFrowJqxmEx"
-                     },
-                     {
-                         "anahtar":  "kamuilan-sbb",
-                         "url":  "https://kamuilan.sbb.gov.tr/#832D6FE74F353B59",
-                         "liste":  "https://kamuilan.sbb.gov.tr/",
-                         "baslik":  "ORDU ÜNİVERSİTESİ 2 ÖĞRETİM ELEMANI ALACAK ( 30 Kasım - 14 Aralık)",
-                         "baglanti_yazisi":  "ORDU ÜNİVERSİTESİ 2 ÖĞRETİM ELEMANI ALACAK ( 30 Kasım - 14 Aralık)",
-                         "metin":  "ORDU ÜNİVERSİTESİ 2 ÖĞRETİM ELEMANI ALACAK ( 30 Kasım - 14 Aralık)",
-                         "zaman":  "2026-12-01T17:33:34",
-                         "ek":  {
-
-                                },
-                         "yalniz_liste":  true,
-                         "kaynak_url":  "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=LCIJip96xwRenk4%2fcJDzZCJ8G2xNq5U038jprIvmbzl9mKnTEO%2bvUE4gPQvM5LNqNAHKJMisKrX3UNhtSE4Cu3ZfmPFlg%2fv%2bCHlk4lBOUJlI7yjE4ZBmemOKEi0i0kRD"
-                     },
-                     {
-                         "anahtar":  "kamuilan-sbb",
-                         "url":  "https://kamuilan.sbb.gov.tr/#C58D6735AF21EE81",
-                         "liste":  "https://kamuilan.sbb.gov.tr/",
-                         "baslik":  "KÜTAHYA DUMLUPINAR ÜNİVERSİTESİ 2 ÖĞRETİM ELEMANI ALACAK ( 30 Kasım - 14 Aralık)",
-                         "baglanti_yazisi":  "KÜTAHYA DUMLUPINAR ÜNİVERSİTESİ 2 ÖĞRETİM ELEMANI ALACAK ( 30 Kasım - 14 Aralık)",
-                         "metin":  "KÜTAHYA DUMLUPINAR ÜNİVERSİTESİ 2 ÖĞRETİM ELEMANI ALACAK ( 30 Kasım - 14 Aralık)",
-                         "zaman":  "2026-12-01T17:33:34",
-                         "ek":  {
-
-                                },
-                         "yalniz_liste":  true,
-                         "kaynak_url":  "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Wi3ty7wYE%2bKWwqGu9CrixyH1xYZdTLtDivaQDKGidQ7pNoRy8cdmiObXxXcWvMeqJV3vLOO00ZTVTJHZ6eQzwgAzVpjsu%2fX7uJah5tlGnMd07561bhZXYWG3O8yEXv8D"
-                     },
-                     {
-                         "anahtar":  "kamuilan-sbb",
-                         "url":  "https://kamuilan.sbb.gov.tr/#A24D7850B35CC360",
-                         "liste":  "https://kamuilan.sbb.gov.tr/",
-                         "baslik":  "BARTIN ÜNİVERSİTESİ 4 ÖĞRETİM ELEMANI ALACAK ( 30 Kasım - 14 Aralık)",
-                         "baglanti_yazisi":  "BARTIN ÜNİVERSİTESİ 4 ÖĞRETİM ELEMANI ALACAK ( 30 Kasım - 14 Aralık)",
-                         "metin":  "BARTIN ÜNİVERSİTESİ 4 ÖĞRETİM ELEMANI ALACAK ( 30 Kasım - 14 Aralık)",
-                         "zaman":  "2026-12-01T17:33:34",
-                         "ek":  {
-
-                                },
-                         "yalniz_liste":  true,
-                         "kaynak_url":  "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=sFkEUewkmI2FQv3Q5V%2fG4QnWEnPz97YikHEX%2fYN0JAe8XJpbxpl%2bK8QE%2fejcjTVlo0Wx2hw4CUKRGR2dq%2b2tX0w0aKJ6ApfnmGcmtG2PMf13GF7EdF21dR4JlWwY%2b6VC"
-                     },
-                     {
-                         "anahtar":  "kamuilan-sbb",
-                         "url":  "https://kamuilan.sbb.gov.tr/#C22C709DE191C3D1",
-                         "liste":  "https://kamuilan.sbb.gov.tr/",
-                         "baslik":  "KÜTAHYA SAĞLIK BİLİMLERİ ÜNİVERSİTESİ 1 ÖĞRETİM ELEMANI ALACAK ( 30 Kasım - 14 Aralık)",
-                         "baglanti_yazisi":  "KÜTAHYA SAĞLIK BİLİMLERİ ÜNİVERSİTESİ 1 ÖĞRETİM ELEMANI ALACAK ( 30 Kasım - 14 Aralık)",
-                         "metin":  "KÜTAHYA SAĞLIK BİLİMLERİ ÜNİVERSİTESİ 1 ÖĞRETİM ELEMANI ALACAK ( 30 Kasım - 14 Aralık)",
-                         "zaman":  "2026-12-01T17:33:34",
-                         "ek":  {
-
-                                },
-                         "yalniz_liste":  true,
-                         "kaynak_url":  "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=9bRHBgwrw%2fAULN0QG0lfu%2fLHIJu7Q2Jau8VN67EIycORujSCKs8AkNMkV01%2br%2btz6t2CMlJwoi0rB%2bHnyggIc4PT%2fcrls%2buKW3W4%2f288Bjfv34Xx0atPXkIc19EeUXQV"
-                     },
-                     {
-                         "anahtar":  "kamuilan-sbb",
-                         "url":  "https://kamuilan.sbb.gov.tr/#DB0DB41C50C69539",
-                         "liste":  "https://kamuilan.sbb.gov.tr/",
-                         "baslik":  "İSTANBUL TEKNİK ÜNİVERSİTESİ 45 ÖĞRETİM ÜYESİ ALACAK ( 29 Kasım - 13 Aralık)",
-                         "baglanti_yazisi":  "İSTANBUL TEKNİK ÜNİVERSİTESİ 45 ÖĞRETİM ÜYESİ ALACAK ( 29 Kasım - 13 Aralık)",
-                         "metin":  "İSTANBUL TEKNİK ÜNİVERSİTESİ 45 ÖĞRETİM ÜYESİ ALACAK ( 29 Kasım - 13 Aralık)",
-                         "zaman":  "2026-12-01T17:33:34",
-                         "ek":  {
-
-                                },
-                         "yalniz_liste":  true,
-                         "kaynak_url":  "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=hdNI9%2fUO0wka%2fx1iBB%2fJqF0m%2b00%2bu99PXAvbMnKQJzriZwvI3Z0psQ7HGnvvwy%2fdqlyQRiSk%2bb%2bnyf5RC95pGW2wgTCE6SALtDTZ2OSDTP7Zv%2f81PI2fZWg260QGHffR"
-                     },
-                     {
-                         "anahtar":  "kamuilan-sbb",
-                         "url":  "https://kamuilan.sbb.gov.tr/#CE1FE80DA1EAE487",
-                         "liste":  "https://kamuilan.sbb.gov.tr/",
-                         "baslik":  "HAKİMLER VE SAVCILAR KURULU 8 MEMUR ALACAK ( 14 Aralık - 18 Aralık)",
-                         "baglanti_yazisi":  "HAKİMLER VE SAVCILAR KURULU 8 MEMUR ALACAK ( 14 Aralık - 18 Aralık)",
-                         "metin":  "HAKİMLER VE SAVCILAR KURULU 8 MEMUR ALACAK ( 14 Aralık - 18 Aralık)",
-                         "zaman":  "2026-12-01T17:33:34",
-                         "ek":  {
-
-                                },
-                         "yalniz_liste":  true,
-                         "kaynak_url":  "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=hKnuCtVn%2fztoOhN2H1lo7RrF%2fm474DvFL0OgTrp2mLZkLzE8%2bZClDuKgBshXLVTv59%2f39%2bIfj7pOvFpnubbmpnW1LFXL9LM8JueGUANTAorovwtguXD%2bVBTg7aXJMonn"
-                     },
-                     {
-                         "anahtar":  "kamuilan-sbb",
-                         "url":  "https://kamuilan.sbb.gov.tr/#09F1A9E59F9B54E2",
-                         "liste":  "https://kamuilan.sbb.gov.tr/",
-                         "baslik":  "GAZİANTEP İSLAM BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ 1ADET DOKTOR ÖĞRETİM ÜYESİ İPTAL İLANI ( 28 Kasım - 7 Aralık)",
-                         "baglanti_yazisi":  "GAZİANTEP İSLAM BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ 1ADET DOKTOR ÖĞRETİM ÜYESİ İPTAL İLANI ( 28 Kasım - 7 Aralık)",
-                         "metin":  "GAZİANTEP İSLAM BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ 1ADET DOKTOR ÖĞRETİM ÜYESİ İPTAL İLANI ( 28 Kasım - 7 Aralık)",
-                         "zaman":  "2026-12-01T17:33:34",
-                         "ek":  {
-
-                                },
-                         "yalniz_liste":  true,
-                         "kaynak_url":  "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Jx0V%2b7BUrvMCJUd0%2fT2F1dPUFfgUanD7HUWEdEM8oFZL2cT2wa1u9GNTnm6Nyh8uorM%2bGMPn0ro2GFwMB%2flK%2fKuW%2f2Gvxn9276wnCd8Shdz6zDU5t8x9%2b0TlKWR3W8Nz"
-                     },
                      {
                          "anahtar":  "kamuilan-sbb",
                          "url":  "https://kamuilan.sbb.gov.tr/#FC49EF0D0C70E08C",
@@ -3903,6 +3766,132 @@
                          "ek":  {
 
                                 }
+                     },
+                     {
+                         "anahtar":  "kamuilan-sbb",
+                         "url":  "https://kamuilan.sbb.gov.tr/#252C9DDC463B3979",
+                         "liste":  "https://kamuilan.sbb.gov.tr/",
+                         "baslik":  "SELÇUK ÜNİVERSİTESİ 18 SÖZLEŞMELİ PERSONEL ALACAK 4 Aralık - 21 Aralık",
+                         "baglanti_yazisi":  "SELÇUK ÜNİVERSİTESİ 18 SÖZLEŞMELİ PERSONEL ALACAK 4 Aralık - 21 Aralık",
+                         "metin":  "SELÇUK ÜNİVERSİTESİ 18 SÖZLEŞMELİ PERSONEL ALACAK 4 Aralık - 21 Aralık",
+                         "zaman":  "2026-12-04T08:19:18",
+                         "ek":  {
+
+                                },
+                         "yalniz_liste":  true,
+                         "kaynak_url":  "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=IRryIfAPCTFYz7fcwUKppG5NZLW8dBDv8P1wn%2b0pz4UnNFobYzUihHcD9M9UgU1EfE%2bmUjnc%2bG3DnRUnETH690iinjuggZ48hdNudhhp8RpNAqtMdOGiikrChi9CL1PF"
+                     },
+                     {
+                         "anahtar":  "kamuilan-sbb",
+                         "url":  "https://kamuilan.sbb.gov.tr/#4D38D545ECA0C860",
+                         "liste":  "https://kamuilan.sbb.gov.tr/",
+                         "baslik":  "DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ 406 SÖZLEŞMELİ PERSONEL ALACAK 4 Aralık - 13 Aralık",
+                         "baglanti_yazisi":  "DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ 406 SÖZLEŞMELİ PERSONEL ALACAK 4 Aralık - 13 Aralık",
+                         "metin":  "DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ 406 SÖZLEŞMELİ PERSONEL ALACAK 4 Aralık - 13 Aralık",
+                         "zaman":  "2026-12-04T08:19:18",
+                         "ek":  {
+
+                                },
+                         "yalniz_liste":  true,
+                         "kaynak_url":  "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=8FjY49i6eXHnQrPVQU51fFFjl3JcTI0WpN%2b5XCvUMtaahxnRGrI0WSusM3fozBV411RmtNUc5Oc%2bXt8wKMBdUQOqG66f4P5I9zNzvYg%2bxqhDQrOwv9dCSyuGM4BU6UME"
+                     },
+                     {
+                         "anahtar":  "kamuilan-sbb",
+                         "url":  "https://kamuilan.sbb.gov.tr/#E6C775FD8DE94FA6",
+                         "liste":  "https://kamuilan.sbb.gov.tr/",
+                         "baslik":  "DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ 406 SÖZLEŞMELİ PERSONEL ALACAK ( 4 Aralık - 13 Aralık)",
+                         "baglanti_yazisi":  "DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ 406 SÖZLEŞMELİ PERSONEL ALACAK ( 4 Aralık - 13 Aralık)",
+                         "metin":  "DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ 406 SÖZLEŞMELİ PERSONEL ALACAK ( 4 Aralık - 13 Aralık)",
+                         "zaman":  "2026-12-04T08:19:18",
+                         "ek":  {
+
+                                },
+                         "yalniz_liste":  true,
+                         "kaynak_url":  "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Tq9CjFNrkkI10G5oJvkRt%2f5w3SPDgPs%2fBEUv9hvV5oO1JLgzzeuWBSTZ0xbvS4GTMDdXPJQx9s9KHysk0WDoocWhaxTdx2RR1dN7xnrlm6MKTF%2f2Uu4g7rKbIC6eLr6J"
+                     },
+                     {
+                         "anahtar":  "kamuilan-sbb",
+                         "url":  "https://kamuilan.sbb.gov.tr/#92B8CE0A0F5CEF49",
+                         "liste":  "https://kamuilan.sbb.gov.tr/",
+                         "baslik":  "SELÇUK ÜNİVERSİTESİ 18 SÖZLEŞMELİ PERSONEL ALACAK ( 4 Aralık - 21 Aralık)",
+                         "baglanti_yazisi":  "SELÇUK ÜNİVERSİTESİ 18 SÖZLEŞMELİ PERSONEL ALACAK ( 4 Aralık - 21 Aralık)",
+                         "metin":  "SELÇUK ÜNİVERSİTESİ 18 SÖZLEŞMELİ PERSONEL ALACAK ( 4 Aralık - 21 Aralık)",
+                         "zaman":  "2026-12-04T08:19:18",
+                         "ek":  {
+
+                                },
+                         "yalniz_liste":  true,
+                         "kaynak_url":  "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ptfNFwxRO7A9PDs5FEVDt8h2PwIu72qro6%2bGcNpyyYOL1wFpv8AYotIDqS%2f9LuSYYpF7SmZ52t5vCUMpB8kNMFYtIkCeDxsuepK1aTf2Tmd1OzuXcuQs38ulNArPIKee"
+                     },
+                     {
+                         "anahtar":  "kamuilan-sbb",
+                         "url":  "https://kamuilan.sbb.gov.tr/#EA8BFFFABA938463",
+                         "liste":  "https://kamuilan.sbb.gov.tr/",
+                         "baslik":  "BATMAN ÜNİVERSİTESİ 9 ÖĞRETİM ÜYESİ ALACAK ( 4 Aralık - 18 Aralık)",
+                         "baglanti_yazisi":  "BATMAN ÜNİVERSİTESİ 9 ÖĞRETİM ÜYESİ ALACAK ( 4 Aralık - 18 Aralık)",
+                         "metin":  "BATMAN ÜNİVERSİTESİ 9 ÖĞRETİM ÜYESİ ALACAK ( 4 Aralık - 18 Aralık)",
+                         "zaman":  "2026-12-04T08:19:18",
+                         "ek":  {
+
+                                },
+                         "yalniz_liste":  true,
+                         "kaynak_url":  "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=cs66zw%2bZyWdQ5K5Ggro8naIMSW7le3ORDrSDY%2bhvCjq5m3JfOUwOHEQJuCV5niEZgFEKKNI2o9OEUZEJF7bA2qCFXcDuTYwFx8bxxfzorXCqVB%2b3wC1gVWzIAlTf%2bRNw"
+                     },
+                     {
+                         "anahtar":  "kamuilan-sbb",
+                         "url":  "https://kamuilan.sbb.gov.tr/#22FA44289D6599DE",
+                         "liste":  "https://kamuilan.sbb.gov.tr/",
+                         "baslik":  "GİRESUN ÜNİVERSİTESİ 16 ÖĞRETİM ÜYESİ ALACAK ( 4 Aralık - 18 Aralık)",
+                         "baglanti_yazisi":  "GİRESUN ÜNİVERSİTESİ 16 ÖĞRETİM ÜYESİ ALACAK ( 4 Aralık - 18 Aralık)",
+                         "metin":  "GİRESUN ÜNİVERSİTESİ 16 ÖĞRETİM ÜYESİ ALACAK ( 4 Aralık - 18 Aralık)",
+                         "zaman":  "2026-12-04T08:19:18",
+                         "ek":  {
+
+                                },
+                         "yalniz_liste":  true,
+                         "kaynak_url":  "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=0lLis42P2jFBWGx76AN7B2GOgEagObhKma7dTuN9YhM9csjLSjQIGKjAxQhdoVfVZLvYpMSkdAjR%2b32n01xF5lQBQ39AtZRVuy5KFXCCOcyYsvJ90FpF9oOGyA%2buWoVx"
+                     },
+                     {
+                         "anahtar":  "kamuilan-sbb",
+                         "url":  "https://kamuilan.sbb.gov.tr/#06A5989E6F139A5D",
+                         "liste":  "https://kamuilan.sbb.gov.tr/",
+                         "baslik":  "KARADENİZ TEKNİK ÜNİVERSİTESİ 54 ÖĞRETİM ÜYESİ ALACAK ( 4 Aralık - 18 Aralık)",
+                         "baglanti_yazisi":  "KARADENİZ TEKNİK ÜNİVERSİTESİ 54 ÖĞRETİM ÜYESİ ALACAK ( 4 Aralık - 18 Aralık)",
+                         "metin":  "KARADENİZ TEKNİK ÜNİVERSİTESİ 54 ÖĞRETİM ÜYESİ ALACAK ( 4 Aralık - 18 Aralık)",
+                         "zaman":  "2026-12-04T08:19:18",
+                         "ek":  {
+
+                                },
+                         "yalniz_liste":  true,
+                         "kaynak_url":  "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=JzBv9lDsAx3oIn8Vo0bs0ecX5VuNplqTzRHPd7boyminrqRAReh6bPQOZL%2foJxjESyqx1YTrPoPx8CiG1SVgXnzw5duJE%2fMzXwCb7JS5McBsbM2P2YOVgvfNRbnart2H"
+                     },
+                     {
+                         "anahtar":  "kamuilan-sbb",
+                         "url":  "https://kamuilan.sbb.gov.tr/#035C1A7BB89BB654",
+                         "liste":  "https://kamuilan.sbb.gov.tr/",
+                         "baslik":  "KARAMANOĞLU MEHMETBEY ÜNİVERSİTESİ 3 ÖĞRETİM ÜYESİ ALACAK ( 4 Aralık - 18 Aralık)",
+                         "baglanti_yazisi":  "KARAMANOĞLU MEHMETBEY ÜNİVERSİTESİ 3 ÖĞRETİM ÜYESİ ALACAK ( 4 Aralık - 18 Aralık)",
+                         "metin":  "KARAMANOĞLU MEHMETBEY ÜNİVERSİTESİ 3 ÖĞRETİM ÜYESİ ALACAK ( 4 Aralık - 18 Aralık)",
+                         "zaman":  "2026-12-04T08:19:18",
+                         "ek":  {
+
+                                },
+                         "yalniz_liste":  true,
+                         "kaynak_url":  "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=H7LbzV65jM8C44qTwSYKWgEK6c1jak%2flCqkyjjjc7guNtSM9Fu%2fKFdWIuBEI%2bhTQRJVVEQ5bW6xTmdb8369A%2bqUnDN8etRoDsy2SdSq%2bZzcJv40pzaH6Mb%2bZWco630wR"
+                     },
+                     {
+                         "anahtar":  "kamuilan-sbb",
+                         "url":  "https://kamuilan.sbb.gov.tr/#F346B26D1EADC977",
+                         "liste":  "https://kamuilan.sbb.gov.tr/",
+                         "baslik":  "MERSİN ÜNİVERSİTESİ DÜZELTME İLANI ( 4 Aralık - 17 Aralık)",
+                         "baglanti_yazisi":  "MERSİN ÜNİVERSİTESİ DÜZELTME İLANI ( 4 Aralık - 17 Aralık)",
+                         "metin":  "MERSİN ÜNİVERSİTESİ DÜZELTME İLANI ( 4 Aralık - 17 Aralık)",
+                         "zaman":  "2026-12-04T08:19:18",
+                         "ek":  {
+
+                                },
+                         "yalniz_liste":  true,
+                         "kaynak_url":  "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=E83pfciwPlcFYsf%2fLWgDJ3%2b0%2b7KBRGB1ORtGt31b3nAC0asQZZMf8UBdQoyuWq3vXOgnGP7qLvMXcuLgwmX3ad1bXJq0XZbFRZxFKBIJW3ClMlfvbNoRrluI%2fcOgulZg"
                      }
                  ]
 }
