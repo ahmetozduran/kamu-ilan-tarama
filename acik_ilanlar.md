@@ -158,6 +158,7 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > p2, p3 2 10 mühendisliği, inşaat mühendisliği, işletme mühendisliği, makine mühendisliği, matematik mühendisliği, yazılım mühendisliği b) öğrenci seçme ve yerleştirme merkezi (ösym) tarafı
 - 2026-12-21 · Ordu · kamu · Savunma Sanayii Başkanlığı 26 sözleşmeli personel alacak · https://ilan.memurlar.net/ilan/86963/ (`ilanlar/2026-11/memurlar-86963.md`)
   > * elektronik harp * elektrik ve elektronik mühendisliği * elekttro-optik mühendisliği © matematik mühendisliği ¢ o görüntü işleme teknolojileri e elektrik-elektronik mühendisliği © mekatr
+  kopyalar: kariyerbankasi `ilanlar/2026-12/kariyerbankasi-72723165cd5d4fe5.md`
 - 2026-12-25 · - · kamu · Erasmus+ KA171 (ICM) Programla İlişkili Olmayan Üçüncü Ülkeler ile Personel Ders Verme ve Eğitim Alma Hareketliliği İlanı (2026 Projesi) · https://gsu.edu.tr/tr/guncel/duyuru/erasmus-ka171-icm-programla-iliskili-olmayan-ucuncu-ulkeler-ile-personel-ders-verme-ve-egitim-alma-2026/5021b00d (`ilanlar/2026-11/uni-gsu.edu.tr-152e77156f6094f0.md`)
   > 1 iktisat, işletme, matematik, bilgisayar mühendisliği *ders verm
 - 2027-01-22 · - · kamu · Erasmus+ KA171 (ICM) Programla İlişkili Olmayan Üçüncü Ülkeler ile Doktora Öğrenim Hareketliliği 2026 Projesi İlanı · https://gsu.edu.tr/tr/guncel/duyuru/erasmus-ka171-icm-programla-iliskili-olmayan-ucuncu-ulkeler-ile-doktora-ogrenim-hareketliligi-2026/75786970 (`ilanlar/2026-11/uni-gsu.edu.tr-b0071bacf6434b3d.md`)
@@ -368,6 +369,7 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > aranan diğer genel şartları taşımak. sgk müfettiş yardımcısı alımı özel başvuru şartları en az dört yıllık lisans eğitimi veren ve ilanda belirtilen fakülte veya bölümlerden mezun olmak. 1 ocak 2027 tari
 - 2026-12-21 · Ordu · kamu · Savunma Sanayii Başkanlığı 26 sözleşmeli personel alacak · https://ilan.memurlar.net/ilan/86963/ (`ilanlar/2026-11/memurlar-86963.md`)
   > n genel şartlan taşımak, 2. son başvuru tarihi itibariyle 65 yaşını doldurmamış olmak, 3. en az dört yıllık lisans eğitimi veren ilan metninde yer alan öğrenim bölümlerinden veya bunlara denkliği yükseköğ
+  kopyalar: kariyerbankasi `ilanlar/2026-12/kariyerbankasi-72723165cd5d4fe5.md`
 - 2026-12-21 · - · kamu · Rekabet Kurumu 55 Memur Alımı Yapacak · https://kariyerbankasi.net/rekabet-kurumu-55-memur-alimi-yapacak/ (`ilanlar/2026-11/kariyerbankasi-1a80387fca6a5198.md`)
   > 57 sayılı devlet memurları kanunu’nun 48’inci maddesindeki genel şartları taşımak. ilgili en az dört yıllık lisans programından mezun olmak. başvurulan kadro için kabul edilen 2025 veya 2026 kpss puan tür
 - 2026-12-21 · Ordu · kamu · İçişleri Bakanlığı 60 Kaymakam Adayı Alımı 2026 · https://memuralimilanlari.com/ilan/icisleri-bakanligi-60-kaymakam-adayi-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-097e8ad86b65a76d.md`) · GÜNCELLENDİ 2026-12-04T21:52
@@ -606,7 +608,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-09 · Erzurum · isci · Erzurum Oltu Belediyesi 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87141/ (`ilanlar/2026-12/memurlar-87141.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 
-## Son başvurusu geçmemiş (679)
+## Son başvurusu geçmemiş (680)
 
 - 2026-12-05 · İstanbul · akademik · İstanbul Medeniyet Üniversitesi Öğretim Üyesi Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87048/ (`ilanlar/2026-11/memurlar-87048.md`)
 - 2026-12-05 · Bartın · kamu · BARTIN ÜNİVERSİTESİ REKTÖRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIM İLANI (2026-4) · ocr:- · https://kariyerkapisi.gov.tr/isealim (`ilanlar/2026-11/kariyerkapisi-pc-0dee67ed-656b-4fa2-9ffd-deb7672253b8.md`)
@@ -1208,6 +1210,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-21 · - · akademik · 04.12.2026 Tarihli Tam Zamanlı Öğretim Üyesi Alımı İlanı · ocr:dusuk · https://halic.edu.tr/tr/duyurular/04-12-2026-tarihli-tam-zamanli-ogretim-uyesi-alimi-ilani (`ilanlar/2026-12/uni-halic.edu.tr-98ba78d07a9a18dc.md`)
 - 2026-12-21 · - · akademik · Haliç Üniversitesi Öğretim Üyesi Alım İlanı · ocr:- · https://www.ilan.gov.tr/ilan/2314224/kamu-akademik-personel-akademik-personel-alimlari-halic-universitesi-ogretim-uyesi-alim-ilani (`ilanlar/2026-12/ilangovtr-pc-33a5c870463c36be.md`)
 - 2026-12-21 · Ordu · kamu · İçişleri Bakanlığı 60 Kaymakam Adayı Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/icisleri-bakanligi-60-kaymakam-adayi-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-097e8ad86b65a76d.md`) · GÜNCELLENDİ
+- 2026-12-21 · Ordu · kamu · Savunma Sanayii Başkanlığı KPSS’siz 26 Personel Alımı Başvuruları Sürüyor · ocr:- · https://kariyerbankasi.net/savunma-sanayii-baskanligi-kpss-siz-26-personel-alimi-basvurulari-suruyor/ (`ilanlar/2026-12/kariyerbankasi-72723165cd5d4fe5.md`)
 - 2026-12-22 · İstanbul · kamu · İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA 59 ADET SÖZLEŞMELİ PERSONEL ALACAK 5 Aralık - 22 Aralık · ocr:- · https://kamuilan.sbb.gov.tr/#33A7A68B8CDF491E (`ilanlar/2026-12/kamuilan-sbb-pc-c9908e01b2de280c.md`)
 - 2026-12-22 · İstanbul · kamu · İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA 59 ADET SÖZLEŞMELİ PERSONEL ALACAK ( 5 Aralık - 22 Aralık) · ocr:- · https://kamuilan.sbb.gov.tr/#975B6987E90514A8 (`ilanlar/2026-12/kamuilan-sbb-pc-37a204d7062f8050.md`)
 - 2026-12-23 · Ordu · kamu · Ula Belediyesi 4 zabıta memuru alacak · ocr:- · https://ilan.memurlar.net/ilan/86898/ (`ilanlar/2026-11/memurlar-86898.md`)
