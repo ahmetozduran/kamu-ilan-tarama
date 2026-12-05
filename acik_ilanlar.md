@@ -4,7 +4,7 @@
 
 Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF dahil) yapılan kelime taramasıdır; başlığa bakılmaz. Her taramada üç ağdaki ilanların HEPSİ tek tek değerlendirilir. Alıntı yalnızca ipucudur (menü/kenar çubuğundan gelebilir); kararı ilan metninden ver. Aynı ilanın başka sitelerdeki kopyaları 'kopyalar' satırında; ilk satır resmî metni en iyi veren kopyadır.
 
-## AĞ 1 — Metninde 'Matematik' geçenler (147 ilan)
+## AĞ 1 — Metninde 'Matematik' geçenler (148 ilan)
 
 İşçi statüsündekiler dahil (belediye şirketi/İŞKUR öğretmen talepleri). '[şart bağlamında]' işaretliler (Matematik, lisans/mezun/kadro/şart sözcüklerinin yanında geçiyor) en üstte.
 
@@ -319,6 +319,8 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > a sayfası bölüm ve programlar ingiliz dili ve edebiyatı ingilizce mütercim ve tercümanlık matematik psikoloji sosyal bilimler ortak dersler geri güzel sanatlar tasarım ve mimarlık fakültesi
 - tarih yok · - · kamu · 04 Aralık Cuma İŞKUR Gençlik Programı Hakkında Duyuru 6 Saat Önce 01 · https://www.kafkas.edu.tr/kau/tr/duyuru2/isKUR-Genclik-Programi-Hakkinda-Duyuru-29311 (`ilanlar/2026-12/uni-kafkas.edu.tr-e6d8212cdf8b76fc.md`)
   > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
+- tarih yok · Bilecik · akademik · Amerikan Muhasebe Birliğinde Türkiye’yi Üniversitemiz Öğretim Üyesi Temsil Edecek · https://www.bilecik.edu.tr/main/Icerik/Amerikan_Muhasebe_Birli%C4%9Finde_T%C3%BCrkiye%E2%80%99yi_%C3%9Cniversitemiz_%C3%96%C4%9Fretim_%C3%9Cyesi_Temsil_Edecek_dcd11 (`ilanlar/2026-12/uni-bilecik.edu.tr-770fb27254db5bb0.md`)
+  > ı* tek yazarlı makalelerde yazar tam puan alır. iki yazarlı makalelerde fen bilimleri ve matematik, başlıca yazar tam puanın 0.8'ini, ikinci yazar 0.5'ini alır. üç ve daha mühendislik bili
 
 ## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (77 ilan)
 
@@ -1291,7 +1293,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-05-14 · - · kamu · Sermaye Piyasası Kurulu Yurt Dışına Gönderilecek Personel Duyurusu 2027 · ocr:- · https://memuralimilanlari.com/ilan/sermaye-piyasasi-kurulu-yurt-disina-gonderilecek-personel-duyurusu-2027 (`ilanlar/2026-12/memuralimilanlari-pc-99bbbd7994ab8873.md`)
 - 2027-12-11 · - · kamu · Erasmus+ Öğrenci Staj Hareketliliği Ek Başvuru İlanı (2025 Kmü Projesi) · ocr:iyi · https://kmu.edu.tr/erasmus/duyuru/49835/erasmus+-ogrenci-staj-hareketliligi-ek-basvuru-ilani-(2025-kmu-projesi)/tr (`ilanlar/2026-11/uni-kmu.edu.tr-78c71e425c991578.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1379)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1381)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · Merkez Bankası 9 Bilişim Uzman Yardımcısı alacak · https://ilan.memurlar.net/ilan/86490/ (`ilanlar/2026-11/memurlar-86490.md`)
@@ -2696,3 +2698,5 @@ sana göre. · https://memuralimilanlari.com/indir?k=site-yan (`ilanlar/2026-12/
 - 2026-12-04 · Siirt · akademik · Üniversitemiz Çeşitli Birimlerine Öğretim Üyesi ve Öğretim Elemanı Alınacaktır. · https://pdb.siirt.edu.tr/tr/icerik/universitemiz-cesitli-birimlerine-ogretim-uyesi-ve-ogretim-elemani-alinacaktir-466443063 (`ilanlar/2026-12/uni-siirt.edu.tr-06896ad076c92fa1.md`)
 - 2026-12-05 · - · kamu · Necmettin Erbakan Üniversitesi Haber Merkezi · https://erbakan.edu.tr/tr/haberler (`ilanlar/2026-12/uni-erbakan.edu.tr-6ce215152c1ed693.md`)
 - 2026-12-05 · İstanbul · kamu · İstanbul Üniversitesi-Cerrahpaşa 59 Personel Alımı Yapacak · https://kariyerbankasi.net/istanbul-universitesi-cerrahpasa-59-personel-alimi-yapacak/ (`ilanlar/2026-12/kariyerbankasi-edc9a7d43e2a0cbb.md`)
+- 2026-12-05 · Bilecik · akademik · Amerikan Muhasebe Birliğinde Türkiye’yi Üniversitemiz Öğretim Üyesi Temsil Edecek · https://www.bilecik.edu.tr/main/Icerik/Amerikan_Muhasebe_Birli%C4%9Finde_T%C3%BCrkiye%E2%80%99yi_%C3%9Cniversitemiz_%C3%96%C4%9Fretim_%C3%9Cyesi_Temsil_Edecek_dcd11 (`ilanlar/2026-12/uni-bilecik.edu.tr-770fb27254db5bb0.md`)
+- 2026-12-05 · Bilecik · akademik · Amerikan Muhasebe Birliğinde Türkiye’yi Üniversitemiz Öğretim Üyesi Temsil Edecek · https://bilecik.edu.tr/main/Icerik/Amerikan_Muhasebe_Birli%C4%9Finde_T%C3%BCrkiye%E2%80%99yi_%C3%9Cniversitemiz_%C3%96%C4%9Fretim_%C3%9Cyesi_Temsil_Edecek_dcd11 (`ilanlar/2026-12/uni-bilecik.edu.tr-cd70f1844cfa5786.md`)
