@@ -1,124 +1,52 @@
 {
-    "zaman":  "2026-12-04T22:06:40",
+    "zaman":  "2026-12-05T07:12:53",
     "surum":  3,
     "edge":  true,
-    "acilan_sayfa":  57,
+    "acilan_sayfa":  35,
     "kapatma":  "",
-    "sure_dk":  6.6,
+    "sure_dk":  4.5,
     "ic_sinir_dk":  30,
     "gorev_siniri":  "PT45M",
     "gorevler":  {
-                     "ilangovtr":  "açıldı: 12 yeni bağlantı, 12 sayfa alındı",
-                     "ilangovtr-matematik":  "açıldı: 1 yeni bağlantı, 1 sayfa alındı",
-                     "ilangovtr-ogretim-gorevlisi":  "açıldı: 2 yeni bağlantı, 2 sayfa alındı",
+                     "ilangovtr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "ilangovtr-matematik":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "ilangovtr-ogretim-gorevlisi":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "ilangovtr-ogretmen":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "odu-pdb":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "odu-fatsa-myo":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "odu-unye-myo":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "odu-ana":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "kamuilan-sbb":  "açıldı: 3 yeni bağlantı, 3 sayfa alındı",
+                     "kamuilan-sbb":  "açıldı: 4 yeni bağlantı, 4 sayfa alındı",
                      "yerel:mem:ulubey.meb.gov.tr":  "robots.txt izin vermiyor",
                      "uni:odu.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "yerel:ozelidare:giresunozelidare.gov.tr":  "robots.txt izin vermiyor",
                      "yerel:belediye:espiye.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "yerel:belediye:amasya.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "yerel:ozelidare:tokatozelidare.gov.tr":  "robots.txt izin vermiyor",
-                     "yerel:belediye:erbaa.bel.tr":  "robots.txt izin vermiyor",
                      "yerel:belediye:cayeli.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "yerel:belediye:sivas.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "yerel:ozelidare:sivasozelidare.gov.tr":  "robots.txt izin vermiyor",
                      "yerel:belediye:corum.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "uni:samsun.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "yerel:ozelidare:kutahyaozelidare.gov.tr":  "robots.txt izin vermiyor",
-                     "yerel:belediye:malatya.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "yerel:belediye:mugla.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "yerel:belediye:mus.bel.tr":  "robots.txt izin vermiyor",
-                     "yerel:ozelidare:musozelidare.gov.tr":  "robots.txt izin vermiyor",
-                     "yerel:ozelidare:siirtozelidare.gov.tr":  "robots.txt izin vermiyor",
-                     "yerel:ozelidare:usakozelidare.gov.tr":  "robots.txt izin vermiyor",
-                     "yerel:belediye:van.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "yerel:belediye:elazig.bel.tr":  "robots.txt izin vermiyor",
+                     "yerel:ozelidare:elazigozelidare.gov.tr":  "robots.txt izin vermiyor",
+                     "yerel:ozelidare:erzincanozelidare.gov.tr":  "robots.txt izin vermiyor",
+                     "yerel:belediye:eskisehir.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "yerel:belediye:hakkari.bel.tr":  "robots.txt izin vermiyor",
+                     "yerel:valilik:istanbul.gov.tr":  "açıldı: 1 yeni bağlantı, 1 sayfa alındı",
+                     "yerel:mem:kahramanmaras.meb.gov.tr":  "robots.txt izin vermiyor",
+                     "yerel:ozelidare:kirikkaleozelidare.gov.tr":  "robots.txt izin vermiyor",
                      "uni:artvin.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "uni:yasar.edu.tr":  "robots.txt izin vermiyor",
-                     "uni:ybu.edu.tr":  "robots.txt izin vermiyor",
-                     "uni:yeditepe.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "uni:yuksekihtisasuniversitesi.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "uni:zonguldak.edu.tr":  "robots.txt izin vermiyor",
-                     "uni:afsu.edu.tr":  "açıldı: 1 yeni bağlantı, 0 sayfa alındı",
-                     "uni:ahap.edu.tr":  "robots.txt izin vermiyor",
-                     "uni:alanyaaku.edu.tr":  "robots.txt izin vermiyor",
-                     "uni:ankaramedipol.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "uni:avrasya.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı"
+                     "uni:inonu.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "uni:istanbulticaret.edu.tr":  "robots.txt izin vermiyor",
+                     "uni:iszu.edu.tr":  "robots.txt izin vermiyor",
+                     "uni:kemerburgaz.edu.tr":  "robots.txt izin vermiyor",
+                     "uni:kirklareli.edu.tr":  "robots.txt izin vermiyor",
+                     "uni:konya.edu.tr":  "robots.txt izin vermiyor",
+                     "uni:kou.edu.tr":  "robots.txt izin vermiyor",
+                     "uni:ku.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı"
                  },
     "kayitlar":  [
-                     {
-                         "anahtar":  "kamuilan-sbb",
-                         "url":  "https://kamuilan.sbb.gov.tr/#7E87DCA8226588DC",
-                         "liste":  "https://kamuilan.sbb.gov.tr/",
-                         "baslik":  "BOĞAZİÇİ ÜNİVERSİTESİ 4 ÖĞRETİM ELEMANI ALACAK ( 26 Kasım - 10 Aralık)",
-                         "baglanti_yazisi":  "BOĞAZİÇİ ÜNİVERSİTESİ 4 ÖĞRETİM ELEMANI ALACAK ( 26 Kasım - 10 Aralık)",
-                         "metin":  "BOĞAZİÇİ ÜNİVERSİTESİ 4 ÖĞRETİM ELEMANI ALACAK ( 26 Kasım - 10 Aralık)",
-                         "zaman":  "2026-12-01T17:33:34",
-                         "ek":  {
-
-                                },
-                         "yalniz_liste":  true,
-                         "kaynak_url":  "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=PLH%2b6j8Ifb2TOUjjZY%2fd361egKXHKAajZw8YoxiL4mYO17wvQurOUdRW89FY91b4JAIvqpjLAndQ%2bQblfzqSJ8CavWevcgkA3w7VoyrsM7d%2f2%2biEfJehAVtal0lMRglA"
-                     },
-                     {
-                         "anahtar":  "kamuilan-sbb",
-                         "url":  "https://kamuilan.sbb.gov.tr/#D8DDA37BF6184500",
-                         "liste":  "https://kamuilan.sbb.gov.tr/",
-                         "baslik":  "DÜZCE ÜNİVERSİTESİ Düzeltme İlanı Öğretim Görevlisi ( 26 Kasım - 7 Aralık)",
-                         "baglanti_yazisi":  "DÜZCE ÜNİVERSİTESİ Düzeltme İlanı Öğretim Görevlisi ( 26 Kasım - 7 Aralık)",
-                         "metin":  "DÜZCE ÜNİVERSİTESİ Düzeltme İlanı Öğretim Görevlisi ( 26 Kasım - 7 Aralık)",
-                         "zaman":  "2026-12-01T17:33:34",
-                         "ek":  {
-
-                                },
-                         "yalniz_liste":  true,
-                         "kaynak_url":  "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=GMXr5YNZ76lUA%2fsBwCKEBBSm2bDdaAVYxn1aVJz%2bmXDSDzjk3RDvO5nDHtVX9Ai4xsFW1WtS4%2bkO03ZCiaQ4UgSQY5mOa5Gziuxa95KMJeydGlTjQZn1cTOh12d0t0dE"
-                     },
-                     {
-                         "anahtar":  "kamuilan-sbb",
-                         "url":  "https://kamuilan.sbb.gov.tr/#0A8E73264B58BA66",
-                         "liste":  "https://kamuilan.sbb.gov.tr/",
-                         "baslik":  "AFYONKARAHİSAR SAĞLIK BİLİMLERİ ÜNİVERSİTESİ 19 ÖĞRETİM ÜYESİ ALACAK ( 26 Kasım - 10 Aralık)",
-                         "baglanti_yazisi":  "AFYONKARAHİSAR SAĞLIK BİLİMLERİ ÜNİVERSİTESİ 19 ÖĞRETİM ÜYESİ ALACAK ( 26 Kasım - 10 Aralık)",
-                         "metin":  "AFYONKARAHİSAR SAĞLIK BİLİMLERİ ÜNİVERSİTESİ 19 ÖĞRETİM ÜYESİ ALACAK ( 26 Kasım - 10 Aralık)",
-                         "zaman":  "2026-12-01T17:33:34",
-                         "ek":  {
-
-                                },
-                         "yalniz_liste":  true,
-                         "kaynak_url":  "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=axhh4rq720sKhdTtXJtcB0rTx2BkW8kJ86xbcJ9yXmTfPhjiEcNLN%2f8ZJl6QahylysAGht6gbWxXKQlqb%2bQU8uUeuWeXncJfL37xyx%2bhJs2sFf3ceOqCJ2aBudInVq4L"
-                     },
-                     {
-                         "anahtar":  "kamuilan-sbb",
-                         "url":  "https://kamuilan.sbb.gov.tr/#5AF4953A0BE19D1E",
-                         "liste":  "https://kamuilan.sbb.gov.tr/",
-                         "baslik":  "MANİSA CELAL BAYAR ÜNİVERSİTESİ 22 ÖĞRETİM ELEMANI ALACAK ( 25 Kasım - 9 Aralık)",
-                         "baglanti_yazisi":  "MANİSA CELAL BAYAR ÜNİVERSİTESİ 22 ÖĞRETİM ELEMANI ALACAK ( 25 Kasım - 9 Aralık)",
-                         "metin":  "MANİSA CELAL BAYAR ÜNİVERSİTESİ 22 ÖĞRETİM ELEMANI ALACAK ( 25 Kasım - 9 Aralık)",
-                         "zaman":  "2026-12-01T17:33:34",
-                         "ek":  {
-
-                                },
-                         "yalniz_liste":  true,
-                         "kaynak_url":  "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=GeWy%2f%2bYD6tF4Crk2%2fAtK1cGer7VlU%2fo%2bo4CneJys8j0Vl%2fXjr9CWBHK0IfLRROSMkgEen9ioDtBtvge1nABdxnJp%2bl3vo72VRdIxVL65wbLx4%2bqQwpKYnokwepKqI5%2fA"
-                     },
-                     {
-                         "anahtar":  "kamuilan-sbb",
-                         "url":  "https://kamuilan.sbb.gov.tr/#70985296382FE422",
-                         "liste":  "https://kamuilan.sbb.gov.tr/",
-                         "baslik":  "MARMARA ÜNİVERSİTESİ 4 ÖĞRETİM ELEMANI ALACAK ( 24 Kasım - 8 Aralık)",
-                         "baglanti_yazisi":  "MARMARA ÜNİVERSİTESİ 4 ÖĞRETİM ELEMANI ALACAK ( 24 Kasım - 8 Aralık)",
-                         "metin":  "MARMARA ÜNİVERSİTESİ 4 ÖĞRETİM ELEMANI ALACAK ( 24 Kasım - 8 Aralık)",
-                         "zaman":  "2026-12-01T17:33:34",
-                         "ek":  {
-
-                                },
-                         "yalniz_liste":  true,
-                         "kaynak_url":  "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=6ypgCOLM2gQfSv2OSCR4a6KXnUdfLbmBmhtOE1HAUK1Tyiy4%2bd0RqC9hVUMKqogK04EU0mjvTvajSTiNLKGXM9Fk%2f7FuejUEZKLLBC%2f%2boKLtQ9PhZh1TX3RYlQnUDr2d"
-                     },
                      {
                          "anahtar":  "kamuilan-sbb",
                          "url":  "https://kamuilan.sbb.gov.tr/#75C6E557FDE85440",
@@ -3868,6 +3796,75 @@
                                 },
                          "yalniz_liste":  true,
                          "kaynak_url":  "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=0SQmDHmaCD0fkBTBTpttkKG%2bgFRPn6MjYCIniAIsHi3B%2fgaK7GdFV%2blAbmDUF03SSb92pGTCBsahO54N1jvS%2bCjPHnX9%2bTieHpQaIvG7JMtY6bFAuWdkL4m%2fL%2b7i6klG"
+                     },
+                     {
+                         "anahtar":  "kamuilan-sbb",
+                         "url":  "https://kamuilan.sbb.gov.tr/#33A7A68B8CDF491E",
+                         "liste":  "https://kamuilan.sbb.gov.tr/",
+                         "baslik":  "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA 59 ADET SÖZLEŞMELİ PERSONEL ALACAK 5 Aralık - 22 Aralık",
+                         "baglanti_yazisi":  "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA 59 ADET SÖZLEŞMELİ PERSONEL ALACAK 5 Aralık - 22 Aralık",
+                         "metin":  "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA 59 ADET SÖZLEŞMELİ PERSONEL ALACAK 5 Aralık - 22 Aralık",
+                         "zaman":  "2026-12-05T07:09:13",
+                         "ek":  {
+
+                                },
+                         "yalniz_liste":  true,
+                         "kaynak_url":  "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=yeuzQH%2bx2nSxE5hfyJYnDJ4OIaCVgg2VvtQ6NMe8OhHcauKekbB0izwQ7yrYmwH6Iwd%2bhVTd8WPBdVFXVbJj5Y%2bDLVILluZq5hF%2fhrSNC%2fkbn4SWeO%2fA%2f8hCiWapV1EJ"
+                     },
+                     {
+                         "anahtar":  "kamuilan-sbb",
+                         "url":  "https://kamuilan.sbb.gov.tr/#C179C0EEEB0B1DC5",
+                         "liste":  "https://kamuilan.sbb.gov.tr/",
+                         "baslik":  "ANKARA KALKINMA AJANSI 2 SüREKLİ İŞÇİ ALACAK 25 Aralık - 11 Ocak",
+                         "baglanti_yazisi":  "ANKARA KALKINMA AJANSI 2 SüREKLİ İŞÇİ ALACAK 25 Aralık - 11 Ocak",
+                         "metin":  "ANKARA KALKINMA AJANSI 2 SüREKLİ İŞÇİ ALACAK 25 Aralık - 11 Ocak",
+                         "zaman":  "2026-12-05T07:09:13",
+                         "ek":  {
+
+                                },
+                         "yalniz_liste":  true,
+                         "kaynak_url":  "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=nP8x6VOk70aeezrL3gVrA15PCAkVzagRXSfaH9qvJ%2frZBW0IKAa6N%2bWbFSlQUdovFmuKX7fEjEl%2bgDvSgAvSASHCzqVLwuymYcjdhMGSN5CEJBRSSKE7OZ05dNEqedFT"
+                     },
+                     {
+                         "anahtar":  "kamuilan-sbb",
+                         "url":  "https://kamuilan.sbb.gov.tr/#9CA12F803CA30412",
+                         "liste":  "https://kamuilan.sbb.gov.tr/",
+                         "baslik":  "ANKARA KALKINMA AJANSI 2 SüREKLİ İŞÇİ ALACAK ( 25 Aralık - 11 Ocak)",
+                         "baglanti_yazisi":  "ANKARA KALKINMA AJANSI 2 SüREKLİ İŞÇİ ALACAK ( 25 Aralık - 11 Ocak)",
+                         "metin":  "ANKARA KALKINMA AJANSI 2 SüREKLİ İŞÇİ ALACAK ( 25 Aralık - 11 Ocak)",
+                         "zaman":  "2026-12-05T07:09:13",
+                         "ek":  {
+
+                                },
+                         "yalniz_liste":  true,
+                         "kaynak_url":  "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Imh8OwFOXXWNDC%2bKOtV6CS%2bPGwa5mluDwlj0RL0QxxbCRgRw4u1x75%2fERli4jXhb0YoTucDP2wxEmG3jd7WnXvpOevC8LDCG2pCZ%2fLWmmACp080Y59UuW1lGptsmyeOk"
+                     },
+                     {
+                         "anahtar":  "kamuilan-sbb",
+                         "url":  "https://kamuilan.sbb.gov.tr/#975B6987E90514A8",
+                         "liste":  "https://kamuilan.sbb.gov.tr/",
+                         "baslik":  "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA 59 ADET SÖZLEŞMELİ PERSONEL ALACAK ( 5 Aralık - 22 Aralık)",
+                         "baglanti_yazisi":  "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA 59 ADET SÖZLEŞMELİ PERSONEL ALACAK ( 5 Aralık - 22 Aralık)",
+                         "metin":  "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA 59 ADET SÖZLEŞMELİ PERSONEL ALACAK ( 5 Aralık - 22 Aralık)",
+                         "zaman":  "2026-12-05T07:09:13",
+                         "ek":  {
+
+                                },
+                         "yalniz_liste":  true,
+                         "kaynak_url":  "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=4lhh7VDvVm4cqTsaxsfPc47uLW%2b8WlOJVQNkf7XGPh7wsBxeKaS%2bwGeikAxebyol3vabz7US4%2fqVvnPVHTo%2fwhSaMjcMTwyIJFcSoWBLhjbOXrp5nOImtBfXKWXTpOin"
+                     },
+                     {
+                         "anahtar":  "yerel:valilik:istanbul.gov.tr",
+                         "url":  "https://www.istanbul.gov.tr/2026-yili-merkez-ve-tasra-teskilatinda-calistirilmak-uzere-4b-sozlesmeli-personel-alimina-iliskin-sozlu-sinav-duyurusu-merkezicerik",
+                         "liste":  "https://www.istanbul.gov.tr/",
+                         "baslik":  "T.C. İstanbul Valiliği - 2026 YILI MERKEZ VE TAŞRA TEŞKİLATINDA ÇALIŞTIRILMAK ÜZERE 4/B SÖZLEŞMELİ PERSONEL ALIMINA İLİŞKİN SÖZLÜ SINAV DUYURUSU",
+                         "baglanti_yazisi":  "2026 YILI MERKEZ VE TAŞRA TEŞKİLATINDA ÇALIŞTIRILMAK ÜZERE 4/B SÖZLEŞMELİ PERSONEL ALIMINA İLİŞKİN SÖZLÜ SINAV DUYURUSU",
+                         "metin":  "Modal content\n×\nT.C. İÇİŞLERİ BAKANLIĞI\nWEB SİTESİ GİZLİLİK VE ÇEREZ POLİTİKASI\nWeb sitemizi ziyaret edenlerin kişisel verilerini 6698 sayılı Kişisel Verilerin Korunması Kanunu uyarınca işlemekte ve gizliliğini korumaktayız. Bu Web Sitesi Gizlilik ve Çerez Politikası ile ziyaretçilerin kişisel verilerinin işlenmesi, çerez politikası ve internet sitesi gizlilik ilkeleri belirlenmektedir.\nÇerezler (cookies), küçük bilgileri saklayan küçük metin dosyalarıdır. Çerezler, ziyaret ettiğiniz internet siteleri tarafından, tarayıcılar aracılığıyla cihazınıza veya ağ sunucusuna depolanır. İnternet sitesi tarayıcınıza yüklendiğinde çerezler cihazınızda saklanır. Çerezler, internet sitesinin düzgün çalışmasını, daha güvenli hale getirilmesini, daha iyi kullanıcı deneyimi sunmasını sağlar. Oturum ve yerel depolama alanları da çerezlerle aynı amaç için kullanılır. İnternet sitemizde çerez bulunmamakta, oturum ve yerel depolama alanları çalışmaktadır.\nWeb sitemizin ziyaretçiler tarafından en verimli şekilde faydalanılması için çerezler kullanılmaktadır. Çerezler tercih edilmemesi halinde tarayıcı ayarlarından silinebilir ya da engellenebilir. Ancak bu web sitemizin performansını olumsuz etkileyebilir. Ziyaretçi tarayıcıdan çerez ayarlarını değiştirmediği sürece bu sitede çerez kullanımını kabul ettiği varsayılır.\n1.Kişisel Verilerin İşlenme Amacı\nWeb sitemizi ziyaret etmeniz dolayısıyla elde edilen kişisel verileriniz aşağıda sıralanan amaçlarla T.C. İçişleri Bakanlığı tarafından Kanun’un 5. ve 6. maddelerine uygun olarak işlenmektedir:\nT.C. İçişleri Bakanlığı tarafından yürütülen ticari faaliyetlerin yürütülmesi için gerekli çalışmaların yapılması ve buna bağlı iş süreçlerinin gerçekleştirilmesi,\nT.C. İçişleri Bakanlığı tarafından sunulan ürün ve hizmetlerden ilgili kişileri faydalandırmak için gerekli çalışmaların yapılması ve ilgili iş süreçlerinin gerçekleştirilmesi,\nT.C. İçişleri Bakanlığı tarafından sunulan ürün ve hizmetlerin ilgili kişilerin beğeni, kullanım alışkanlıkları ve ihtiyaçlarına göre özelleştirilerek ilgili kişilere önerilmesi ve tanıtılması.\n2.Kişisel Verilerin Aktarıldığı Taraflar ve Aktarım Amacı\nWeb sitemizi ziyaret etmeniz dolayısıyla elde edilen kişisel verileriniz, kişisel verilerinizin işlenme amaçları doğrultusunda, iş ortaklarımıza, tedarikçilerimize kanunen yetkili kamu kurumlarına ve özel kişilere Kanun’un 8. ve 9. maddelerinde belirtilen kişisel veri işleme şartları ve amaçları kapsamında aktarılabilmektedir.\n3.Kişisel Verilerin Toplanma Yöntemi\nÇerezler, ziyaret edilen internet siteleri tarafından tarayıcılar aracılığıyla cihaza veya ağ sunucusuna depolanan küçük metin dosyalarıdır. Web sitemiz ziyaret edildiğinde, kişisel verilerin saklanması için herhangi bir çerez kullanılmamaktadır.\n4.Çerezleri Kullanım Amacı\nWeb sitemiz birinci ve üçüncü taraf çerezleri kullanır. Birinci taraf çerezleri çoğunlukla web sitesinin doğru şekilde çalışması için gereklidir, kişisel verilerinizi tutmazlar. Üçüncü taraf çerezleri, web sitemizin performansını, etkileşimini, güvenliğini, reklamları ve sonucunda daha iyi bir hizmet sunmak için kullanılır. Kullanıcı deneyimi ve web sitemizle gelecekteki etkileşimleri hızlandırmaya yardımcı olur. Bu kapsamda çerezler;\nİşlevsel: Bunlar, web sitemizdeki bazı önemli olmayan işlevlere yardımcı olan çerezlerdir. Bu işlevler arasında videolar gibi içerik yerleştirme veya web sitesindeki içerikleri sosyal medya platformlarında paylaşma yer alır.\nTeknik olarak web sitemizde kullanılan çerez türleri aşağıdaki tabloda gösterilmektedir.\nOturum Çerezleri\n(Session Cookies)\nOturum çerezleri ziyaretçilerimizin web sitemizi ziyaretleri süresince kullanılan, tarayıcı kapatıldıktan sonra silinen geçici çerezlerdir. Amacı ziyaretiniz süresince İnternet Sitesinin düzgün bir biçimde çalışmasının teminini sağlamaktır.\nWeb sitemizde çerez kullanılmasının başlıca amaçları aşağıda sıralanmaktadır:\n• İnternet sitesinin işlevselliğini ve performansını arttırmak yoluyla sizlere sunulan hizmetleri geliştirmek,\n5.Çerez Tercihlerini Kontrol Etme\nFarklı tarayıcılar web siteleri tarafından kullanılan çerezleri engellemek ve silmek için farklı yöntemler sunar. Çerezleri engellemek / silmek için tarayıcı ayarları değiştirilmelidir. Tanımlama bilgilerinin nasıl yönetileceği ve silineceği hakkında daha fazla bilgi edinmek için www.allaboutcookies.org adresi ziyaret edilebilir. Ziyaretçi, tarayıcı ayarlarını değiştirerek çerezlere ilişkin tercihlerini kişiselleştirme imkânına sahiptir.\n6.Veri Sahiplerinin Hakları\nKanunun ilgili kişinin haklarını düzenleyen 11 inci maddesi kapsamındaki talepleri, Politika’da düzenlendiği şekilde, ayrıntısını Bakanlığımıza ileterek yapabilir. Talebin niteliğine göre en kısa sürede ve en geç otuz gün içinde başvuruları ücretsiz olarak sonuçlandırılır; ancak işlemin ayrıca bir maliyet gerektirmesi halinde Kişisel Verileri Koruma Kurulu tarafından belirlenecek tarifeye göre ücret talep edilebilir.\ne-Devlet\nİçişleri Bakanlığı\nDiğer Valilikler\nValilikler\ntemizle\nAra\n2026 YILI MERKEZ VE TAŞRA TEŞKİLATINDA ÇALIŞTIRILMAK ÜZERE 4/B SÖZLEŞMELİ PERSONEL ALIMINA İLİŞKİN SÖZLÜ SINAV DUYURUSU\n23.11.2026\n2026 YILI MERKEZ VE TAŞRA TEŞKİLATINDA Ç ALIŞTIRILMAK Ü ZERE 4/B S Ö ZLEŞMELİ PERSONEL ALIMINA İLİŞKİN S Ö ZL Ü SINAV DUYURUSU\n657 sayılı Devlet Memurları Kanunu’nun 4 üncü maddesinin (B) fıkrası ile 06/06/1978 tarihli ve 7/15754 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar ve ek ve değişiklikleri çerçevesinde, Bakanlığımız merkez ve taşra teşkilatı emrinde istihdam edilmek üzere, aşağıda yer alan Ek-1/a, Ek-1/b ve Ek-1/c sayılı tablolarda pozisyon ünvanı, yeri ve sayısı belirtilen Bakanlığımız merkez teşkilatına 119 , taşra teşkilatına 1.051 olmak üzere toplam 1.170 sözleşmeli personel alımı yapılacaktır.\nAdaylar, başvuru şartları, başvuru usulü ve diğer hususlara ilişkin ayrıntılı bilgilere aşağıda yer alan sınav ilanı ve eklerinden ulaşabilecektir.\nİlgililere duyurulur.\nPERSONEL GENEL MÜDÜRLÜĞÜ\nBaşvuru Tarihleri\nBaşlangıç: 7 Aralık 2026\nBitiş: 11 Aralık 2026 Saat 16.00\nEk: Sınav İlanı ve Pozisyon Ünvanları / Yerleri / Sayıları Gösterir Tablolar (Ek-1/a, Ek-1/b ve Ek-1/c)\nSinav-Ilani-ve-Ekleri\n1282 KB\nindir\nBizi Takip Edin\nBilgi Edinme\nResmi Gazete\nYİKOB\nAnkara Caddesi 34110 Cağaloğlu-Fatih/İstanbul\nTelefon: +90 212 455 59 00 Belgegeçer : +90 212 512 20 86\nSizlere daha iyi hizmet verebilmek için sitemizde çerezlere yer veriyoruz 🍪 Çerez politikamız hakkında bilgi edinmek için tıklayınız\nKabul et\nErişilebilirlik Menüsü (Ctrl + y)\nErişilebilirlik Menüsü Ctrl + y ile açılır\nEkran Okuyucu\nMetni sesli okur\nSatır Aralığı\nMetin satırları arasındaki boşluğu artırır\nBağlantı Vurgula\nBağlantıları renkli arka planla vurgular\nBüyük Metin\nMetin boyutunu artırır\nMetni Hizala\nTüm metni sola hizalar\nBüyük İmleç\nDaha büyük bir imleç kullanır\nOkuma Kılavuzu\nOkumayı kolaylaştırmak için yatay bir kılavuz ekler\nOkuma Maskesi\nOkuma alanını vurgulamak için maske ekler\nDisleksi Dostu\nDisleksi dostu bir yazı tipi uygular\nKontrast\nRenk kontrastını artırır\nSolgunlaştırma\nRenk doygunluğunu kaldırır\nDüşük Doygunluk\nRenk doygunluğunu azaltır\nYüksek Doygunluk\nRenk doygunluğunu artırır\nResimleri Gizle\nTüm resimleri ve arka plan resimlerini gizler\nErişilebilirlik Ayarlarını Temizle\nTüm erişilebilirlik ayarlarını sıfırlar.\nClose menu",
+                         "zaman":  "2026-12-05T07:10:27",
+                         "ek":  {
+                                    "il":  "İstanbul",
+                                    "kurum_turu":  "valilik"
+                                }
                      }
                  ]
 }
