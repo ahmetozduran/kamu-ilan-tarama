@@ -1,4 +1,4 @@
-# Açık ilanlar — 2026-12-05
+# Açık ilanlar — 2026-12-06
 
 **Raporu hazırlayan görevler için:** önce `kurallar.md` dosyasını oku ve uygula (çelişirse kurallar.md geçerlidir). Sağlık uyarıları `saglik.json` dosyasında.
 
@@ -495,7 +495,7 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
 - tarih yok · Samsun · kamu · Günün Yemeği · https://www.omu.edu.tr/tr/icerik/duyuru/vefat-ve-bassagligi-egitim-fakultesi-emekli-ogretim-elemani-siddik-yukselin-esi (`ilanlar/2026-12/uni-omu.edu.tr-22954b03a00cd918.md`)
   > i ders kayıt tarihinden önce sisteme tanımlanacaktır.) l muafiyet başvurusu daha önce herhangi bir yükseköğretim kurumunda alıp başarılı olduğu dersleri bulunan öğrencilerin müfredatlarında var olan i
 
-## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (57 ilan)
+## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (56 ilan)
 
 Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücretli öğretmenlik, SYDV).
 
@@ -608,20 +608,13 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
   > ararası ilişkiler ve siyaset bilimi bölümünü tamamladı. niksar'da 3 yıl süreyle ingilizce öğretmenliği yaptı. öğretmenlik deneyimi sonrasında niksar'da çeşitli alanlarda ticari faaliyetler
 - tarih yok · Adana · isci · Adana İmamoğlu SYDV Geçici 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87128/ (`ilanlar/2026-12/memurlar-87128.md`)
   > adana imamoğlu sydv geçici 1 işçi alacak şikayet bildirimi önemli uyarı : bu servisi gereksiz kullananların
-- 2026-12-05 · Denizli · isci · Denizli Honaz Belediyesi 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87136/ (`ilanlar/2026-12/memurlar-87136.md`)
-  > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 - 2026-12-06 · İstanbul · isci · İstanbul Küçükçekmece İnşaat 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87137/ (`ilanlar/2026-12/memurlar-87137.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 - 2026-12-09 · Erzurum · isci · Erzurum Oltu Belediyesi 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87141/ (`ilanlar/2026-12/memurlar-87141.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 
-## Son başvurusu geçmemiş (702)
+## Son başvurusu geçmemiş (697)
 
-- 2026-12-05 · İstanbul · akademik · İstanbul Medeniyet Üniversitesi Öğretim Üyesi Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87048/ (`ilanlar/2026-11/memurlar-87048.md`)
-- 2026-12-05 · Bartın · kamu · BARTIN ÜNİVERSİTESİ REKTÖRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIM İLANI (2026-4) · ocr:- · https://kariyerkapisi.gov.tr/isealim (`ilanlar/2026-11/kariyerkapisi-pc-0dee67ed-656b-4fa2-9ffd-deb7672253b8.md`)
-- 2026-12-05 · Bartın · kamu · BARTIN ÜNİVERSİTESİ 1 SÖZLEŞMELİ PERSONEL ALACAK 20 Kasım - 5 Aralık · ocr:- · https://kamuilan.sbb.gov.tr/#DC20A322943BD20A (`ilanlar/2026-12/kamuilan-sbb-pc-5e09f7f1db089da6.md`)
-- 2026-12-05 · Bartın · kamu · BARTIN ÜNİVERSİTESİ 1 SÖZLEŞMELİ PERSONEL ALACAK ( 20 Kasım - 5 Aralık) · ocr:- · https://kamuilan.sbb.gov.tr/#1926147642938731 (`ilanlar/2026-12/kamuilan-sbb-pc-102a4644c54ed15e.md`)
-- 2026-12-05 · Bartın · kamu · Bartın Üniversitesi 1 büro personeli alacak · ocr:- · https://kariyerbankasi.net/bartin-universitesi-1-on-lisans-mezunu-buro-personeli-alacak/ (`ilanlar/2026-12/kariyerbankasi-c4b477d6d697dd88.md`)
 - 2026-12-06 · - · kamu · Adli Tıp Kurumu Başkanlığı 181 sözleşmeli personel alacak · ocr:- · https://ilan.memurlar.net/ilan/87034/ (`ilanlar/2026-11/memurlar-87034.md`)
 - 2026-12-06 · - · kamu · Adalet Bak. Adli Tıp 181 Sözleşmeli Personel Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/adalet-bak-adli-tip-181-sozlesmeli-personel-alimi (`ilanlar/2026-11/memurjet-4faf0d6c39d56477.md`)
 - 2026-12-06 · Ankara · kamu · Adalet Bakanlığı Personel Alımı 2026 : İş İlanları ve Memur Alımı · ocr:- · https://www.memurjet.com/kurumlar/adalet-bakanligi (`ilanlar/2026-11/memurjet-92476254bc40c7de.md`)
@@ -1320,7 +1313,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-05-14 · - · kamu · Sermaye Piyasası Kurulu Yurt Dışına Gönderilecek Personel Duyurusu 2027 · ocr:- · https://memuralimilanlari.com/ilan/sermaye-piyasasi-kurulu-yurt-disina-gonderilecek-personel-duyurusu-2027 (`ilanlar/2026-12/memuralimilanlari-pc-99bbbd7994ab8873.md`)
 - 2027-12-11 · - · kamu · Erasmus+ Öğrenci Staj Hareketliliği Ek Başvuru İlanı (2025 Kmü Projesi) · ocr:iyi · https://kmu.edu.tr/erasmus/duyuru/49835/erasmus+-ogrenci-staj-hareketliligi-ek-basvuru-ilani-(2025-kmu-projesi)/tr (`ilanlar/2026-11/uni-kmu.edu.tr-78c71e425c991578.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1382)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1375)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · Merkez Bankası 9 Bilişim Uzman Yardımcısı alacak · https://ilan.memurlar.net/ilan/86490/ (`ilanlar/2026-11/memurlar-86490.md`)
@@ -1775,7 +1768,6 @@ Rektörümüz Prof. Dr. Hasan Rıza Aydın ise bir toplumun geleceğini şekille
 - 2026-11-27 · - · kamu · İŞKUR Gençlik Programı Evrak Kontrolü ve İşe Başlama Duyurusu · https://www.firat.edu.tr/tr/page/announcement/iskur-genclik-programi-evrak-kontrolu-ve-ise-baslama-duyurusu-7669 (`ilanlar/2026-11/uni-firat.edu.tr-8d548696315eeccb.md`)
 - 2026-11-27 · - · kamu · İŞ GÜCÜ UYUM PROGRAMI (İUP) PERSONEL ALIM İLANI · https://www.firat.edu.tr/tr/page/announcement/is-gucu-uyum-programi-iup-personel-alim-ilani-7666 (`ilanlar/2026-11/uni-firat.edu.tr-958a91b3c8d7ab3a.md`)
 - 2026-11-27 · - · kamu · FÜSEM Manevi Danışmanlık ve Rehberlik Eğitimi Sertifika Programı Duyurusu · https://www.firat.edu.tr/tr/page/announcement/fusem-manevi-danismanlik-ve-rehberlik-egitimi-sertifika-programi-duyurusu-7648 (`ilanlar/2026-11/uni-firat.edu.tr-05984e439628d2f9.md`)
-- 2026-11-27 · - · kamu · İŞKUR Gençlik Programı Kura Çekilişi Duyurusu · https://www.firat.edu.tr/tr/page/announcement/iskur-genclik-programi-kura-cekilisi-duyurusu-7646 (`ilanlar/2026-11/uni-firat.edu.tr-a7689e132fb1c5cd.md`)
 - 2026-11-27 · - · kamu · Yabancı Diller Yüksekokulu Oxford Test of English Sınav Takvimi Duyurusu · https://www.firat.edu.tr/tr/page/announcement/yabanci-diller-yuksekokulu-oxford-test-of-english-sinav-takvimi-duyurusu-7641 (`ilanlar/2026-11/uni-firat.edu.tr-5d319e74858ca002.md`)
 - 2026-11-27 · - · akademik · Öğretim Elemanı İlanı · https://www.firat.edu.tr/tr/page/announcement/ogretim-elemani-ilani-7635 (`ilanlar/2026-11/uni-firat.edu.tr-37e83a03894458ba.md`)
 - 2026-11-27 · - · kamu · Tüm Duyurular · https://www.firat.edu.tr/tr/page/announcement (`ilanlar/2026-11/uni-firat.edu.tr-df2cdcafa6c26aec.md`)
@@ -1948,7 +1940,6 @@ Tarih, edebiyat, mimarlık ve sosyoloji alanlarını bir araya getiren kongrenin
 - 2026-11-28 · Uşak · kamu · Zafer Kalkınma Ajansı Personel Alım ilanı · https://www.usak.bel.tr/haber/zafer-kalkinma-ajansi-personel-alim-ilani (`ilanlar/2026-11/yerel-belediye-usak.bel.tr-63b808726cdffdd3.md`)
 - 2026-11-28 · Uşak · kamu · İZİNSİZ AFİŞE GEÇİT YOK · https://www.usak.bel.tr/haber/izinsiz-afise-gecit-yok (`ilanlar/2026-11/yerel-belediye-usak.bel.tr-0e110dda663fecaf.md`)
 - 2026-11-28 · Uşak · kamu · Zafer Kalkınma Ajansı Personel Alım ilanı · https://www.usak.bel.tr/duyuru/zafer-kalkinma-ajansi-personel-alim-ilani (`ilanlar/2026-11/yerel-belediye-usak.bel.tr-514dd0c4d2c06dab.md`)
-- 2026-11-28 · Uşak · kamu · ZAFER Personel 2 (iki) Uzman Alımı · https://www.usak.gov.tr/zafer-personel-2-iki-uzman-alimi (`ilanlar/2026-11/yerel-valilik-usak.gov.tr-d9b760bb06f8e4fc.md`)
 - 2026-11-28 · Yalova · kamu · Geleceğinize Birlikte Yön Verelim · https://istihdam.yalova.bel.tr/ (`ilanlar/2026-11/yerel-belediye-yalova.bel.tr-df355f6c80cb9b9e.md`)
 - 2026-11-28 · Adana · kamu · Memur Personellerine Banka Promosyonu Verilmesine İlişkin İlan · https://www.adana.bel.tr/tr/duyuru/memur-personellerine-banka-promosyonu-verilmesine-iliskin-ilan1795180328 (`ilanlar/2026-11/yerel-belediye-adana.bel.tr-1522677806b96338.md`)
 - 2026-11-28 · Adıyaman · kamu · Adıyaman’da Kadın İstihdamı için Yeni Adım: ‘Yesevi Asrın İmecesi Kooperatifi’ Faaliyete Geçti · https://adiyaman.bel.tr/IOFIED-ADIYAMANDA-KADIN-ISTIHDAMI-ICIN-Y (`ilanlar/2026-11/yerel-belediye-adiyaman.bel.tr-50266bdc113ab14a.md`)
@@ -1983,7 +1974,6 @@ Tarih, edebiyat, mimarlık ve sosyoloji alanlarını bir araya getiren kongrenin
 - 2026-11-28 · Şırnak · akademik · ÖĞRETİM ÜYESİ ALIM İLANI · https://sirnak.edu.tr/tr/aktivite/ogretim-uyesi-alim-ilani/53470 (`ilanlar/2026-11/uni-sirnak.edu.tr-394dd7fc406af630.md`)
 - 2026-11-28 · Mersin · kamu · Tarsus Üniversitesi’nin temelleri 1992 yılında Mersin Üniversitesi’ne bağlı olarak kurulan  Tarsus Meslek Yüksekokulu ile atılmıştır. 2001 yılında Tarsus Teknik Eğitim Fakültesi, 2005 yılında Uygulamalı Teknoloji ve İşletmecilik Yüksekokulu kurulmasıyla eğitim faaliyetlerini genişletmiştir.Bugün itibari ile 4 fakülte, 1 enstitü, 1 yüksekokul ve 2 meslek yüksekokulu ile faaliyetlerini sürdürmektedir. · https://www.tarsus.edu.tr/Website/Duyurular/30532/1/ogretim-elemani-ilani (`ilanlar/2026-11/uni-tarsus.edu.tr-2636e9b88c4f7659.md`)
 - 2026-11-28 · Mersin · kamu · Tarsus Üniversitesi’nin temelleri 1992 yılında Mersin Üniversitesi’ne bağlı olarak kurulan  Tarsus Meslek Yüksekokulu ile atılmıştır. 2001 yılında Tarsus Teknik Eğitim Fakültesi, 2005 yılında Uygulamalı Teknoloji ve İşletmecilik Yüksekokulu kurulmasıyla eğitim faaliyetlerini genişletmiştir.Bugün itibari ile 4 fakülte, 1 enstitü, 1 yüksekokul ve 2 meslek yüksekokulu ile faaliyetlerini sürdürmektedir. · https://www.tarsus.edu.tr/Website/Duyurular/30519/1/kismi-zamanli-ogrenci-ise-alim-basvurulari-basladi (`ilanlar/2026-11/uni-tarsus.edu.tr-14236184023e0e00.md`)
-- 2026-11-28 · Mersin · kamu · Tarsus Üniversitesi’nin temelleri 1992 yılında Mersin Üniversitesi’ne bağlı olarak kurulan  Tarsus Meslek Yüksekokulu ile atılmıştır. 2001 yılında Tarsus Teknik Eğitim Fakültesi, 2005 yılında Uygulamalı Teknoloji ve İşletmecilik Yüksekokulu kurulmasıyla eğitim faaliyetlerini genişletmiştir.Bugün itibari ile 4 fakülte, 1 enstitü, 1 yüksekokul ve 2 meslek yüksekokulu ile faaliyetlerini sürdürmektedir. · https://www.tarsus.edu.tr/Website/Duyurular/30508/1/milli-egitim-bakanligi-1416-burs-programi-duyurusu (`ilanlar/2026-11/uni-tarsus.edu.tr-e5a72058f891c367.md`)
 - 2026-11-28 · Mersin · kamu · Tarsus Üniversitesi’nin temelleri 1992 yılında Mersin Üniversitesi’ne bağlı olarak kurulan  Tarsus Meslek Yüksekokulu ile atılmıştır. 2001 yılında Tarsus Teknik Eğitim Fakültesi, 2005 yılında Uygulamalı Teknoloji ve İşletmecilik Yüksekokulu kurulmasıyla eğitim faaliyetlerini genişletmiştir.Bugün itibari ile 4 fakülte, 1 enstitü, 1 yüksekokul ve 2 meslek yüksekokulu ile faaliyetlerini sürdürmektedir. · https://tarsus.edu.tr/Website/Duyurular/30532/1/ogretim-elemani-ilani (`ilanlar/2026-11/uni-tarsus.edu.tr-bad3108434e458b2.md`)
 - 2026-11-28 · - · kamu · Açılan Dersler · https://www.tedu.edu.tr/tedu-acilan-dersler (`ilanlar/2026-11/uni-tedu.edu.tr-0c99c219366c65c4.md`)
 - 2026-11-28 · - · akademik · Akademik Kadro · https://www.tedu.edu.tr/akademik-kadro (`ilanlar/2026-11/uni-tedu.edu.tr-35834523bdc92bac.md`)
@@ -2015,7 +2005,6 @@ Tarih, edebiyat, mimarlık ve sosyoloji alanlarını bir araya getiren kongrenin
 - 2026-11-28 · - · kamu · 26 Kalem Temizlik Malzeme Alımı · https://www.usak.edu.tr/Home/Duyuru/3/17035 (`ilanlar/2026-11/uni-usak.edu.tr-192eb77dffe43109.md`)
 - 2026-11-28 · - · kamu · DİJİTAL TANSİYON ALETİ ALIMI · https://www.usak.edu.tr/Home/Duyuru/3/17033 (`ilanlar/2026-11/uni-usak.edu.tr-e10f4be5d54d8133.md`)
 - 2026-11-28 · - · kamu · 14 Kalem Kırtasiye Malzemesi Alımı · https://www.usak.edu.tr/Home/Duyuru/3/17025 (`ilanlar/2026-11/uni-usak.edu.tr-e52781b0bb4f9813.md`)
-- 2026-11-28 · - · akademik · 2026-2027 Akademik Yılı ING103, ENG103 ve INGU103 Derslerine Yeni Kayıt Yaptıran Öğrenciler İçin İngilizce Muafiyet Sınavı Duyurusu · https://uskudar.edu.tr/duyuru/2026-2027-akademik-yili-ing103-eng103-ve-ingu103-derslerine-yeni-kayit-yaptiran-ogrenciler-icin-ingilizce-muafiyet-sinavi-duyurusu/9308 (`ilanlar/2026-11/uni-uskudar.edu.tr-af0a10113fc074dd.md`)
 - 2026-11-28 · - · kamu · Önemli Duyuru – Sınav Yeri Bilgilendirmesi · https://www.yalova.edu.tr/Page/Duyuru/onemli-duyuru-sinav-yeri-bilgilendirmesi (`ilanlar/2026-11/uni-yalova.edu.tr-ffada0e83f544858.md`)
 - 2026-11-28 · - · kamu · Önemli Duyuru – Sınavı Yeri Değişikliği · https://www.yalova.edu.tr/Page/Duyuru/onemli-duyuru-sinavi-yeri-degisikligi (`ilanlar/2026-11/uni-yalova.edu.tr-7359a579173d3906.md`)
 - 2026-11-28 · Samsun · kamu · Duyurular · https://www.yalova.edu.tr/tr/Duyuru (`ilanlar/2026-11/uni-yalova.edu.tr-1dd5fea6b628dd4a.md`)
@@ -2036,7 +2025,6 @@ Tarih, edebiyat, mimarlık ve sosyoloji alanlarını bir araya getiren kongrenin
 - 2026-11-28 · - · kamu · Öğretim Elemanları Kitap Yayınları · https://akdeniz.edu.tr/tr/duyuru/ogretim_elemanlari_kitap_yayinlari-2319 (`ilanlar/2026-11/uni-akdeniz.edu.tr-c2b2a073a9f36f4b.md`)
 - 2026-11-28 · - · kamu · Duyurular · https://akdeniz.edu.tr/tr/duyurular (`ilanlar/2026-11/uni-akdeniz.edu.tr-c0228228ae797db4.md`)
 - 2026-11-28 · - · kamu · Sendika Duyuruları · https://personel.akdeniz.edu.tr/tr/sendika_duyurulari-4509 (`ilanlar/2026-11/uni-akdeniz.edu.tr-085d8d06465e398c.md`)
-- 2026-11-28 · - · akademik · 20.10.2026 TARİHLİ ÖĞRETİM ÜYESİ ALIM İLANI · https://personel.akdeniz.edu.tr/tr/duyuru/20_10_2026_tarihli_ogretim_uyesi_alim_ilani-19701 (`ilanlar/2026-11/uni-akdeniz.edu.tr-3ec66610beb230ff.md`)
 - 2026-11-28 · Aksaray · akademik · Öğretim Üyesi Alım İlanı · https://personel.aksaray.edu.tr/ogretim-uyesi-alim-ilani-20 (`ilanlar/2026-11/uni-aksaray.edu.tr-eff04eebafa16876.md`)
 - 2026-11-28 · Aksaray · akademik · Akademik Personel · https://aksaray.edu.tr/akademik-personel (`ilanlar/2026-11/uni-aksaray.edu.tr-2d36479ba7275ae3.md`)
 - 2026-11-28 · - · kamu · Üniversite Duyuruları · https://aksaray.edu.tr/ (`ilanlar/2026-11/uni-aksaray.edu.tr-f2f5705182847474.md`)
@@ -2185,7 +2173,6 @@ Temin İlanı · https://www.munzur.edu.tr/duyurular/sosyal-tesisler-i-sletme-mu
 - 2026-11-28 · - · akademik · 2026-2027 Akademik Yılı Erasmus+ Personel Ders Verme Hareketliliği İlanı · https://www.ohu.edu.tr/uluslararasi/duyuru/97403 (`ilanlar/2026-11/uni-ohu.edu.tr-706df455c7f16452.md`)
 - 2026-11-28 · Niğde · kamu · Niğde Ömer Halisdemir Üniversitesi Duyurular · https://www.ohu.edu.tr/duyurular/tebriktaziye (`ilanlar/2026-11/uni-ohu.edu.tr-289ebfa9abb5a25c.md`)
 - 2026-11-28 · Mersin · kamu · Tarsus Üniversitesi’nin temelleri 1992 yılında Mersin Üniversitesi’ne bağlı olarak kurulan  Tarsus Meslek Yüksekokulu ile atılmıştır. 2001 yılında Tarsus Teknik Eğitim Fakültesi, 2005 yılında Uygulamalı Teknoloji ve İşletmecilik Yüksekokulu kurulmasıyla eğitim faaliyetlerini genişletmiştir.Bugün itibari ile 4 fakülte, 1 enstitü, 1 yüksekokul ve 2 meslek yüksekokulu ile faaliyetlerini sürdürmektedir. · https://tarsus.edu.tr/Website/Duyurular/30519/1/kismi-zamanli-ogrenci-ise-alim-basvurulari-basladi (`ilanlar/2026-11/uni-tarsus.edu.tr-ebeafb562b9a30e1.md`)
-- 2026-11-28 · Mersin · kamu · Tarsus Üniversitesi’nin temelleri 1992 yılında Mersin Üniversitesi’ne bağlı olarak kurulan  Tarsus Meslek Yüksekokulu ile atılmıştır. 2001 yılında Tarsus Teknik Eğitim Fakültesi, 2005 yılında Uygulamalı Teknoloji ve İşletmecilik Yüksekokulu kurulmasıyla eğitim faaliyetlerini genişletmiştir.Bugün itibari ile 4 fakülte, 1 enstitü, 1 yüksekokul ve 2 meslek yüksekokulu ile faaliyetlerini sürdürmektedir. · https://tarsus.edu.tr/Website/Duyurular/30508/1/milli-egitim-bakanligi-1416-burs-programi-duyurusu (`ilanlar/2026-11/uni-tarsus.edu.tr-3ee50b259f9aebbb.md`)
 - 2026-11-28 · - · kamu · İş Önlüğü Alımı · https://www.usak.edu.tr/Home/Duyuru/3/17004 (`ilanlar/2026-11/uni-usak.edu.tr-7eb5c23e71ebf16d.md`)
 - 2026-11-28 · - · kamu · 1 Araç Trafik Sigortası Hizmet Alımı · https://www.usak.edu.tr/Home/Duyuru/3/17002 (`ilanlar/2026-11/uni-usak.edu.tr-072bac7aa9200e3f.md`)
 - 2026-11-28 · - · kamu · İş Elbisesi Alımı · https://www.usak.edu.tr/Home/Duyuru/3/16989 (`ilanlar/2026-11/uni-usak.edu.tr-afe9f1a6c21deb3e.md`)
@@ -2464,7 +2451,6 @@ Temin İlanı · https://www.munzur.edu.tr/duyurular/sosyal-tesisler-i-sletme-mu
 - 2026-12-01 · Samsun · kamu · Öğretim Elemanlarımızdan TÜBİTAK Proje Başarısı · https://samsun.edu.tr/ogretim-elemanlarimizdan-tubitak-proje-basarisi/ (`ilanlar/2026-12/uni-samsun.edu.tr-pc-d42491b0082eae89.md`)
 - 2026-12-01 · Samsun · akademik · Öğretim Elemanımız Öğr. Gör. Dr. Ebru Büşra Yılmaz’dan Uluslararası Çalışmalara Katkı · https://samsun.edu.tr/ogretim-elemanimiz-ogr-gor-dr-ebru-busra-yilmazdan-uluslararasi-calismalara-katki/ (`ilanlar/2026-12/uni-samsun.edu.tr-pc-113bdd1c57667d58.md`)
 - 2026-12-01 · Samsun · kamu · Öğretim Elemanlarımızdan Avrupa Birliği Erasmus+ KA153-YOU Programı Başarısı · https://samsun.edu.tr/ogretim-elemanlarimizdan-avrupa-birligi-erasmus-ka153-you-programi-basarisi/ (`ilanlar/2026-12/uni-samsun.edu.tr-pc-d47d7e568ead8e98.md`)
-- 2026-12-01 · Samsun · akademik · Akademik Personel · https://samsun.edu.tr/akademik-personel/ (`ilanlar/2026-12/uni-samsun.edu.tr-pc-8a1173a59c6a8a59.md`)
 - 2026-12-01 · Malatya · kamu · Malatya Büyükşehir Belediyesi - İSTİHDAM MERKEZİ · https://www.malatya.bel.tr/proje/istihdam-merkezi (`ilanlar/2026-12/yerel-belediye-malatya.bel.tr-pc-6b4154172dc3be13.md`)
 - 2026-12-01 · Malatya · kamu · Malatya Büyükşehir Belediyesi - EARLY MARKET ENGAGEMENT(EME) NOTİCE FOR MALATYA FİRE BRİGADE VEHİCLE AND PROCUREMENT/ MALATYA İTFAİYE TEŞKİLATI ARAÇ VE EKİPMAN TEMİNİ ERKEN MARKET ANGAJMANI DUYURUSU · https://www.malatya.bel.tr/duyuru/early-market-engagement-eme-notice-for-malatya-fire-brigade-vehicle-and-procurement-malatya-itfaiye-teskilati-arac-ve-ekipman-temini-erken-market-angajmani-duyurusu (`ilanlar/2026-12/yerel-belediye-malatya.bel.tr-pc-0ddd6d54cfb0e6e6.md`)
 - 2026-12-01 · - · kamu · Kpss ortaöğretim · https://www.memurjet.com/forum/b/xssjz-kpss-ortaogretim (`ilanlar/2026-12/memurjet-7fa00991ad6eac0e.md`)
@@ -2560,7 +2546,6 @@ sana göre. · https://memuralimilanlari.com/indir?k=site-anasayfa (`ilanlar/202
 - 2026-12-02 · Karaman · kamu · KMÜ’LÜ AKADEMİSYEN ÜÇ FARKLI COST AKSİYONUNUN ALTI ÇALIŞMA GRUBUNDA GÖREV ALACAK · https://kmu.edu.tr/basin/haber/44047/kmu%E2%80%99lu-akademisyen-uc-farkli-cost-aksiyonunun-alti-calisma-grubunda-gorev-alacak/tr (`ilanlar/2026-12/uni-kmu.edu.tr-490281cd63ac4648.md`)
 - 2026-12-02 · - · kamu · Soğuk Havalarda Kalp Krizi Riski Artıyor! Kardiyoloji Uzmanından Hayati Uyarılar · https://kariyerbankasi.net/soguk-havalarda-kalp-krizi-riski-artiyor-kardiyoloji-uzmanindan-hayati-uyarilar/ (`ilanlar/2026-12/kariyerbankasi-c3328e07d188ec73.md`)
 - 2026-12-02 · Tokat · kamu · Turhal Belediyesi Araç Filosu Son 2.5 Yılda % 35 Büyüdü Son iki buçuk yılda daha önce alınan araçlarla birlikte filoya kazandırılan iş makineleri, kamyonlar, minibüsler, traktörler ve itfaiye araçlarından oluşan toplam 56 yeni araçla birlikte filo büyüklüğünün yüzde 35 arttığı bildirildi. 23 Kasım 2026, 16:04 · https://turhal.bel.tr/haber/turhal-belediyesi-arac-filosu-son-2-5-yilda-35-buyudu (`ilanlar/2026-12/yerel-belediye-turhal.bel.tr-2bd9c7a2c266f433.md`)
-- 2026-12-02 · Karabük · kamu · Emeklilik Yaş Haddini Doldurmuş Öğretim Üyelerinin Sözleşmeli Olarak Çalıştırılmasına İlişkin Usul Ve Esaslar · https://www.karabuk.edu.tr/yuklenen/dosyalar/12611122025160637.pdf (`ilanlar/2026-12/uni-karabuk.edu.tr-c4156636ad0f2707.md`)
 - 2026-12-02 · Karabük · kamu · PERSONEL DAİRE BAŞKANLIĞI · https://personel.karabuk.edu.tr/icerikGoster.aspx?K=E&id=3232&BA=index.aspx (`ilanlar/2026-12/uni-karabuk.edu.tr-ea4e94907171a1ca.md`)
 - 2026-12-02 · - · kamu · BİLİMSEL ANKET RAPORUNUN DUYURULMASI · https://www.trakya.edu.tr/haber/bilimsel-anket-raporunun-duyurulmasi (`ilanlar/2026-12/uni-trakya.edu.tr-b38bb61d1163f70b.md`)
 - 2026-12-02 · - · kamu · "DAVRANIŞ BİLİMLERİ VE YAPAY ZEKA İLE STRATEJİK İLETİŞİM VE İKNA EĞİTİMİ" DUYURUSU · https://www.trakya.edu.tr/haber/davranis-bilimleri-ve-yapay-zeka-ile-stratejik-iletisim-ve-ikna-egitimi-duyurusu (`ilanlar/2026-12/uni-trakya.edu.tr-3f2acb90dc1819b1.md`)
@@ -2728,3 +2713,4 @@ sana göre. · https://memuralimilanlari.com/indir?k=site-yan (`ilanlar/2026-12/
 - 2026-12-05 · Bilecik · akademik · Amerikan Muhasebe Birliğinde Türkiye’yi Üniversitemiz Öğretim Üyesi Temsil Edecek · https://www.bilecik.edu.tr/main/Icerik/Amerikan_Muhasebe_Birli%C4%9Finde_T%C3%BCrkiye%E2%80%99yi_%C3%9Cniversitemiz_%C3%96%C4%9Fretim_%C3%9Cyesi_Temsil_Edecek_dcd11 (`ilanlar/2026-12/uni-bilecik.edu.tr-770fb27254db5bb0.md`)
 - 2026-12-05 · Bilecik · akademik · Amerikan Muhasebe Birliğinde Türkiye’yi Üniversitemiz Öğretim Üyesi Temsil Edecek · https://bilecik.edu.tr/main/Icerik/Amerikan_Muhasebe_Birli%C4%9Finde_T%C3%BCrkiye%E2%80%99yi_%C3%9Cniversitemiz_%C3%96%C4%9Fretim_%C3%9Cyesi_Temsil_Edecek_dcd11 (`ilanlar/2026-12/uni-bilecik.edu.tr-cd70f1844cfa5786.md`)
 - 2026-12-05 · Samsun · kamu · Günün Yemeği · https://www.omu.edu.tr/tr/icerik/duyuru/vefat-ve-bassagligi-egitim-fakultesi-emekli-ogretim-elemani-siddik-yukselin-esi (`ilanlar/2026-12/uni-omu.edu.tr-22954b03a00cd918.md`)
+- 2026-12-06 · - · kamu · Necmettin Erbakan Üniversitesi Haber Merkezi · https://erbakan.edu.tr/tr/haber/hemsirelik-fakultemizden-akreditasyon-basarisi (`ilanlar/2026-12/uni-erbakan.edu.tr-0893bead5394d1e3.md`)
