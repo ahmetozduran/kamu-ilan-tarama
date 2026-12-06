@@ -1,10 +1,10 @@
 {
-    "zaman":  "2026-12-05T22:05:42",
+    "zaman":  "2026-12-06T22:04:51",
     "surum":  3,
     "edge":  true,
-    "acilan_sayfa":  67,
+    "acilan_sayfa":  33,
     "kapatma":  "",
-    "sure_dk":  5.6,
+    "sure_dk":  4.8,
     "ic_sinir_dk":  30,
     "gorev_siniri":  "PT45M",
     "gorevler":  {
@@ -16,55 +16,31 @@
                      "odu-fatsa-myo":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "odu-unye-myo":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "odu-ana":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "kamuilan-sbb":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "memuralimilanlari":  "açıldı: 15 yeni bağlantı, 14 sayfa alındı",
+                     "kamuilan-sbb":  "açıldı: 1 yeni bağlantı, 1 sayfa alındı",
                      "yerel:mem:ulubey.meb.gov.tr":  "robots.txt izin vermiyor",
                      "uni:odu.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "yerel:ozelidare:giresunozelidare.gov.tr":  "robots.txt izin vermiyor",
                      "yerel:belediye:espiye.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "yerel:belediye:vezirkopru.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "yerel:belediye:arakli.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "yerel:belediye:suluova.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "yerel:ozelidare:tokatozelidare.gov.tr":  "robots.txt izin vermiyor",
-                     "yerel:belediye:boyabat.bel.tr":  "robots.txt izin vermiyor",
+                     "yerel:belediye:cayeli.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "yerel:belediye:sivas.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "yerel:ozelidare:sivasozelidare.gov.tr":  "robots.txt izin vermiyor",
                      "yerel:belediye:corum.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "uni:samsun.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "yerel:ozelidare:agriozelidare.gov.tr":  "robots.txt izin vermiyor",
-                     "yerel:belediye:aydin.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "yerel:belediye:bingol.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "yerel:belediye:bitlis.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "yerel:ozelidare:boluozelidare.gov.tr":  "robots.txt izin vermiyor",
-                     "yerel:ozelidare:burdurozelidare.gov.tr":  "robots.txt izin vermiyor",
-                     "yerel:ozelidare:canakkaleozelidare.gov.tr":  "robots.txt izin vermiyor",
-                     "uni:yeditepe.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "uni:yuksekihtisasuniversitesi.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "uni:zonguldak.edu.tr":  "robots.txt izin vermiyor",
-                     "uni:afsu.edu.tr":  "açıldı: 1 yeni bağlantı, 0 sayfa alındı",
-                     "uni:ahap.edu.tr":  "robots.txt izin vermiyor",
-                     "uni:alanyaaku.edu.tr":  "robots.txt izin vermiyor",
-                     "uni:ankaramedipol.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "uni:avrasya.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "uni:aydin.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "uni:baskent.edu.tr":  "açıldı: 3 yeni bağlantı, 1 sayfa alındı",
-                     "uni:bilgi.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı"
+                     "yerel:ozelidare:kirikkaleozelidare.gov.tr":  "robots.txt izin vermiyor",
+                     "yerel:ozelidare:kirklareliozelidare.gov.tr":  "robots.txt izin vermiyor",
+                     "yerel:ozelidare:kutahyaozelidare.gov.tr":  "robots.txt izin vermiyor",
+                     "yerel:belediye:malatya.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "yerel:belediye:mugla.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "yerel:belediye:mus.bel.tr":  "robots.txt izin vermiyor",
+                     "yerel:ozelidare:musozelidare.gov.tr":  "robots.txt izin vermiyor",
+                     "uni:artvin.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "uni:cbu.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "uni:eskisehir.edu.tr":  "robots.txt izin vermiyor",
+                     "uni:inonu.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "uni:istanbulticaret.edu.tr":  "robots.txt izin vermiyor"
                  },
     "kayitlar":  [
-                     {
-                         "anahtar":  "kamuilan-sbb",
-                         "url":  "https://kamuilan.sbb.gov.tr/#26F7A8B99FCA056B",
-                         "liste":  "https://kamuilan.sbb.gov.tr/",
-                         "baslik":  "İSTANBUL MEDENİYET ÜNİVERSİTESİ 27 ÖĞRETİM ÜYESİ ALACAK ( 21 Kasım - 7 Aralık)",
-                         "baglanti_yazisi":  "İSTANBUL MEDENİYET ÜNİVERSİTESİ 27 ÖĞRETİM ÜYESİ ALACAK ( 21 Kasım - 7 Aralık)",
-                         "metin":  "İSTANBUL MEDENİYET ÜNİVERSİTESİ 27 ÖĞRETİM ÜYESİ ALACAK ( 21 Kasım - 7 Aralık)",
-                         "zaman":  "2026-12-01T17:33:34",
-                         "ek":  {
-
-                                },
-                         "yalniz_liste":  true,
-                         "kaynak_url":  "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=IlXkQJjWOWQjW3BRreaKL55oJ%2f0zWrfPAwgeu8yhS7sHpfLoXB4%2bTwL9MUY5KWklyktRQwTMhcL8IHtvk6NvMYsjlIwcm5cvTjx7rP5bbQCmdwh%2fS9uuvMi7WfQBYvcG"
-                     },
                      {
                          "anahtar":  "kamuilan-sbb",
                          "url":  "https://kamuilan.sbb.gov.tr/#2105E162527B159B",
@@ -3839,6 +3815,20 @@
                          "ek":  {
 
                                 }
+                     },
+                     {
+                         "anahtar":  "kamuilan-sbb",
+                         "url":  "https://kamuilan.sbb.gov.tr/#3D97E5A552F298C6",
+                         "liste":  "https://kamuilan.sbb.gov.tr/",
+                         "baslik":  "ADANA ALPARSLAN TÜRKEŞ BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ 16 ÖĞRETİM ÜYESİ ALACAK ( 6 Aralık - 20 Aralık)",
+                         "baglanti_yazisi":  "ADANA ALPARSLAN TÜRKEŞ BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ 16 ÖĞRETİM ÜYESİ ALACAK ( 6 Aralık - 20 Aralık)",
+                         "metin":  "ADANA ALPARSLAN TÜRKEŞ BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ 16 ÖĞRETİM ÜYESİ ALACAK ( 6 Aralık - 20 Aralık)",
+                         "zaman":  "2026-12-06T22:01:02",
+                         "ek":  {
+
+                                },
+                         "yalniz_liste":  true,
+                         "kaynak_url":  "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=o6bbVxoRJEzW%2bdDwupC%2bWpiaTPog70Ko6QZwMQiJaDcS3564B%2bWVNOyv49Adb0kL%2bZmFd5%2fwXqjTckVaTKGZg3RgJUIS%2fLXVnrq8IfdRWWbI1txgH4XP3sWlEo%2buWesJ"
                      }
                  ]
 }
