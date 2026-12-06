@@ -495,7 +495,7 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
 - tarih yok · Samsun · kamu · Günün Yemeği · https://www.omu.edu.tr/tr/icerik/duyuru/vefat-ve-bassagligi-egitim-fakultesi-emekli-ogretim-elemani-siddik-yukselin-esi (`ilanlar/2026-12/uni-omu.edu.tr-22954b03a00cd918.md`)
   > i ders kayıt tarihinden önce sisteme tanımlanacaktır.) l muafiyet başvurusu daha önce herhangi bir yükseköğretim kurumunda alıp başarılı olduğu dersleri bulunan öğrencilerin müfredatlarında var olan i
 
-## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (56 ilan)
+## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (57 ilan)
 
 Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücretli öğretmenlik, SYDV).
 
@@ -602,6 +602,8 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
   > tlu bir olgudur.” dedi. daha sonra söz alan prof. dr. erol güngör ortaokulu beden eğitimi öğretmeni ve üniversitemiz yüksek lisans öğrencisi mustafa kaya söz alarak bir konuşma yaptı. kaya
 - tarih yok · - · kamu · Doğa Koruma ve Milli Parklar Genel Müdürlüğü (DKMP) 500 personel alımı ne zaman yapılacak, başvuru tarihi belli oldu mu? · https://www.posta.com.tr/egitim-kariyer/doga-koruma-ve-milli-parklar-genel-mudurlugu-dkmp-500-personel-alimi-ne-zaman-yapilacak-basvuru-tarihi-belli-oldu-mu-3071508 (`ilanlar/2026-12/posta-530b29fa284acc20.md`)
   > viren 12 türk markasına ödül! işte türkiye'nin yüzyıllık markaları son dakika: meb 15 bin öğretmen adayı için alan bazında kontenjan dağılımını açıkladı! başvurular 9-15 aralık'ta
+- tarih yok · - · kamu · Bakan Tekin: Engelli Öğretmen Alımı Yapılacak, Kontenjan Açıklanacak · https://kariyerbankasi.net/engelli-ogretmen-alimi-yapilacak-tekin/ (`ilanlar/2026-12/kariyerbankasi-2eceffebde916e46.md`)
+  > bakan tekin: engelli öğretmen alımı yapılacak, kontenjan açıklanacak haberi dinle kaydet a yazı boyutu paylaş yorum y
 - tarih yok · Adana · isci · Adana Ceyhan SYDV 1 İşçi Alacak · https://ilan.memurlar.net/ilan/86919/ (`ilanlar/2026-11/memurlar-86919.md`)
   > adana ceyhan sydv 1 işçi alacak şikayet bildirimi önemli uyarı : bu servisi gereksiz kullananların şikaye
 - tarih yok · Tokat · isci · Engelli İşçi Kadrosunda Daimi İşçi Alımı 27 Kasım 2026 · https://www.niksar.bel.tr/duyurular/engelli-isci-kadrosunda-daimi-isci-alimi (`ilanlar/2026-11/yerel-belediye-niksar.bel.tr-aa3ecc663a450d28.md`)
@@ -613,7 +615,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-09 · Erzurum · isci · Erzurum Oltu Belediyesi 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87141/ (`ilanlar/2026-12/memurlar-87141.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 
-## Son başvurusu geçmemiş (697)
+## Son başvurusu geçmemiş (698)
 
 - 2026-12-06 · - · kamu · Adli Tıp Kurumu Başkanlığı 181 sözleşmeli personel alacak · ocr:- · https://ilan.memurlar.net/ilan/87034/ (`ilanlar/2026-11/memurlar-87034.md`)
 - 2026-12-06 · - · kamu · Adalet Bak. Adli Tıp 181 Sözleşmeli Personel Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/adalet-bak-adli-tip-181-sozlesmeli-personel-alimi (`ilanlar/2026-11/memurjet-4faf0d6c39d56477.md`)
@@ -632,6 +634,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-06 · Trabzon · kamu · Doğu Karadeniz Kalkınma Ajansı 1 Uzman Personel Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/dogu-karadeniz-kalkinma-ajansi-1-uzman-personel-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-aabf0217c97295f6.md`)
 - 2026-12-06 · - · kamu · Adli Tıp Kurumu 181 Personel Alımı Başvurularında Son Günler · ocr:- · https://kariyerbankasi.net/adli-tip-kurumu-181-personel-alimi-basvurularinda-son-gunler/ (`ilanlar/2026-12/kariyerbankasi-2fae93f85d5857f5.md`)
 - 2026-12-06 · Trabzon · kamu · Doğu Karadeniz Kalkınma Ajansı 1 Uzman Personel Alımı 2026 · ocr:- · https://memuralimilanlari.com/ilan/dogu-karadeniz-kalkinma-ajansi-1-uzman-personel-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-pc-aabf0217c97295f6.md`)
+- 2026-12-06 · - · kamu · Adli Tıp Kurumu 181 Personel Alımında Başvurularda Son Gün! · ocr:- · https://kariyerbankasi.net/adli-tip-kurumu-181-personel-aliminda-basvurularda-son-gun/ (`ilanlar/2026-12/kariyerbankasi-49a3d58126a97ada.md`)
 - 2026-12-07 · - · kamu · Jandarma Genel Komutanlığı 9000 Uzman Erbaş Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/jandarma-genel-komutanligi-9000-uzman-erbas-alimi (`ilanlar/2026-11/memurjet-2588009225a9f8a9.md`)
 - 2026-12-07 · Ankara · kamu · Jandarma Genel Komutanlığı Personel Alımı 2026 : İş İlanları ve Memur Alımı · ocr:- · https://www.memurjet.com/kurumlar/jandarma-genel-komutanligi (`ilanlar/2026-11/memurjet-cad5857fa31ca4fd.md`)
 - 2026-12-07 · Antalya · akademik · Antalya Akademik Kadro İlanları · ocr:- · https://akademiktr.com/ilan/antalya (`ilanlar/2026-11/akademiktr-e8b457a556e0cd70.md`)
@@ -1313,7 +1316,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-05-14 · - · kamu · Sermaye Piyasası Kurulu Yurt Dışına Gönderilecek Personel Duyurusu 2027 · ocr:- · https://memuralimilanlari.com/ilan/sermaye-piyasasi-kurulu-yurt-disina-gonderilecek-personel-duyurusu-2027 (`ilanlar/2026-12/memuralimilanlari-pc-99bbbd7994ab8873.md`)
 - 2027-12-11 · - · kamu · Erasmus+ Öğrenci Staj Hareketliliği Ek Başvuru İlanı (2025 Kmü Projesi) · ocr:iyi · https://kmu.edu.tr/erasmus/duyuru/49835/erasmus+-ogrenci-staj-hareketliligi-ek-basvuru-ilani-(2025-kmu-projesi)/tr (`ilanlar/2026-11/uni-kmu.edu.tr-78c71e425c991578.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1375)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1376)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · Merkez Bankası 9 Bilişim Uzman Yardımcısı alacak · https://ilan.memurlar.net/ilan/86490/ (`ilanlar/2026-11/memurlar-86490.md`)
@@ -2714,3 +2717,4 @@ sana göre. · https://memuralimilanlari.com/indir?k=site-yan (`ilanlar/2026-12/
 - 2026-12-05 · Bilecik · akademik · Amerikan Muhasebe Birliğinde Türkiye’yi Üniversitemiz Öğretim Üyesi Temsil Edecek · https://bilecik.edu.tr/main/Icerik/Amerikan_Muhasebe_Birli%C4%9Finde_T%C3%BCrkiye%E2%80%99yi_%C3%9Cniversitemiz_%C3%96%C4%9Fretim_%C3%9Cyesi_Temsil_Edecek_dcd11 (`ilanlar/2026-12/uni-bilecik.edu.tr-cd70f1844cfa5786.md`)
 - 2026-12-05 · Samsun · kamu · Günün Yemeği · https://www.omu.edu.tr/tr/icerik/duyuru/vefat-ve-bassagligi-egitim-fakultesi-emekli-ogretim-elemani-siddik-yukselin-esi (`ilanlar/2026-12/uni-omu.edu.tr-22954b03a00cd918.md`)
 - 2026-12-06 · - · kamu · Necmettin Erbakan Üniversitesi Haber Merkezi · https://erbakan.edu.tr/tr/haber/hemsirelik-fakultemizden-akreditasyon-basarisi (`ilanlar/2026-12/uni-erbakan.edu.tr-0893bead5394d1e3.md`)
+- 2026-12-06 · - · kamu · Bakan Tekin: Engelli Öğretmen Alımı Yapılacak, Kontenjan Açıklanacak · https://kariyerbankasi.net/engelli-ogretmen-alimi-yapilacak-tekin/ (`ilanlar/2026-12/kariyerbankasi-2eceffebde916e46.md`)
