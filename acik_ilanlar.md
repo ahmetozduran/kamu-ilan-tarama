@@ -615,7 +615,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-09 · Erzurum · isci · Erzurum Oltu Belediyesi 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87141/ (`ilanlar/2026-12/memurlar-87141.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 
-## Son başvurusu geçmemiş (698)
+## Son başvurusu geçmemiş (699)
 
 - 2026-12-06 · - · kamu · Adli Tıp Kurumu Başkanlığı 181 sözleşmeli personel alacak · ocr:- · https://ilan.memurlar.net/ilan/87034/ (`ilanlar/2026-11/memurlar-87034.md`)
 - 2026-12-06 · - · kamu · Adalet Bak. Adli Tıp 181 Sözleşmeli Personel Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/adalet-bak-adli-tip-181-sozlesmeli-personel-alimi (`ilanlar/2026-11/memurjet-4faf0d6c39d56477.md`)
@@ -676,6 +676,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-07 · İstanbul · akademik · İstanbul Medeniyet Üniversitesi 27 Öğretim Üyesi Alımı 2026 · ocr:- · https://memuralimilanlari.com/ilan/istanbul-medeniyet-universitesi-27-ogretim-uyesi-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-pc-bab1b6dfa53a014a.md`)
 - 2026-12-07 · Kütahya · akademik · Kütahya Dumlupınar Üniversitesi 21 Öğretim Üyesi Alımı 2026 · ocr:- · https://memuralimilanlari.com/ilan/kutahya-dumlupinar-universitesi-21-ogretim-uyesi-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-pc-ab01a6c2ff81c420.md`)
 - 2026-12-07 · Düzce · akademik · Düzce Üniversitesi 4 Öğretim Üyesi Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/duzce-universitesi-4-ogretim-uyesi-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-5ab6622f5df2ec5e.md`)
+- 2026-12-07 · - · kamu · Jandarma 9.000 Uzman Erbaş Alımı Başvuruları Sona Eriyor! KPSS’li ve KPSS’siz Alım Yapılacak · ocr:- · https://kariyerbankasi.net/jandarma-9-000-uzman-erbas-alimi-basvurulari-sona-eriyor-kpss-li-ve-kpss-siz-alim-yapilacak/ (`ilanlar/2026-12/kariyerbankasi-7b260184dfbad97e.md`)
 - 2026-12-08 · Bartın · kamu · Bartın Üniversitesi 1 Sözleşmeli Personel Alacak · ocr:orta · https://ilan.memurlar.net/ilan/87031/ (`ilanlar/2026-11/memurlar-87031.md`) · GÜNCELLENDİ
 - 2026-12-08 · Çanakkale · akademik · Çanakkale Onsekiz Mart Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · ocr:orta · https://ilan.memurlar.net/ilan/87067/ (`ilanlar/2026-11/memurlar-87067.md`)
 - 2026-12-08 · İstanbul · akademik · İstanbul Nişantaşı Üniversitesi Öğretim Elemanı Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87068/ (`ilanlar/2026-11/memurlar-87068.md`)
