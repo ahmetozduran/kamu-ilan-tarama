@@ -1,6 +1,6 @@
 {
- "zaman": "2026-12-06T18:30:22+00:00",
- "sure_dk": 32.9,
+ "zaman": "2026-12-06T19:37:06+00:00",
+ "sure_dk": 36.6,
  "acik_ilan": 700,
  "memurlar": "güncel: en yeni ilan 87174, sonrası henüz yayımlanmamış",
  "pc_son_okuma_gun": 0,
@@ -9,7 +9,7 @@
   {
    "kod": "memurlar-durgun",
    "seviye": "yuksek",
-   "mesaj": "memurlar.net'te 43 saattir yeni ilan numarası bulunamadı (son: 87174); site yapısı değişmiş olabilir, tara.py denetlenmeli.",
+   "mesaj": "memurlar.net'te 45 saattir yeni ilan numarası bulunamadı (son: 87174); site yapısı değişmiş olabilir, tara.py denetlenmeli.",
    "bildir": true
   },
   {
