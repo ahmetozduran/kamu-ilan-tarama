@@ -646,7 +646,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-09 · Erzurum · isci · Erzurum Oltu Belediyesi 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87141/ (`ilanlar/2026-12/memurlar-87141.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 
-## Son başvurusu geçmemiş (708)
+## Son başvurusu geçmemiş (709)
 
 - 2026-12-07 · - · kamu · Jandarma Genel Komutanlığı 9000 Uzman Erbaş Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/jandarma-genel-komutanligi-9000-uzman-erbas-alimi (`ilanlar/2026-11/memurjet-2588009225a9f8a9.md`)
 - 2026-12-07 · Ankara · kamu · Jandarma Genel Komutanlığı Personel Alımı 2026 : İş İlanları ve Memur Alımı · ocr:- · https://www.memurjet.com/kurumlar/jandarma-genel-komutanligi (`ilanlar/2026-11/memurjet-cad5857fa31ca4fd.md`)
@@ -1266,6 +1266,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-21 · - · akademik · Akdeniz Üniversitesi Öğretim Üyesi Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87178/ (`ilanlar/2026-12/memurlar-87178.md`)
 - 2026-12-21 · - · akademik · Gebze Teknik Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · ocr:orta · https://ilan.memurlar.net/ilan/87179/ (`ilanlar/2026-12/memurlar-87179.md`)
 - 2026-12-21 · - · akademik · Yeditepe Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · ocr:orta · https://ilan.memurlar.net/ilan/87180/ (`ilanlar/2026-12/memurlar-87180.md`)
+- 2026-12-21 · - · akademik · 07.12.2026 07 Aralık 2026 Tarihli Akademik Personel Alım İlanı 07 Aralık 2026 Tarihli Akademik Personel Alım İlanı → · ocr:- · https://kapadokya.edu.tr/duyurular/07-aralik-2026-tarihli-akademik-personel-alim-ilani (`ilanlar/2026-12/uni-kapadokya.edu.tr-9a9345f9047ec7a9.md`)
 - 2026-12-22 · İstanbul · kamu · İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA 59 ADET SÖZLEŞMELİ PERSONEL ALACAK 5 Aralık - 22 Aralık · ocr:- · https://kamuilan.sbb.gov.tr/#33A7A68B8CDF491E (`ilanlar/2026-12/kamuilan-sbb-pc-c9908e01b2de280c.md`)
 - 2026-12-22 · İstanbul · kamu · İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA 59 ADET SÖZLEŞMELİ PERSONEL ALACAK ( 5 Aralık - 22 Aralık) · ocr:- · https://kamuilan.sbb.gov.tr/#975B6987E90514A8 (`ilanlar/2026-12/kamuilan-sbb-pc-37a204d7062f8050.md`)
 - 2026-12-22 · İstanbul · kamu · İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA REKTÖRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIM İLANI (5 ARALIK 2026) · ocr:- · https://kariyerkapisi.gov.tr/isealim (`ilanlar/2026-12/kariyerkapisi-pc-30316ddf-e3f1-47a3-8bed-5b994ccd26f4.md`)
@@ -1357,7 +1358,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-05-14 · - · kamu · Sermaye Piyasası Kurulu Yurt Dışına Gönderilecek Personel Duyurusu 2027 · ocr:- · https://memuralimilanlari.com/ilan/sermaye-piyasasi-kurulu-yurt-disina-gonderilecek-personel-duyurusu-2027 (`ilanlar/2026-12/memuralimilanlari-pc-99bbbd7994ab8873.md`)
 - 2027-12-11 · - · kamu · Erasmus+ Öğrenci Staj Hareketliliği Ek Başvuru İlanı (2025 Kmü Projesi) · ocr:iyi · https://kmu.edu.tr/erasmus/duyuru/49835/erasmus+-ogrenci-staj-hareketliligi-ek-basvuru-ilani-(2025-kmu-projesi)/tr (`ilanlar/2026-11/uni-kmu.edu.tr-78c71e425c991578.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1418)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1425)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · Merkez Bankası 9 Bilişim Uzman Yardımcısı alacak · https://ilan.memurlar.net/ilan/86490/ (`ilanlar/2026-11/memurlar-86490.md`)
@@ -2801,3 +2802,10 @@ sana göre. · https://memuralimilanlari.com/indir?k=site-yan (`ilanlar/2026-12/
 - 2026-12-07 · Bilecik · kamu · Piri Reis Üniversitesi İngilizce Hazırlık Bölümü Konferans Duyurusu · https://www.bilecik.edu.tr/main/Icerik/Piri_Reis_%C3%9Cniversitesi_%C4%B0ngilizce_Haz%C4%B1rl%C4%B1k_B%C3%B6l%C3%BCm%C3%BC_Konferans_Duyurusu_e3729 (`ilanlar/2026-12/uni-bilecik.edu.tr-1bd40b56cc2ae0d3.md`)
 - 2026-12-07 · Bilecik · kamu · EIT EDUVENTURE Projesi Hızlandırıcı Programı Duyurusu · https://bilecik.edu.tr/main/Icerik/eit-eduventure-projesi-hizlandirici-programi-duyurusu (`ilanlar/2026-12/uni-bilecik.edu.tr-ed553dab1c1f8346.md`)
 - 2026-12-07 · Bilecik · kamu · Piri Reis Üniversitesi İngilizce Hazırlık Bölümü Konferans Duyurusu · https://bilecik.edu.tr/main/Icerik/Piri_Reis_%C3%9Cniversitesi_%C4%B0ngilizce_Haz%C4%B1rl%C4%B1k_B%C3%B6l%C3%BCm%C3%BC_Konferans_Duyurusu_e3729 (`ilanlar/2026-12/uni-bilecik.edu.tr-4a69c848c0a6cb47.md`)
+- 2026-12-07 · Ankara · kamu · TÜRKAK Koruma ve Güvenlik Görevlisi Alımı Başvurularında Son Saatler! · https://kariyerbankasi.net/turkak-koruma-ve-guvenlik-gorevlisi-alimi-basvurularinda-son-saatler/ (`ilanlar/2026-12/kariyerbankasi-3d8aac1fff161aaa.md`)
+- 2026-12-07 · - · kamu · 07 Aralık 2026 Sürekli Eğitim Merkezi (ERSEM) Kurs Duyurusu · https://www.erciyes.edu.tr/tr/duyuru-detay/34330/surekli-egitim-merkezi-ersem-kurs-duyurusu (`ilanlar/2026-12/uni-erciyes.edu.tr-1094519b68c28504.md`)
+- 2026-12-07 · - · kamu · 07 Aralık 2026 Sürekli Eğitim Merkezi (ERSEM) Kurs Duyurusu · https://erciyes.edu.tr/tr/duyuru-detay/34330/surekli-egitim-merkezi-ersem-kurs-duyurusu (`ilanlar/2026-12/uni-erciyes.edu.tr-d02c7096ec71ff8f.md`)
+- 2026-12-07 · - · akademik · Öğretim Elemanı Alım İlanı (07.12.2026) · https://www.gtu.edu.tr/icerik/9/32274/display.aspx (`ilanlar/2026-12/uni-gtu.edu.tr-ed53991b507469da.md`)
+- 2026-12-07 · - · akademik · Öğretim Üyesi Alım İlanı (07.12.2026) · https://www.gtu.edu.tr/icerik/9/32273/display.aspx (`ilanlar/2026-12/uni-gtu.edu.tr-e309d352204548fc.md`)
+- 2026-12-07 · - · kamu · 07 Ara Kırtasiye Alımı · https://www.iste.edu.tr/duyuru-merkezi/2026/12/07/7287 (`ilanlar/2026-12/uni-iste.edu.tr-eba71aa56bc71d24.md`)
+- 2026-12-07 · - · kamu · 07 Ara Kırtasiye Alımı · https://iste.edu.tr/duyuru-merkezi/2026/12/07/7287 (`ilanlar/2026-12/uni-iste.edu.tr-3f7f01f8c2ed0f2c.md`)
