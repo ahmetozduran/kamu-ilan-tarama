@@ -4,7 +4,7 @@
 
 Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF dahil) yapılan kelime taramasıdır; başlığa bakılmaz. Her taramada üç ağdaki ilanların HEPSİ tek tek değerlendirilir. Alıntı yalnızca ipucudur (menü/kenar çubuğundan gelebilir); kararı ilan metninden ver. Aynı ilanın başka sitelerdeki kopyaları 'kopyalar' satırında; ilk satır resmî metni en iyi veren kopyadır.
 
-## AĞ 1 — Metninde 'Matematik' geçenler (162 ilan)
+## AĞ 1 — Metninde 'Matematik' geçenler (163 ilan)
 
 İşçi statüsündekiler dahil (belediye şirketi/İŞKUR öğretmen talepleri). '[şart bağlamında]' işaretliler (Matematik, lisans/mezun/kadro/şart sözcüklerinin yanında geçiyor) en üstte.
 
@@ -353,6 +353,8 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > yardımcısı (iktisat) alımı iktisat işletme ekonometri istatistik istatistik ve bilgisayar matematik ve bilgisayar matematik mühendisliği kabul edilen kpss puan türleri: p1, p12, p13, p14, p
 - tarih yok · İzmir · kamu · İZMİR INTERNATİONAL ECONOMİCS CONGRESS KONGRE DUYURUSU · https://www.trakya.edu.tr/haber/izmir-international-economics-congress-kongre-duyurusu (`ilanlar/2026-12/uni-trakya.edu.tr-092817d42e35bc88.md`)
   > 122 8 alanı 2 fen bilimleri ve matematik temel alanı 1952 4 108 7 3 meslek
+- tarih yok · - · kamu · 07 Aralık Pazartesi Kar Tatili Duyurusu 10 Saat Önce 01 · https://www.kafkas.edu.tr/kau/tr/duyuru2/Kar-Tatili-Duyurusu-29329 (`ilanlar/2026-12/uni-kafkas.edu.tr-65aa021f32756447.md`)
+  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
 
 ## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (79 ilan)
 
@@ -1358,7 +1360,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-05-14 · - · kamu · Sermaye Piyasası Kurulu Yurt Dışına Gönderilecek Personel Duyurusu 2027 · ocr:- · https://memuralimilanlari.com/ilan/sermaye-piyasasi-kurulu-yurt-disina-gonderilecek-personel-duyurusu-2027 (`ilanlar/2026-12/memuralimilanlari-pc-99bbbd7994ab8873.md`)
 - 2027-12-11 · - · kamu · Erasmus+ Öğrenci Staj Hareketliliği Ek Başvuru İlanı (2025 Kmü Projesi) · ocr:iyi · https://kmu.edu.tr/erasmus/duyuru/49835/erasmus+-ogrenci-staj-hareketliligi-ek-basvuru-ilani-(2025-kmu-projesi)/tr (`ilanlar/2026-11/uni-kmu.edu.tr-78c71e425c991578.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1441)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1444)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · Merkez Bankası 9 Bilişim Uzman Yardımcısı alacak · https://ilan.memurlar.net/ilan/86490/ (`ilanlar/2026-11/memurlar-86490.md`)
@@ -2825,3 +2827,6 @@ sana göre. · https://memuralimilanlari.com/indir?k=site-yan (`ilanlar/2026-12/
 - 2026-12-07 · - · kamu · Yaşlı bakımda kariyer fırsatları ve işe alım süreçleri ele alındı · https://uskudar.edu.tr/haber/yasli-bakimda-kariyer-firsatlari-ve-ise-alim-surecleri-ele-alindi/96300 (`ilanlar/2026-12/uni-uskudar.edu.tr-34b83139c3d63cc2.md`)
 - 2026-12-08 · - · kamu · KAR TATİLİ DUYURUSU · https://www.ardahan.edu.tr/Home/Duyuru/7147 (`ilanlar/2026-12/uni-ardahan.edu.tr-05579923c7bfb57f.md`)
 - 2026-12-08 · - · kamu · KAR TATİLİ DUYURUSU · https://ardahan.edu.tr/Home/Duyuru/7147 (`ilanlar/2026-12/uni-ardahan.edu.tr-12accc9ce0a7e913.md`)
+- 2026-12-08 · - · kamu · 07 Aralık Pazartesi Kar Tatili Duyurusu 10 Saat Önce 01 · https://www.kafkas.edu.tr/kau/tr/duyuru2/Kar-Tatili-Duyurusu-29329 (`ilanlar/2026-12/uni-kafkas.edu.tr-65aa021f32756447.md`)
+- 2026-12-08 · - · kamu · 07 Aralık Pazartesi Kar Tatili Duyurusu 10 Saat Önce 01 · https://kafkas.edu.tr/kau/tr/duyuru2/Kar-Tatili-Duyurusu-29329 (`ilanlar/2026-12/uni-kafkas.edu.tr-917a085a6bace91e.md`)
+- 2026-12-08 · Nevşehir · kamu · 07.12.2026 Eğitim ve Öğretime Ara Verilmesine İlişkin Duyuru Öğrencilerimize duyurulur. → · https://kapadokya.edu.tr/duyurular/egitim-ve-ogretime-ara-verilmesine-iliskin-duyuru (`ilanlar/2026-12/uni-kapadokya.edu.tr-fd73fc5b716ddece.md`)
