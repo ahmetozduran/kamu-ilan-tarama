@@ -4,7 +4,7 @@
 
 Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF dahil) yapılan kelime taramasıdır; başlığa bakılmaz. Her taramada üç ağdaki ilanların HEPSİ tek tek değerlendirilir. Alıntı yalnızca ipucudur (menü/kenar çubuğundan gelebilir); kararı ilan metninden ver. Aynı ilanın başka sitelerdeki kopyaları 'kopyalar' satırında; ilk satır resmî metni en iyi veren kopyadır.
 
-## AĞ 1 — Metninde 'Matematik' geçenler (171 ilan)
+## AĞ 1 — Metninde 'Matematik' geçenler (173 ilan)
 
 İşçi statüsündekiler dahil (belediye şirketi/İŞKUR öğretmen talepleri). '[şart bağlamında]' işaretliler (Matematik, lisans/mezun/kadro/şart sözcüklerinin yanında geçiyor) en üstte.
 
@@ -60,6 +60,8 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
 - 2026-12-22 · Bursa · akademik · Bursa Teknik Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · https://ilan.memurlar.net/ilan/87190/ (`ilanlar/2026-12/memurlar-87190.md`)
   > [şart bağlamında] dalında tezli yüksek lisans yapıyor olmak. bilgisayar mühendisliği, yazılım mühendisliği, matematik mühendisliği, matematik veya istatistik lisans mezunu olmak, bilgisayar mühendisliği, sib
   kopyalar: memuralimilanlari `ilanlar/2026-12/memuralimilanlari-75a3da3ee4597e0f.md`; memurjet `ilanlar/2026-12/memurjet-20b2b5202c772def.md`; memuralimilanlari-pc `ilanlar/2026-12/memuralimilanlari-pc-75a3da3ee4597e0f.md`
+- 2026-12-23 · - · akademik · Biruni Üniversitesi Öğretim Üyesi Alım İlanı · https://ilan.memurlar.net/ilan/87198/ (`ilanlar/2026-12/memurlar-87198.md`)
+  > [şart bağlamında] arası yabancı g . n = a, . uyesi dil sınavlarının birinden 85 ve üzeri puana sahip olmak. matematik eğitimi alanında doçent unvanına sahip olmak. yükseköğretim eğitim fakültesi matematik ve
 - 2026-12-31 · - · kamu · Tarım ve Orman Bakanlığı 24 Uzman Yardımcısı Alacak · https://ilan.memurlar.net/ilan/87176/ (`ilanlar/2026-12/memurlar-87176.md`)
   > [şart bağlamında] en mezun kpss-p39 |güncel iktisadi sorunlar, genel muhasebe, mali olmak. tablolar analizi matematik lisans 1 erse diferansiyel denklemler, lineer cebir, analiz, topoloji, programından mezun
   kopyalar: memuralimilanlari `ilanlar/2026-12/memuralimilanlari-ca90714190b67fdf.md`; memuralimilanlari-pc `ilanlar/2026-12/memuralimilanlari-pc-ca90714190b67fdf.md`
@@ -371,8 +373,10 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > türkçe matematik-bilgisayar güzel sanatlar
 - tarih yok · - · kamu · YMMUN'27 ETKİNLİĞİNİN DUYURULMASI · https://www.trakya.edu.tr/haber/ymmun27-etkinliginin-duyurulmasi (`ilanlar/2026-12/uni-trakya.edu.tr-95d8379387c10fa6.md`)
   > 122 8 alanı 2 fen bilimleri ve matematik temel alanı 1952 4 108 7 3 meslek
+- tarih yok · - · kamu · 08 Aralık Salı Kar Tatili Duyurusu 3 Saat Önce 01 · https://www.kafkas.edu.tr/kau/tr/duyuru2/Kar-Tatili-Duyurusu-29342 (`ilanlar/2026-12/uni-kafkas.edu.tr-6ebefab6a5903608.md`)
+  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
 
-## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (82 ilan)
+## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (83 ilan)
 
 'herhangi bir lisans', 'bölüm ayrımı yapılmaksızın', '4 yıllık lisans', 4001 vb.
 
@@ -552,6 +556,30 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > il soru sahibi · 5 gün · düzenlendi memurjet kullanıcısına yanıt peyzaj mimarıyım sanırım herhangi bir lisans bölümü olan atamalara bakabilirim 🥲 yanıtla 0 mj @ memurjet yönetici · 5 gün beste_yesil
 - tarih yok · - · kamu · KPSS Nitelik Kodları 2026 · https://memuralimilanlari.com/nitelik-kodlari (`ilanlar/2026-12/memuralimilanlari-aeaa532a1960f492.md`)
   > ile başlayanlar ortaöğretim (lise) kadrolarında kullanılır. x001 kodları herkese açıktır: 4001 "herhangi bir lisans programından", 3001 "herhangi bir ön lisans programından", 2001 "ort
+- tarih yok · Aydın · akademik · 08.12.2026 Genç Diş Hekimi Adayları Beyaz Önlüklerini Giyerek Mesleğe İlk Adımlarını Attı İzmir Kâtip Çelebi Üniversitesi Diş Hekimliği Fakültesi 1. ve 2. sınıf öğrencileri için 2026-2027 eğitim-öğretim yılı Beyaz Önlük Giyme Töreni düzenlendi. Genç diş hekimi adaylarının meslek hayatına ilk adımlarını attığı törende, 160 öğrenci beyaz önlüklerini giyerek hekimlik yolculuklarında önemli bir başlangıç yaptı.
+
+Rektör Yardımcımız ve Diş Hekimliği Fakültesi Dekanı Prof. Dr. Ender Akan’ın ev sahipliğinde Prof. Dr. Fuat Sezgin Konferans Salonu’nda yapılan törene; Rektör Yardımcısı Prof. Dr. Gökçen Bombar, Tıp Fakültesi Dekanı Prof. Dr. Barış Karadaş, İzmir Dişhekimleri Odası Yönetim Kurulu Üyesi Dt. Edibe Ebru Gümüşok Yurdaer, Dekan Yardımcıları Başhekim Prof. Dr. Ebru Küçükyılmaz İzgi ve Dr. Öğr. Üyesi Ersen Bilgili, akademisyenler ile öğrenci yakınları katıldı.
+
+Beyaz Önlük Güvenin, Dürüstlüğün ve Sorumluluğun Simgesi
+
+Törende konuşan Rektör Yardımcımız Prof. Dr. Gökçen Bombar, beyaz önlüğün taşıdığı mesleki sorumluluğa dikkat çekti. Öğrencilere hitaben, “Giydiğiniz bu beyaz önlük sıradan bir kıyafet değil; güvenin, dürüstlüğün ve sorumluluğun simgesi” diyen Prof. Dr. Gökçen Bombar, diş hekimliğinin bilimle zanaatin buluştuğu özel mesleklerden biri olduğunu belirtti. Mesleğin merkezinde insanın bulunduğunu vurgulayan Prof. Dr. Bombar, “Sizin dokunuşunuz çoğu zaman birine gülümsemesini geri vermek demek olacaktır” ifadelerini kullandı. Öğrencilere öğrenmeyi hiçbir zaman bırakmamalarını, hocalarına ve hastalarına kulak vermelerini, birbirlerine destek olmalarını tavsiye eden Prof. Dr. Bombar, beyaz önlüklerini gururla ve alçakgönüllülükle taşımaları temennisinde bulundu.
+
+Klinik Uygulamalarda Öğrendiğiniz Bilgiler Güçlü Bir Anahtar Olacaktır
+
+Ev sahibi olarak konuşan Rektör Yardımcımız ve Diş Hekimliği Fakültesi Dekanı Prof. Dr. Ender Akan, beyaz önlük giyme töreninin öğrencilerin hayalini kurdukları diş hekimliği mesleğine başlangıcını ve üstlenecekleri sorumlulukların bilincine varmalarını temsil ettiğini belirtti. Beyaz önlüğün anlamına dikkat çeken Prof. Dr. Akan, “Beyaz önlük diş hekimliği mesleği için dürüstlüğün, ahlaklı olmanın, sırdaş olmanın, aydınlığın, asaletin ve din, dil, ırk, cinsiyet ayrımı yapmadan hizmet etmenin sembolüdür” dedi. Fakültenin akademik kadrosu hakkında bilgi veren Prof. Dr. Akan, beş yıllık eğitim sürecinde öğrencileri mesleğe hazırlayacak akademik kadronun önemine değindi. Teorik eğitimin yanı sıra klinik uygulamaların da mesleki yetkinlik kazanılmasında önemli bir yere sahip olduğunu vurgulayan Prof. Dr. Ender Akan, öğrencilere hocalarının bilgi ve tecrübelerinden yararlanmalarını tavsiye ederek, “Diş hekimi olduğunuzda, üniversite sıralarında ve klinik uygulamalarda öğrendiğiniz bilgiler size güçlü bir anahtar olacaktır” diye konuştu. Öğrencilerin bilimsel ve teknolojik gelişmeleri yakından takip etmeleri gerektiğini belirten Prof. Dr. Ender Akan, “Sizlerden yegâne beklentimiz, insana hizmetle eşdeğer kabul edilen beyaz önlüklerinizi tertemiz, etik ve ahlaki değerlerle, üstün kabiliyet ve başarılarla donatarak ülkemize ve dünyaya faydalı birer diş hekimi olmanızdır” dedi.
+
+Meslek Birliğinizi Mutlaka Takip Edin
+
+İzmir Dişhekimleri Odası Yönetim Kurulu Üyesi Dt. Edibe Ebru Gümüşok Yurdaer de beyaz önlüğün öğrencilerin yıllarca emek vererek ulaştıkları önemli bir kazanım olduğunu belirtti. Diş hekimliğinin zekâ, sabır, el becerisi ve özveri gerektiren bir meslek olduğuna dikkat çeken Dt. Edibe Ebru Gümüşok Yurdaer, “Bizim malzememiz insan maalesef. Ne sizin ne de hocalarımızın hata yapma lüksü yok. Bu nedenle daha dikkatli, daha sabırlı, daha özverili ve özenli olmak zorundasınız” dedi. İzmir Dişhekimleri Odasının öğrencilere yönelik ücretsiz kurs, kongre katılımı ve burs imkânları sunduğunu hatırlatan Dt. Yurdaer, “Sizler için ücretsiz kurslar, ücretsiz kongre katılımları ve burslar veriyoruz. Mutlaka öğrenci komisyonlarına katılın. Bizler siz ne zaman isterseniz her zaman yanınızdayız” ifadelerini kullandı.
+
+Genç Diş Hekimi Adaylarından Meslek ve Etik Değerler Vurgusu
+
+Törende öğrenciler adına 1. sınıf temsilcileri Elif Dindar ve Berru Sondoğaç ile 2. sınıf temsilcileri Elifsu Akın ve Şevval Yalçın da konuşma yaptı. Birinci sınıf öğrencileri adına konuşan Elif Dindar ve Berru Sondoğaç, beyaz önlük giymenin yıllardır kurdukları hayalin gerçekleşmesi anlamına geldiğini belirtti. Hekimlik mesleğini etik değerlere bağlılık, empati ve özveriyle yerine getirmeyi hedeflediklerini dile getiren öğrenciler, “Amacımız sözde hekim olmaktan ziyade etik kurallara uyan, gelişmelere ayak uyduran, empati kuran, maddi kazanç düşünmeden hastalarımıza verilebilecek en uygun tedaviyi sağlayabilen hekimler olmaktır” dedi.
+
+İkinci sınıf öğrencileri adına konuşan Elifsu Akın ve Şevval Yalçın, beyaz önlüğün yalnızca bir meslek kıyafeti olmadığını, insan hayatına dokunmanın ve toplum sağlığı için sorumluluk üstlenmenin simgesi olduğunu ifade etti. Geleceğin diş hekimleri olarak etik değerlere, empatiye ve vicdana önem verdiklerini belirten öğrenciler, “Bizler bilimin ışığından ayrılmadan, aklın ve vicdanın rehberliğinde Cumhuriyetimizin bize emanet ettiği değerleri yaşatmaya söz veriyoruz” dedi. Öğrenciler, kendilerine rehberlik eden akademisyenlere, asistanlara, fakülte personeline ve eğitim hayatları boyunca destek olan ailelerine teşekkür etti.
+
+Tören sonunda öğretim üyelerinin eşliğinde beyaz önlüklerini giyen ve Doç. Dr. Funda Çağırır Dindaroğlu’nun okuttuğu Diş Hekimliği Meslek Andı’nı tekrarlayan genç diş hekimi adayları, meslek hayatlarına ilk adımlarını atmanın heyecan ve gururunu aileleri ve hocalarıyla paylaştı. · https://ikcu.edu.tr/Haber/21402/genc-dis-hekimi-adaylari-beyaz-onluklerini-giyerek-meslege-ilk-adimlarini-atti (`ilanlar/2026-12/uni-ikcu.edu.tr-8b078c1f9bd81b00.md`)
+  > 4e9d-4db1-4c65-baf0-ad1f5d26bb01.jpeg https://ikcu.edu.tr/storage/2026/12/8/9bd7d075-2ae8-4001-9c57-e1e89f87d120.jpg https://ikcu.edu.tr/storage/2026/12/8/4474c616-134d-4cf8-9fd9-13d7a
 
 ## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (64 ilan)
 
@@ -687,7 +715,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-15 · Kayseri · isci · Kayseri Kay-Tur 9 İşçi Alacak · https://ilan.memurlar.net/ilan/87188/ (`ilanlar/2026-12/memurlar-87188.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 
-## Son başvurusu geçmemiş (772)
+## Son başvurusu geçmemiş (775)
 
 - 2026-12-08 · Bartın · kamu · Bartın Üniversitesi 1 Sözleşmeli Personel Alacak · ocr:orta · https://ilan.memurlar.net/ilan/87031/ (`ilanlar/2026-11/memurlar-87031.md`) · GÜNCELLENDİ
 - 2026-12-08 · Çanakkale · akademik · Çanakkale Onsekiz Mart Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · ocr:orta · https://ilan.memurlar.net/ilan/87067/ (`ilanlar/2026-11/memurlar-87067.md`)
@@ -1352,6 +1380,9 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-23 · - · kamu · BOZKÖY BELEDİYE BAŞKANLIĞI 1 İTFAİYE ERİ ALACAK ( 21 Aralık - 23 Aralık) · ocr:- · https://kamuilan.sbb.gov.tr/#74E554EDDAA6BEA3 (`ilanlar/2026-12/kamuilan-sbb-pc-49ba628a262317b3.md`)
 - 2026-12-23 · - · kamu · ULA BELEDİYE BAŞKANLIĞI 4 ZABITA MEMURU ALACAK ( 21 Aralık - 23 Aralık) · ocr:- · https://kamuilan.sbb.gov.tr/#55981B875516DF16 (`ilanlar/2026-12/kamuilan-sbb-pc-d618df3422aef572.md`)
 - 2026-12-23 · - · kamu · KÜLTÜR VE TURİZM BAKANLIĞI - 20 KÜLTÜR VE TURİZM UZMAN YARDIMCILIĞI YARIŞMA SINAV DUYURUSU · ocr:- · https://kariyerkapisi.gov.tr/isealim (`ilanlar/2026-12/kariyerkapisi-pc-6d916fc5-05d8-4480-b0ba-fde8bce2c571.md`)
+- 2026-12-23 · Ankara · akademik · Ankara Hacı Bayram Veli Üniversitesi Öğretim Üyesi Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87197/ (`ilanlar/2026-12/memurlar-87197.md`)
+- 2026-12-23 · - · akademik · Biruni Üniversitesi Öğretim Üyesi Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87198/ (`ilanlar/2026-12/memurlar-87198.md`)
+- 2026-12-23 · Malatya · akademik · İnönü Üniversitesi Öğretim Elemanı ve Öğretim Üyesi Alım İlanı · ocr:- · https://akademiktr.com/ilan/inonu-universitesi-ogretim-elemani-ve-ogretim-uyesi-alim-ilani-1 (`ilanlar/2026-12/akademiktr-c3dee06c82c3c2d3.md`)
 - 2026-12-25 · Antalya · kamu · Antalya Akseki Belediyesi 1 Memur Alacak · ocr:orta · https://ilan.memurlar.net/ilan/86914/ (`ilanlar/2026-11/memurlar-86914.md`) · GÜNCELLENDİ
 - 2026-12-25 · Bolu · kamu · Bolu Mudurnu Belediyesi 1 sözleşmeli personel alacak · ocr:iyi · https://ilan.memurlar.net/ilan/87022/ (`ilanlar/2026-11/memurlar-87022.md`)
 - 2026-12-25 · İstanbul · kamu · Türkiye Su Enstitüsü 1 Bilgisayar Mühendisi Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/turkiye-su-enstitusu-1-bilgisayar-muhendisi-alimi-2026 (`ilanlar/2026-11/memuralimilanlari-caeb78ab1c8202c3.md`)
@@ -1462,7 +1493,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1523)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1526)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · Merkez Bankası 9 Bilişim Uzman Yardımcısı alacak · https://ilan.memurlar.net/ilan/86490/ (`ilanlar/2026-11/memurlar-86490.md`)
@@ -3011,3 +3042,28 @@ sana göre. · https://memuralimilanlari.com/indir?k=site-yan (`ilanlar/2026-12/
 - 2026-12-08 · - · kamu · Kaynak Politikası · https://memuralimilanlari.com/sayfa/kaynak-politikasi (`ilanlar/2026-12/memuralimilanlari-d90997e971c38652.md`)
 - 2026-12-08 · - · kamu · İçerik Güncelleme Politikası · https://memuralimilanlari.com/sayfa/icerik-guncelleme-politikasi (`ilanlar/2026-12/memuralimilanlari-f0f0ca4fc31826b6.md`)
 - 2026-12-08 · - · kamu · Sık Sorulan Sorular · https://memuralimilanlari.com/sayfa/sss (`ilanlar/2026-12/memuralimilanlari-896bd805388074b7.md`)
+- 2026-12-08 · Aydın · akademik · 08.12.2026 Genç Diş Hekimi Adayları Beyaz Önlüklerini Giyerek Mesleğe İlk Adımlarını Attı İzmir Kâtip Çelebi Üniversitesi Diş Hekimliği Fakültesi 1. ve 2. sınıf öğrencileri için 2026-2027 eğitim-öğretim yılı Beyaz Önlük Giyme Töreni düzenlendi. Genç diş hekimi adaylarının meslek hayatına ilk adımlarını attığı törende, 160 öğrenci beyaz önlüklerini giyerek hekimlik yolculuklarında önemli bir başlangıç yaptı.
+
+Rektör Yardımcımız ve Diş Hekimliği Fakültesi Dekanı Prof. Dr. Ender Akan’ın ev sahipliğinde Prof. Dr. Fuat Sezgin Konferans Salonu’nda yapılan törene; Rektör Yardımcısı Prof. Dr. Gökçen Bombar, Tıp Fakültesi Dekanı Prof. Dr. Barış Karadaş, İzmir Dişhekimleri Odası Yönetim Kurulu Üyesi Dt. Edibe Ebru Gümüşok Yurdaer, Dekan Yardımcıları Başhekim Prof. Dr. Ebru Küçükyılmaz İzgi ve Dr. Öğr. Üyesi Ersen Bilgili, akademisyenler ile öğrenci yakınları katıldı.
+
+Beyaz Önlük Güvenin, Dürüstlüğün ve Sorumluluğun Simgesi
+
+Törende konuşan Rektör Yardımcımız Prof. Dr. Gökçen Bombar, beyaz önlüğün taşıdığı mesleki sorumluluğa dikkat çekti. Öğrencilere hitaben, “Giydiğiniz bu beyaz önlük sıradan bir kıyafet değil; güvenin, dürüstlüğün ve sorumluluğun simgesi” diyen Prof. Dr. Gökçen Bombar, diş hekimliğinin bilimle zanaatin buluştuğu özel mesleklerden biri olduğunu belirtti. Mesleğin merkezinde insanın bulunduğunu vurgulayan Prof. Dr. Bombar, “Sizin dokunuşunuz çoğu zaman birine gülümsemesini geri vermek demek olacaktır” ifadelerini kullandı. Öğrencilere öğrenmeyi hiçbir zaman bırakmamalarını, hocalarına ve hastalarına kulak vermelerini, birbirlerine destek olmalarını tavsiye eden Prof. Dr. Bombar, beyaz önlüklerini gururla ve alçakgönüllülükle taşımaları temennisinde bulundu.
+
+Klinik Uygulamalarda Öğrendiğiniz Bilgiler Güçlü Bir Anahtar Olacaktır
+
+Ev sahibi olarak konuşan Rektör Yardımcımız ve Diş Hekimliği Fakültesi Dekanı Prof. Dr. Ender Akan, beyaz önlük giyme töreninin öğrencilerin hayalini kurdukları diş hekimliği mesleğine başlangıcını ve üstlenecekleri sorumlulukların bilincine varmalarını temsil ettiğini belirtti. Beyaz önlüğün anlamına dikkat çeken Prof. Dr. Akan, “Beyaz önlük diş hekimliği mesleği için dürüstlüğün, ahlaklı olmanın, sırdaş olmanın, aydınlığın, asaletin ve din, dil, ırk, cinsiyet ayrımı yapmadan hizmet etmenin sembolüdür” dedi. Fakültenin akademik kadrosu hakkında bilgi veren Prof. Dr. Akan, beş yıllık eğitim sürecinde öğrencileri mesleğe hazırlayacak akademik kadronun önemine değindi. Teorik eğitimin yanı sıra klinik uygulamaların da mesleki yetkinlik kazanılmasında önemli bir yere sahip olduğunu vurgulayan Prof. Dr. Ender Akan, öğrencilere hocalarının bilgi ve tecrübelerinden yararlanmalarını tavsiye ederek, “Diş hekimi olduğunuzda, üniversite sıralarında ve klinik uygulamalarda öğrendiğiniz bilgiler size güçlü bir anahtar olacaktır” diye konuştu. Öğrencilerin bilimsel ve teknolojik gelişmeleri yakından takip etmeleri gerektiğini belirten Prof. Dr. Ender Akan, “Sizlerden yegâne beklentimiz, insana hizmetle eşdeğer kabul edilen beyaz önlüklerinizi tertemiz, etik ve ahlaki değerlerle, üstün kabiliyet ve başarılarla donatarak ülkemize ve dünyaya faydalı birer diş hekimi olmanızdır” dedi.
+
+Meslek Birliğinizi Mutlaka Takip Edin
+
+İzmir Dişhekimleri Odası Yönetim Kurulu Üyesi Dt. Edibe Ebru Gümüşok Yurdaer de beyaz önlüğün öğrencilerin yıllarca emek vererek ulaştıkları önemli bir kazanım olduğunu belirtti. Diş hekimliğinin zekâ, sabır, el becerisi ve özveri gerektiren bir meslek olduğuna dikkat çeken Dt. Edibe Ebru Gümüşok Yurdaer, “Bizim malzememiz insan maalesef. Ne sizin ne de hocalarımızın hata yapma lüksü yok. Bu nedenle daha dikkatli, daha sabırlı, daha özverili ve özenli olmak zorundasınız” dedi. İzmir Dişhekimleri Odasının öğrencilere yönelik ücretsiz kurs, kongre katılımı ve burs imkânları sunduğunu hatırlatan Dt. Yurdaer, “Sizler için ücretsiz kurslar, ücretsiz kongre katılımları ve burslar veriyoruz. Mutlaka öğrenci komisyonlarına katılın. Bizler siz ne zaman isterseniz her zaman yanınızdayız” ifadelerini kullandı.
+
+Genç Diş Hekimi Adaylarından Meslek ve Etik Değerler Vurgusu
+
+Törende öğrenciler adına 1. sınıf temsilcileri Elif Dindar ve Berru Sondoğaç ile 2. sınıf temsilcileri Elifsu Akın ve Şevval Yalçın da konuşma yaptı. Birinci sınıf öğrencileri adına konuşan Elif Dindar ve Berru Sondoğaç, beyaz önlük giymenin yıllardır kurdukları hayalin gerçekleşmesi anlamına geldiğini belirtti. Hekimlik mesleğini etik değerlere bağlılık, empati ve özveriyle yerine getirmeyi hedeflediklerini dile getiren öğrenciler, “Amacımız sözde hekim olmaktan ziyade etik kurallara uyan, gelişmelere ayak uyduran, empati kuran, maddi kazanç düşünmeden hastalarımıza verilebilecek en uygun tedaviyi sağlayabilen hekimler olmaktır” dedi.
+
+İkinci sınıf öğrencileri adına konuşan Elifsu Akın ve Şevval Yalçın, beyaz önlüğün yalnızca bir meslek kıyafeti olmadığını, insan hayatına dokunmanın ve toplum sağlığı için sorumluluk üstlenmenin simgesi olduğunu ifade etti. Geleceğin diş hekimleri olarak etik değerlere, empatiye ve vicdana önem verdiklerini belirten öğrenciler, “Bizler bilimin ışığından ayrılmadan, aklın ve vicdanın rehberliğinde Cumhuriyetimizin bize emanet ettiği değerleri yaşatmaya söz veriyoruz” dedi. Öğrenciler, kendilerine rehberlik eden akademisyenlere, asistanlara, fakülte personeline ve eğitim hayatları boyunca destek olan ailelerine teşekkür etti.
+
+Tören sonunda öğretim üyelerinin eşliğinde beyaz önlüklerini giyen ve Doç. Dr. Funda Çağırır Dindaroğlu’nun okuttuğu Diş Hekimliği Meslek Andı’nı tekrarlayan genç diş hekimi adayları, meslek hayatlarına ilk adımlarını atmanın heyecan ve gururunu aileleri ve hocalarıyla paylaştı. · https://ikcu.edu.tr/Haber/21402/genc-dis-hekimi-adaylari-beyaz-onluklerini-giyerek-meslege-ilk-adimlarini-atti (`ilanlar/2026-12/uni-ikcu.edu.tr-8b078c1f9bd81b00.md`)
+- 2026-12-08 · - · kamu · 08 Aralık Salı Kar Tatili Duyurusu 3 Saat Önce 01 · https://www.kafkas.edu.tr/kau/tr/duyuru2/Kar-Tatili-Duyurusu-29342 (`ilanlar/2026-12/uni-kafkas.edu.tr-6ebefab6a5903608.md`)
+- 2026-12-08 · - · kamu · 08 Aralık Salı Kar Tatili Duyurusu 3 Saat Önce 01 · https://kafkas.edu.tr/kau/tr/duyuru2/Kar-Tatili-Duyurusu-29342 (`ilanlar/2026-12/uni-kafkas.edu.tr-3f858d4985c51333.md`)
