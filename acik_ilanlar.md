@@ -715,7 +715,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-15 · Kayseri · isci · Kayseri Kay-Tur 9 İşçi Alacak · https://ilan.memurlar.net/ilan/87188/ (`ilanlar/2026-12/memurlar-87188.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 
-## Son başvurusu geçmemiş (775)
+## Son başvurusu geçmemiş (778)
 
 - 2026-12-08 · Bartın · kamu · Bartın Üniversitesi 1 Sözleşmeli Personel Alacak · ocr:orta · https://ilan.memurlar.net/ilan/87031/ (`ilanlar/2026-11/memurlar-87031.md`) · GÜNCELLENDİ
 - 2026-12-08 · Çanakkale · akademik · Çanakkale Onsekiz Mart Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · ocr:orta · https://ilan.memurlar.net/ilan/87067/ (`ilanlar/2026-11/memurlar-87067.md`)
@@ -835,6 +835,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-10 · - · kamu · EYYÜBİYE BELEDİYE BAŞKANLIĞI 9 MEMUR ALACAK ( 7 Aralık - 10 Aralık) · ocr:- · https://kamuilan.sbb.gov.tr/#9FBAC35858134F79 (`ilanlar/2026-12/kamuilan-sbb-pc-359df49927c9154d.md`)
 - 2026-12-10 · Afyonkarahisar · akademik · 26.11.2026 Tarihli Resmi Gazete’de Yayımlanan Öğretim Elemanı Alım İlanı · ocr:- · https://personel.afsu.edu.tr/2026/11/26/26-11-2026-tarihli-resmi-gazetede-yayimlanan-ogretim-elemani-alim-ilani/ (`ilanlar/2026-12/uni-afsu.edu.tr-pc-f06153b5069718a4.md`)
 - 2026-12-10 · Kahramanmaraş · akademik · Kahramanmaraş Sütçü İmam Üniversitesi 55 Akademik Personel Alımı Başladı · ocr:- · https://kariyerbankasi.net/kahramanmaras-sutcu-imam-universitesi-55-akademik-personel-alimi-basladi/ (`ilanlar/2026-12/kariyerbankasi-a22517577794586f.md`)
+- 2026-12-10 · Mersin · kamu · Mersin Üniversitesi 1 Bilişim Personeli Alımı Yapacak · ocr:- · https://kariyerbankasi.net/mersin-universitesi-1-bilisim-personeli-alimi-yapacak/ (`ilanlar/2026-12/kariyerbankasi-5b6c10469a5f0906.md`)
 - 2026-12-11 · Ordu · kamu · Akhisar Belediyesi 1 Memur Alacak · ocr:orta · https://ilan.memurlar.net/ilan/86788/ (`ilanlar/2026-11/memurlar-86788.md`)
 - 2026-12-11 · İzmir · kamu · İzmir Bergama Belediyesi 4 Memur Alacak · ocr:iyi · https://ilan.memurlar.net/ilan/86819/ (`ilanlar/2026-11/memurlar-86819.md`) · GÜNCELLENDİ
 - 2026-12-11 · Tokat · kamu · Gaziosmanpaşa Belediyesi 36 Zabıta Memuru Alacak · ocr:iyi · https://ilan.memurlar.net/ilan/86837/ (`ilanlar/2026-11/memurlar-86837.md`)
@@ -1383,6 +1384,8 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-23 · Ankara · akademik · Ankara Hacı Bayram Veli Üniversitesi Öğretim Üyesi Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87197/ (`ilanlar/2026-12/memurlar-87197.md`)
 - 2026-12-23 · - · akademik · Biruni Üniversitesi Öğretim Üyesi Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87198/ (`ilanlar/2026-12/memurlar-87198.md`)
 - 2026-12-23 · Malatya · akademik · İnönü Üniversitesi Öğretim Elemanı ve Öğretim Üyesi Alım İlanı · ocr:- · https://akademiktr.com/ilan/inonu-universitesi-ogretim-elemani-ve-ogretim-uyesi-alim-ilani-1 (`ilanlar/2026-12/akademiktr-c3dee06c82c3c2d3.md`)
+- 2026-12-23 · - · akademik · İnönü Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87199/ (`ilanlar/2026-12/memurlar-87199.md`)
+- 2026-12-23 · - · kamu · Munzur Üniversitesi 10 sözleşmeli personel alacak · ocr:- · https://ilan.memurlar.net/ilan/87200/ (`ilanlar/2026-12/memurlar-87200.md`)
 - 2026-12-25 · Antalya · kamu · Antalya Akseki Belediyesi 1 Memur Alacak · ocr:orta · https://ilan.memurlar.net/ilan/86914/ (`ilanlar/2026-11/memurlar-86914.md`) · GÜNCELLENDİ
 - 2026-12-25 · Bolu · kamu · Bolu Mudurnu Belediyesi 1 sözleşmeli personel alacak · ocr:iyi · https://ilan.memurlar.net/ilan/87022/ (`ilanlar/2026-11/memurlar-87022.md`)
 - 2026-12-25 · İstanbul · kamu · Türkiye Su Enstitüsü 1 Bilgisayar Mühendisi Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/turkiye-su-enstitusu-1-bilgisayar-muhendisi-alimi-2026 (`ilanlar/2026-11/memuralimilanlari-caeb78ab1c8202c3.md`)
@@ -1493,7 +1496,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1526)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1528)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · Merkez Bankası 9 Bilişim Uzman Yardımcısı alacak · https://ilan.memurlar.net/ilan/86490/ (`ilanlar/2026-11/memurlar-86490.md`)
@@ -3067,3 +3070,5 @@ Törende öğrenciler adına 1. sınıf temsilcileri Elif Dindar ve Berru Sondo�
 Tören sonunda öğretim üyelerinin eşliğinde beyaz önlüklerini giyen ve Doç. Dr. Funda Çağırır Dindaroğlu’nun okuttuğu Diş Hekimliği Meslek Andı’nı tekrarlayan genç diş hekimi adayları, meslek hayatlarına ilk adımlarını atmanın heyecan ve gururunu aileleri ve hocalarıyla paylaştı. · https://ikcu.edu.tr/Haber/21402/genc-dis-hekimi-adaylari-beyaz-onluklerini-giyerek-meslege-ilk-adimlarini-atti (`ilanlar/2026-12/uni-ikcu.edu.tr-8b078c1f9bd81b00.md`)
 - 2026-12-08 · - · kamu · 08 Aralık Salı Kar Tatili Duyurusu 3 Saat Önce 01 · https://www.kafkas.edu.tr/kau/tr/duyuru2/Kar-Tatili-Duyurusu-29342 (`ilanlar/2026-12/uni-kafkas.edu.tr-6ebefab6a5903608.md`)
 - 2026-12-08 · - · kamu · 08 Aralık Salı Kar Tatili Duyurusu 3 Saat Önce 01 · https://kafkas.edu.tr/kau/tr/duyuru2/Kar-Tatili-Duyurusu-29342 (`ilanlar/2026-12/uni-kafkas.edu.tr-3f858d4985c51333.md`)
+- 2026-12-08 · Şırnak · kamu · Üniversitemizde Kar Tatili Duyurusu · https://www.sirnak.edu.tr/tr/aktivite/universitemizde-kar-tatili-duyurusu/53857 (`ilanlar/2026-12/uni-sirnak.edu.tr-aaa4f9d0ac29d82f.md`)
+- 2026-12-08 · Şırnak · kamu · Üniversitemizde Kar Tatili Duyurusu · https://sirnak.edu.tr/tr/aktivite/universitemizde-kar-tatili-duyurusu/53857 (`ilanlar/2026-12/uni-sirnak.edu.tr-f561efc797f6f789.md`)
