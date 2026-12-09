@@ -4,7 +4,7 @@
 
 Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF dahil) yapılan kelime taramasıdır; başlığa bakılmaz. Her taramada üç ağdaki ilanların HEPSİ tek tek değerlendirilir. Alıntı yalnızca ipucudur (menü/kenar çubuğundan gelebilir); kararı ilan metninden ver. Aynı ilanın başka sitelerdeki kopyaları 'kopyalar' satırında; ilk satır resmî metni en iyi veren kopyadır.
 
-## AĞ 1 — Metninde 'Matematik' geçenler (169 ilan)
+## AĞ 1 — Metninde 'Matematik' geçenler (170 ilan)
 
 İşçi statüsündekiler dahil (belediye şirketi/İŞKUR öğretmen talepleri). '[şart bağlamında]' işaretliler (Matematik, lisans/mezun/kadro/şart sözcüklerinin yanında geçiyor) en üstte.
 
@@ -366,6 +366,8 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > 122 8 alanı 2 fen bilimleri ve matematik temel alanı 1952 4 108 7 3 meslek
 - tarih yok · - · kamu · 08 Aralık Salı Kar Tatili Duyurusu 3 Saat Önce 01 · https://www.kafkas.edu.tr/kau/tr/duyuru2/Kar-Tatili-Duyurusu-29342 (`ilanlar/2026-12/uni-kafkas.edu.tr-6ebefab6a5903608.md`)
   > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
+- tarih yok · - · kamu · ÇAYIN KÜRESEL YOLCULUĞU EĞİTİMİ DUYURUSU · https://www.trakya.edu.tr/haber/cayin-kuresel-yolculugu-egitimi-duyurusu (`ilanlar/2026-12/uni-trakya.edu.tr-05932b81a33c0ebf.md`)
+  > 122 8 alanı 2 fen bilimleri ve matematik temel alanı 1952 4 108 7 3 meslek
 
 ## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (83 ilan)
 
@@ -1474,7 +1476,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1541)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1552)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · Merkez Bankası 9 Bilişim Uzman Yardımcısı alacak · https://ilan.memurlar.net/ilan/86490/ (`ilanlar/2026-11/memurlar-86490.md`)
@@ -3063,3 +3065,14 @@ Tören sonunda öğretim üyelerinin eşliğinde beyaz önlüklerini giyen ve Do
 - 2026-12-09 · - · kamu · Duyuru Detay · https://www.ktun.edu.tr/tr/Universite/DuyuruDetay/4_b_sOzleSmelI_personel_Ilani_yedek_aday_duyurusu_9213 (`ilanlar/2026-12/uni-ktun.edu.tr-a088a3c9767f256a.md`)
 - 2026-12-09 · - · kamu · Duyuru Detay · https://ktun.edu.tr/tr/Universite/DuyuruDetay/4_b_sOzleSmelI_personel_Ilani_yedek_aday_duyurusu_9213 (`ilanlar/2026-12/uni-ktun.edu.tr-23c1f3379e14552f.md`)
 - 2026-12-09 · - · kamu · Marmara Üniversitesi · https://www.marmara.edu.tr/notice/2026-yili-1416-burslari-basvuru-duyurusu (`ilanlar/2026-12/uni-marmara.edu.tr-313d7d0d13cd16aa.md`)
+- 2026-12-09 · - · kamu · Sözleşmeli Personel Alım İlanı · https://www.munzur.edu.tr/duyurular/sozlesmeli-personel-alim-i-lani (`ilanlar/2026-12/uni-munzur.edu.tr-e9be49889c2843fc.md`)
+- 2026-12-09 · - · akademik · 2026 Yılı Akademik Teşvik Ödeneği Duyurusu · https://www.nevsehir.edu.tr/tr/60042 (`ilanlar/2026-12/uni-nevsehir.edu.tr-c24e95f44967d9f9.md`)
+- 2026-12-09 · - · akademik · 2026 Yılı Akademik Teşvik Ödeneği Duyurusu · https://nevsehir.edu.tr/tr/60042 (`ilanlar/2026-12/uni-nevsehir.edu.tr-b1e6ca800267a8b7.md`)
+- 2026-12-09 · Samsun · kamu · 4. Grup Arşiv Araştırması Tamamlanan Sözleşmeli Personel Hakkında Duyuru · https://www.ogu.edu.tr/Web/DuyuruDetay/13661 (`ilanlar/2026-12/uni-ogu.edu.tr-e6f0eec62b7c8f3f.md`)
+- 2026-12-09 · Samsun · kamu · 4. Grup Arşiv Araştırması Tamamlanan Sözleşmeli Personel Hakkında Duyuru · https://ogu.edu.tr/Web/DuyuruDetay/13661 (`ilanlar/2026-12/uni-ogu.edu.tr-fd7825b8644cc220.md`)
+- 2026-12-09 · Samsun · kamu · 9 Aralık 2026, Çarşamba 4. Grup Arşiv Araştırması Tamamlanan Sözleşmeli Personel Hakkında Duyuru · https://personel.ogu.edu.tr/Duyuru/Detay/1377/4-grup-arsiv-arastirmasi-tamamlanan-sozlesmeli-personel-hakkinda-duyuru (`ilanlar/2026-12/uni-ogu.edu.tr-8ffced5967e070a8.md`)
+- 2026-12-09 · Samsun · kamu · 9 Aralık 2026, Çarşamba 3. Grup Arşiv Araştırması Tamamlanan Sözleşmeli Personel Hakkında Duyuru · https://personel.ogu.edu.tr/Duyuru/Detay/1378/3-grup-arsiv-arastirmasi-tamamlanan-sozlesmeli-personel-hakkinda-duyuru (`ilanlar/2026-12/uni-ogu.edu.tr-eb8fbb744ad374e8.md`)
+- 2026-12-09 · - · kamu · “Malazgirt’i Yeniden Keşfetmek” Konferansı Hakkında Duyuru · https://www.ozal.edu.tr/page/announcement/malazgirti-yeniden-kesfetmek-konferansi-hakkinda-duyuru-2286 (`ilanlar/2026-12/uni-ozal.edu.tr-d688c46abfa54016.md`)
+- 2026-12-09 · - · kamu · “Malazgirt’i Yeniden Keşfetmek” Konferansı Hakkında Duyuru · https://ozal.edu.tr/page/announcement/malazgirti-yeniden-kesfetmek-konferansi-hakkinda-duyuru-2286 (`ilanlar/2026-12/uni-ozal.edu.tr-18e6ab44d2eeb83f.md`)
+- 2026-12-09 · - · kamu · 7592 Sayılı Kanun İle Düzenlenen Öğrenci Affı Başvuru Duyurusu · https://oidb.siirt.edu.tr/tr/icerik/7592-sayili-kanun-ile-duzenlenen-ogrenci-affi-basvuru-duyurusu-2 (`ilanlar/2026-12/uni-siirt.edu.tr-c549777b746ee0af.md`)
+- 2026-12-09 · - · kamu · ÇAYIN KÜRESEL YOLCULUĞU EĞİTİMİ DUYURUSU · https://www.trakya.edu.tr/haber/cayin-kuresel-yolculugu-egitimi-duyurusu (`ilanlar/2026-12/uni-trakya.edu.tr-05932b81a33c0ebf.md`)
