@@ -705,7 +705,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-15 · Kayseri · isci · Kayseri Kay-Tur 9 İşçi Alacak · https://ilan.memurlar.net/ilan/87188/ (`ilanlar/2026-12/memurlar-87188.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 
-## Son başvurusu geçmemiş (744)
+## Son başvurusu geçmemiş (746)
 
 - 2026-12-09 · Elazığ · kamu · Elazığ İl Özel İdaresi 3 sözleşmeli personel alacak · ocr:orta · https://ilan.memurlar.net/ilan/86827/ (`ilanlar/2026-11/memurlar-86827.md`)
 - 2026-12-09 · - · akademik · Çağ Üniversitesi Öğretim Elemanı Alım İlanı · ocr:orta · https://ilan.memurlar.net/ilan/87078/ (`ilanlar/2026-11/memurlar-87078.md`)
@@ -1342,6 +1342,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-23 · Malatya · akademik · İnönü Üniversitesi Öğretim Elemanı ve Öğretim Üyesi Alım İlanı · ocr:- · https://akademiktr.com/ilan/inonu-universitesi-ogretim-elemani-ve-ogretim-uyesi-alim-ilani-1 (`ilanlar/2026-12/akademiktr-c3dee06c82c3c2d3.md`)
 - 2026-12-23 · - · akademik · İnönü Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87199/ (`ilanlar/2026-12/memurlar-87199.md`)
 - 2026-12-23 · - · kamu · Munzur Üniversitesi 10 sözleşmeli personel alacak · ocr:- · https://ilan.memurlar.net/ilan/87200/ (`ilanlar/2026-12/memurlar-87200.md`)
+- 2026-12-23 · Ordu · kamu · Munzur Üniversitesi Mülakatsız 10 Personel Alımı Yapacak · ocr:- · https://kariyerbankasi.net/munzur-universitesi-mulakatsiz-10-personel-alimi-yapacak/ (`ilanlar/2026-12/kariyerbankasi-a5fdfa34f2a9ebac.md`)
 - 2026-12-25 · Antalya · kamu · Antalya Akseki Belediyesi 1 Memur Alacak · ocr:orta · https://ilan.memurlar.net/ilan/86914/ (`ilanlar/2026-11/memurlar-86914.md`) · GÜNCELLENDİ
 - 2026-12-25 · Bolu · kamu · Bolu Mudurnu Belediyesi 1 sözleşmeli personel alacak · ocr:iyi · https://ilan.memurlar.net/ilan/87022/ (`ilanlar/2026-11/memurlar-87022.md`)
 - 2026-12-25 · İstanbul · kamu · Türkiye Su Enstitüsü 1 Bilgisayar Mühendisi Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/turkiye-su-enstitusu-1-bilgisayar-muhendisi-alimi-2026 (`ilanlar/2026-11/memuralimilanlari-caeb78ab1c8202c3.md`)
@@ -1427,6 +1428,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-01-13 · Ordu · kamu · Zeytinburnu Belediyesi 30 Memur Alımı Duyurusu Yayımlandı · ocr:- · https://kariyerbankasi.net/zeytinburnu-belediyesi-30-memur-alimi-duyurusu-yayimlandi/ (`ilanlar/2026-12/kariyerbankasi-393da1b47c9ffd5d.md`)
 - 2027-01-13 · - · kamu · ZEYTİNBURNU BELEDİYE BAŞKANLIĞI 30 ZABITA MEMURU ALACAK ( 11 Ocak - 13 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#F285A506F77A3FD8 (`ilanlar/2026-12/kamuilan-sbb-pc-a33e46811aa8d7db.md`)
 - 2027-01-13 · İstanbul · kamu · İstanbul Zeytinburnu Belediyesi 30 Zabıta Memuru Alacak · ocr:orta · https://ilan.memurlar.net/ilan/87174/ (`ilanlar/2026-12/memurlar-87174.md`)
+- 2027-01-13 · Ordu · kamu · Zeytinburnu Belediyesi 30 Memur Alımı Duyurusu Resmi Gazete’de Yayımlandı · ocr:- · https://kariyerbankasi.net/zeytinburnu-belediyesi-30-memur-alimi-duyurusu-resmi-gazete-de-yayimlandi/ (`ilanlar/2026-12/kariyerbankasi-28cee9e1515cc897.md`)
 - 2027-01-14 · Çankırı · kamu · Kuzey Anadolu Kalkınma Ajansı 4 Personel Alacak · ocr:iyi · https://ilan.memurlar.net/ilan/87159/ (`ilanlar/2026-12/memurlar-87159.md`)
 - 2027-01-14 · Çankırı · kamu · Kuzey Anadolu Kalkınma Ajansı 4 Uzman Personel Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/kuzey-anadolu-kalkinma-ajansi-4-uzman-personel-alimi (`ilanlar/2026-12/memurjet-25bda12fabb8450f.md`)
 - 2027-01-14 · Çankırı · kamu · Kuzey Anadolu Kalkınma Ajansı 4 Uzman Personel Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/kuzey-anadolu-kalkinma-ajansi-4-uzman-personel-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-e7c342e8062ebe0e.md`)
