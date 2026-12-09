@@ -4,7 +4,7 @@
 
 Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF dahil) yapılan kelime taramasıdır; başlığa bakılmaz. Her taramada üç ağdaki ilanların HEPSİ tek tek değerlendirilir. Alıntı yalnızca ipucudur (menü/kenar çubuğundan gelebilir); kararı ilan metninden ver. Aynı ilanın başka sitelerdeki kopyaları 'kopyalar' satırında; ilk satır resmî metni en iyi veren kopyadır.
 
-## AĞ 1 — Metninde 'Matematik' geçenler (170 ilan)
+## AĞ 1 — Metninde 'Matematik' geçenler (173 ilan)
 
 İşçi statüsündekiler dahil (belediye şirketi/İŞKUR öğretmen talepleri). '[şart bağlamında]' işaretliler (Matematik, lisans/mezun/kadro/şart sözcüklerinin yanında geçiyor) en üstte.
 
@@ -368,6 +368,12 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
 - tarih yok · - · kamu · ÇAYIN KÜRESEL YOLCULUĞU EĞİTİMİ DUYURUSU · https://www.trakya.edu.tr/haber/cayin-kuresel-yolculugu-egitimi-duyurusu (`ilanlar/2026-12/uni-trakya.edu.tr-05932b81a33c0ebf.md`)
   > 122 8 alanı 2 fen bilimleri ve matematik temel alanı 1952 4 108 7 3 meslek
+- tarih yok · - · kamu · Klinik Tipi İçten Sulu Mikromotor Alımı · https://www.usak.edu.tr/Home/Duyuru/3/17078 (`ilanlar/2026-12/uni-usak.edu.tr-24418019a4970b11.md`)
+  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
+- tarih yok · - · kamu · Klinik Tipi İçten Sulu Mikromotor Alımı · https://usak.edu.tr/Home/Duyuru/3/17078 (`ilanlar/2026-12/uni-usak.edu.tr-edb1738f58cd822d.md`)
+  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
+- tarih yok · Aydın · kamu · Aydın Adnan Menderes Üniversitesi Ana Sayfa · https://www.adu.edu.tr/tr/bir-bakista-universite (`ilanlar/2026-12/uni-adu.edu.tr-a30019228b4e0b83.md`)
+  > sürekli eğitim araş. ve uyg. mrk. bilim, teknoloji, mühendislik ve matematik eğitimi şehir sağlığını geli
 
 ## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (83 ilan)
 
@@ -715,7 +721,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-15 · Kayseri · isci · Kayseri Kay-Tur 9 İşçi Alacak · https://ilan.memurlar.net/ilan/87188/ (`ilanlar/2026-12/memurlar-87188.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 
-## Son başvurusu geçmemiş (758)
+## Son başvurusu geçmemiş (759)
 
 - 2026-12-09 · Elazığ · kamu · Elazığ İl Özel İdaresi 3 sözleşmeli personel alacak · ocr:orta · https://ilan.memurlar.net/ilan/86827/ (`ilanlar/2026-11/memurlar-86827.md`)
 - 2026-12-09 · - · akademik · Çağ Üniversitesi Öğretim Elemanı Alım İlanı · ocr:orta · https://ilan.memurlar.net/ilan/87078/ (`ilanlar/2026-11/memurlar-87078.md`)
@@ -1362,6 +1368,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-23 · - · akademik · İnönü Üniversitesi 23 Öğretim Üyesi Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/inonu-universitesi-23-ogretim-uyesi-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-19748b3b5087f7d3.md`)
 - 2026-12-23 · Ordu · akademik · İnönü Üniversitesi 4 Öğretim Görevlisi Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/inonu-universitesi-4-ogretim-gorevlisi-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-b4faceb8b99f2bca.md`)
 - 2026-12-23 · Ordu · kamu · Munzur Üniversitesi 10 Sözleşmeli Personel Alımı 2026 · ocr:- · https://memuralimilanlari.com/ilan/munzur-universitesi-10-sozlesmeli-personel-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-12e14d300d7b3078.md`)
+- 2026-12-23 · - · kamu · MUNZUR ÜNİVERSİTESİ REKTÖRLÜĞÜ - 4-B SÖZLEŞMELİ PERSONEL ALIM İLANI · ocr:- · https://kariyerkapisi.gov.tr/isealim (`ilanlar/2026-12/kariyerkapisi-pc-1ddda58f-e0b0-4fd3-b59c-9c988e0b7fe5.md`)
 - 2026-12-25 · Antalya · kamu · Antalya Akseki Belediyesi 1 Memur Alacak · ocr:orta · https://ilan.memurlar.net/ilan/86914/ (`ilanlar/2026-11/memurlar-86914.md`) · GÜNCELLENDİ
 - 2026-12-25 · Bolu · kamu · Bolu Mudurnu Belediyesi 1 sözleşmeli personel alacak · ocr:iyi · https://ilan.memurlar.net/ilan/87022/ (`ilanlar/2026-11/memurlar-87022.md`)
 - 2026-12-25 · İstanbul · kamu · Türkiye Su Enstitüsü 1 Bilgisayar Mühendisi Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/turkiye-su-enstitusu-1-bilgisayar-muhendisi-alimi-2026 (`ilanlar/2026-11/memuralimilanlari-caeb78ab1c8202c3.md`)
@@ -1476,7 +1483,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1552)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1562)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · Merkez Bankası 9 Bilişim Uzman Yardımcısı alacak · https://ilan.memurlar.net/ilan/86490/ (`ilanlar/2026-11/memurlar-86490.md`)
@@ -3076,3 +3083,13 @@ Tören sonunda öğretim üyelerinin eşliğinde beyaz önlüklerini giyen ve Do
 - 2026-12-09 · - · kamu · “Malazgirt’i Yeniden Keşfetmek” Konferansı Hakkında Duyuru · https://ozal.edu.tr/page/announcement/malazgirti-yeniden-kesfetmek-konferansi-hakkinda-duyuru-2286 (`ilanlar/2026-12/uni-ozal.edu.tr-18e6ab44d2eeb83f.md`)
 - 2026-12-09 · - · kamu · 7592 Sayılı Kanun İle Düzenlenen Öğrenci Affı Başvuru Duyurusu · https://oidb.siirt.edu.tr/tr/icerik/7592-sayili-kanun-ile-duzenlenen-ogrenci-affi-basvuru-duyurusu-2 (`ilanlar/2026-12/uni-siirt.edu.tr-c549777b746ee0af.md`)
 - 2026-12-09 · - · kamu · ÇAYIN KÜRESEL YOLCULUĞU EĞİTİMİ DUYURUSU · https://www.trakya.edu.tr/haber/cayin-kuresel-yolculugu-egitimi-duyurusu (`ilanlar/2026-12/uni-trakya.edu.tr-05932b81a33c0ebf.md`)
+- 2026-12-09 · - · kamu · Klinik Tipi İçten Sulu Mikromotor Alımı · https://www.usak.edu.tr/Home/Duyuru/3/17078 (`ilanlar/2026-12/uni-usak.edu.tr-24418019a4970b11.md`)
+- 2026-12-09 · - · kamu · Fizyoterapi ve Rehabilitasyon Malzeme Alım İlanı · https://www.usak.edu.tr/Home/Duyuru/3/17077 (`ilanlar/2026-12/uni-usak.edu.tr-561c65ae10cc64f9.md`)
+- 2026-12-09 · - · kamu · Hemşirelik Bölümü Malzeme Alım İlanı · https://www.usak.edu.tr/Home/Duyuru/3/17076 (`ilanlar/2026-12/uni-usak.edu.tr-eac2d55d07d49537.md`)
+- 2026-12-09 · - · kamu · Klinik Tipi İçten Sulu Mikromotor Alımı · https://usak.edu.tr/Home/Duyuru/3/17078 (`ilanlar/2026-12/uni-usak.edu.tr-edb1738f58cd822d.md`)
+- 2026-12-09 · - · kamu · Fizyoterapi ve Rehabilitasyon Malzeme Alım İlanı · https://usak.edu.tr/Home/Duyuru/3/17077 (`ilanlar/2026-12/uni-usak.edu.tr-8a1c34dcaa7b5c33.md`)
+- 2026-12-09 · - · kamu · Hemşirelik Bölümü Malzeme Alım İlanı · https://usak.edu.tr/Home/Duyuru/3/17076 (`ilanlar/2026-12/uni-usak.edu.tr-6b950297dab1a45f.md`)
+- 2026-12-09 · Aydın · kamu · Aydın Adnan Menderes Üniversitesi Ana Sayfa · https://www.adu.edu.tr/tr/bir-bakista-universite (`ilanlar/2026-12/uni-adu.edu.tr-a30019228b4e0b83.md`)
+- 2026-12-09 · Balıkesir · kamu · “Basınç Yaralanmalarını Durduralım: Önlemek İyileştirmekten Daha Kolay” Etkinliği Gerçekleştirildi · https://www.bandirma.edu.tr/tr/www/h/Basinc-Yaralanmalarini-Durduralim-Onlemek-Iyilestirmekten-Daha-Kolay-Etkinligi-Gerceklestirildi-41352 (`ilanlar/2026-12/uni-bandirma.edu.tr-7eeb2ce25f608ed3.md`)
+- 2026-12-09 · Balıkesir · kamu · “Basınç Yaralanmalarını Durduralım: Önlemek İyileştirmekten Daha Kolay” Etkinliği Gerçekleştirildi · https://bandirma.edu.tr/tr/www/h/Basinc-Yaralanmalarini-Durduralim-Onlemek-Iyilestirmekten-Daha-Kolay-Etkinligi-Gerceklestirildi-41352 (`ilanlar/2026-12/uni-bandirma.edu.tr-0cc0e62164a3a4c3.md`)
+- 2026-12-09 · Batman · kamu · Valimiz Yunus Sezer’den Rektörümüz Prof. Dr. İdris Demir’e Ziyaret · https://batman.edu.tr/haberler/valimiz-yunus-sezer-den-rektorumuz-prof-dr-idris-demir-e-ziyaret/20059 (`ilanlar/2026-12/uni-batman.edu.tr-5a181960e11b59b5.md`)
