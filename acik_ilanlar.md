@@ -1526,7 +1526,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1623)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1624)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · Merkez Bankası 9 Bilişim Uzman Yardımcısı alacak · https://ilan.memurlar.net/ilan/86490/ (`ilanlar/2026-11/memurlar-86490.md`)
@@ -3197,3 +3197,4 @@ Tören sonunda öğretim üyelerinin eşliğinde beyaz önlüklerini giyen ve Do
 - 2026-12-10 · Bolu · kamu · Yabancı Uyruklu Öğretim Elemanlarının Görevlendirmeleri · https://pdb.ibu.edu.tr/tr/page/yabanci-uyruklu/9611 (`ilanlar/2026-12/uni-ibu.edu.tr-pc-b0053a6b8e2b910a.md`)
 - 2026-12-10 · Bolu · kamu · Duyurular | PERSONEL DAİRE BAŞKANLIĞI · https://pdb.ibu.edu.tr/tr/news (`ilanlar/2026-12/uni-ibu.edu.tr-pc-c772b4e19edde89c.md`)
 - 2026-12-10 · - · akademik · Öğretim Üyesi Dışındaki Öğretim Elemanı Alım İlanı (2026-3) · https://www.inonu.edu.tr/personeldb/duyuru/25639/ogretim-uyesi-disindaki-ogretim-elemani-alim-ilani-2026-3 (`ilanlar/2026-12/uni-inonu.edu.tr-pc-a25d25f63381473f.md`)
+- 2026-12-10 · Balıkesir · kamu · 11 Ara PC Gümrük Külliyatı ile Teoriden Pratiğe Uluslararası Ticaret Şehit Savcı Mehmet Selim Kiraz Konferans Salonu 11 Ara Saygılı Yaşam ve Güvenli İlişkiler Eğitimi Kırmızı Salon 12 Ara AKIL VE ZEKA OYUNLARI EĞİTİCİ EĞİTİMİ SERTİFİKA PROGRAMI Necatibey Eğitim Fakültesi 14 Ara Koçluk Yaklaşımıyla Liderlik Becerilerinin Geliştirilmesi Sağlık Bilimleri Fakültesi Amfi 3 14 Ara Deniz Dikkaya ile Hadi Turizm Konuşalım! Balıkesir Üniversitesi Atatürk Kongre ve Kültür Merkezi, Şehit Fethi Sekin Konferans Salonu · https://etkinlik.balikesir.edu.tr/ (`ilanlar/2026-12/uni-balikesir.edu.tr-c7cd9f414cdcba72.md`)
