@@ -1460,7 +1460,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1562)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1564)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · Merkez Bankası 9 Bilişim Uzman Yardımcısı alacak · https://ilan.memurlar.net/ilan/86490/ (`ilanlar/2026-11/memurlar-86490.md`)
@@ -3070,3 +3070,5 @@ Tören sonunda öğretim üyelerinin eşliğinde beyaz önlüklerini giyen ve Do
 - 2026-12-09 · - · kamu · Duyuru | Ostim Teknik Üniversitesi Web sitesi · https://www.ostimteknik.edu.tr/haberler/duyuru-5772 (`ilanlar/2026-12/uni-ostimteknik.edu.tr-pc-966ad147a87985df.md`)
 - 2026-12-09 · - · kamu · Duyuru | Ostim Teknik Üniversitesi Web sitesi · https://ostimteknik.edu.tr/haberler/duyuru-5772 (`ilanlar/2026-12/uni-ostimteknik.edu.tr-pc-98f8905cdf84a36f.md`)
 - 2026-12-09 · Konya · kamu · Destek porseneli · https://www.memurjet.com/forum/b/k76r6-destek-porseneli (`ilanlar/2026-12/memurjet-b46ca07b31091363.md`)
+- 2026-12-10 · - · kamu · KURUM İÇİ DUYURULAR · https://www.anadolu.edu.tr/duyurular/yeni-ogretim-uyeligi-kadrolarina-yukseltme-ve-atama-olcutleri-31122026-1765198286 (`ilanlar/2026-12/uni-anadolu.edu.tr-e45ac73b416d0ac6.md`)
+- 2026-12-10 · - · kamu · KURUM İÇİ DUYURULAR · https://anadolu.edu.tr/duyurular/yeni-ogretim-uyeligi-kadrolarina-yukseltme-ve-atama-olcutleri-31122026-1765198286 (`ilanlar/2026-12/uni-anadolu.edu.tr-a00c1acbc5786399.md`)
