@@ -4,7 +4,7 @@
 
 Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF dahil) yapılan kelime taramasıdır; başlığa bakılmaz. Her taramada üç ağdaki ilanların HEPSİ tek tek değerlendirilir. Alıntı yalnızca ipucudur (menü/kenar çubuğundan gelebilir); kararı ilan metninden ver. Aynı ilanın başka sitelerdeki kopyaları 'kopyalar' satırında; ilk satır resmî metni en iyi veren kopyadır.
 
-## AĞ 1 — Metninde 'Matematik' geçenler (178 ilan)
+## AĞ 1 — Metninde 'Matematik' geçenler (181 ilan)
 
 İşçi statüsündekiler dahil (belediye şirketi/İŞKUR öğretmen talepleri). '[şart bağlamında]' işaretliler (Matematik, lisans/mezun/kadro/şart sözcüklerinin yanında geçiyor) en üstte.
 
@@ -385,6 +385,12 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > ı* tek yazarlı makalelerde yazar tam puan alır. iki yazarlı makalelerde fen bilimleri ve matematik, başlıca yazar tam puanın 0.8'ini, ikinci yazar 0.5'ini alır. üç ve daha mühendislik bili
 - tarih yok · - · kamu · 7592 SAYILI KANUN KAPSAMINDA AF BAŞVURU VE KAYIT TARİHLERİ HAKKINDA ÖNEMLİ DUYURU Yeni · https://oidb.ege.edu.tr/h-29434/7592_sayili_kanun_kapsaminda_af_basvuru_ve_kayit_tarihleri_hakkinda_onemli_duyuru.html (`ilanlar/2026-12/uni-ege.edu.tr-fe049a39ab1cacb8.md`)
   > fizik matematik kimya astronomi ve uzay bilimleri
+- tarih yok · - · kamu · YENİ “VAR Bİ’ HAYALİMİZ!” İLHAM VEREN KONUŞMALAR – GİZE ... · https://www.trakya.edu.tr/haber/-var-bi-hayalimiz-ilham-veren-konusmalar-gizem-orge-soylesisi (`ilanlar/2026-12/uni-trakya.edu.tr-641be1bbae8e08a2.md`)
+  > 122 8 alanı 2 fen bilimleri ve matematik temel alanı 1952 4 108 7 3 meslek
+- tarih yok · - · kamu · 2 Kalem Malzeme Alımı · https://www.usak.edu.tr/Home/Duyuru/3/17081 (`ilanlar/2026-12/uni-usak.edu.tr-fc868f9701005f90.md`)
+  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
+- tarih yok · - · kamu · 2 Kalem Malzeme Alımı · https://usak.edu.tr/Home/Duyuru/3/17081 (`ilanlar/2026-12/uni-usak.edu.tr-ed7fd05ccec4099c.md`)
+  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
 
 ## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (82 ilan)
 
@@ -726,7 +732,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-15 · Kayseri · isci · Kayseri Kay-Tur 9 İşçi Alacak · https://ilan.memurlar.net/ilan/87188/ (`ilanlar/2026-12/memurlar-87188.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 
-## Son başvurusu geçmemiş (745)
+## Son başvurusu geçmemiş (746)
 
 - 2026-12-10 · Şanlıurfa · kamu · Şanlıurfa Eyyübiye Belediyesi 9 Zabıta Memuru Alacak · ocr:orta · https://ilan.memurlar.net/ilan/86838/ (`ilanlar/2026-11/memurlar-86838.md`)
 - 2026-12-10 · Kahramanmaraş · akademik · Kahramanmaraş Sütçü İmam Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · ocr:orta · https://ilan.memurlar.net/ilan/87082/ (`ilanlar/2026-11/memurlar-87082.md`)
@@ -806,6 +812,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-11 · Ankara · kamu · Sağlık Kültür Spor DAİRE Başkanlığı 2 Cankurtaran Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/saglik-kultur-spor-daire-baskanligi-2-cankurtaran-alimi (`ilanlar/2026-12/memurjet-ef6a1b5eb81c27c6.md`)
 - 2026-12-11 · - · kamu · İçişleri Bakanlığı 621 Büro Personeli Alımı Başvuruları Sürüyor · ocr:- · https://kariyerbankasi.net/icisleri-bakanligi-621-buro-personeli-alimi-basvurulari-suruyor/ (`ilanlar/2026-12/kariyerbankasi-1beb20c91df8d94b.md`)
 - 2026-12-11 · - · kamu · İçişleri Bakanlığı 280 Çağrı Karşılama Personeli Alımı İllere Göre Kontenjanlar · ocr:- · https://kariyerbankasi.net/icisleri-bakanligi-280-cagri-karsilama-personeli-alimi-illere-gore-kontenjanlar/ (`ilanlar/2026-12/kariyerbankasi-646300a9a05c744f.md`)
+- 2026-12-11 · İstanbul · kamu · İçişleri Bakanlığı 621 Büro Personeli Alımı Başvuruları Sona Eriyor · ocr:- · https://kariyerbankasi.net/icisleri-bakanligi-621-buro-personeli-alimi-basvurulari-sona-eriyor/ (`ilanlar/2026-12/kariyerbankasi-c58f3c9fdbc4f73d.md`)
 - 2026-12-12 · Aydın · akademik · Fenerbahçe Üniversitesi Öğretim Üyesi Alım İlanı · ocr:orta · https://ilan.memurlar.net/ilan/87104/ (`ilanlar/2026-11/memurlar-87104.md`)
 - 2026-12-12 · - · akademik · İhsan Doğramacı Bilkent Üniversitesi Öğretim Üyesi Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87105/ (`ilanlar/2026-11/memurlar-87105.md`)
 - 2026-12-13 · İstanbul · akademik · İSTANBUL TEKNİK ÜNİVERSİTESİ 45 ÖĞRETİM ÜYESİ ALACAK ( 29 Kasım - 13 Aralık) · ocr:- · https://kamuilan.sbb.gov.tr/#DB0DB41C50C69539 (`ilanlar/2026-12/kamuilan-sbb-pc-c75f43c69a34aed9.md`)
@@ -1474,7 +1481,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1571)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1578)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · Merkez Bankası 9 Bilişim Uzman Yardımcısı alacak · https://ilan.memurlar.net/ilan/86490/ (`ilanlar/2026-11/memurlar-86490.md`)
@@ -3093,3 +3100,10 @@ Tören sonunda öğretim üyelerinin eşliğinde beyaz önlüklerini giyen ve Do
 - 2026-12-10 · - · kamu · 10 Aralık 2026 Mevduat Faizleri: 1 Milyon TL’nin Aylık Getirisi Ne Kadar? Banka Banka Güncel Oranlar · https://kariyerbankasi.net/10-aralik-2026-mevduat-faizleri-1-milyon-tl-nin-aylik-getirisi-ne-kadar-banka-banka-guncel-oranlar/ (`ilanlar/2026-12/kariyerbankasi-02692a11b552cd90.md`)
 - 2026-12-10 · İstanbul · kamu · Duyurular · https://www.medeniyet.edu.tr/tr/duyurular/iskur-genclik-programi-kapsaminda-duzenlenecek-is-sagligi-ve-guvenligi-egitimi-hakkinda-duyuru (`ilanlar/2026-12/uni-medeniyet.edu.tr-df034e5f9ab8302c.md`)
 - 2026-12-10 · İstanbul · kamu · Duyurular · https://medeniyet.edu.tr/tr/duyurular/iskur-genclik-programi-kapsaminda-duzenlenecek-is-sagligi-ve-guvenligi-egitimi-hakkinda-duyuru (`ilanlar/2026-12/uni-medeniyet.edu.tr-88444c265fd7c527.md`)
+- 2026-12-10 · Bitlis · kamu · 10.12.2026 BİTLİS İL ÖZEL İDARESİ PERSONEL ALIM KURASI CANLI YAYINI İÇİN · https://www.bitlisozelidare.gov.tr/bitlis-il-ozel-idaresi-personel-alim-kurasi-canli-yayini-icin (`ilanlar/2026-12/yerel-ozelidare-bitlisozelidare.gov.tr-1c06a73a2250fc05.md`)
+- 2026-12-10 · - · kamu · YENİ “VAR Bİ’ HAYALİMİZ!” İLHAM VEREN KONUŞMALAR – GİZE ... · https://www.trakya.edu.tr/haber/-var-bi-hayalimiz-ilham-veren-konusmalar-gizem-orge-soylesisi (`ilanlar/2026-12/uni-trakya.edu.tr-641be1bbae8e08a2.md`)
+- 2026-12-10 · - · kamu · “VAR Bİ’ HAYALİMİZ!” İLHAM VEREN KONUŞMALAR – GİZEM ÖRGE SÖYLEŞİSİ · https://www.trakya.edu.tr/haber/-var-bi-hayalimiz-ilham-veren-konusmalar-gizem-orge-soylesisi1 (`ilanlar/2026-12/uni-trakya.edu.tr-ba6683be16b1876c.md`)
+- 2026-12-10 · - · kamu · 2 Kalem Malzeme Alımı · https://www.usak.edu.tr/Home/Duyuru/3/17081 (`ilanlar/2026-12/uni-usak.edu.tr-fc868f9701005f90.md`)
+- 2026-12-10 · - · kamu · TRAFİK SİGORTASI HİZMET ALIMI · https://www.usak.edu.tr/Home/Duyuru/3/17080 (`ilanlar/2026-12/uni-usak.edu.tr-03f791f1ae7105ac.md`)
+- 2026-12-10 · - · kamu · 2 Kalem Malzeme Alımı · https://usak.edu.tr/Home/Duyuru/3/17081 (`ilanlar/2026-12/uni-usak.edu.tr-ed7fd05ccec4099c.md`)
+- 2026-12-10 · - · kamu · TRAFİK SİGORTASI HİZMET ALIMI · https://usak.edu.tr/Home/Duyuru/3/17080 (`ilanlar/2026-12/uni-usak.edu.tr-d2c562ad407e08ac.md`)
