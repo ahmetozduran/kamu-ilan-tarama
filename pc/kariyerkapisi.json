@@ -1,5 +1,5 @@
 {
-    "zaman":  "2026-12-10T22:00:08",
+    "zaman":  "2026-12-11T06:39:18",
     "bilgisayar":  "LOGIX",
     "surum":  3,
     "token_bitis":  "2027-11-26T21:00:00",
@@ -11,23 +11,6 @@
                                         }
                   },
     "kariyerkapisi_ilanlar":  [
-                                  {
-                                      "guid":  "6119f52b-afb3-478d-aeb0-23fda9009aa5",
-                                      "kurumAdi":  "MERSİN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-                                      "birimAdi":  "PERSONEL DAİRE BAŞKANLIĞI",
-                                      "ilanBaslik":  "MERSİN ÜNİVERSİTESİ REKTÖRLÜĞÜ - 1 ADET SÖZLEŞMELİ BİLİŞİM PERSONEL ALIM İLANI",
-                                      "ilanTipi":  1,
-                                      "ilanTuru":  "Sözleşmeli Personel İlanları",
-                                      "sonDurumu":  "Aktif",
-                                      "basTarih":  "2026-11-26T00:01:00",
-                                      "bitTarih":  "2026-12-10T23:59:00",
-                                      "onay":  1,
-                                      "onayAciklama":  "",
-                                      "onayDate":  "2026-11-27T10:32:30.46",
-                                      "logo_Path":  "b72d91a6-8fe9-4802-b7fa-51c51e32e6ae.png",
-                                      "basvuruLinki":  "https://kariyerkapisi.gov.tr/",
-                                      "closestIlanStartDate":  "2026-12-14T00:01:00"
-                                  },
                                   {
                                       "guid":  "667b7787-181b-4063-af99-0f8f07ba1293",
                                       "kurumAdi":  "İÇİŞLERİ BAKANLIĞI",
@@ -416,6 +399,23 @@
                                       "onayAciklama":  null,
                                       "onayDate":  "2026-12-07T10:50:39.61",
                                       "logo_Path":  "b3648e8c-54c8-4622-a40d-66cc220f15c3.png",
+                                      "basvuruLinki":  "",
+                                      "closestIlanStartDate":  "2026-12-14T00:01:00"
+                                  },
+                                  {
+                                      "guid":  "976153f5-4389-4e48-bbc9-15e646572b48",
+                                      "kurumAdi":  "TÜRK İŞBİRLİĞİ VE KOORDİNASYON AJANSI BAŞKANLIĞI (TİKA)",
+                                      "birimAdi":  "PERSONEL VE DESTEK HİZMETLERİ DAİRESİ BAŞKANLIĞI",
+                                      "ilanBaslik":  "TÜRK İŞBİRLİĞİ VE KOORDİNASYON AJANSI BAŞKANLIĞI (TİKA) - SÖZLEŞMELİ ALAN UZMANI ALIM İLANI",
+                                      "ilanTipi":  1,
+                                      "ilanTuru":  "Sözleşmeli Personel İlanları",
+                                      "sonDurumu":  "Aktif",
+                                      "basTarih":  "2026-12-14T09:00:00",
+                                      "bitTarih":  "2026-12-23T23:59:00",
+                                      "onay":  1,
+                                      "onayAciklama":  "",
+                                      "onayDate":  "2026-12-10T23:48:19.91",
+                                      "logo_Path":  "afeaf78e-f10a-4e9f-ae0b-a1fa53dbbb6a.png",
                                       "basvuruLinki":  "",
                                       "closestIlanStartDate":  "2026-12-14T00:01:00"
                                   },
