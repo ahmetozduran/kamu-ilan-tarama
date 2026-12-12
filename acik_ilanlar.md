@@ -747,6 +747,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
   > erişilebilirlik e-okul mebbis eba öba ebys öğretmenlerin 2027 yarıyıl tatili mazerete bağlı yer değiştirme başvuruları, 21 aralık'ta başlayac
 - tarih yok · - · kamu · Erişilebilirlik · https://www.meb.gov.tr/yurt-disinda-gorevlendirilecek-ogretmen-ve-okutmanlari-secme-sinavi-basvuru-kilavuzu-yayimlandi/haber/42830/tr (`ilanlar/2026-12/meb-haber-70a47043a4ad564c.md`)
   > erişilebilirlik e-okul mebbis eba öba ebys yurt dışında görevlendirilecek öğretmen ve okutmanları seçme sınavı başvuru kılavuzu yayımlandı millî eğitim bakanlığınca 2027 yı
+  kopyalar: meb-haber `ilanlar/2026-12/meb-haber-41f24ea7c1706c7c.md`
 - tarih yok · Tokat · isci · Engelli İşçi Kadrosunda Daimi İşçi Alımı 27 Kasım 2026 · https://www.niksar.bel.tr/duyurular/engelli-isci-kadrosunda-daimi-isci-alimi (`ilanlar/2026-11/yerel-belediye-niksar.bel.tr-aa3ecc663a450d28.md`)
   > ararası ilişkiler ve siyaset bilimi bölümünü tamamladı. niksar'da 3 yıl süreyle ingilizce öğretmenliği yaptı. öğretmenlik deneyimi sonrasında niksar'da çeşitli alanlarda ticari faaliyetler
 - tarih yok · Adana · isci · Adana İmamoğlu SYDV Geçici 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87128/ (`ilanlar/2026-12/memurlar-87128.md`)
@@ -1559,7 +1560,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1659)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1660)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · Merkez Bankası 9 Bilişim Uzman Yardımcısı alacak · https://ilan.memurlar.net/ilan/86490/ (`ilanlar/2026-11/memurlar-86490.md`)
@@ -3266,3 +3267,4 @@ Tören sonunda öğretim üyelerinin eşliğinde beyaz önlüklerini giyen ve Do
 - 2026-12-11 · Kırşehir · kamu · Paralimpik Spor Branşlarının Tanıtımı (3 Aralık Dünya Engelliler Günü) - Kırşehir Ahi Evran Üniversitesi · https://www.ahievran.edu.tr/arsiv-etkinlikler/10262-paralimpik-spor-branslarinin-tanitimi-3-aralik-dunya-kadinlar-gunu (`ilanlar/2026-12/uni-ahievran.edu.tr-pc-8517564ddfac1393.md`)
 - 2026-12-11 · Kırşehir · kamu · Paralimpik Spor Branşlarının Tanıtımı (3 Aralık Dünya Engelliler Günü) - Kırşehir Ahi Evran Üniversitesi · https://ahievran.edu.tr/arsiv-etkinlikler/10262-paralimpik-spor-branslarinin-tanitimi-3-aralik-dunya-kadinlar-gunu (`ilanlar/2026-12/uni-ahievran.edu.tr-pc-8ae830c754872a69.md`)
 - 2026-12-11 · - · akademik · 18 Aralık 2026 Cuma Akademik Personele Yönelik Öğretimsel Uyarlamalar Semineri -- 14:30 Seminer · https://www.mu.edu.tr/tr/etkinlik/akademik-personele-yonelik-ogretimsel-uyarlamalar-semineri-4777 (`ilanlar/2026-12/uni-mu.edu.tr-840285041a702c55.md`)
+- 2026-12-12 · - · kamu · Erişilebilirlik · https://www.meb.gov.tr/yurt-disinda-gorevlendirilecek-ogretmen-ve-okutmanlari-secme-sinavi-basvuru-kilavuzu-yayimlandi/haber/42830/tr (`ilanlar/2026-12/meb-haber-41f24ea7c1706c7c.md`)
