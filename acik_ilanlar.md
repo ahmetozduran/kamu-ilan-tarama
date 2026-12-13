@@ -1555,7 +1555,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1654)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1655)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · Merkez Bankası 9 Bilişim Uzman Yardımcısı alacak · https://ilan.memurlar.net/ilan/86490/ (`ilanlar/2026-11/memurlar-86490.md`)
@@ -3257,3 +3257,4 @@ Tören sonunda öğretim üyelerinin eşliğinde beyaz önlüklerini giyen ve Do
 - 2026-12-11 · - · akademik · 18 Aralık 2026 Cuma Akademik Personele Yönelik Öğretimsel Uyarlamalar Semineri -- 14:30 Seminer · https://www.mu.edu.tr/tr/etkinlik/akademik-personele-yonelik-ogretimsel-uyarlamalar-semineri-4777 (`ilanlar/2026-12/uni-mu.edu.tr-840285041a702c55.md`)
 - 2026-12-12 · - · kamu · Erişilebilirlik · https://www.meb.gov.tr/yurt-disinda-gorevlendirilecek-ogretmen-ve-okutmanlari-secme-sinavi-basvuru-kilavuzu-yayimlandi/haber/42830/tr (`ilanlar/2026-12/meb-haber-41f24ea7c1706c7c.md`)
 - 2026-12-13 · - · kamu · Tarım Ve Orman Bakanlığı 128 sözleşmeli personel alacak📌 Tarım ve Orman Bakanlığı sözleşmeli personel alımı başvuruları ne zaman? · https://www.milliyet.com.tr/galeri/tarim-ve-orman-bakanligi-128-sozlesmeli-personel-alacak-tarim-ve-orman-bakanligi-sozlesmeli-personel-alimi-basvurulari-ne-zaman-7720418 (`ilanlar/2026-12/milliyet-7ad951d858926c3f.md`)
+- 2026-12-13 · - · kamu · Aile ve Sosyal Hizmetler Bakanlığı 2027 Yılında 7 Bin Personel Alacak · https://kariyerbankasi.net/aile-ve-sosyal-hizmetler-bakanligi-2027-yilinda-7-bin-personel-alacak/ (`ilanlar/2026-12/kariyerbankasi-78af4273ebd41d40.md`)
