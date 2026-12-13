@@ -1,6 +1,6 @@
 {
- "zaman": "2026-12-13T17:04:11+00:00",
- "sure_dk": 38.9,
+ "zaman": "2026-12-13T18:17:39+00:00",
+ "sure_dk": 43.3,
  "acik_ilan": 776,
  "memurlar": "güncel: en yeni ilan 87223, sonrası henüz yayımlanmamış",
  "pc_son_okuma_gun": 0,
@@ -9,7 +9,7 @@
   {
    "kod": "memurlar-durgun",
    "seviye": "yuksek",
-   "mesaj": "memurlar.net'te 38 saattir yeni ilan numarası bulunamadı (son: 87223); site yapısı değişmiş olabilir, tara.py denetlenmeli.",
+   "mesaj": "memurlar.net'te 39 saattir yeni ilan numarası bulunamadı (son: 87223); site yapısı değişmiş olabilir, tara.py denetlenmeli.",
    "bildir": true
   },
   {
