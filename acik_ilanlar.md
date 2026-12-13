@@ -1,15 +1,13 @@
-# Açık ilanlar — 2026-12-12
+# Açık ilanlar — 2026-12-13
 
 **Raporu hazırlayan görevler için:** önce `kurallar.md` dosyasını oku ve uygula (çelişirse kurallar.md geçerlidir). Sağlık uyarıları `saglik.json` dosyasında.
 
 Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF dahil) yapılan kelime taramasıdır; başlığa bakılmaz. Her taramada üç ağdaki ilanların HEPSİ tek tek değerlendirilir. Alıntı yalnızca ipucudur (menü/kenar çubuğundan gelebilir); kararı ilan metninden ver. Aynı ilanın başka sitelerdeki kopyaları 'kopyalar' satırında; ilk satır resmî metni en iyi veren kopyadır.
 
-## AĞ 1 — Metninde 'Matematik' geçenler (189 ilan)
+## AĞ 1 — Metninde 'Matematik' geçenler (187 ilan)
 
 İşçi statüsündekiler dahil (belediye şirketi/İŞKUR öğretmen talepleri). '[şart bağlamında]' işaretliler (Matematik, lisans/mezun/kadro/şart sözcüklerinin yanında geçiyor) en üstte.
 
-- 2026-12-12 · Aydın · akademik · Fenerbahçe Üniversitesi Öğretim Üyesi Alım İlanı · https://ilan.memurlar.net/ilan/87104/ (`ilanlar/2026-11/memurlar-87104.md`)
-  > [şart bağlamında] ma ılan kodu bırım anabılım sayısı unvanı dalı mühendislik ve doğa veri bilimi uygulamalı matematik mdfo1 _ a 1 prof. dr. bilimleri ve analitigi alanında çalışmaları olmak. fakültesi 12175/
 - 2026-12-14 · - · kamu · Türk-Alman Üniversitesi 5 Sözleşmeli Personel Alacak · https://ilan.memurlar.net/ilan/87111/ (`ilanlar/2026-11/memurlar-87111.md`)
   > [şart bağlamında] ri fakültelerinin, bilgisayar ve teknoloji üzerine eğitim veren bölümleri ile istatistik, matematik ve fizik bölümlerinden ya da bunlara denkliği yükseköğretim kurulunca kabul edilmiş yurt
   kopyalar: memuralimilanlari `ilanlar/2026-11/memuralimilanlari-2963ee0fd6dec0ea.md`; kariyerbankasi `ilanlar/2026-11/kariyerbankasi-994776c67aede5cb.md`
@@ -118,8 +116,6 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > [şart bağlamında] arın 4 yıllık lisans mezunları vı. tüm mühendislik bölümleri, fen-edebiyat fakültelerinin matematik, fizik, kimya, biyoloji, biyolojik bilimler, moleküler biyoloji ve genetik bölümleri 4 yı
 - tarih yok · - · kamu · Türk-Alman Üniversitesi Rektörlüğünden Sözleşmeli Bilişim Personeli Alım İlanı · https://www.ilan.gov.tr/ilan/2308078/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turk-alman%C2%A0universitesi%C2%A0rektorlugunden-sozlesmeli-bilisim-personeli-alim-ilani (`ilanlar/2026-12/ilangovtr-pc-4cccb2794dec2bd0.md`)
   > [şart bağlamında] ri fakültelerinin, bilgisayar ve teknoloji üzerine eğitim veren bölümleri ile istatistik, matematik ve fizik bölümlerinden ya da bunlara denkliği yükseköğretim kurulunca kabul edilmiş yurt
-- tarih yok · Aydın · akademik · Fenerbahçe Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı · https://www.ilan.gov.tr/ilan/2307824/kamu-akademik-personel-akademik-personel-alimlari-fenerbahce-universitesi-rektorlugu-ogretim-uyesi-alim-ilani (`ilanlar/2026-12/ilangovtr-matematik-pc-76a7edaa4ab76ea4.md`)
-  > [şart bağlamında] 1 mühendislik ve doğa bilimleri fakültesi veri bilimi ve analitiği 1 prof. dr. uygulamalı matematik alanında çalışmaları olmak. 12175/1-1 ilan bilgileri ilan sahibi fenerbahçe üniversitesi
 - tarih yok · Mardin · akademik · Mardin Artuklu Üniversitesi Öğretim Görevlisi Alım İlanı · https://www.ilan.gov.tr/ilan/2298364/kamu-akademik-personel-akademik-personel-alimlari-mardin-artuklu-universitesi-ogretim-gorevlisi-alim-ilani (`ilanlar/2026-12/ilangovtr-matematik-pc-f77af4c99709eedd.md`)
   > [şart bağlamında] # mardin artuklu üniversitesi öğretim görevlisi alım ilanı - kaynak: ilangovtr-matematik-pc - adres: https://www.ilan.gov.tr/ilan/2298364/kamu-akademik-personel-akademik-personel
 - tarih yok · İstanbul · akademik · İstanbul Üniversitesi Cerrahpaşa Rektörlüğü Öğretim Üyesi Alım İlanı · https://www.ilan.gov.tr/ilan/2298278/kamu-akademik-personel-akademik-personel-alimlari-istanbul-universitesi-cerrahpasa-rektorlugu-ogretim-uyesi-alim-ilani (`ilanlar/2026-12/ilangovtr-matematik-pc-98863669940be73d.md`)
@@ -622,7 +618,7 @@ Tören sonunda öğretim üyelerinin eşliğinde beyaz önlüklerini giyen ve Do
 - tarih yok · Ordu · kamu · Marmara Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı · https://www.ilan.gov.tr/ilan/2322540/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-marmara-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani (`ilanlar/2026-12/ilangovtr-pc-253f3fb6e4e7d133.md`)
   > likler d01 destek personeli (şoför) 3 ortaöğretim (p94) erkek 1- ortaöğretim kurumlarının herhangi bir alanından mezun olmak. 2- b veya e sınıfı sürücü belgesine veya karayolları trafik yönetmeliği
 
-## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (77 ilan)
+## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (74 ilan)
 
 Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücretli öğretmenlik, SYDV).
 
@@ -671,10 +667,6 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
   > encilerimizin dikkatine 17 eyl danışman ekle sil duyurusu 9 eyl eğitim fakültesi resim-iş öğretmenliği ve müzik öğretmenliği yedek öğrenciler kayıt duyurusu personel duyuruları 25 kas vefa
 - tarih yok · - · kamu · Üniversite Duyuruları · https://pdb.aksaray.edu.tr/ (`ilanlar/2026-11/uni-aksaray.edu.tr-010f1e36580bdfb7.md`)
   > encilerimizin dikkatine 17 eyl danışman ekle sil duyurusu 9 eyl eğitim fakültesi resim-iş öğretmenliği ve müzik öğretmenliği yedek öğrenciler kayıt duyurusu personel duyuruları 25 kas vefa
-- tarih yok · - · kamu · AÇIKÖĞRETİM DUYURULARI · https://www.anadolu.edu.tr/acikogretim/aof-duyurular (`ilanlar/2026-11/uni-anadolu.edu.tr-6298efb76d6dfda1.md`)
-  > 27 öğretim yılı güz dönemi ödev tabanlı staj dersleri uygulama süreci 12 kasım okulöncesi öğretmenliği lisans programı okul deneyimi uygulama dersi hakkında 12 kasım ingilizce öğretmenliği
-- tarih yok · - · kamu · AÇIKÖĞRETİM DUYURULARI · https://anadolu.edu.tr/acikogretim/aof-duyurular (`ilanlar/2026-11/uni-anadolu.edu.tr-52dd6acf8d4172a7.md`)
-  > 27 öğretim yılı güz dönemi ödev tabanlı staj dersleri uygulama süreci 12 kasım okulöncesi öğretmenliği lisans programı okul deneyimi uygulama dersi hakkında 12 kasım ingilizce öğretmenliği
 - tarih yok · Manisa · kamu · 2027 Yılı Manisa SYDV Mütevelli Heyet Üye Seçimi İlanı · https://www.manisa.gov.tr/2027-yili-manisa-sydv-mutevelli-heyet-uye-secimi-ilani (`ilanlar/2026-11/yerel-valilik-manisa.gov.tr-e4fdbbf63a82c875.md`)
   > 2027 yılı manisa sydv mütevelli heyet üye seçimi ilanı modal content × t.c. içişleri bakanlığı web sitesi giz
 - tarih yok · Gümüşhane · kamu · 24.11.2026 Valimiz Cevdet Atay Şehit Öğretmenimiz Necmettin Yılmaz’ı Kabri Başında Andı · https://www.gumushane.gov.tr/valimiz-cevdet-atay-sehit-ogretmenimiz-necmettin-yilmazi-kabri-basinda-andi (`ilanlar/2026-11/yerel-valilik-gumushane.gov.tr-8b65770659124ebf.md`)
@@ -759,8 +751,6 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 - 2026-12-15 · Antalya · isci · Antalya Elmalı SYDV Geçici 4 İşçi Alacak · https://ilan.memurlar.net/ilan/87184/ (`ilanlar/2026-12/memurlar-87184.md`)
   > antalya elmalı sydv geçici 4 işçi alacak şikayet bildirimi önemli uyarı : bu servisi gereksiz kullananların
-- 2026-12-12 · İstanbul · isci · İstanbul Bilişim Akıllı Kent Teknolojileri 5 İşçi Alacak · https://ilan.memurlar.net/ilan/87185/ (`ilanlar/2026-12/memurlar-87185.md`)
-  > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 - 2026-12-14 · Kırklareli · isci · Kırklareli Pınarhisar Belediyesi 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87186/ (`ilanlar/2026-12/memurlar-87186.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 - tarih yok · Tekirdağ · isci · Tekirdağ Saraykent Turizm 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87187/ (`ilanlar/2026-12/memurlar-87187.md`)
@@ -784,10 +774,8 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-16 · Ağrı · isci · Ağrı SYDV Geçici 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87223/ (`ilanlar/2026-12/memurlar-87223.md`)
   > ağrı sydv geçici 1 işçi alacak şikayet bildirimi önemli uyarı : bu servisi gereksiz kullananların
 
-## Son başvurusu geçmemiş (777)
+## Son başvurusu geçmemiş (775)
 
-- 2026-12-12 · Aydın · akademik · Fenerbahçe Üniversitesi Öğretim Üyesi Alım İlanı · ocr:orta · https://ilan.memurlar.net/ilan/87104/ (`ilanlar/2026-11/memurlar-87104.md`)
-- 2026-12-12 · - · akademik · İhsan Doğramacı Bilkent Üniversitesi Öğretim Üyesi Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87105/ (`ilanlar/2026-11/memurlar-87105.md`)
 - 2026-12-13 · İstanbul · akademik · İSTANBUL TEKNİK ÜNİVERSİTESİ 45 ÖĞRETİM ÜYESİ ALACAK ( 29 Kasım - 13 Aralık) · ocr:- · https://kamuilan.sbb.gov.tr/#DB0DB41C50C69539 (`ilanlar/2026-12/kamuilan-sbb-pc-c75f43c69a34aed9.md`)
 - 2026-12-13 · - · kamu · Doğa Koruma ve Millî Parklar Genel Müdürlüğü 406 Sözleşmeli Personel Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/doga-koruma-ve-milli-parklar-genel-mudurlugu-406-sozlesmeli-personel-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-b842e7783de5f6fe.md`)
 - 2026-12-13 · - · kamu · Doğa Koruma ve Milli Parklar Genel Müdürlüğü 406 Sözleşmeli Personel Alacak · ocr:orta · https://ilan.memurlar.net/ilan/87158/ (`ilanlar/2026-12/memurlar-87158.md`)
@@ -1564,7 +1552,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1660)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1654)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · Merkez Bankası 9 Bilişim Uzman Yardımcısı alacak · https://ilan.memurlar.net/ilan/86490/ (`ilanlar/2026-11/memurlar-86490.md`)
@@ -1808,7 +1796,6 @@ Rektörümüz Prof. Dr. Hasan Rıza Aydın ise bir toplumun geleceğini şekille
 - 2026-11-27 · Sivas · kamu · Personel Daire Başkanlığı · https://personel.sivas.edu.tr/sayfa/akademik-personel-sube-mudurlugu-formlar-a67ec42bb1f0becf (`ilanlar/2026-11/uni-sivas.edu.tr-acf8516e8b814872.md`)
 - 2026-11-27 · Sivas · kamu · Personel Daire Başkanlığı · https://personel.sivas.edu.tr/sayfa/akademik-personel-sube-mudurlugu-0d214c3cf91f6e53 (`ilanlar/2026-11/uni-sivas.edu.tr-7eb9512951b9138a.md`)
 - 2026-11-27 · Çorum · akademik · Rektörlüğe Bağlı Akademik Personel ile Daire Başkanı, Dengi ve Üst Kadrolarda Bulunanların Disiplin Kurulu · https://hitit.edu.tr/tr/hitit/rektorluge-bagli-akademik-personel-ile-daire-baskani-dengi-ve-ust-kadrolarda-bulunanlarin-disiplin-kurulu (`ilanlar/2026-11/uni-hitit.edu.tr-8f255f56fb7d0312.md`)
-- 2026-11-27 · Çorum · kamu · Tüm Duyurular · https://hitit.edu.tr/tr/hitit/arsiv/duyuru (`ilanlar/2026-11/uni-hitit.edu.tr-18ee9d5f6f7dc876.md`)
 - 2026-11-27 · Erzincan · kamu · Duyurular · https://ebyu.edu.tr/category/duyurular/ (`ilanlar/2026-11/uni-ebyu.edu.tr-f84680abd8e4eef3.md`)
 - 2026-11-27 · Erzincan · kamu · Fitness ve Spor Alanları Randevusu Hakkında Duyuru! · https://ebyu.edu.tr/fitness-ve-spor-alanlari-randevusu-hakkinda-duyuru/ (`ilanlar/2026-11/uni-ebyu.edu.tr-70393be34588ba69.md`)
 - 2026-11-27 · Erzincan · akademik · Akademik Personel Disiplin Soruşturma Rehberi · https://personel.ebyu.edu.tr/akademik-personel-disiplin-sorusturma-rehberi/ (`ilanlar/2026-11/uni-ebyu.edu.tr-48dcc1e2c947d906.md`)
@@ -1972,7 +1959,6 @@ Rektörümüz Prof. Dr. Hasan Rıza Aydın ise bir toplumun geleceğini şekille
 - 2026-11-27 · - · kamu · Kadro Şube Müdürlüğü · https://personel.deu.edu.tr/kadro-sube-mudurlugu/ (`ilanlar/2026-11/uni-deu.edu.tr-6713dd2f0fae0b7f.md`)
 - 2026-11-27 · - · akademik · Akademik Kadro · https://myo.dogus.edu.tr/akademik-kadro (`ilanlar/2026-11/uni-dogus.edu.tr-27290994f6d61e39.md`)
 - 2026-11-27 · - · akademik · Akademik Kadro · https://www.dogus.edu.tr/akademik-kadro/fen-edebiyat-fakultesi (`ilanlar/2026-11/uni-dogus.edu.tr-f1a4320ba910fef1.md`)
-- 2026-11-27 · - · kamu · Duyurular · https://www.dogus.edu.tr/duyurular (`ilanlar/2026-11/uni-dogus.edu.tr-a3e33d5ce587c8c9.md`)
 - 2026-11-27 · - · kamu · Duyurular · https://www.dpu.edu.tr/index/duyurular (`ilanlar/2026-11/uni-dpu.edu.tr-09bfe77080554a69.md`)
 - 2026-11-27 · - · kamu · Duyurular · https://dpu.edu.tr/index/duyurular (`ilanlar/2026-11/uni-dpu.edu.tr-b279dc917036f33c.md`)
 - 2026-11-27 · Kütahya · kamu · Personel Daire Başkanlığı · https://pdb.dpu.edu.tr/tr/index/sayfa/4336/docent-ve-doktor-ogretim-uyesi-basvurusu (`ilanlar/2026-11/uni-dpu.edu.tr-7e3d16f55f37d99c.md`)
@@ -2252,10 +2238,8 @@ Tarih, edebiyat, mimarlık ve sosyoloji alanlarını bir araya getiren kongrenin
 - 2026-11-28 · - · kamu · İŞKUR Gençlik Programı Başvurularında İkametgah Bilgisine İlişkin Önemli Duyuru · https://pdb.aksaray.edu.tr/iskur-genclik-programi-basvurularinda-ikametgah-bilgisine-iliskin-onemli-duyuru (`ilanlar/2026-11/uni-aksaray.edu.tr-08342272854250a5.md`)
 - 2026-11-28 · - · kamu · KURUM İÇİ DUYURULAR · https://www.anadolu.edu.tr/duyurular (`ilanlar/2026-11/uni-anadolu.edu.tr-1d2d6cfa7415a957.md`)
 - 2026-11-28 · Ankara · kamu · KURUM DIŞI DUYURULAR · https://www.anadolu.edu.tr/kurum-disi-duyurular (`ilanlar/2026-11/uni-anadolu.edu.tr-47535163abac4ace.md`)
-- 2026-11-28 · - · kamu · AÇIKÖĞRETİM DUYURULARI · https://www.anadolu.edu.tr/acikogretim/aof-duyurular (`ilanlar/2026-11/uni-anadolu.edu.tr-6298efb76d6dfda1.md`)
 - 2026-11-28 · - · kamu · KURUM İÇİ DUYURULAR · https://anadolu.edu.tr/duyurular (`ilanlar/2026-11/uni-anadolu.edu.tr-7556eb3276615ac4.md`)
 - 2026-11-28 · Ankara · kamu · KURUM DIŞI DUYURULAR · https://anadolu.edu.tr/kurum-disi-duyurular (`ilanlar/2026-11/uni-anadolu.edu.tr-53d571a7e8efd0c9.md`)
-- 2026-11-28 · - · kamu · AÇIKÖĞRETİM DUYURULARI · https://anadolu.edu.tr/acikogretim/aof-duyurular (`ilanlar/2026-11/uni-anadolu.edu.tr-52dd6acf8d4172a7.md`)
 - 2026-11-28 · Ankara · kamu · Duyurular · https://ankarabilim.edu.tr/duyurular (`ilanlar/2026-11/uni-ankarabilim.edu.tr-ca828dcd464b119b.md`)
 - 2026-11-28 · - · akademik · Akademik Personel Bilgi Sistemi · https://apbs.antalya.edu.tr/ (`ilanlar/2026-11/uni-antalya.edu.tr-725f01d98c27ea97.md`)
 - 2026-11-28 · - · akademik · Öğretim Elemanı Yoklama Girişi(Yöntem-1) · https://webyenitest.ardahan.edu.tr/dosyalar/icerik/bidb/ubys/yoklama_girisi.pdf (`ilanlar/2026-11/uni-ardahan.edu.tr-8b64e4f284e59f51.md`)
@@ -2604,7 +2588,6 @@ Temin İlanı · https://www.munzur.edu.tr/duyurular/sosyal-tesisler-i-sletme-mu
 - 2026-12-01 · - · kamu · Gelir İdaresi Başkanlığı Sözleşmeli Destek Personeli Alım İlanı · https://www.ilan.gov.tr/ilan/2307873/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-destek-personeli-alim-ilani (`ilanlar/2026-12/ilangovtr-pc-541907bce6a38cb8.md`)
 - 2026-12-01 · Bartın · akademik · Bartın Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı · https://www.ilan.gov.tr/ilan/2307872/kamu-akademik-personel-akademik-personel-alimlari-bartin%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani (`ilanlar/2026-12/ilangovtr-pc-ccba0353a1da39c9.md`)
 - 2026-12-01 · - · kamu · Gelir İdaresi Başkanlığı Sözleşmeli Destek Personeli Alım İlanı · https://www.ilan.gov.tr/ilan/2307847/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-destek-personeli-alim-ilani (`ilanlar/2026-12/ilangovtr-pc-496bd23b2e904cb1.md`)
-- 2026-12-01 · Aydın · akademik · Fenerbahçe Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı · https://www.ilan.gov.tr/ilan/2307824/kamu-akademik-personel-akademik-personel-alimlari-fenerbahce-universitesi-rektorlugu-ogretim-uyesi-alim-ilani (`ilanlar/2026-12/ilangovtr-matematik-pc-76a7edaa4ab76ea4.md`)
 - 2026-12-01 · Çanakkale · akademik · Çanakkale Onsekiz Mart Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı · https://www.ilan.gov.tr/ilan/2301171/kamu-akademik-personel-akademik-personel-alimlari-canakkale%C2%A0onsekiz%C2%A0mart%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani (`ilanlar/2026-12/ilangovtr-matematik-pc-ec10e6401f54732f.md`)
 - 2026-12-01 · Kütahya · akademik · Kütahya Dumlupınar Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı · https://www.ilan.gov.tr/ilan/2299649/kamu-akademik-personel-akademik-personel-alimlari-kutahya-dumlupinar-universitesi-rektorlugu-ogretim-uyesi-alim-ilani (`ilanlar/2026-12/ilangovtr-matematik-pc-4e6c503282382ac0.md`)
 - 2026-12-01 · Mardin · akademik · Mardin Artuklu Üniversitesi Öğretim Görevlisi Alım İlanı · https://www.ilan.gov.tr/ilan/2298364/kamu-akademik-personel-akademik-personel-alimlari-mardin-artuklu-universitesi-ogretim-gorevlisi-alim-ilani (`ilanlar/2026-12/ilangovtr-matematik-pc-f77af4c99709eedd.md`)
@@ -2644,7 +2627,6 @@ Temin İlanı · https://www.munzur.edu.tr/duyurular/sosyal-tesisler-i-sletme-mu
 - 2026-12-01 · Ordu · akademik · T.C. ORDU ÜNİVERSİTESİ Personel Daire Başkanlığı - 30 Kasım 2026 Tarihli Öğretim Üyesi İlanı · https://pdb.odu.edu.tr/Duyurular/198/30_kasim_2026_tarihli_ogretim_uyesi_ilani (`ilanlar/2026-12/odu-pdb-pc-220908bfc11ab063.md`)
 - 2026-12-01 · Ordu · kamu · T.C. Ordu Üniversitesi FATSA MESLEK YÜKSEKOKULU · https://fmyo.odu.edu.tr/Page/48/akademik-personel (`ilanlar/2026-12/odu-fatsa-myo-pc-db5bd3696a515fd3.md`)
 - 2026-12-01 · Ordu · kamu · T.C. Ordu Üniversitesi FATSA MESLEK YÜKSEKOKULU · https://fmyo.odu.edu.tr/Duyurular/534/7592_sayili_kanun_2547_sk_gecici_85_madde_kapsamindaki_basvurularin_degerlendirme_sonuclari (`ilanlar/2026-12/odu-fatsa-myo-pc-23e0a58c5abc4aaa.md`)
-- 2026-12-01 · Ordu · kamu · T.C. Ordu Üniversitesi ÜNYE MESLEK YÜKSEKOKULU · https://umyo.odu.edu.tr/Page/241/akademik-personel (`ilanlar/2026-12/odu-unye-myo-pc-844501dfa8fe7aa7.md`)
 - 2026-12-01 · Ordu · kamu · T.C. Ordu Üniversitesi - Tüm Duyurular · https://odu.edu.tr/TumDuyurular (`ilanlar/2026-12/uni-odu.edu.tr-pc-3077a6f6251f6102.md`)
 - 2026-12-01 · Ordu · kamu · T.C. ORDU ÜNİVERSİTESİ Personel Daire Başkanlığı - Tüm duyurular · https://pdb.odu.edu.tr/TumDuyurular (`ilanlar/2026-12/uni-odu.edu.tr-pc-d2a5aae0328611d7.md`)
 - 2026-12-01 · Samsun · akademik · 2026/9 Öğretim Üyesi Alım İlanı (5 Kasım 2026 tarihli ve 33421 sayılı Resmî Gazete) · https://samsun.edu.tr/20269-ogretim-uyesi-alim-ilani-5-kasim-2026-tarihli-ve-33421-sayili-resmi-gazete/ (`ilanlar/2026-12/uni-samsun.edu.tr-pc-544aa80cd5652133.md`)
@@ -3230,7 +3212,6 @@ Tören sonunda öğretim üyelerinin eşliğinde beyaz önlüklerini giyen ve Do
 - 2026-12-11 · - · kamu · 2026-2027 Bahar Yarıyılı Lisansüstü Öğrenci Alımı İlanı · https://usak.edu.tr/Home/Duyuru/1/17087 (`ilanlar/2026-12/uni-usak.edu.tr-1ebc2440caf268a0.md`)
 - 2026-12-11 · - · kamu · DİŞ RENGİ BULMA SİSTEMİ ALIMI · https://usak.edu.tr/Home/Duyuru/3/17086 (`ilanlar/2026-12/uni-usak.edu.tr-d11c2d0aaaa72e12.md`)
 - 2026-12-11 · Adıyaman · kamu · ADIYAMAN ÜNİVERSİTESİ Bilimle Yüksel, Geleceğe Yön Ver! · https://adiyaman.edu.tr/tr/duyurular/2026/12/11/iskur-isgucune-uyum-programi-iup-yedek-aday-belge-teslim-duyurusu- (`ilanlar/2026-12/uni-adiyaman.edu.tr-f0509ed5937ee3ca.md`)
-- 2026-12-11 · Adıyaman · kamu · ADIYAMAN ÜNİVERSİTESİ Bilimle Yüksel, Geleceğe Yön Ver! · https://adiyaman.edu.tr/tr/duyurular/2026/12/11/2026-2027-egitim-ogretim-yili-bahar-yariyili-yuksek-lisans-ogrenci-alimi (`ilanlar/2026-12/uni-adiyaman.edu.tr-02e416eeaf94f9e5.md`)
 - 2026-12-11 · - · kamu · İçişleri Bakanlığının 1.170 sözleşmeli personel alımı için başvuru süresi 18 Aralık'a uzatıldı · https://www.milliyet.com.tr/gundem/icisleri-bakanliginin-1-170-sozlesmeli-personel-alimi-icin-basvuru-suresi-18-aralika-uzatildi-7719870 (`ilanlar/2026-12/milliyet-6bdee5f21811f126.md`)
 - 2026-12-11 · - · kamu · Sözleşmeli Personel · https://www.milliyet.com.tr/haberleri/sozlesmeli-personel (`ilanlar/2026-12/milliyet-9b6c30d090b0299e.md`)
 - 2026-12-11 · İstanbul · kamu · Uzmanından Grip Uyarısı! Kalp Krizi ve İnme Riskini Artırabiliyor · https://kariyerbankasi.net/uzmanindan-grip-uyarisi-kalp-krizi-ve-inme-riskini-artirabiliyor/ (`ilanlar/2026-12/kariyerbankasi-569a7986d1409032.md`)
@@ -3272,3 +3253,4 @@ Tören sonunda öğretim üyelerinin eşliğinde beyaz önlüklerini giyen ve Do
 - 2026-12-11 · Kırşehir · kamu · Paralimpik Spor Branşlarının Tanıtımı (3 Aralık Dünya Engelliler Günü) - Kırşehir Ahi Evran Üniversitesi · https://ahievran.edu.tr/arsiv-etkinlikler/10262-paralimpik-spor-branslarinin-tanitimi-3-aralik-dunya-kadinlar-gunu (`ilanlar/2026-12/uni-ahievran.edu.tr-pc-8ae830c754872a69.md`)
 - 2026-12-11 · - · akademik · 18 Aralık 2026 Cuma Akademik Personele Yönelik Öğretimsel Uyarlamalar Semineri -- 14:30 Seminer · https://www.mu.edu.tr/tr/etkinlik/akademik-personele-yonelik-ogretimsel-uyarlamalar-semineri-4777 (`ilanlar/2026-12/uni-mu.edu.tr-840285041a702c55.md`)
 - 2026-12-12 · - · kamu · Erişilebilirlik · https://www.meb.gov.tr/yurt-disinda-gorevlendirilecek-ogretmen-ve-okutmanlari-secme-sinavi-basvuru-kilavuzu-yayimlandi/haber/42830/tr (`ilanlar/2026-12/meb-haber-41f24ea7c1706c7c.md`)
+- 2026-12-13 · - · kamu · Tarım Ve Orman Bakanlığı 128 sözleşmeli personel alacak📌 Tarım ve Orman Bakanlığı sözleşmeli personel alımı başvuruları ne zaman? · https://www.milliyet.com.tr/galeri/tarim-ve-orman-bakanligi-128-sozlesmeli-personel-alacak-tarim-ve-orman-bakanligi-sozlesmeli-personel-alimi-basvurulari-ne-zaman-7720418 (`ilanlar/2026-12/milliyet-7ad951d858926c3f.md`)
