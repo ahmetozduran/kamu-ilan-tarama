@@ -1555,7 +1555,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1656)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1659)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · Merkez Bankası 9 Bilişim Uzman Yardımcısı alacak · https://ilan.memurlar.net/ilan/86490/ (`ilanlar/2026-11/memurlar-86490.md`)
@@ -3259,3 +3259,6 @@ Tören sonunda öğretim üyelerinin eşliğinde beyaz önlüklerini giyen ve Do
 - 2026-12-13 · - · kamu · Tarım Ve Orman Bakanlığı 128 sözleşmeli personel alacak📌 Tarım ve Orman Bakanlığı sözleşmeli personel alımı başvuruları ne zaman? · https://www.milliyet.com.tr/galeri/tarim-ve-orman-bakanligi-128-sozlesmeli-personel-alacak-tarim-ve-orman-bakanligi-sozlesmeli-personel-alimi-basvurulari-ne-zaman-7720418 (`ilanlar/2026-12/milliyet-7ad951d858926c3f.md`)
 - 2026-12-13 · - · kamu · Aile ve Sosyal Hizmetler Bakanlığı 2027 Yılında 7 Bin Personel Alacak · https://kariyerbankasi.net/aile-ve-sosyal-hizmetler-bakanligi-2027-yilinda-7-bin-personel-alacak/ (`ilanlar/2026-12/kariyerbankasi-78af4273ebd41d40.md`)
 - 2026-12-13 · - · kamu · Bakan Göktaş: Kamuya 7 bin personel ataması gerçekleştirilecek · https://www.posta.com.tr/gundem/bakan-goktas-kamuya-7-bin-personel-atamasi-gerceklestirilecek-3074939 (`ilanlar/2026-12/posta-901c4b632d8ffb26.md`)
+- 2026-12-13 · - · kamu · İçişleri Bakanlığı 81 İlde 621 Büro Personeli Alımı Yapacak! Başvurular Sürüyor · https://kariyerbankasi.net/icisleri-bakanligi-81-ilde-621-buro-personeli-alimi-yapacak-basvurular-suruyor/ (`ilanlar/2026-12/kariyerbankasi-1fd88d88f46fefdc.md`)
+- 2026-12-13 · Trabzon · kamu · KADIN YAŞAM VE İSTİHDAM MERKEZİ’NDEN 2026’DA BİNLERCE KADINA DESTEK · https://www.trabzon.bel.tr/Web/Icerik/kadin-yasam-ve-istihdam-merkezi-nden-2026-da-binlerce-kadina-destek (`ilanlar/2026-12/yerel-belediye-trabzon.bel.tr-3b183cc8899c70be.md`)
+- 2026-12-13 · - · kamu · Uluslararası Yayın Başarısı - Doç. Dr. Halime PULAT DEMİR · https://www.beykent.edu.tr/haberler/detay/2026/12/09/uluslararasi-yayin-basarisi-doc-dr-halime-pulat-demir (`ilanlar/2026-12/uni-beykent.edu.tr-d0947dad2d075023.md`)
