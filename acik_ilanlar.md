@@ -406,7 +406,7 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
 - tarih yok · - · akademik · Mudanya Üniversitesi Rektörlüğü Akademik Personel Alım İlanı · https://www.ilan.gov.tr/ilan/2322545/kamu-akademik-personel-akademik-personel-alimlari-mudanya-universitesi-rektorlugu-akademik-personel-alim-ilani (`ilanlar/2026-12/ilangovtr-pc-6b4bd3fa0ea39477.md`)
   > esi elektrik elektronik mühendisliği (ingilizce) 1 dr. öğr. üyesi - 85 doktora derecesini matematik mühendisliğinde almış olmak. yükseköğretim kurumlarında en az iki yıl ders verme deneyimi
 
-## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (86 ilan)
+## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (87 ilan)
 
 'herhangi bir lisans', 'bölüm ayrımı yapılmaksızın', '4 yıllık lisans', 4001 vb.
 
@@ -417,6 +417,8 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   kopyalar: kariyerbankasi `ilanlar/2026-12/kariyerbankasi-1f1e3a742bac6f5d.md`
 - 2026-12-13 · - · kamu · DKMP 406 Personel Alımı Duyurusu Resmi Gazete’de Yayımlandı · https://kariyerbankasi.net/dkmp-406-personel-alimi-duyurusu-resmi-gazete-de-yayimlandi/ (`ilanlar/2026-12/kariyerbankasi-c83328261a7f259d.md`)
   > eşkilatında istihdam edilecek temizlik personelinde aşağıdaki şartlar aranacak: liselerin herhangi bir alanından mezun olmak. 2026 kpss p94 puan türünden en az 50 puan almak. ilan tarihinden önce b
+- 2026-12-13 · - · kamu · Tarım Bakanlığı DKMP 406 Personel Alımı Başvurularında Son Gün! · https://kariyerbankasi.net/tarim-bakanligi-dkmp-406-personel-alimi-basvurularinda-son-gun/ (`ilanlar/2026-12/kariyerbankasi-5f6cd3a1e9383735.md`)
+  > 4 puan türünden en az 50 puan şartı aranıyor. temizlik görevlisi alımı şartları liselerin herhangi bir alanından mezun olmak. ilan tarihinden önce temizlik işlerinde en az 140 gün çalışmış olmak. d
 - 2026-12-14 · - · kamu · Yükseköğretim Kalite Kurulu Başkanlığı 5 Uzman Yardımcısı Alacak · https://ilan.memurlar.net/ilan/86967/ (`ilanlar/2026-11/memurlar-86967.md`) · GÜNCELLENDİ 2026-11-30T21:21
   > yılı devlet memurları kanunu'nun 48'inci maddesinde belirtilen genel şartları taşımak, b- en az dört yıllık lisans eğitimi veren yükseköğretim kurumlarının tablo ı' de belirtilen fakülte/programlarından y
 - 2026-12-14 · - · kamu · Türk-Alman Üniversitesi KPSS Şartsız 5 Personel Alacak · https://kariyerbankasi.net/turk-alman-universitesi-kpss-sartsiz-5-personel-alacak/ (`ilanlar/2026-11/kariyerbankasi-994776c67aede5cb.md`)
@@ -774,7 +776,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-16 · Ağrı · isci · Ağrı SYDV Geçici 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87223/ (`ilanlar/2026-12/memurlar-87223.md`)
   > ağrı sydv geçici 1 işçi alacak şikayet bildirimi önemli uyarı : bu servisi gereksiz kullananların
 
-## Son başvurusu geçmemiş (775)
+## Son başvurusu geçmemiş (776)
 
 - 2026-12-13 · İstanbul · akademik · İSTANBUL TEKNİK ÜNİVERSİTESİ 45 ÖĞRETİM ÜYESİ ALACAK ( 29 Kasım - 13 Aralık) · ocr:- · https://kamuilan.sbb.gov.tr/#DB0DB41C50C69539 (`ilanlar/2026-12/kamuilan-sbb-pc-c75f43c69a34aed9.md`)
 - 2026-12-13 · - · kamu · Doğa Koruma ve Millî Parklar Genel Müdürlüğü 406 Sözleşmeli Personel Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/doga-koruma-ve-milli-parklar-genel-mudurlugu-406-sozlesmeli-personel-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-b842e7783de5f6fe.md`)
@@ -790,6 +792,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-13 · - · kamu · DKMP 406 Personel Alımı Başvuruları Sürüyor · ocr:- · https://kariyerbankasi.net/dkmp-406-personel-alimi-basvurulari-suruyor/ (`ilanlar/2026-12/kariyerbankasi-1fac67ddea14fdd6.md`)
 - 2026-12-13 · - · kamu · Tarım Bakanlığı DKMP 406 Personel Alımı Başvurularında Son Günler! · ocr:- · https://kariyerbankasi.net/tarim-bakanligi-dkmp-406-personel-alimi-basvurularinda-son-gunler/ (`ilanlar/2026-12/kariyerbankasi-d61634d8b386ede9.md`)
 - 2026-12-13 · İstanbul · akademik · İstanbul Teknik Üniversitesi 45 Öğretim Üyesi Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/istanbul-teknik-universitesi-45-ogretim-uyesi-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-0ecb6ae53fd02b74.md`)
+- 2026-12-13 · - · kamu · Tarım Bakanlığı DKMP 406 Personel Alımı Başvurularında Son Gün! · ocr:- · https://kariyerbankasi.net/tarim-bakanligi-dkmp-406-personel-alimi-basvurularinda-son-gun/ (`ilanlar/2026-12/kariyerbankasi-5f6cd3a1e9383735.md`)
 - 2026-12-14 · - · kamu · Yükseköğretim Kalite Kurulu Başkanlığı 5 Uzman Yardımcısı Alacak · ocr:iyi · https://ilan.memurlar.net/ilan/86967/ (`ilanlar/2026-11/memurlar-86967.md`) · GÜNCELLENDİ
 - 2026-12-14 · - · kamu · Türk-Alman Üniversitesi KPSS Şartsız 5 Personel Alacak · ocr:- · https://kariyerbankasi.net/turk-alman-universitesi-kpss-sartsiz-5-personel-alacak/ (`ilanlar/2026-11/kariyerbankasi-994776c67aede5cb.md`)
 - 2026-12-14 · - · kamu · Selçuk Üniversitesi KPSS Şartsız 2 Personel Alacak · ocr:- · https://kariyerbankasi.net/selcuk-universitesi-kpss-sartsiz-2-personel-alacak/ (`ilanlar/2026-11/kariyerbankasi-bb4474a4a83ed26b.md`)
