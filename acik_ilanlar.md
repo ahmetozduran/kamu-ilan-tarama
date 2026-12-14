@@ -4,7 +4,7 @@
 
 Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF dahil) yapılan kelime taramasıdır; başlığa bakılmaz. Her taramada üç ağdaki ilanların HEPSİ tek tek değerlendirilir. Alıntı yalnızca ipucudur (menü/kenar çubuğundan gelebilir); kararı ilan metninden ver. Aynı ilanın başka sitelerdeki kopyaları 'kopyalar' satırında; ilk satır resmî metni en iyi veren kopyadır.
 
-## AĞ 1 — Metninde 'Matematik' geçenler (186 ilan)
+## AĞ 1 — Metninde 'Matematik' geçenler (188 ilan)
 
 İşçi statüsündekiler dahil (belediye şirketi/İŞKUR öğretmen talepleri). '[şart bağlamında]' işaretliler (Matematik, lisans/mezun/kadro/şart sözcüklerinin yanında geçiyor) en üstte.
 
@@ -403,6 +403,10 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > 122 8 alanı 2 fen bilimleri ve matematik temel alanı 1952 4 108 7 3 meslek
 - tarih yok · - · kamu · 13 Aralık Pazar Ulusal Staj Programı Hakkında Duyuru 9 Saat Önce 01 · https://www.kafkas.edu.tr/kau/tr/duyuru2/Ulusal-Staj-Programi-Hakkinda-Duyuru-------29370 (`ilanlar/2026-12/uni-kafkas.edu.tr-fe026f2ef0ecc269.md`)
   > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
+- tarih yok · - · kamu · Klinikte Genetik Okuryazarlık Eğitim Programı Duyurusu · https://www.usak.edu.tr/Home/Duyuru/2/17094 (`ilanlar/2026-12/uni-usak.edu.tr-056de7fd66dbae4f.md`)
+  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
+- tarih yok · - · kamu · Klinikte Genetik Okuryazarlık Eğitim Programı Duyurusu · https://usak.edu.tr/Home/Duyuru/2/17094 (`ilanlar/2026-12/uni-usak.edu.tr-498c52b8aecd7fb2.md`)
+  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
 
 ## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (87 ilan)
 
@@ -1560,7 +1564,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1657)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1676)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -3265,3 +3269,22 @@ Tören sonunda öğretim üyelerinin eşliğinde beyaz önlüklerini giyen ve Do
 - 2026-12-13 · - · kamu · YENİ ETKİNLİK ERTELEME DUYURUSU · https://www.trakya.edu.tr/haber/etkinlik-erteleme-duyurusu (`ilanlar/2026-12/uni-trakya.edu.tr-0517656fcbd7a5ad.md`)
 - 2026-12-14 · - · kamu · 13 Aralık Pazar Ulusal Staj Programı Hakkında Duyuru 9 Saat Önce 01 · https://www.kafkas.edu.tr/kau/tr/duyuru2/Ulusal-Staj-Programi-Hakkinda-Duyuru-------29370 (`ilanlar/2026-12/uni-kafkas.edu.tr-fe026f2ef0ecc269.md`)
 - 2026-12-14 · - · kamu · 13 Aralık Pazar Ulusal Staj Programı Hakkında Duyuru 9 Saat Önce 01 · https://kafkas.edu.tr/kau/tr/duyuru2/Ulusal-Staj-Programi-Hakkinda-Duyuru-------29370 (`ilanlar/2026-12/uni-kafkas.edu.tr-d5fa3188ac85e602.md`)
+- 2026-12-14 · - · kamu · Klinikte Genetik Okuryazarlık Eğitim Programı Duyurusu · https://www.usak.edu.tr/Home/Duyuru/2/17094 (`ilanlar/2026-12/uni-usak.edu.tr-056de7fd66dbae4f.md`)
+- 2026-12-14 · - · kamu · 2026-2027 Eğitim Öğretim Yılı Bahar  Yarıyılı Yüksek Lisans Öğrenci Alımı · https://www.usak.edu.tr/Home/Duyuru/2/17089 (`ilanlar/2026-12/uni-usak.edu.tr-656366e705a5b10f.md`)
+- 2026-12-14 · - · kamu · Klinikte Genetik Okuryazarlık Eğitim Programı Duyurusu · https://usak.edu.tr/Home/Duyuru/2/17094 (`ilanlar/2026-12/uni-usak.edu.tr-498c52b8aecd7fb2.md`)
+- 2026-12-14 · - · kamu · 2026-2027 Eğitim Öğretim Yılı Bahar  Yarıyılı Yüksek Lisans Öğrenci Alımı · https://usak.edu.tr/Home/Duyuru/2/17089 (`ilanlar/2026-12/uni-usak.edu.tr-c01d649e0d6d3a70.md`)
+- 2026-12-14 · Isparta · kamu · Duyuru Arşivi · https://www.isparta.edu.tr/duyuru-arsivi (`ilanlar/2026-12/uni-isparta.edu.tr-pc-5be1629fa757d340.md`)
+- 2026-12-14 · Isparta · kamu · Duyuru Arşivi · https://isparta.edu.tr/duyuru-arsivi (`ilanlar/2026-12/uni-isparta.edu.tr-pc-a45fffdc66f86cfc.md`)
+- 2026-12-14 · - · akademik · Akademik Personel Başvuru Sistemi · https://apbs.iuc.edu.tr/ (`ilanlar/2026-12/uni-iuc.edu.tr-pc-7fe797c37fb4a0f0.md`)
+- 2026-12-14 · İstanbul · kamu · İstanbul Üniversitesi - Cerrahpaşa · https://www.iuc.edu.tr/tr/duyurular/1/1 (`ilanlar/2026-12/uni-iuc.edu.tr-pc-6de2257835cf69d2.md`)
+- 2026-12-14 · İstanbul · kamu · 5 Aralık 2026 Tarihli, 33451 Sayılı Resmi Gazetede Yayımlanan Sözleşmeli Personel Alım İlanı · https://personel.iuc.edu.tr/tr/duyuru/5-aralik-2026-tarihli-33451-sayili-resmi-gazetede-yayimlanan-sozlesmeli-personel-68007600620071004400560048006100450062006E0039007900700046006200610041004F003200370077003200 (`ilanlar/2026-12/uni-iuc.edu.tr-pc-7e7f83d250f44068.md`)
+- 2026-12-14 · İstanbul · kamu · İstanbul Üniversitesi - Cerrahpaşa · https://iuc.edu.tr/tr/duyurular/1/1 (`ilanlar/2026-12/uni-iuc.edu.tr-pc-a0f66be9b39a1527.md`)
+- 2026-12-14 · İstanbul · kamu · İdari Kadro Şube Müdürlüğü · https://personel.iuc.edu.tr/tr/content/idari-kadromuz/idari-kadro-sube-mudurlugu (`ilanlar/2026-12/uni-iuc.edu.tr-pc-eb254bd953091596.md`)
+- 2026-12-14 · İstanbul · kamu · İstanbul Üniversitesi - Cerrahpaşa | Personel Daire Başkanlığı · https://personel.iuc.edu.tr/tr/duyurular/1/1 (`ilanlar/2026-12/uni-iuc.edu.tr-pc-03f18717da8a2e3f.md`)
+- 2026-12-14 · Kütahya · akademik · Akademik Kadro · https://akademik.ksbu.edu.tr/ (`ilanlar/2026-12/uni-ksbu.edu.tr-pc-787ab0b9f8d350e8.md`)
+- 2026-12-14 · - · kamu · Duyurular · https://www.ksbu.edu.tr/defaultx/duyuru/10760/ogretim-uyesi-iptal-ilani-hk (`ilanlar/2026-12/uni-ksbu.edu.tr-pc-87c8c02bed6f8589.md`)
+- 2026-12-14 · - · kamu · Duyurular · https://ksbu.edu.tr/defaultx/duyuru/10760/ogretim-uyesi-iptal-ilani-hk (`ilanlar/2026-12/uni-ksbu.edu.tr-pc-5da7e05bf3250625.md`)
+- 2026-12-14 · Kütahya · kamu · Personel Daire Başkanlığı · https://pdb.ksbu.edu.tr/defaultx/sayfa/7313/akademik-personel-sube-mudurlugu (`ilanlar/2026-12/uni-ksbu.edu.tr-pc-7b7861376ef7729e.md`)
+- 2026-12-14 · Kütahya · kamu · Personel Daire Başkanlığı · https://pdb.ksbu.edu.tr/defaultx/sayfa/7386/ogretim-uyesi-disindaki-ogrettim-elemani-basvurulari (`ilanlar/2026-12/uni-ksbu.edu.tr-pc-e8bf923ca1d7fa2b.md`)
+- 2026-12-14 · Kütahya · kamu · Personel Daire Başkanlığı · https://pdb.ksbu.edu.tr/defaultx/duyuru/10759/ogretim-uyesi-iptal-ilani-hk (`ilanlar/2026-12/uni-ksbu.edu.tr-pc-5caa97c114a3a87e.md`)
+- 2026-12-14 · Kütahya · kamu · Personel Daire Başkanlığı · https://pdb.ksbu.edu.tr/defaultx/duyuru/10747/ogretim-gorevlisi-alim-ilani (`ilanlar/2026-12/uni-ksbu.edu.tr-pc-a6180552faa9f577.md`)
