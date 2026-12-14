@@ -773,7 +773,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-16 · Ağrı · isci · Ağrı SYDV Geçici 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87223/ (`ilanlar/2026-12/memurlar-87223.md`)
   > ağrı sydv geçici 1 işçi alacak şikayet bildirimi önemli uyarı : bu servisi gereksiz kullananların
 
-## Son başvurusu geçmemiş (782)
+## Son başvurusu geçmemiş (784)
 
 - 2026-12-14 · - · kamu · Yükseköğretim Kalite Kurulu Başkanlığı 5 Uzman Yardımcısı Alacak · ocr:iyi · https://ilan.memurlar.net/ilan/86967/ (`ilanlar/2026-11/memurlar-86967.md`) · GÜNCELLENDİ
 - 2026-12-14 · - · kamu · Türk-Alman Üniversitesi KPSS Şartsız 5 Personel Alacak · ocr:- · https://kariyerbankasi.net/turk-alman-universitesi-kpss-sartsiz-5-personel-alacak/ (`ilanlar/2026-11/kariyerbankasi-994776c67aede5cb.md`)
@@ -1190,6 +1190,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-18 · Giresun · kamu · GİRESUN ÜNİVERSİTESİ İPTAL İLANI ( 8 Aralık - 18 Aralık) · ocr:- · https://kamuilan.sbb.gov.tr/#698FB7DD855D59EE (`ilanlar/2026-12/kamuilan-sbb-pc-5ed02b157536438d.md`)
 - 2026-12-18 · - · kamu · KARAYOLLARI GENEL MÜDÜRLÜĞÜ 2 MÜFETTİŞ YARDIMCISI ALACAK ( 7 Aralık - 18 Aralık) · ocr:- · https://kamuilan.sbb.gov.tr/#3EE524C6C40E1A14 (`ilanlar/2026-12/kamuilan-sbb-pc-15899839890232cd.md`)
 - 2026-12-18 · - · kamu · Karayolları Genel Müdürlüğü 2 Müfettiş Yardımcısı Alımı 2026 · ocr:- · https://memuralimilanlari.com/ilan/karayollari-genel-mudurlugu-2-mufettis-yardimcisi-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-pc-48685e8968000e58.md`)
+- 2026-12-18 · - · kamu · TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ - 47 ENGELLİ - 20 ESKİ HÜKÜMLÜ/TMY ALIMI · ocr:- · https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx (`ilanlar/2026-12/kariyerkapisi-pc-2835566c-81a9-4ce7-9e92-6a16438e075e.md`)
 - 2026-12-20 · Adana · akademik · Adana Alparslan Türkeş Üni. 16 Öğretim Üyesi Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/adana-alparslan-turkes-uni-16-ogretim-uyesi-alimi (`ilanlar/2026-12/memurjet-d46201be6dd1fc86.md`)
 - 2026-12-20 · Adana · akademik · Adana Alparslan Türkeş BVTÜ 16 Öğretim Üyesi Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/adana-alparslan-turkes-bvtu-16-ogretim-uyesi-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-2f9009a2e5a56d80.md`)
 - 2026-12-20 · - · akademik · Üniversitemize Öğretim Elemanı ve Öğretim Üyesi Alınacaktır (06.11.2026 Tarihli) · ocr:dusuk · https://www.beykent.edu.tr/duyurular/detay/universitemize-ogretim-elemani-ve-ogretim-uyesi-alinacaktir-06112026-tarihli (`ilanlar/2026-12/uni-beykent.edu.tr-93152b0884df908f.md`)
@@ -1406,6 +1407,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-25 · İstanbul · kamu · Cumhurbaşkanlığı Siber Güvenlik Başkanlığı 255 Personel Alımı Yapacak · ocr:- · https://kariyerbankasi.net/cumhurbaskanligi-siber-guvenlik-baskanligi-255-personel-alimi-yapacak/ (`ilanlar/2026-12/kariyerbankasi-69afa0fc480c006d.md`)
 - 2026-12-25 · İstanbul · kamu · Siber Güvenlik Başkanlığı 255 Sözleşmeli Personel Alacak · ocr:dusuk · https://ilan.memurlar.net/ilan/87233/ (`ilanlar/2026-12/memurlar-87233.md`)
 - 2026-12-25 · Ankara · kamu · Siber Güvenlik Başkanlığı - 2026 Yılı Sözleşmeli Personel Alım İlanı · ocr:iyi · https://memuralimilanlari.com/ilan/siber-guvenlik-baskanligi-2026-yili-sozlesmeli-personel-alim-ilani (`ilanlar/2026-12/memuralimilanlari-fe78c5bc1bd06738.md`)
+- 2026-12-25 · - · kamu · SİBER GÜVENLİK BAŞKANLIĞI - 2026 YILI SÖZLEŞMELİ PERSONEL ALIM İLANI · ocr:- · https://kariyerkapisi.gov.tr/isealim (`ilanlar/2026-12/kariyerkapisi-pc-54ca1398-d1f3-4153-b224-432afdb2fbfc.md`)
 - 2026-12-26 · - · akademik · Mudanya Üniversitesi Öğretim Elemanı ve Öğretim Üyesi Alım İlanı · ocr:- · https://akademiktr.com/ilan/mudanya-universitesi-ogretim-elemani-ve-ogretim-uyesi-alim-ilani-8 (`ilanlar/2026-12/akademiktr-d9547cd7e7e94b4c.md`)
 - 2026-12-26 · Kırklareli · akademik · Kırklareli Üniversitesi 25 Öğretim Elemanı Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/kirklareli-universitesi-25-ogretim-elemani-alimi (`ilanlar/2026-12/memurjet-1a188227b5a172e5.md`)
 - 2026-12-26 · Kırklareli · akademik · Kırklareli Üniversitesi Öğretim Elemanı ve Öğretim Üyesi Alım İlanı · ocr:- · https://akademiktr.com/ilan/kirklareli-universitesi-ogretim-elemani-ve-ogretim-uyesi-alim-ilani-1 (`ilanlar/2026-12/akademiktr-22a7c229f947e203.md`)
