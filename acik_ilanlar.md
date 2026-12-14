@@ -4,7 +4,7 @@
 
 Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF dahil) yapılan kelime taramasıdır; başlığa bakılmaz. Her taramada üç ağdaki ilanların HEPSİ tek tek değerlendirilir. Alıntı yalnızca ipucudur (menü/kenar çubuğundan gelebilir); kararı ilan metninden ver. Aynı ilanın başka sitelerdeki kopyaları 'kopyalar' satırında; ilk satır resmî metni en iyi veren kopyadır.
 
-## AĞ 1 — Metninde 'Matematik' geçenler (185 ilan)
+## AĞ 1 — Metninde 'Matematik' geçenler (186 ilan)
 
 İşçi statüsündekiler dahil (belediye şirketi/İŞKUR öğretmen talepleri). '[şart bağlamında]' işaretliler (Matematik, lisans/mezun/kadro/şart sözcüklerinin yanında geçiyor) en üstte.
 
@@ -401,6 +401,8 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > esi elektrik elektronik mühendisliği (ingilizce) 1 dr. öğr. üyesi - 85 doktora derecesini matematik mühendisliğinde almış olmak. yükseköğretim kurumlarında en az iki yıl ders verme deneyimi
 - tarih yok · - · kamu · YENİ ETKİNLİK ERTELEME DUYURUSU · https://www.trakya.edu.tr/haber/etkinlik-erteleme-duyurusu (`ilanlar/2026-12/uni-trakya.edu.tr-0517656fcbd7a5ad.md`)
   > 122 8 alanı 2 fen bilimleri ve matematik temel alanı 1952 4 108 7 3 meslek
+- tarih yok · - · kamu · 13 Aralık Pazar Ulusal Staj Programı Hakkında Duyuru 9 Saat Önce 01 · https://www.kafkas.edu.tr/kau/tr/duyuru2/Ulusal-Staj-Programi-Hakkinda-Duyuru-------29370 (`ilanlar/2026-12/uni-kafkas.edu.tr-fe026f2ef0ecc269.md`)
+  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
 
 ## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (87 ilan)
 
@@ -1556,7 +1558,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1655)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1657)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -3259,3 +3261,5 @@ Tören sonunda öğretim üyelerinin eşliğinde beyaz önlüklerini giyen ve Do
 - 2026-12-13 · - · kamu · AİLE VE SOSYAL HİZMETLER BAKANLIĞI 7 BİN PERSONEL ALIMI BAŞVURULARI BAŞLADI MI? 2027 TAKVİMİ BELLİ OLDU MU? AİLE BAKANLIĞI 7 BİN PERSONEL ALIMI NE ZAMAN BAŞLIYOR? BAŞVURU EKRANI VE ŞARTLARI AÇIKLANDI MI? · https://www.posta.com.tr/galeri/aile-ve-sosyal-hizmetler-bakanligi-7-bin-personel-alimi-basvurulari-basladi-mi-2027-takvimi-belli-oldu-mu-aile-bakanligi-7-bin-3075035 (`ilanlar/2026-12/posta-31dcd70e2425be99.md`)
 - 2026-12-13 · - · kamu · TARIM VE ORMAN BAKANLIĞI 128 PERSONEL ALIMI 2026: Personel alımı başvuruları ne zaman, son tarih hangi gün? Başvuru nereden yapılır? · https://www.milliyet.com.tr/galeri/tarim-ve-orman-bakanligi-128-personel-alimi-2026-personel-alimi-basvurulari-ne-zaman-son-tarih-hangi-gun-basvuru-nereden-yapilir-7720702 (`ilanlar/2026-12/milliyet-503774bcfab00cbb.md`)
 - 2026-12-13 · - · kamu · YENİ ETKİNLİK ERTELEME DUYURUSU · https://www.trakya.edu.tr/haber/etkinlik-erteleme-duyurusu (`ilanlar/2026-12/uni-trakya.edu.tr-0517656fcbd7a5ad.md`)
+- 2026-12-14 · - · kamu · 13 Aralık Pazar Ulusal Staj Programı Hakkında Duyuru 9 Saat Önce 01 · https://www.kafkas.edu.tr/kau/tr/duyuru2/Ulusal-Staj-Programi-Hakkinda-Duyuru-------29370 (`ilanlar/2026-12/uni-kafkas.edu.tr-fe026f2ef0ecc269.md`)
+- 2026-12-14 · - · kamu · 13 Aralık Pazar Ulusal Staj Programı Hakkında Duyuru 9 Saat Önce 01 · https://kafkas.edu.tr/kau/tr/duyuru2/Ulusal-Staj-Programi-Hakkinda-Duyuru-------29370 (`ilanlar/2026-12/uni-kafkas.edu.tr-d5fa3188ac85e602.md`)
