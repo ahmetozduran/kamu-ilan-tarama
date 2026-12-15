@@ -411,7 +411,7 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
 - tarih yok · Adana · kamu · Puanımla Nereye Yerleşirim? · https://memuralimilanlari.com/taban-puanlar/nereye-yerlesirim (`ilanlar/2026-12/memuralimilanlari-pc-001d994d346fae0f.md`)
   > isi kimya mühendisliği lojistik makine / otomotiv teknikerliği makine mühendisliği maliye matematik mekatronik metalurji ve malzeme mühendisliği meteoroloji mühendisliği mimarlık muhasebe v
 
-## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (90 ilan)
+## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (91 ilan)
 
 'herhangi bir lisans', 'bölüm ayrımı yapılmaksızın', '4 yıllık lisans', 4001 vb.
 
@@ -632,6 +632,8 @@ Tören sonunda öğretim üyelerinin eşliğinde beyaz önlüklerini giyen ve Do
   > personel için asgari sınava giriş şartları a) tablo 2’de belirtilen mezuniyet dallarından en az dört yıllık lisans eğitimi veren yükseköğretim kurumlarından veya bunlara denkliği yök tarafından kabul edil
 - tarih yok · - · kamu · Tarım ve Orman Bakanlığı Orman Genel Müdürlüğünden Koruma ve Güvenlik Görevlisi Alım İlanı · https://www.ilan.gov.tr/ilan/2324482/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tarim%C2%A0ve%C2%A0orman%C2%A0bakanligi%C2%A0orman%C2%A0genel%C2%A0mudurlugunden-koruma-ve-guvenlik-gorevlisi-alim-ilani (`ilanlar/2026-12/ilangovtr-pc-d5c3aa5b4255458f.md`)
   > u sonuçlanması gerekmektedir. b. özel şartlar 1. ortaöğretim kurumlarının (lise ve dengi) herhangi bir alanından mezun olmak. 2. son başvuru tarihi itibarıyla yükseköğretim kurumlarında aktif örgün
+- tarih yok · Ordu · kamu · Adalet Bakanlığı 40 Personel Alımı Yapacak · https://kariyerbankasi.net/adalet-bakanligi-40-personel-alimi-yapacak/ (`ilanlar/2026-12/kariyerbankasi-f7799b9d05326ca3.md`)
+  > yılı devlet memurları kanunu’nun 48’inci maddesindeki şartları taşımak. ilanda belirtilen dört yıllık lisans bölümlerinden mezun olmak. pozisyona göre en az 3 veya 5 yıllık mesleki deneyime sahip ol
 
 ## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (74 ilan)
 
@@ -1429,7 +1431,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1711)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1715)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -3194,3 +3196,7 @@ Rektörümüz Prof. Dr. Balcı, üniversiteler arasındaki iletişim ve dayanı�
 Ziyaretler, günün anısına çekilen hatıra fotoğraflarıyla tamamlandı. · https://ikcu.edu.tr/Haber/21445/rektorumuz-prof-dr-balci-ya-mevkidaslarindan-nezaket-ziyareti (`ilanlar/2026-12/uni-ikcu.edu.tr-0a945b38d801dbdb.md`)
 - 2026-12-14 · Karaman · kamu · KMÜ’LÜ AKADEMİSYEN AVRUPA’DAKİ COST FUTURELANDS AKSİYONU’NUN BEŞ ÇALIŞMA GRUBUNDA YER ALACAK · https://kmu.edu.tr/basin/haber/44106/kmu%E2%80%99lu-akademisyen-avrupa%E2%80%99daki-cost-futurelands-aksiyonu%E2%80%99nun-bes-calisma-grubunda-yer-alacak/tr (`ilanlar/2026-12/uni-kmu.edu.tr-b8d76465b2f636f7.md`)
 - 2026-12-15 · - · kamu · Sağlık Bakanlığı 38 Bin Personel Alımı 2026: İlan Çıktı mı? Son Durum · https://www.memurjet.com/beklenen-alimlar/saglik-bakanligi-38-bin-personel-alimi (`ilanlar/2026-12/memurjet-7db1c66a8c08f7a6.md`)
+- 2026-12-15 · Ordu · kamu · Adalet Bakanlığı 40 Personel Alımı Yapacak · https://kariyerbankasi.net/adalet-bakanligi-40-personel-alimi-yapacak/ (`ilanlar/2026-12/kariyerbankasi-f7799b9d05326ca3.md`)
+- 2026-12-15 · Giresun · akademik · Giresun Üniversitesi Öğretim Üyesi Alım İlanı · https://www.giresun.edu.tr/tr/announcement-detail/giresun-universitesi-ogretim-uyesi-alim-ilani/7982 (`ilanlar/2026-12/uni-giresun.edu.tr-ba67ae5f2f21d02a.md`)
+- 2026-12-15 · Giresun · akademik · Giresun Üniversitesi Öğretim Üyesi Alım İlanı · https://giresun.edu.tr/tr/announcement-detail/giresun-universitesi-ogretim-uyesi-alim-ilani/7982 (`ilanlar/2026-12/uni-giresun.edu.tr-3b0708bffa76d45a.md`)
+- 2026-12-15 · Giresun · akademik · Önemli 15.12.2026 Tarihli Öğretim Üyesi Alım İlanı · https://pdb.giresun.edu.tr/tr/news-detail/15-12-2026-tarihli-ogretim-uyesi-alim-ilani/10765 (`ilanlar/2026-12/uni-giresun.edu.tr-e5a9a718b522b607.md`)
