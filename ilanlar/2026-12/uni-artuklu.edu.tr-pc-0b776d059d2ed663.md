@@ -1,0 +1,118 @@
+# T.C. MARDİN ARTUKLU ÜNİVERSİTESİ - 2026 Yılı Sözleşmeli Personel Alım İlanı
+
+- kaynak: uni-artuklu.edu.tr-pc
+- adres: https://artuklu.edu.tr/tr/duyurular/2026-yili-sozlesmeli-personel-alim-ilani
+- alındı: 2026-12-15T20:19:26+00:00
+- bilgisayardan: 2026-12-15T22:11:08
+- liste: https://www.artuklu.edu.tr/
+- il: Mardin
+- tur: kamu
+
+## Metin
+
+-->
+Türkçe
+English
+Kurdî
+عربي
+TELEFON REHBERİ
+MAU GURME
+ENGELLİ ÖĞRENCİ BİRİMİ
+PERSONEL BİLGİ SİSTEMİ
+EK DERS OTOMASYON SİSTEMİ
+E-YEMEK
+ÜNİVERSİTE KİTAP SATIŞI
+ÖĞRENME YÖNETİM SİSTEMİ
+AÇIK ERİŞİM GCRIS
+ÖĞRENCİ BİLGİ SİSTEMİ
+FOTOĞRAF GALERİ
+İHALE İLANLARI
+×
+MAÜ-ÇÖZMER
+-->
+/
+Duyurular
+/
+2026 Yılı Sözleşmeli Personel Alım İlanı
+2026 Yılı Sözleşmeli Personel Alım İlanı
+Detaylar İçin Tıklayınız.
+Eklenme Tarihi: 15.12.2026
+T.C. MARDİN ARTUKLU ÜNİVERSİTESİ
+GÜNCEL
+MAÜ GÜNCESİ
+MAÜ BİLİM KAFE
+Haberler
+Duyurular
+Etkinlikler
+İhaleler
+Basında Biz
+Site Haritası
+Güncel Haberler
+Duyurular
+MAÜ'den Öğretmenlere Y...
+12 Aralık 2026
+MAÜ Uluslararası Eğiti...
+11 Aralık 2026
+Rektör Özcoşar, MAÜ Mi...
+10 Aralık 2026
+MAÜ'den Akran Zorbalığ...
+09 Aralık 2026
+MAÜ'den İlk Yardım Far...
+07 Aralık 2026
+2026 Yılı Sözleşmeli Personel Alım İlanı
+15 Aralık 2026
+Akademik Teşvik Başvuru Takvimi Yayımlandı
+14 Aralık 2026
+Başsağlığı Mesajı
+14 Aralık 2026
+1416 Bursları Başvuruları 22 Aralık'ta Sona Eriyor
+11 Aralık 2026
+Öğretim Elemanı Sınav Sonuçları (Öğr.Gör.) (20....
+11 Aralık 2026
+MAÜ
+Erişilebilirlik Menüsü
+Mardin Artuklu Üniversitesi
+×
+Hazır Profiller
+Normal
+Varsayılan görünüm
+Disleksi
+Kolay okunur metin
+Epilepsi
+Animasyonsuz mod
+Az Gören
+Daha belirgin görünüm
+Motor
+Büyük imleç ve sade yapı
+Sesli Okuma
+Tıklayıp dinleyin
+Hızlı Araçlar
+Yüksek Kontrast
+Okunabilirliği artırır
+Kapalı
+Link Vurgulama
+Bağlantıları öne çıkarır
+Kapalı
+Okuma Maskesi
+Satıra odaklanmayı kolaylaştırır
+Kapalı
+Sesli Okuma
+Metinleri tıklayıp dinleyin
+Kapalı
+Başlık Vurgulama
+Başlıkları daha görünür yapar
+Kapalı
+Yazı ve İmleç
+Font Seçimi
+Varsayılan
+Arial
+Times New Roman
+Disleksi Dostu
+Kolay okunur bir görünüm için disleksi dostu font seçilebilir.
+İmleç Boyutu
+Normal
+Büyük
+Çok Büyük
+Yazı Boyutu
+100%
+Tüm Ayarları Sıfırla

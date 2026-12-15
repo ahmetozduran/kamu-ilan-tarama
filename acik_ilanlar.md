@@ -649,7 +649,7 @@ Tören sonunda öğretim üyelerinin eşliğinde beyaz önlüklerini giyen ve Do
 - tarih yok · Ordu · kamu · Adalet Bakanlığı 40 Personel Alımı Yapacak · https://kariyerbankasi.net/adalet-bakanligi-40-personel-alimi-yapacak/ (`ilanlar/2026-12/kariyerbankasi-f7799b9d05326ca3.md`)
   > yılı devlet memurları kanunu’nun 48’inci maddesindeki şartları taşımak. ilanda belirtilen dört yıllık lisans bölümlerinden mezun olmak. pozisyona göre en az 3 veya 5 yıllık mesleki deneyime sahip ol
 
-## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (76 ilan)
+## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (80 ilan)
 
 Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücretli öğretmenlik, SYDV).
 
@@ -780,6 +780,14 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
   > n toplanıyor: emekliye ilave zam ve 2027 asgari ücret gündemde 6 ara bakan tekin: engelli öğretmen alımı yapılacak, kontenjan açıklanacak 29 kas memur zammında 4 aylık fark yüzde 1,21 oldu
 - tarih yok · - · kamu · KPSS ortaöğretim · https://www.memurjet.com/forum/b/7zvqt-kpss-ortaogretim (`ilanlar/2026-12/memurjet-366d69df9c3428dd.md`)
   > ş 4 yanıt yu @ yusuf354 pro soru sahibi · 4 gün buradan atanmak için ilköğretim matematik öğretmenliği bölümünü uzattım burdan olur umarım yanıtla 1 su @ sude moderatör pro · 4 gün yusuf35
+- tarih yok · Mardin · kamu · T.C. MARDİN ARTUKLU ÜNİVERSİTESİ - 2026 DGS EK YERLEŞTİRME KAYIT DUYURUSU · https://www.artuklu.edu.tr/tr/duyurular/2026-dgs-ek-yerlestirme-kayit-duyurusu (`ilanlar/2026-12/uni-artuklu.edu.tr-pc-66cb6e517ec59c6d.md`)
+  > uyurular etkinlikler ihaleler basında biz site haritası güncel haberler duyurular maü'den öğretmenlere y... 12 aralık 2026 maü uluslararası eğiti... 11 aralık 2026 rektör özcoşar, maü mi..
+- tarih yok · Mardin · kamu · T.C. MARDİN ARTUKLU ÜNİVERSİTESİ - 2026 Yılı Sözleşmeli Personel Alım İlanı · https://www.artuklu.edu.tr/tr/duyurular/2026-yili-sozlesmeli-personel-alim-ilani (`ilanlar/2026-12/uni-artuklu.edu.tr-pc-6b17b4494cf9b173.md`)
+  > uyurular etkinlikler ihaleler basında biz site haritası güncel haberler duyurular maü'den öğretmenlere y... 12 aralık 2026 maü uluslararası eğiti... 11 aralık 2026 rektör özcoşar, maü mi..
+- tarih yok · Mardin · kamu · T.C. MARDİN ARTUKLU ÜNİVERSİTESİ - 2026 DGS EK YERLEŞTİRME KAYIT DUYURUSU · https://artuklu.edu.tr/tr/duyurular/2026-dgs-ek-yerlestirme-kayit-duyurusu (`ilanlar/2026-12/uni-artuklu.edu.tr-pc-b8d72b5e9971f630.md`)
+  > uyurular etkinlikler ihaleler basında biz site haritası güncel haberler duyurular maü'den öğretmenlere y... 12 aralık 2026 maü uluslararası eğiti... 11 aralık 2026 rektör özcoşar, maü mi..
+- tarih yok · Mardin · kamu · T.C. MARDİN ARTUKLU ÜNİVERSİTESİ - 2026 Yılı Sözleşmeli Personel Alım İlanı · https://artuklu.edu.tr/tr/duyurular/2026-yili-sozlesmeli-personel-alim-ilani (`ilanlar/2026-12/uni-artuklu.edu.tr-pc-0b776d059d2ed663.md`)
+  > uyurular etkinlikler ihaleler basında biz site haritası güncel haberler duyurular maü'den öğretmenlere y... 12 aralık 2026 maü uluslararası eğiti... 11 aralık 2026 rektör özcoşar, maü mi..
 - tarih yok · Tokat · isci · Engelli İşçi Kadrosunda Daimi İşçi Alımı 27 Kasım 2026 · https://www.niksar.bel.tr/duyurular/engelli-isci-kadrosunda-daimi-isci-alimi (`ilanlar/2026-11/yerel-belediye-niksar.bel.tr-aa3ecc663a450d28.md`)
   > ararası ilişkiler ve siyaset bilimi bölümünü tamamladı. niksar'da 3 yıl süreyle ingilizce öğretmenliği yaptı. öğretmenlik deneyimi sonrasında niksar'da çeşitli alanlarda ticari faaliyetler
 - tarih yok · Adana · isci · Adana İmamoğlu SYDV Geçici 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87128/ (`ilanlar/2026-12/memurlar-87128.md`)
@@ -1509,7 +1517,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1753)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1774)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -3316,3 +3324,24 @@ Ziyaretler, günün anısına çekilen hatıra fotoğraflarıyla tamamlandı. ·
 - 2026-12-15 · - · kamu · 2027 Altın Fiyatları Ne Kadar Olacak? 4 Uzmandan Ons ve Gram Altın Tahmini · https://kariyerbankasi.net/2027-altin-fiyatlari-ne-kadar-olacak-4-uzmandan-ons-ve-gram-altin-tahmini/ (`ilanlar/2026-12/kariyerbankasi-37c516c13f070c55.md`)
 - 2026-12-15 · Afyonkarahisar · kamu · AFYONKARAHİSAR BELEDİYE BAŞKANLIĞINDAN İLAN · https://www.afyon.bel.tr/guncel/duyurular/afyonkarahisar-belediye-baskanligindan-ilan-2026-12-15 (`ilanlar/2026-12/yerel-belediye-afyon.bel.tr-2a59c546de46c208.md`)
 - 2026-12-15 · - · kamu · Balık Satışı Duyurusu · https://egeduyuru.ege.edu.tr/icerikgoster_5.php?id=20267 (`ilanlar/2026-12/uni-ege.edu.tr-bfe6a34d719d034d.md`)
+- 2026-12-15 · - · kamu · Türkiye Maarif Vakfı Ev Sahipliğinde Dünya Türk Dili Ailesi Günü Programı · https://turkiyemaarif.org/news/turkiye-maarif-vakfi-ev-sahipliginde-dunya-turk-dili-ailesi-gunu-programi-20261215102251 (`ilanlar/2026-12/maarif-3250b0b13c5d5418.md`)
+- 2026-12-15 · - · akademik · Üniversitemizde Yunus Emre’nin Bilinmeyen Şiirlerine Yolculuk Üniversitemizde Yunus Emre’nin Bilinmeyen Şiirlerine Yolculuk 15.12.2026 Üniversitemiz Öğretim Üyesi Prof. Dr. Mehmet Fatih Köksal, Yunus Emre Divanı üzerine yürüttüğü araştırma kapsamında öğrencilerle bir araya geldi. · https://kapadokya.edu.tr/haberler/universitemizde-yunus-emre-nin-bilinmeyen-siirlerine-yolculuk (`ilanlar/2026-12/uni-kapadokya.edu.tr-d14b6738e323edae.md`)
+- 2026-12-15 · - · kamu · DUYURULAR · https://personel.aku.edu.tr/2026/12/11/sozlesmeli-personel-alimi-3-yedek-liste/ (`ilanlar/2026-12/uni-aku.edu.tr-pc-3df805c086700613.md`)
+- 2026-12-15 · Afyonkarahisar · kamu · DUYURULAR · https://aku.edu.tr/2026/12/10/ebys-hakkinda-onemli-duyuru/ (`ilanlar/2026-12/uni-aku.edu.tr-pc-c94944c11751de5f.md`)
+- 2026-12-15 · - · kamu · DUYURULAR · https://personel.aku.edu.tr/2026/11/25/2026-2-sozlesmeli-personel-alimi-2-yedek-liste/ (`ilanlar/2026-12/uni-aku.edu.tr-pc-7568dbb62ff04a1e.md`)
+- 2026-12-15 · Afyonkarahisar · kamu · DUYURULAR ARŞİVİ · https://aku.edu.tr/category/duyurular/ (`ilanlar/2026-12/uni-aku.edu.tr-pc-a9d882a23157d8dc.md`)
+- 2026-12-15 · Afyonkarahisar · kamu · KURUM DIŞI DUYURULAR ARŞİVİ · https://www.aku.edu.tr/category/kurum-disi-duyurular (`ilanlar/2026-12/uni-aku.edu.tr-pc-22c0e7a57b92e523.md`)
+- 2026-12-15 · Mardin · kamu · T.C. MARDİN ARTUKLU ÜNİVERSİTESİ - 2026 DGS EK YERLEŞTİRME KAYIT DUYURUSU · https://www.artuklu.edu.tr/tr/duyurular/2026-dgs-ek-yerlestirme-kayit-duyurusu (`ilanlar/2026-12/uni-artuklu.edu.tr-pc-66cb6e517ec59c6d.md`)
+- 2026-12-15 · Mardin · kamu · T.C. MARDİN ARTUKLU ÜNİVERSİTESİ - 2026 Yılı Sözleşmeli Personel Alım İlanı · https://www.artuklu.edu.tr/tr/duyurular/2026-yili-sozlesmeli-personel-alim-ilani (`ilanlar/2026-12/uni-artuklu.edu.tr-pc-6b17b4494cf9b173.md`)
+- 2026-12-15 · Mardin · akademik · T.C. MARDİN ARTUKLU ÜNİVERSİTESİ - 20.11.2026 Tarihli ve 33436 Sayılı Resmi Gazete Öğretim Elemanı Alım İlanı (Öğr.Gör.) 20.11.2026/04.12.2026 · https://www.artuklu.edu.tr/tr/duyurular/20112026-tarihli-ve-33436-sayili-resmi-gazete-ogretim-elemani-alim-ilani-ogrgor-2011202604122026 (`ilanlar/2026-12/uni-artuklu.edu.tr-pc-ed49a7b26b24e51b.md`)
+- 2026-12-15 · Mardin · akademik · T.C. MARDİN ARTUKLU ÜNİVERSİTESİ - 20.11.2026 Tarihli ve 33436 Sayılı Resmi Gazete Öğretim Üyesi Alım İlanı (Prof.Dr., Doç.Dr., Dr.Öğr.Üyesi) (20.11.2026-04.12.2026) · https://www.artuklu.edu.tr/tr/duyurular/20112026-tarihli-ve-33436-sayili-resmi-gazete-ogretim-uyesi-alim-ilani-profdr-docdr-drogruyesi-20112026-04122026 (`ilanlar/2026-12/uni-artuklu.edu.tr-pc-f20b71d51c9e90e2.md`)
+- 2026-12-15 · Mardin · kamu · T.C. MARDİN ARTUKLU ÜNİVERSİTESİ - 2026 DGS EK YERLEŞTİRME KAYIT DUYURUSU · https://artuklu.edu.tr/tr/duyurular/2026-dgs-ek-yerlestirme-kayit-duyurusu (`ilanlar/2026-12/uni-artuklu.edu.tr-pc-b8d72b5e9971f630.md`)
+- 2026-12-15 · Mardin · kamu · T.C. MARDİN ARTUKLU ÜNİVERSİTESİ - 2026 Yılı Sözleşmeli Personel Alım İlanı · https://artuklu.edu.tr/tr/duyurular/2026-yili-sozlesmeli-personel-alim-ilani (`ilanlar/2026-12/uni-artuklu.edu.tr-pc-0b776d059d2ed663.md`)
+- 2026-12-15 · Mardin · akademik · T.C. MARDİN ARTUKLU ÜNİVERSİTESİ - 20.11.2026 Tarihli ve 33436 Sayılı Resmi Gazete Öğretim Elemanı Alım İlanı (Öğr.Gör.) 20.11.2026/04.12.2026 · https://artuklu.edu.tr/tr/duyurular/20112026-tarihli-ve-33436-sayili-resmi-gazete-ogretim-elemani-alim-ilani-ogrgor-2011202604122026 (`ilanlar/2026-12/uni-artuklu.edu.tr-pc-15e0a37bc36171c7.md`)
+- 2026-12-15 · Mardin · akademik · T.C. MARDİN ARTUKLU ÜNİVERSİTESİ - 20.11.2026 Tarihli ve 33436 Sayılı Resmi Gazete Öğretim Üyesi Alım İlanı (Prof.Dr., Doç.Dr., Dr.Öğr.Üyesi) (20.11.2026-04.12.2026) · https://artuklu.edu.tr/tr/duyurular/20112026-tarihli-ve-33436-sayili-resmi-gazete-ogretim-uyesi-alim-ilani-profdr-docdr-drogruyesi-20112026-04122026 (`ilanlar/2026-12/uni-artuklu.edu.tr-pc-d31205ad84bb3dd3.md`)
+- 2026-12-15 · Bingöl · kamu · BİNGÖL ÜNİVERSİTESİ · https://www.bingol.edu.tr/tr/duyurular/istanbul-universitesi-acik-ve-uzaktan-egitim-fakultesi-sinav-merkezinden-duyuru03122027 (`ilanlar/2026-12/uni-bingol.edu.tr-pc-2c095fe520c930ad.md`)
+- 2026-12-15 · Bingöl · kamu · BİNGÖL ÜNİVERSİTESİ · https://www.bingol.edu.tr/tr/duyurular/anadolu-universitesi-acik-ogretim-fakultesi-sinav-merkezinden-duyuru12112026 (`ilanlar/2026-12/uni-bingol.edu.tr-pc-87296a86b8e0a57d.md`)
+- 2026-12-15 · Bingöl · kamu · BİNGÖL ÜNİVERSİTESİ · https://www.bingol.edu.tr/tr/duyurular/ataturk-universitesi-acik-ve-uzaktan-ogretim-fakultesi-sinav-merkezinden-duyuru03112026 (`ilanlar/2026-12/uni-bingol.edu.tr-pc-6f1827bf29231a08.md`)
+- 2026-12-15 · Bingöl · kamu · BİNGÖL ÜNİVERSİTESİ · https://www.bingol.edu.tr/tr/duyurular (`ilanlar/2026-12/uni-bingol.edu.tr-pc-1b59c634149f272a.md`)
+- 2026-12-15 · Bingöl · kamu · BİNGÖL ÜNİVERSİTESİ · https://pdb.bingol.edu.tr/sube-mudurlukleri/akademik-kadro-ve-atama-sube-mudurlugu/ (`ilanlar/2026-12/uni-bingol.edu.tr-pc-ff2ccba5be39c994.md`)
+- 2026-12-15 · Bingöl · kamu · BİNGÖL ÜNİVERSİTESİ · https://pdb.bingol.edu.tr/norm-kadro/norm-kadro-yonetmeligi/ (`ilanlar/2026-12/uni-bingol.edu.tr-pc-54e72cf451c29474.md`)
