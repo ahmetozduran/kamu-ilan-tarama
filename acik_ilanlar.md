@@ -4,7 +4,7 @@
 
 Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF dahil) yapılan kelime taramasıdır; başlığa bakılmaz. Her taramada üç ağdaki ilanların HEPSİ tek tek değerlendirilir. Alıntı yalnızca ipucudur (menü/kenar çubuğundan gelebilir); kararı ilan metninden ver. Aynı ilanın başka sitelerdeki kopyaları 'kopyalar' satırında; ilk satır resmî metni en iyi veren kopyadır.
 
-## AĞ 1 — Metninde 'Matematik' geçenler (194 ilan)
+## AĞ 1 — Metninde 'Matematik' geçenler (195 ilan)
 
 İşçi statüsündekiler dahil (belediye şirketi/İŞKUR öğretmen talepleri). '[şart bağlamında]' işaretliler (Matematik, lisans/mezun/kadro/şart sözcüklerinin yanında geçiyor) en üstte.
 
@@ -65,6 +65,8 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
 - 2026-12-30 · Ordu · kamu · Hacettepe Üniversitesi 3 Sözleşmeli Personel Alacak · https://ilan.memurlar.net/ilan/87236/ (`ilanlar/2026-12/memurlar-87236.md`) · GÜNCELLENDİ 2026-12-15T03:56
   > [şart bağlamında] ri fakültelerinin, bilgisayar ve teknoloji üzerine eğitim veren bölümleri ile istatistik, matematik ve fizik bölümlerinden ya da bunlara denkliği yükseköğretim kurulunca kabul edilmiş yurt
   kopyalar: memuralimilanlari `ilanlar/2026-12/memuralimilanlari-95694a8b4a876812.md`
+- 2026-12-30 · Bolu · akademik · Bolu Abant İzzet Baysal Üniversitesi 64 Öğretim Üyesi Alımı 2026 · https://memuralimilanlari.com/ilan/bolu-abant-izzet-baysal-universitesi-64-ogretim-uyesi-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-f0585c2443072aa8.md`)
+  > [şart bağlamında] ültesi: profesör ve doktor öğretim üyesi kadroları (türk dili ve edebiyatı, fizik, kimya, matematik, mütercim-tercümanlık) hukuk fakültesi: medeni hukuk, ticaret hukuku, ceza hukuku ve özel
 - 2026-12-31 · - · kamu · Tarım ve Orman Bakanlığı 24 Uzman Yardımcısı Alacak · https://ilan.memurlar.net/ilan/87176/ (`ilanlar/2026-12/memurlar-87176.md`)
   > [şart bağlamında] en mezun kpss-p39 |güncel iktisadi sorunlar, genel muhasebe, mali olmak. tablolar analizi matematik lisans 1 erse diferansiyel denklemler, lineer cebir, analiz, topoloji, programından mezun
   kopyalar: memuralimilanlari `ilanlar/2026-12/memuralimilanlari-ca90714190b67fdf.md`; memuralimilanlari-pc `ilanlar/2026-12/memuralimilanlari-pc-ca90714190b67fdf.md`
@@ -649,7 +651,7 @@ Tören sonunda öğretim üyelerinin eşliğinde beyaz önlüklerini giyen ve Do
 - tarih yok · Ordu · kamu · Adalet Bakanlığı 40 Personel Alımı Yapacak · https://kariyerbankasi.net/adalet-bakanligi-40-personel-alimi-yapacak/ (`ilanlar/2026-12/kariyerbankasi-f7799b9d05326ca3.md`)
   > yılı devlet memurları kanunu’nun 48’inci maddesindeki şartları taşımak. ilanda belirtilen dört yıllık lisans bölümlerinden mezun olmak. pozisyona göre en az 3 veya 5 yıllık mesleki deneyime sahip ol
 
-## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (80 ilan)
+## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (98 ilan)
 
 Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücretli öğretmenlik, SYDV).
 
@@ -794,6 +796,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
   > adana imamoğlu sydv geçici 1 işçi alacak şikayet bildirimi önemli uyarı : bu servisi gereksiz kullananların
 - 2026-12-19 · Denizli · isci · Denizli Büyükşehir Belediyesi 50 İşçi Alacak · https://ilan.memurlar.net/ilan/87183/ (`ilanlar/2026-12/memurlar-87183.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
+  kopyalar: memurlar `ilanlar/2026-12/memurlar-87251.md`
 - 2026-12-15 · Antalya · isci · Antalya Elmalı SYDV Geçici 4 İşçi Alacak · https://ilan.memurlar.net/ilan/87184/ (`ilanlar/2026-12/memurlar-87184.md`)
   > antalya elmalı sydv geçici 4 işçi alacak şikayet bildirimi önemli uyarı : bu servisi gereksiz kullananların
 - tarih yok · Tekirdağ · isci · Tekirdağ Saraykent Turizm 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87187/ (`ilanlar/2026-12/memurlar-87187.md`)
@@ -816,8 +819,44 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
   > ağrı sydv geçici 1 işçi alacak şikayet bildirimi önemli uyarı : bu servisi gereksiz kullananların
 - 2026-12-18 · Hakkari · isci · Yüksekova Polis Evi 12 İşçi Alımı · https://www.memurjet.com/is-ilanlari/yuksekova-polis-evi-12-isci-alimi (`ilanlar/2026-12/memurjet-6e9da2713f5b6b0f.md`)
   > ijyen eğitimi işkur iş ilan no: 00009935388 ilköğretim hakkari 1 kadro ilköğretim pastacı usta öğreticilik belgesi; sgk hizmet dökümünde pastacı olarak çalışma; hijyen eğitimi işkur iş ilan no:
+- 2026-12-17 · Kütahya · isci · Kütahya Altıntaş SYDV Geçici 2 İşçi Alacak · https://ilan.memurlar.net/ilan/87244/ (`ilanlar/2026-12/memurlar-87244.md`)
+  > kütahya altıntaş sydv geçici 2 işçi alacak şikayet bildirimi önemli uyarı : bu servisi gereksiz kullananların
+- 2026-12-17 · Bilecik · isci · Bilecik Bayırköy Belediyesi 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87245/ (`ilanlar/2026-12/memurlar-87245.md`)
+  > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
+- 2026-12-18 · - · isci · Bozcaada Kent Hizmetleri Geçici 2 İşçi Alacak · https://ilan.memurlar.net/ilan/87246/ (`ilanlar/2026-12/memurlar-87246.md`)
+  > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
+- 2026-12-19 · Burdur · isci · Burdur Alaryakıt Hizmetleri 3 İşçi Alacak · https://ilan.memurlar.net/ilan/87247/ (`ilanlar/2026-12/memurlar-87247.md`)
+  > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
+- 2026-12-17 · Bursa · isci · Bursa Yenişehir Belediyesi Geçici 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87248/ (`ilanlar/2026-12/memurlar-87248.md`)
+  > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
+- 2026-12-18 · Erzincan · isci · Erzincan Çayırlı Belediyesi 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87249/ (`ilanlar/2026-12/memurlar-87249.md`)
+  > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
+- 2026-12-16 · Kocaeli · isci · Kocaeli Darıca Kent İnşaat 2 İşçi Alacak · https://ilan.memurlar.net/ilan/87250/ (`ilanlar/2026-12/memurlar-87250.md`)
+  > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
+- 2026-12-28 · Erzurum · isci · Erzurum Türkiye Ulusal Gözlemevleri 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87252/ (`ilanlar/2026-12/memurlar-87252.md`)
+  > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
+- 2026-12-21 · İstanbul · isci · İstanbul Halk Ekmek 5 İşçi Alacak · https://ilan.memurlar.net/ilan/87253/ (`ilanlar/2026-12/memurlar-87253.md`)
+  > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
+- 2026-12-18 · - · isci · Kahta SYDV Geçici 36 İşçi Alacak · https://ilan.memurlar.net/ilan/87254/ (`ilanlar/2026-12/memurlar-87254.md`)
+  > kahta sydv geçici 36 işçi alacak şikayet bildirimi önemli uyarı : bu servisi gereksiz kullananları
+- 2026-12-18 · Bingöl · isci · Bingöl Kar-En Enerji 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87255/ (`ilanlar/2026-12/memurlar-87255.md`)
+  > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
+- 2026-12-18 · Antalya · isci · Antalya Kaş SYDV Geçici 5 İşçi Alacak · https://ilan.memurlar.net/ilan/87256/ (`ilanlar/2026-12/memurlar-87256.md`)
+  > antalya kaş sydv geçici 5 işçi alacak şikayet bildirimi önemli uyarı : bu servisi gereksiz kullananların
+- 2026-12-18 · Muğla · isci · Muğla Marmaris Belediyesi 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87257/ (`ilanlar/2026-12/memurlar-87257.md`)
+  > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
+- 2026-12-17 · Mersin · isci · Mersin Mutlu Mezitli Tarım 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87258/ (`ilanlar/2026-12/memurlar-87258.md`)
+  > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
+- 2026-12-17 · - · isci · Nazimiye SYDV Geçici 3 İşçi Alacak · https://ilan.memurlar.net/ilan/87259/ (`ilanlar/2026-12/memurlar-87259.md`)
+  > nazimiye sydv geçici 3 işçi alacak şikayet bildirimi önemli uyarı : bu servisi gereksiz kullananların
+- 2026-12-17 · Sinop · isci · Sinop Belediyesi 20 İşçi Alacak · https://ilan.memurlar.net/ilan/87260/ (`ilanlar/2026-12/memurlar-87260.md`)
+  > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
+- 2026-12-20 · - · isci · Türkiye Belediyeler Birliği 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87261/ (`ilanlar/2026-12/memurlar-87261.md`)
+  > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
+- 2026-12-22 · Erzurum · isci · Erzurum Uzundere Belediyesi 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87262/ (`ilanlar/2026-12/memurlar-87262.md`)
+  > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 
-## Son başvurusu geçmemiş (697)
+## Son başvurusu geçmemiş (702)
 
 - 2026-12-15 · - · kamu · MEB 15 Bin Öğretmen Alımı Branş Dağılımı Açıklandı · ocr:iyi · https://kariyerbankasi.net/meb-15-bin-ogretmen-alimi-brans-dagilimi-aciklandi/ (`ilanlar/2026-11/kariyerbankasi-b4d937c4f9b5a212.md`)
 - 2026-12-15 · Balıkesir · kamu · Bandırma Onyedi Eylül Üni. 7 Destek Personeli Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/bandirma-onyedi-eylul-uni-7-destek-personeli-alimi (`ilanlar/2026-11/memurjet-7e115097b0d2a264.md`)
@@ -1417,6 +1456,11 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-30 · - · akademik · Yüksek İhtisas Üniversitesi Rektörlüğünden Akademik Personel Alım İlanı · ocr:- · https://www.ilan.gov.tr/ilan/2326246/kamu-akademik-personel-akademik-personel-alimlari-yuksek%C2%A0ihtisas%C2%A0universitesi%C2%A0rektorlugunden-akademik-personel-alim-ilani (`ilanlar/2026-12/ilangovtr-pc-b8a0bd4572f188a0.md`)
 - 2026-12-30 · - · kamu · HACETTEPE ÜNİVERSİTESİ 3 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALACAK 15 Aralık - 30 Aralık · ocr:- · https://kamuilan.sbb.gov.tr/#5069A802CB377C4B (`ilanlar/2026-12/kamuilan-sbb-pc-388c098be8cb6dfe.md`)
 - 2026-12-30 · - · kamu · HACETTEPE ÜNİVERSİTESİ 3 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALACAK ( 15 Aralık - 30 Aralık) · ocr:- · https://kamuilan.sbb.gov.tr/#38854A5E069412D4 (`ilanlar/2026-12/kamuilan-sbb-pc-4987bdb045547c4e.md`)
+- 2026-12-30 · Ordu · akademik · Türkiye Uluslararası İslam, Bilim ve Teknoloji Üniversitesi 1 Öğretim Görevlisi Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/turkiye-uluslararasi-islam-bilim-ve-teknoloji-universitesi-1-ogretim-gorevlisi-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-9d0d1e942ed66f03.md`)
+- 2026-12-30 · Bolu · akademik · Bolu Abant İzzet Baysal Üniversitesi 64 Öğretim Üyesi Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/bolu-abant-izzet-baysal-universitesi-64-ogretim-uyesi-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-f0585c2443072aa8.md`)
+- 2026-12-30 · - · akademik · Türkiye Uluslararası İslam, Bilim ve Teknoloji Üniversitesi Öğretim Elemanı Alım İlanı · ocr:- · https://akademiktr.com/ilan/turkiye-uluslararasi-islam-bilim-ve-teknoloji-universitesi-ogretim-elemani-alim-ilani-5 (`ilanlar/2026-12/akademiktr-ae6e3972409dd846.md`)
+- 2026-12-30 · Ordu · akademik · Boğaziçi Üniversitesi Öğretim Elemanı Alım İlanı · ocr:- · https://akademiktr.com/ilan/bogazici-universitesi-ogretim-elemani-alim-ilani-11 (`ilanlar/2026-12/akademiktr-fdbbec182f1274ff.md`)
+- 2026-12-30 · - · akademik · İhsan Doğramacı Bilkent Üniversitesi Öğretim Elemanı Alım İlanı · ocr:- · https://akademiktr.com/ilan/ihsan-dogramaci-bilkent-universitesi-ogretim-elemani-alim-ilani-6 (`ilanlar/2026-12/akademiktr-f9bf737987b9146a.md`)
 - 2026-12-31 · Ankara · kamu · Milli Savunma Bakanlığı Personel Alımı 2026 : İş İlanları ve Memur Alımı · ocr:- · https://www.memurjet.com/kurumlar/milli-savunma-bakanligi (`ilanlar/2026-11/memurjet-b5cd30f6ec646d37.md`)
 - 2026-12-31 · Ankara · kamu · Sağlık Bakanlığı 35 müfettiş yardımcısı alacak · ocr:orta · https://ilan.memurlar.net/ilan/87103/ (`ilanlar/2026-11/memurlar-87103.md`) · GÜNCELLENDİ
 - 2026-12-31 · - · kamu · Sağlık Bakanlığı 35 Personel Alacak! Başvuru Şartları Açıklandı · ocr:- · https://kariyerbankasi.net/saglik-bakanligi-35-personel-alacak-basvuru-sartlari-aciklandi/ (`ilanlar/2026-11/kariyerbankasi-bf01f0baad85c7e5.md`)
