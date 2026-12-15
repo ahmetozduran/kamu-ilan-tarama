@@ -1,7 +1,7 @@
 {
- "zaman": "2026-12-15T10:05:08+00:00",
- "sure_dk": 47.3,
- "acik_ilan": 643,
+ "zaman": "2026-12-15T12:42:10+00:00",
+ "sure_dk": 40.2,
+ "acik_ilan": 648,
  "memurlar": "güncel: en yeni ilan 87242, sonrası henüz yayımlanmamış",
  "pc_son_okuma_gun": 0,
  "token_bitis": "2027-11-26T21:00:00",
@@ -9,7 +9,7 @@
   {
    "kod": "ordu-siteler",
    "seviye": "bilgi",
-   "mesaj": "GitHub'dan açılmayan Ordu siteleri (bilgisayar okuyucusuna devredildi): ulubey.meb.gov.tr",
+   "mesaj": "GitHub'dan açılmayan Ordu siteleri (bilgisayar okuyucusuna devredildi): camas.bel.tr, ulubey.meb.gov.tr",
    "bildir": false
   }
  ]
