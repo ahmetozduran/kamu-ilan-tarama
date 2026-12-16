@@ -837,7 +837,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-22 · Erzurum · isci · Erzurum Uzundere Belediyesi 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87262/ (`ilanlar/2026-12/memurlar-87262.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 
-## Son başvurusu geçmemiş (687)
+## Son başvurusu geçmemiş (689)
 
 - 2026-12-16 · Manisa · akademik · Manisa Celal Bayar Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87079/ (`ilanlar/2026-11/memurlar-87079.md`) · GÜNCELLENDİ
 - 2026-12-16 · Manisa · akademik · Manisa Celal Bayar Üniversitesi 22 Akademik Personel Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/manisa-celal-bayar-universitesi-22-akademik-personel-alimi-2026 (`ilanlar/2026-11/memuralimilanlari-feb8a2ff37ed865f.md`) · GÜNCELLENDİ
@@ -1425,6 +1425,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-30 · Bolu · akademik · Bolu Abant İzzet Baysal Üniversitesi 64 Öğretim Üyesi Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/bolu-abant-izzet-baysal-universitesi-64-ogretim-uyesi-alimi (`ilanlar/2026-12/memurjet-c29efb94c6fffde4.md`)
 - 2026-12-30 · Bolu · akademik · Bolu Abant İzzet Baysal Üniversitesi 64 Akademik Personel Alımı Başladı · ocr:- · https://kariyerbankasi.net/bolu-abant-izzet-baysal-universitesi-64-akademik-personel-alimi-basladi/ (`ilanlar/2026-12/kariyerbankasi-73ea576c20958c16.md`)
 - 2026-12-30 · Ordu · akademik · Boğaziçi Üniversitesi 2 Öğretim Görevlisi Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/bogazici-universitesi-2-ogretim-gorevlisi-alimi-2026-2 (`ilanlar/2026-12/memuralimilanlari-d4eb203862b66951.md`)
+- 2026-12-30 · - · kamu · BOĞAZİÇİ ÜNİVERSİTESİ Personel Daire Başkanlığı · ocr:dusuk · https://personel.bogazici.edu.tr/tr/announcements/ogretim-gorevlisi-alim-ilani/10151 (`ilanlar/2026-12/uni-bogazici.edu.tr-0f75c3b6304ec02a.md`)
 - 2026-12-31 · Ankara · kamu · Milli Savunma Bakanlığı Personel Alımı 2026 : İş İlanları ve Memur Alımı · ocr:- · https://www.memurjet.com/kurumlar/milli-savunma-bakanligi (`ilanlar/2026-11/memurjet-b5cd30f6ec646d37.md`)
 - 2026-12-31 · Ankara · kamu · Sağlık Bakanlığı 35 müfettiş yardımcısı alacak · ocr:orta · https://ilan.memurlar.net/ilan/87103/ (`ilanlar/2026-11/memurlar-87103.md`) · GÜNCELLENDİ
 - 2026-12-31 · - · kamu · Sağlık Bakanlığı 35 Personel Alacak! Başvuru Şartları Açıklandı · ocr:- · https://kariyerbankasi.net/saglik-bakanligi-35-personel-alacak-basvuru-sartlari-aciklandi/ (`ilanlar/2026-11/kariyerbankasi-bf01f0baad85c7e5.md`)
@@ -1453,6 +1454,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-31 · - · kamu · NÜKLEER DÜZENLEME KURUMU 7 VERİ HAZIRLAMA VE KONTROL İŞLETMENİ ALACAK ( 21 Aralık - 31 Aralık) · ocr:- · https://kamuilan.sbb.gov.tr/#36948EE1F04F8C26 (`ilanlar/2026-12/kamuilan-sbb-pc-8c7d8ea9e4fbbed1.md`)
 - 2026-12-31 · - · kamu · Nükleer Düzenleme Kurumu 7 VHKİ Alımı 2026 · ocr:- · https://memuralimilanlari.com/ilan/nukleer-duzenleme-kurumu-7-vhki-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-pc-1e79c11577425e19.md`)
 - 2026-12-31 · - · kamu · NÜKLEER DÜZENLEME KURUMU BAŞKANLIĞI - NÜKLEER DÜZENLEME KURUMU PERSONEL ALIMI GİRİŞ SINAVI İLANI · ocr:- · https://kariyerkapisi.gov.tr/isealim (`ilanlar/2026-12/kariyerkapisi-pc-378b8c4b-4957-4880-98fb-008725c4f164.md`)
+- 2026-12-31 · Ordu · kamu · Sağlık Bakanlığı 35 Memur Alımı Başvuruları Başlıyor · ocr:- · https://kariyerbankasi.net/saglik-bakanligi-35-memur-alimi-basvurulari-basliyor/ (`ilanlar/2026-12/kariyerbankasi-76deb037bd6aba80.md`)
 - 2027-01-01 · - · kamu · KGM 14 Personel Alımı Yapacak · ocr:- · https://kariyerbankasi.net/kgm-14-personel-alimi-yapacak/ (`ilanlar/2026-12/kariyerbankasi-779d29f4e0c35277.md`) · GÜNCELLENDİ
 - 2027-01-01 · - · kamu · KGM Mülakatsız 14 Sözleşmeli Personel Alımı Başvuruları Sürüyor · ocr:- · https://kariyerbankasi.net/kgm-mulakatsiz-14-sozlesmeli-personel-alimi-basvurulari-suruyor/ (`ilanlar/2026-12/kariyerbankasi-031d9de0b20a2baf.md`) · GÜNCELLENDİ
 - 2027-01-01 · - · kamu · KGM Mülakatsız 14 Personel Alımı Başvurularında Son Günler! · ocr:- · https://kariyerbankasi.net/kgm-mulakatsiz-14-personel-alimi-basvurularinda-son-gunler/ (`ilanlar/2026-12/kariyerbankasi-5001fdde366b21fc.md`) · GÜNCELLENDİ
