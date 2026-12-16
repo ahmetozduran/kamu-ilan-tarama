@@ -840,7 +840,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-22 · Erzurum · isci · Erzurum Uzundere Belediyesi 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87262/ (`ilanlar/2026-12/memurlar-87262.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 
-## Son başvurusu geçmemiş (695)
+## Son başvurusu geçmemiş (700)
 
 - 2026-12-16 · Manisa · akademik · Manisa Celal Bayar Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87079/ (`ilanlar/2026-11/memurlar-87079.md`) · GÜNCELLENDİ
 - 2026-12-16 · Manisa · akademik · Manisa Celal Bayar Üniversitesi 22 Akademik Personel Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/manisa-celal-bayar-universitesi-22-akademik-personel-alimi-2026 (`ilanlar/2026-11/memuralimilanlari-feb8a2ff37ed865f.md`) · GÜNCELLENDİ
@@ -1334,6 +1334,11 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-28 · Ordu · akademik · Süleyman Demirel Üniversitesi 7 Öğretim Elemanı Alımı 2026 · ocr:- · https://memuralimilanlari.com/ilan/suleyman-demirel-universitesi-7-ogretim-elemani-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-pc-7047e6830fe00c74.md`)
 - 2026-12-28 · - · akademik · Süleyman Demirel Üniversitesi 6 Öğretim Üyesi Alımı 2026 · ocr:- · https://memuralimilanlari.com/ilan/suleyman-demirel-universitesi-6-ogretim-uyesi-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-pc-7fe2818c862cf1c4.md`)
 - 2026-12-28 · - · kamu · Diyanet İşleri Başkanlığı 20 Personel Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/diyanet-isleri-baskanligi-20-personel-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-f890cd092a097a74.md`)
+- 2026-12-28 · Ankara · kamu · Diyanet İşleri Başkanlığı 3 Muhasebeci Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/diyanet-isleri-baskanligi-3-muhasebeci-alimi (`ilanlar/2026-12/memurjet-381ae8d99ba2de00.md`)
+- 2026-12-28 · Ankara · kamu · Diyanet İşleri Başkanlığı 10 Uzman Yardımcısı Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/diyanet-isleri-baskanligi-10-uzman-yardimcisi-alimi (`ilanlar/2026-12/memurjet-44b0c6180634edef.md`)
+- 2026-12-28 · Ankara · kamu · Diyanet İşleri Başkanlığı 7 Uzman Yardımcısı Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/diyanet-isleri-baskanligi-7-uzman-yardimcisi-alimi (`ilanlar/2026-12/memurjet-31ea7ed05bebe157.md`)
+- 2026-12-28 · - · kamu · Diyanet 20 Memur Alımı Yapacak · ocr:- · https://kariyerbankasi.net/diyanet-20-memur-alimi-yapacak-2/ (`ilanlar/2026-12/kariyerbankasi-bb2e5c0c07383558.md`)
+- 2026-12-28 · Ordu · kamu · MSB En Az İlköğretim Mezunu 2026/3 Sözleşmeli Er Alımı Başvuruları Sürüyor! · ocr:- · https://kariyerbankasi.net/msb-en-az-i-lkogretim-mezunu-2026-3-sozlesmeli-er-alimi-basvurulari-suruyor/ (`ilanlar/2026-12/kariyerbankasi-1a5ad45f172a6188.md`)
 - 2026-12-29 · - · kamu · Türkiye Su Enstitüsü Başkanlığı 1 sözleşmeli personel alacak · ocr:- · https://ilan.memurlar.net/ilan/87086/ (`ilanlar/2026-11/memurlar-87086.md`)
 - 2026-12-29 · İstanbul · kamu · İstanbul Su ve Kanalizasyon İdaresi 5 Müfettiş Yardımcısı Alacak · ocr:- · https://ilan.memurlar.net/ilan/87125/ (`ilanlar/2026-11/memurlar-87125.md`)
 - 2026-12-29 · - · kamu · Bireysel Danışmanlık Hizmeti Alım İlanı · ocr:- · https://www.ilan.gov.tr/ilan/2307838/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bireysel-danismanlik-hizmeti-alim-ilani (`ilanlar/2026-12/ilangovtr-pc-8ba837ccd659dbf8.md`)
@@ -1538,7 +1543,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1789)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1791)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -3381,3 +3386,5 @@ Ziyaretler, günün anısına çekilen hatıra fotoğraflarıyla tamamlandı. ·
 - 2026-12-16 · Aydın · kamu · Sağlık Bilimleri Enstitüsü 2026-2027 Eğitim Öğretim Yılı Bahar Dönemi Başvuru Duyurusu · https://www.acibadem.edu.tr/duyurular/saglik-bilimleri-enstitusu-2026-2027-egitim-ogretim-yili-bahar-donemi-basvuru-duyurusu (`ilanlar/2026-12/uni-acibadem.edu.tr-12fad484f09cf0ba.md`)
 - 2026-12-16 · Aydın · kamu · Sağlık Bilimleri Enstitüsü 2026-2027 Eğitim Öğretim Yılı Bahar Dönemi Başvuru Duyurusu · https://acibadem.edu.tr/duyurular/saglik-bilimleri-enstitusu-2026-2027-egitim-ogretim-yili-bahar-donemi-basvuru-duyurusu (`ilanlar/2026-12/uni-acibadem.edu.tr-6dd7449614747ad3.md`)
 - 2026-12-16 · Adıyaman · kamu · ADIYAMAN ÜNİVERSİTESİ Bilimle Yüksel, Geleceğe Yön Ver! · https://adiyaman.edu.tr/tr/duyurular/2026/12/16/anket-uygulama-duyurusu (`ilanlar/2026-12/uni-adiyaman.edu.tr-6b0882f143cfb51f.md`)
+- 2026-12-16 · Ardahan · kamu · ARÜ'de KYK Kız Yurtları İçin Kampüs İçi Ring Hizmeti Başladı · https://www.ardahan.edu.tr/Home/Haber/1850/arude-kyk-kiz-yurtlari-icin-kampus-ici-ring-hizmeti-basladi (`ilanlar/2026-12/uni-ardahan.edu.tr-1b973478e5f58105.md`)
+- 2026-12-16 · Ardahan · kamu · ARÜ'de KYK Kız Yurtları İçin Kampüs İçi Ring Hizmeti Başladı · https://ardahan.edu.tr/Home/Haber/1850/arude-kyk-kiz-yurtlari-icin-kampus-ici-ring-hizmeti-basladi (`ilanlar/2026-12/uni-ardahan.edu.tr-643d856bf9f049fe.md`)
