@@ -4,7 +4,7 @@
 
 Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF dahil) yapılan kelime taramasıdır; başlığa bakılmaz. Her taramada üç ağdaki ilanların HEPSİ tek tek değerlendirilir. Alıntı yalnızca ipucudur (menü/kenar çubuğundan gelebilir); kararı ilan metninden ver. Aynı ilanın başka sitelerdeki kopyaları 'kopyalar' satırında; ilk satır resmî metni en iyi veren kopyadır.
 
-## AĞ 1 — Metninde 'Matematik' geçenler (191 ilan)
+## AĞ 1 — Metninde 'Matematik' geçenler (193 ilan)
 
 İşçi statüsündekiler dahil (belediye şirketi/İŞKUR öğretmen talepleri). '[şart bağlamında]' işaretliler (Matematik, lisans/mezun/kadro/şart sözcüklerinin yanında geçiyor) en üstte.
 
@@ -64,7 +64,7 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   kopyalar: memuralimilanlari `ilanlar/2026-12/memuralimilanlari-95694a8b4a876812.md`
 - 2026-12-30 · Bolu · akademik · Bolu Abant İzzet Baysal Üniversitesi Öğretim Üyesi Alım İlanı · https://ilan.memurlar.net/ilan/87263/ (`ilanlar/2026-12/memurlar-87263.md`)
   > 1 malzemeler ve radyasyon sensörü uygulamaları üzerine çalışmaları olmak. . doçentliğini matematik alanında almış olmak. genelleştirilmiş kesirli ou/2026-63 | fen edebiyat fakültesi matema
-  kopyalar: memuralimilanlari `ilanlar/2026-12/memuralimilanlari-f0585c2443072aa8.md`
+  kopyalar: memuralimilanlari `ilanlar/2026-12/memuralimilanlari-f0585c2443072aa8.md`; kariyerbankasi `ilanlar/2026-12/kariyerbankasi-73ea576c20958c16.md`
 - 2026-12-31 · - · kamu · Tarım ve Orman Bakanlığı 24 Uzman Yardımcısı Alacak · https://ilan.memurlar.net/ilan/87176/ (`ilanlar/2026-12/memurlar-87176.md`)
   > [şart bağlamında] en mezun kpss-p39 |güncel iktisadi sorunlar, genel muhasebe, mali olmak. tablolar analizi matematik lisans 1 erse diferansiyel denklemler, lineer cebir, analiz, topoloji, programından mezun
   kopyalar: memuralimilanlari `ilanlar/2026-12/memuralimilanlari-ca90714190b67fdf.md`; memuralimilanlari-pc `ilanlar/2026-12/memuralimilanlari-pc-ca90714190b67fdf.md`
@@ -413,6 +413,10 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > bölümü eğitim programları ve öğretim anabilim dalı doçent 1 eğitim programları ve öğretim matematik ve fen bilimleri eğitimi bölümü fizik eğitimi anabilim dalı doçent 1 fizik eğitimi mimarl
 - tarih yok · - · kamu · KPSS ortaöğretim · https://www.memurjet.com/forum/b/7zvqt-kpss-ortaogretim (`ilanlar/2026-12/memurjet-366d69df9c3428dd.md`)
   > anıt paylaş 4 yanıt yu @ yusuf354 pro soru sahibi · 4 gün buradan atanmak için ilköğretim matematik öğretmenliği bölümünü uzattım burdan olur umarım yanıtla 1 su @ sude moderatör pro · 4 gü
+- tarih yok · - · kamu · Bilirkişilik Temel Eğitim Programı Duyurusu · https://www.usak.edu.tr/Home/Duyuru/2/17098 (`ilanlar/2026-12/uni-usak.edu.tr-9490b727756e99da.md`)
+  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
+- tarih yok · - · kamu · Bilirkişilik Temel Eğitim Programı Duyurusu · https://usak.edu.tr/Home/Duyuru/2/17098 (`ilanlar/2026-12/uni-usak.edu.tr-5fe80a8855bf8d74.md`)
+  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
 
 ## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (92 ilan)
 
@@ -833,7 +837,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-22 · Erzurum · isci · Erzurum Uzundere Belediyesi 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87262/ (`ilanlar/2026-12/memurlar-87262.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 
-## Son başvurusu geçmemiş (682)
+## Son başvurusu geçmemiş (687)
 
 - 2026-12-16 · Manisa · akademik · Manisa Celal Bayar Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87079/ (`ilanlar/2026-11/memurlar-87079.md`) · GÜNCELLENDİ
 - 2026-12-16 · Manisa · akademik · Manisa Celal Bayar Üniversitesi 22 Akademik Personel Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/manisa-celal-bayar-universitesi-22-akademik-personel-alimi-2026 (`ilanlar/2026-11/memuralimilanlari-feb8a2ff37ed865f.md`) · GÜNCELLENDİ
@@ -1016,6 +1020,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-20 · - · kamu · TARIM VE ORMAN BAKANLIĞI 128 SÖZLEŞMELİ PERSONEL ALACAK ( 14 Aralık - 20 Aralık) · ocr:- · https://kamuilan.sbb.gov.tr/#117A3EBD583D1817 (`ilanlar/2026-12/kamuilan-sbb-pc-1c996e32de9c48ef.md`)
 - 2026-12-20 · - · kamu · Tarım ve Orman Bakanlığı 128 Sözleşmeli Personel Alımı 2026 · ocr:- · https://memuralimilanlari.com/ilan/tarim-ve-orman-bakanligi-128-sozlesmeli-personel-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-pc-0d8aefe66a9e10a8.md`)
 - 2026-12-20 · - · akademik · Üniversitemize Öğretim Elemanı ve Öğretim Üyesi Alınacaktır (06.12.2026 Tarihli) · ocr:dusuk · https://www.beykent.edu.tr/duyurular/detay/universitemize-ogretim-elemani-ve-ogretim-uyesi-alinacaktir-06122026-tarihli (`ilanlar/2026-12/uni-beykent.edu.tr-dbd5345e61a55688.md`)
+- 2026-12-20 · - · kamu · Tarım Bakanlığı 128 Personel Alımı Başvuru Şartları ve Kontenjanlar · ocr:- · https://kariyerbankasi.net/tarim-bakanligi-128-personel-alimi-basvuru-sartlari-ve-kontenjanlar/ (`ilanlar/2026-12/kariyerbankasi-0ae332e0e2ef9bfe.md`)
 - 2026-12-21 · Ordu · kamu · Savunma Sanayii Başkanlığı 26 sözleşmeli personel alacak · ocr:orta · https://ilan.memurlar.net/ilan/86963/ (`ilanlar/2026-11/memurlar-86963.md`)
 - 2026-12-21 · - · kamu · Rekabet Kurumu 55 Memur Alımı Yapacak · ocr:- · https://kariyerbankasi.net/rekabet-kurumu-55-memur-alimi-yapacak/ (`ilanlar/2026-11/kariyerbankasi-1a80387fca6a5198.md`)
 - 2026-12-21 · - · kamu · Rekabet Kurumu 55 Rekabet Uzman Yardımcısı Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/rekabet-kurumu-55-rekabet-uzman-yardimcisi-alimi-2026 (`ilanlar/2026-11/memuralimilanlari-5da6897b4d94af13.md`)
@@ -1417,6 +1422,9 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-30 · İstanbul · akademik · İstanbul Rumeli Üniversitesi Öğretim Üyesi Alım İlanı · ocr:orta · https://ilan.memurlar.net/ilan/87265/ (`ilanlar/2026-12/memurlar-87265.md`)
 - 2026-12-30 · - · akademik · İhsan Doğramacı Bilkent Üniversitesi Öğretim Elemanı Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87266/ (`ilanlar/2026-12/memurlar-87266.md`)
 - 2026-12-30 · - · akademik · Türkiye Uluslararası İslam, Bilim ve Teknoloji Üniversitesi Öğretim Elemanı Alım İlanı · ocr:dusuk · https://ilan.memurlar.net/ilan/87267/ (`ilanlar/2026-12/memurlar-87267.md`)
+- 2026-12-30 · Bolu · akademik · Bolu Abant İzzet Baysal Üniversitesi 64 Öğretim Üyesi Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/bolu-abant-izzet-baysal-universitesi-64-ogretim-uyesi-alimi (`ilanlar/2026-12/memurjet-c29efb94c6fffde4.md`)
+- 2026-12-30 · Bolu · akademik · Bolu Abant İzzet Baysal Üniversitesi 64 Akademik Personel Alımı Başladı · ocr:- · https://kariyerbankasi.net/bolu-abant-izzet-baysal-universitesi-64-akademik-personel-alimi-basladi/ (`ilanlar/2026-12/kariyerbankasi-73ea576c20958c16.md`)
+- 2026-12-30 · Ordu · akademik · Boğaziçi Üniversitesi 2 Öğretim Görevlisi Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/bogazici-universitesi-2-ogretim-gorevlisi-alimi-2026-2 (`ilanlar/2026-12/memuralimilanlari-d4eb203862b66951.md`)
 - 2026-12-31 · Ankara · kamu · Milli Savunma Bakanlığı Personel Alımı 2026 : İş İlanları ve Memur Alımı · ocr:- · https://www.memurjet.com/kurumlar/milli-savunma-bakanligi (`ilanlar/2026-11/memurjet-b5cd30f6ec646d37.md`)
 - 2026-12-31 · Ankara · kamu · Sağlık Bakanlığı 35 müfettiş yardımcısı alacak · ocr:orta · https://ilan.memurlar.net/ilan/87103/ (`ilanlar/2026-11/memurlar-87103.md`) · GÜNCELLENDİ
 - 2026-12-31 · - · kamu · Sağlık Bakanlığı 35 Personel Alacak! Başvuru Şartları Açıklandı · ocr:- · https://kariyerbankasi.net/saglik-bakanligi-35-personel-alacak-basvuru-sartlari-aciklandi/ (`ilanlar/2026-11/kariyerbankasi-bf01f0baad85c7e5.md`)
@@ -1511,6 +1519,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-01-27 · - · kamu · SAFRANBOLU BELEDİYE BAŞKANLIĞI 1 SÖZLEŞMELİ PERSONEL ALACAK ( 25 Ocak - 27 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#E7C24F33C66E01E0 (`ilanlar/2026-12/kamuilan-sbb-pc-b820809e2feee0f2.md`)
 - 2027-02-03 · - · kamu · Gelir İdaresi Başkanlığı 40 Uzman Yardımcısı Alacak · ocr:iyi · https://ilan.memurlar.net/ilan/87127/ (`ilanlar/2026-12/memurlar-87127.md`) · GÜNCELLENDİ
 - 2027-02-19 · Mersin · kamu · Mersin Büyükşehir Belediyesi 40 İtfaiye Eri Alımı Yapacak · ocr:- · https://kariyerbankasi.net/mersin-buyuksehir-belediyesi-40-itfaiye-eri-alimi-yapacak/ (`ilanlar/2026-12/kariyerbankasi-f5819b59f532d06b.md`)
+- 2027-02-19 · Mersin · kamu · Mersin Büyükşehir Belediyesi 40 İtfaiye Eri Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/mersin-buyuksehir-belediyesi-40-itfaiye-eri-alimi (`ilanlar/2026-12/memurjet-ab159feb758d0f30.md`)
 - 2027-05-14 · - · kamu · Sermaye Piyasası Kurulu Yurt Dışına Gönderilecek Personel Duyurusu 2027 · ocr:- · https://memuralimilanlari.com/ilan/sermaye-piyasasi-kurulu-yurt-disina-gonderilecek-personel-duyurusu-2027 (`ilanlar/2026-11/memuralimilanlari-99bbbd7994ab8873.md`)
 - 2027-05-14 · - · kamu · SERMAYE PİYASASI KURULU BAŞKANLIĞI - YETİŞTİRİLMEK AMACIYLA 2027 YILINDA YURT DIŞINA GÖNDERİLECEK SPK PERSONELİ DUYURUSU · ocr:- · https://kariyerkapisi.gov.tr/isealim (`ilanlar/2026-12/kariyerkapisi-pc-9d784f37-317c-4daf-82c0-bbc483288d9f.md`)
 - 2027-05-14 · - · kamu · Sermaye Piyasası Kurulu Yurt Dışına Gönderilecek Personel Duyurusu 2027 · ocr:- · https://memuralimilanlari.com/ilan/sermaye-piyasasi-kurulu-yurt-disina-gonderilecek-personel-duyurusu-2027 (`ilanlar/2026-12/memuralimilanlari-pc-99bbbd7994ab8873.md`)
@@ -1518,7 +1527,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1762)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1773)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -3334,3 +3343,14 @@ Ziyaretler, günün anısına çekilen hatıra fotoğraflarıyla tamamlandı. ·
 - 2026-12-15 · Bingöl · kamu · BİNGÖL ÜNİVERSİTESİ · https://www.bingol.edu.tr/tr/duyurular (`ilanlar/2026-12/uni-bingol.edu.tr-pc-1b59c634149f272a.md`)
 - 2026-12-15 · Bingöl · kamu · BİNGÖL ÜNİVERSİTESİ · https://pdb.bingol.edu.tr/sube-mudurlukleri/akademik-kadro-ve-atama-sube-mudurlugu/ (`ilanlar/2026-12/uni-bingol.edu.tr-pc-ff2ccba5be39c994.md`)
 - 2026-12-15 · Bingöl · kamu · BİNGÖL ÜNİVERSİTESİ · https://pdb.bingol.edu.tr/norm-kadro/norm-kadro-yonetmeligi/ (`ilanlar/2026-12/uni-bingol.edu.tr-pc-54e72cf451c29474.md`)
+- 2026-12-16 · İstanbul · kamu · Siber Güvenlik Başkanlığı 255 Personel Alımı Şartları ve Kontenjanları · https://kariyerbankasi.net/siber-guvenlik-baskanligi-255-personel-alimi-sartlari-ve-kontenjanlari/ (`ilanlar/2026-12/kariyerbankasi-5fa2a6bb3eed0d7a.md`)
+- 2026-12-16 · - · akademik · 16/12/2026 tarihli 33462 sayılı Resmi Gazete Öğretim Elemanı İlanı Duyurusu · https://rumeli.edu.tr/tr/duyurular/ogrenci/16122026-tarihli-33462-sayili-resmi-gazete-ogretim-elemani-ilani-duyurusu (`ilanlar/2026-12/uni-rumeli.edu.tr-9f3b80c1bdbf26ae.md`)
+- 2026-12-16 · Mersin · kamu · Tarsus Üniversitesi’nin temelleri 1992 yılında Mersin Üniversitesi’ne bağlı olarak kurulan  Tarsus Meslek Yüksekokulu ile atılmıştır. 2001 yılında Tarsus Teknik Eğitim Fakültesi, 2005 yılında Uygulamalı Teknoloji ve İşletmecilik Yüksekokulu kurulmasıyla eğitim faaliyetlerini genişletmiştir.Bugün itibari ile 4 fakülte, 1 enstitü, 1 yüksekokul ve 2 meslek yüksekokulu ile faaliyetlerini sürdürmektedir. · https://www.tarsus.edu.tr/Website/26248/1/yabanci-uyruklu-ogretim-elemani-degerlendirme-komisyonu (`ilanlar/2026-12/uni-tarsus.edu.tr-d12923d43cde35fc.md`)
+- 2026-12-16 · Mersin · kamu · Tarsus Üniversitesi’nin temelleri 1992 yılında Mersin Üniversitesi’ne bağlı olarak kurulan  Tarsus Meslek Yüksekokulu ile atılmıştır. 2001 yılında Tarsus Teknik Eğitim Fakültesi, 2005 yılında Uygulamalı Teknoloji ve İşletmecilik Yüksekokulu kurulmasıyla eğitim faaliyetlerini genişletmiştir.Bugün itibari ile 4 fakülte, 1 enstitü, 1 yüksekokul ve 2 meslek yüksekokulu ile faaliyetlerini sürdürmektedir. · https://www.tarsus.edu.tr/Website/Haberler/30554/1/muhendislik-fakultesi-ogretim-uyesi-prof-dr-ahmet-alper-yontar%E2%80%99in-projesine-tubitak-ve-fransa-disisleri-bakanligindan-destek (`ilanlar/2026-12/uni-tarsus.edu.tr-1aeee62b340ae453.md`)
+- 2026-12-16 · Mersin · kamu · Tarsus Üniversitesi’nin temelleri 1992 yılında Mersin Üniversitesi’ne bağlı olarak kurulan  Tarsus Meslek Yüksekokulu ile atılmıştır. 2001 yılında Tarsus Teknik Eğitim Fakültesi, 2005 yılında Uygulamalı Teknoloji ve İşletmecilik Yüksekokulu kurulmasıyla eğitim faaliyetlerini genişletmiştir.Bugün itibari ile 4 fakülte, 1 enstitü, 1 yüksekokul ve 2 meslek yüksekokulu ile faaliyetlerini sürdürmektedir. · https://tarsus.edu.tr/Website/2977/1/universitemizi-taniyalim (`ilanlar/2026-12/uni-tarsus.edu.tr-71ebcdd8638de977.md`)
+- 2026-12-16 · Mersin · kamu · Tarsus Üniversitesi’nin temelleri 1992 yılında Mersin Üniversitesi’ne bağlı olarak kurulan  Tarsus Meslek Yüksekokulu ile atılmıştır. 2001 yılında Tarsus Teknik Eğitim Fakültesi, 2005 yılında Uygulamalı Teknoloji ve İşletmecilik Yüksekokulu kurulmasıyla eğitim faaliyetlerini genişletmiştir.Bugün itibari ile 4 fakülte, 1 enstitü, 1 yüksekokul ve 2 meslek yüksekokulu ile faaliyetlerini sürdürmektedir. · https://tarsus.edu.tr/Website/26248/1/yabanci-uyruklu-ogretim-elemani-degerlendirme-komisyonu (`ilanlar/2026-12/uni-tarsus.edu.tr-ac7468444a233b44.md`)
+- 2026-12-16 · Mersin · kamu · Tarsus Üniversitesi’nin temelleri 1992 yılında Mersin Üniversitesi’ne bağlı olarak kurulan  Tarsus Meslek Yüksekokulu ile atılmıştır. 2001 yılında Tarsus Teknik Eğitim Fakültesi, 2005 yılında Uygulamalı Teknoloji ve İşletmecilik Yüksekokulu kurulmasıyla eğitim faaliyetlerini genişletmiştir.Bugün itibari ile 4 fakülte, 1 enstitü, 1 yüksekokul ve 2 meslek yüksekokulu ile faaliyetlerini sürdürmektedir. · https://tarsus.edu.tr/Website/Haberler/30554/1/muhendislik-fakultesi-ogretim-uyesi-prof-dr-ahmet-alper-yontar%E2%80%99in-projesine-tubitak-ve-fransa-disisleri-bakanligindan-destek (`ilanlar/2026-12/uni-tarsus.edu.tr-ef6945dc79fb790e.md`)
+- 2026-12-16 · - · kamu · Bilirkişilik Temel Eğitim Programı Duyurusu · https://www.usak.edu.tr/Home/Duyuru/2/17098 (`ilanlar/2026-12/uni-usak.edu.tr-9490b727756e99da.md`)
+- 2026-12-16 · Samsun · akademik · Uşak Üniversitesinden Gıda Güvenliğine Yönelik Yenilikçi Sensör Projesine TÜBİTAK Desteği 16 Aralık 2026, Çarşamba Uşak Üniversitesi öğretim üyesi Doç. Dr. Zeynep Ciğeroğlu’nun yürütücülüğünü üstlendiği SmartPatoSense projesi, TÜBİTAK 1001 – Bilimsel ve Teknolojik Araştırma Projelerini Destekleme Programı kapsamında desteklenmeye hak kazandı. · https://www.usak.edu.tr/Home/Haber/3546/usak-universitesinden-gida-guvenligine-yonelik-yenilikci-sensor-projesine-tubitak-destegi (`ilanlar/2026-12/uni-usak.edu.tr-46aff1cb30a05511.md`)
+- 2026-12-16 · - · kamu · Bilirkişilik Temel Eğitim Programı Duyurusu · https://usak.edu.tr/Home/Duyuru/2/17098 (`ilanlar/2026-12/uni-usak.edu.tr-5fe80a8855bf8d74.md`)
+- 2026-12-16 · Samsun · akademik · Uşak Üniversitesinden Gıda Güvenliğine Yönelik Yenilikçi Sensör Projesine TÜBİTAK Desteği 16 Aralık 2026, Çarşamba Uşak Üniversitesi öğretim üyesi Doç. Dr. Zeynep Ciğeroğlu’nun yürütücülüğünü üstlendiği SmartPatoSense projesi, TÜBİTAK 1001 – Bilimsel ve Teknolojik Araştırma Projelerini Destekleme Programı kapsamında desteklenmeye hak kazandı. · https://usak.edu.tr/Home/Haber/3546/usak-universitesinden-gida-guvenligine-yonelik-yenilikci-sensor-projesine-tubitak-destegi (`ilanlar/2026-12/uni-usak.edu.tr-b406d93f53015bf6.md`)
