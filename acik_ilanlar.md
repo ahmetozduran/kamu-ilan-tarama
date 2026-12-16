@@ -429,6 +429,7 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > nava katılmaya hak kazanacaktır. 3. uzman personel adayları için aranan özel şartlar a) en az dört yıllık lisans eğitimi veren yükseköğretim kurumlarının veya bunlara denkliği yükseköğretim kurulunca (y
 - 2026-12-18 · Ordu · kamu · SGK 50 Memur Alımı Başvuruları Başlıyor! İşte Şartlar ve Başvuru Tarihleri · https://kariyerbankasi.net/sgk-50-memur-alimi-basvurulari-basliyor-iste-sartlar-ve-basvuru-tarihleri/ (`ilanlar/2026-12/kariyerbankasi-e451cf619c5ad5fb.md`)
   > aranan diğer genel şartları taşımak. sgk müfettiş yardımcısı alımı özel başvuru şartları en az dört yıllık lisans eğitimi veren ve ilanda belirtilen fakülte veya bölümlerden mezun olmak. 1 ocak 2027 tari
+  kopyalar: kariyerbankasi `ilanlar/2026-12/kariyerbankasi-6a3932916b20a97f.md`
 - 2026-12-18 · - · kamu · Karayolları Genel Müdürlüğü 2 Müfettiş Yardımcısı Alacak · https://ilan.memurlar.net/ilan/87175/ (`ilanlar/2026-12/memurlar-87175.md`)
   > et memurları kanunu'nun 48'inci maddesinde yer alan şartları taşımak, 1.2-üniversitelerin en az 4 yıllık lisans eğitimi veren ilgili fakültelerinin inşaat mühendisliği bölümü ile hukuk, iktisat, siyasa
   kopyalar: memuralimilanlari `ilanlar/2026-12/memuralimilanlari-48685e8968000e58.md`; memurjet `ilanlar/2026-12/memurjet-17907b2affe40536.md`; memuralimilanlari-pc `ilanlar/2026-12/memuralimilanlari-pc-48685e8968000e58.md`
@@ -837,7 +838,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-22 · Erzurum · isci · Erzurum Uzundere Belediyesi 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87262/ (`ilanlar/2026-12/memurlar-87262.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 
-## Son başvurusu geçmemiş (689)
+## Son başvurusu geçmemiş (690)
 
 - 2026-12-16 · Manisa · akademik · Manisa Celal Bayar Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı · ocr:iyi · https://ilan.memurlar.net/ilan/87079/ (`ilanlar/2026-11/memurlar-87079.md`) · GÜNCELLENDİ
 - 2026-12-16 · Manisa · akademik · Manisa Celal Bayar Üniversitesi 22 Akademik Personel Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/manisa-celal-bayar-universitesi-22-akademik-personel-alimi-2026 (`ilanlar/2026-11/memuralimilanlari-feb8a2ff37ed865f.md`) · GÜNCELLENDİ
@@ -1005,6 +1006,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-18 · - · kamu · Sağlık Yönetimi Mezunları İçin Kamu Alım İlanları 2026 · ocr:- · https://memuralimilanlari.com/bolum/saglik-yonetimi (`ilanlar/2026-12/memuralimilanlari-7d1c0a5f70d4b9d7.md`)
 - 2026-12-18 · - · kamu · İçişleri Bakanlığı 280 Çağrı Karşılama Personeli Alımı Başvuruları Sürüyor · ocr:- · https://kariyerbankasi.net/icisleri-bakanligi-280-cagri-karsilama-personeli-alimi-basvurulari-suruyor/ (`ilanlar/2026-12/kariyerbankasi-9a3bc47cee09afcc.md`)
 - 2026-12-18 · Şırnak · kamu · Makine / Otomotiv Teknikerliği Mezunları İçin Kamu Alım İlanları 2026 · ocr:- · https://memuralimilanlari.com/bolum/makine-teknik (`ilanlar/2026-12/memuralimilanlari-81007ff6ba5bca56.md`)
+- 2026-12-18 · Ordu · kamu · SGK 50 Memur Alımı Başvurularında Son Günler · ocr:- · https://kariyerbankasi.net/sgk-50-memur-alimi-basvurularinda-son-gunler/ (`ilanlar/2026-12/kariyerbankasi-6a3932916b20a97f.md`)
 - 2026-12-20 · Adana · akademik · Adana Alparslan Türkeş Üni. 16 Öğretim Üyesi Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/adana-alparslan-turkes-uni-16-ogretim-uyesi-alimi (`ilanlar/2026-12/memurjet-d46201be6dd1fc86.md`)
 - 2026-12-20 · Adana · akademik · Adana Alparslan Türkeş BVTÜ 16 Öğretim Üyesi Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/adana-alparslan-turkes-bvtu-16-ogretim-uyesi-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-2f9009a2e5a56d80.md`)
 - 2026-12-20 · - · akademik · Üniversitemize Öğretim Elemanı ve Öğretim Üyesi Alınacaktır (06.11.2026 Tarihli) · ocr:dusuk · https://www.beykent.edu.tr/duyurular/detay/universitemize-ogretim-elemani-ve-ogretim-uyesi-alinacaktir-06112026-tarihli (`ilanlar/2026-12/uni-beykent.edu.tr-93152b0884df908f.md`)
@@ -1529,7 +1531,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1773)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1776)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -3356,3 +3358,6 @@ Ziyaretler, günün anısına çekilen hatıra fotoğraflarıyla tamamlandı. ·
 - 2026-12-16 · Samsun · akademik · Uşak Üniversitesinden Gıda Güvenliğine Yönelik Yenilikçi Sensör Projesine TÜBİTAK Desteği 16 Aralık 2026, Çarşamba Uşak Üniversitesi öğretim üyesi Doç. Dr. Zeynep Ciğeroğlu’nun yürütücülüğünü üstlendiği SmartPatoSense projesi, TÜBİTAK 1001 – Bilimsel ve Teknolojik Araştırma Projelerini Destekleme Programı kapsamında desteklenmeye hak kazandı. · https://www.usak.edu.tr/Home/Haber/3546/usak-universitesinden-gida-guvenligine-yonelik-yenilikci-sensor-projesine-tubitak-destegi (`ilanlar/2026-12/uni-usak.edu.tr-46aff1cb30a05511.md`)
 - 2026-12-16 · - · kamu · Bilirkişilik Temel Eğitim Programı Duyurusu · https://usak.edu.tr/Home/Duyuru/2/17098 (`ilanlar/2026-12/uni-usak.edu.tr-5fe80a8855bf8d74.md`)
 - 2026-12-16 · Samsun · akademik · Uşak Üniversitesinden Gıda Güvenliğine Yönelik Yenilikçi Sensör Projesine TÜBİTAK Desteği 16 Aralık 2026, Çarşamba Uşak Üniversitesi öğretim üyesi Doç. Dr. Zeynep Ciğeroğlu’nun yürütücülüğünü üstlendiği SmartPatoSense projesi, TÜBİTAK 1001 – Bilimsel ve Teknolojik Araştırma Projelerini Destekleme Programı kapsamında desteklenmeye hak kazandı. · https://usak.edu.tr/Home/Haber/3546/usak-universitesinden-gida-guvenligine-yonelik-yenilikci-sensor-projesine-tubitak-destegi (`ilanlar/2026-12/uni-usak.edu.tr-b406d93f53015bf6.md`)
+- 2026-12-16 · Ordu · kamu · OGM SINAVSIZ PERSONEL ALIMI 2026| OGM Koruma ve Güvenlik Görevlisi alımı başvuruları başladı mı, ne zaman başlayacak? · https://www.posta.com.tr/galeri/ogm-sinavsiz-personel-alimi-2026-ogm-koruma-ve-guvenlik-gorevlisi-alimi-basvurulari-basladi-mi-ne-zaman-baslayacak-3076291 (`ilanlar/2026-12/posta-d9da8db476773333.md`)
+- 2026-12-16 · - · kamu · 16 Aralık 2026 Sürekli Eğitim Merkezi (ERSEM) Kurs Duyurusu · https://www.erciyes.edu.tr/tr/duyuru-detay/34335/surekli-egitim-merkezi-ersem-kurs-duyurusu (`ilanlar/2026-12/uni-erciyes.edu.tr-f34043c5b8f01472.md`)
+- 2026-12-16 · - · kamu · 16 Aralık 2026 Sürekli Eğitim Merkezi (ERSEM) Kurs Duyurusu · https://erciyes.edu.tr/tr/duyuru-detay/34335/surekli-egitim-merkezi-ersem-kurs-duyurusu (`ilanlar/2026-12/uni-erciyes.edu.tr-553e5459cea86a1b.md`)
