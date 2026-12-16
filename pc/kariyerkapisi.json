@@ -1,5 +1,5 @@
 {
-    "zaman":  "2026-12-16T17:49:30",
+    "zaman":  "2026-12-16T22:00:07",
     "bilgisayar":  "LOGIX",
     "surum":  3,
     "token_bitis":  "2027-11-26T21:00:00",
@@ -7,7 +7,7 @@
                       "kariyerkapisi":  {
                                             "durum":  200,
                                             "hata":  "",
-                                            "ilan_sayisi":  42
+                                            "ilan_sayisi":  43
                                         }
                   },
     "kariyerkapisi_ilanlar":  [
@@ -127,6 +127,23 @@
                                       "onayAciklama":  null,
                                       "onayDate":  "2026-12-04T18:43:37.137",
                                       "logo_Path":  "353c2632-d684-40c8-8afb-3c1450072a03.png",
+                                      "basvuruLinki":  "",
+                                      "closestIlanStartDate":  "2026-12-17T10:00:00"
+                                  },
+                                  {
+                                      "guid":  "a3e4111c-40ee-4316-a6a6-21435e3ac024",
+                                      "kurumAdi":  "DİCLE KALKINMA AJANSI",
+                                      "birimAdi":  "GENEL SEKRETERLİK",
+                                      "ilanBaslik":  "DİCLE KALKINMA AJANSI - 4 UZMAN PERSONEL ALIM İLANI",
+                                      "ilanTipi":  1,
+                                      "ilanTuru":  "Sözleşmeli Personel İlanları",
+                                      "sonDurumu":  "Aktif",
+                                      "basTarih":  "2026-12-04T08:00:00",
+                                      "bitTarih":  "2026-12-18T23:59:00",
+                                      "onay":  1,
+                                      "onayAciklama":  "",
+                                      "onayDate":  "2026-12-16T17:50:38.397",
+                                      "logo_Path":  "717ea929-2e4d-43e5-b516-7c86351c183e.png",
                                       "basvuruLinki":  "",
                                       "closestIlanStartDate":  "2026-12-17T10:00:00"
                                   },
@@ -301,23 +318,6 @@
                                       "closestIlanStartDate":  "2026-12-17T10:00:00"
                                   },
                                   {
-                                      "guid":  "54ca1398-d1f3-4153-b224-432afdb2fbfc",
-                                      "kurumAdi":  "SİBER GÜVENLİK BAŞKANLIĞI",
-                                      "birimAdi":  "YÖNETİM HİZMETLERİ GENEL MÜDÜRLÜĞÜ",
-                                      "ilanBaslik":  "SİBER GÜVENLİK BAŞKANLIĞI - 2026 YILI SÖZLEŞMELİ PERSONEL ALIM İLANI",
-                                      "ilanTipi":  1,
-                                      "ilanTuru":  "Sözleşmeli Personel İlanları",
-                                      "sonDurumu":  "Aktif",
-                                      "basTarih":  "2026-12-14T00:00:00",
-                                      "bitTarih":  "2026-12-25T00:00:00",
-                                      "onay":  1,
-                                      "onayAciklama":  "tekrar bakalım.",
-                                      "onayDate":  "2026-12-11T15:14:45.983",
-                                      "logo_Path":  "d87648fc-4de2-4b88-9b81-e829d7b95d40.png",
-                                      "basvuruLinki":  "",
-                                      "closestIlanStartDate":  "2026-12-17T10:00:00"
-                                  },
-                                  {
                                       "guid":  "01f35120-635f-49f9-9d46-3dc18e983087",
                                       "kurumAdi":  "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ REKTÖRLÜĞÜ",
                                       "birimAdi":  "PERSONEL DAİRE BAŞKANLIĞI",
@@ -382,6 +382,23 @@
                                       "onayAciklama":  null,
                                       "onayDate":  "2026-11-19T16:07:52.127",
                                       "logo_Path":  "05de1d5f-4b20-459e-be84-0537c6bea45a.png",
+                                      "basvuruLinki":  "",
+                                      "closestIlanStartDate":  "2026-12-17T10:00:00"
+                                  },
+                                  {
+                                      "guid":  "54ca1398-d1f3-4153-b224-432afdb2fbfc",
+                                      "kurumAdi":  "SİBER GÜVENLİK BAŞKANLIĞI",
+                                      "birimAdi":  "YÖNETİM HİZMETLERİ GENEL MÜDÜRLÜĞÜ",
+                                      "ilanBaslik":  "SİBER GÜVENLİK BAŞKANLIĞI - 2026 YILI SÖZLEŞMELİ PERSONEL ALIM İLANI",
+                                      "ilanTipi":  1,
+                                      "ilanTuru":  "Sözleşmeli Personel İlanları",
+                                      "sonDurumu":  "Aktif",
+                                      "basTarih":  "2026-12-14T00:00:00",
+                                      "bitTarih":  "2026-12-25T23:59:00",
+                                      "onay":  1,
+                                      "onayAciklama":  "",
+                                      "onayDate":  "2026-12-16T17:59:41.54",
+                                      "logo_Path":  "d87648fc-4de2-4b88-9b81-e829d7b95d40.png",
                                       "basvuruLinki":  "",
                                       "closestIlanStartDate":  "2026-12-17T10:00:00"
                                   },
