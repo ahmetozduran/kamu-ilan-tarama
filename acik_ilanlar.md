@@ -4,7 +4,7 @@
 
 Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF dahil) yapılan kelime taramasıdır; başlığa bakılmaz. Her taramada üç ağdaki ilanların HEPSİ tek tek değerlendirilir. Alıntı yalnızca ipucudur (menü/kenar çubuğundan gelebilir); kararı ilan metninden ver. Aynı ilanın başka sitelerdeki kopyaları 'kopyalar' satırında; ilk satır resmî metni en iyi veren kopyadır.
 
-## AĞ 1 — Metninde 'Matematik' geçenler (199 ilan)
+## AĞ 1 — Metninde 'Matematik' geçenler (202 ilan)
 
 İşçi statüsündekiler dahil (belediye şirketi/İŞKUR öğretmen talepleri). '[şart bağlamında]' işaretliler (Matematik, lisans/mezun/kadro/şart sözcüklerinin yanında geçiyor) en üstte.
 
@@ -431,6 +431,12 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
 - tarih yok · İzmir · kamu · Uluslararası İzmir İktisat Kongresi I  Kongre Duyurusu (Güncel) · https://usak.edu.tr/Home/Duyuru/2/17101 (`ilanlar/2026-12/uni-usak.edu.tr-7c7c7c5fedbffa4a.md`)
   > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
+- tarih yok · - · kamu · 17 Aralık Perşembe 2027 Yılı Lojman Tahsis Talep Duyurusu 3 Saat Önce 01 · https://www.kafkas.edu.tr/kau/tr/duyuru2/2027-Yili-Lojman-Tahsis-Talep-Duyurusu-29399 (`ilanlar/2026-12/uni-kafkas.edu.tr-cd0f8c378f64ec8b.md`)
+  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
+- tarih yok · - · akademik · Akademik Teşvik Ödeneği Başvuru Duyurusu · https://www.kilis.edu.tr/tr/duyuru/akademik-tesvik-odenegi-basvuru-duyurusu-U2scP (`ilanlar/2026-12/uni-kilis.edu.tr-c7eace7ee927ce95.md`)
+  > zla bir defa puanlama yapılır.) * a1 alanları: eğitim bilimleri, fen bilimleri ve matematik, mühendislik, sağlık bilimleri, ziraat, orman ve su ürünleri **
+- tarih yok · - · akademik · Akademik Teşvik Ödeneği Başvuru Duyurusu · https://kilis.edu.tr/tr/duyuru/akademik-tesvik-odenegi-basvuru-duyurusu-U2scP (`ilanlar/2026-12/uni-kilis.edu.tr-4f896c8f1776f60f.md`)
+  > zla bir defa puanlama yapılır.) * a1 alanları: eğitim bilimleri, fen bilimleri ve matematik, mühendislik, sağlık bilimleri, ziraat, orman ve su ürünleri **
 
 ## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (97 ilan)
 
@@ -667,7 +673,7 @@ Tören sonunda öğretim üyelerinin eşliğinde beyaz önlüklerini giyen ve Do
 - tarih yok · - · kamu · KPSS 2026/2 Lisans Mezunu 2.180 Memur Alımı Kadroları ve Kontenjanlar · https://kariyerbankasi.net/kpss-2026-2-lisans-mezunu-2-180-memur-alimi-kadrolari-ve-kontenjanlar/ (`ilanlar/2026-12/kariyerbankasi-40895abae01fb231.md`)
   > tercih satırının tamamı üzerinden hesaplandı. kpss 2026/2 lisans mezunu 27 personel alımı 4001 nitelik koduyla yapılacak herhangi bir lisans programından mezun olmak anlamına gelen 400
 
-## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (89 ilan)
+## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (90 ilan)
 
 Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücretli öğretmenlik, SYDV).
 
@@ -805,6 +811,8 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
   > ayın : 17.12.2026 09:00 millî eğitim akademisinde hazırlık eğitimine alınacak öğretmen adayları tarafından 9-15 aralık 2026 tarihleri arasında yapılan başvurular sonuçlandı. so
 - tarih yok · - · kamu · Erişilebilirlik · https://www.meb.gov.tr/milli-egitim-akademisinde-hazirlik-egitimine-alinacak-adaylar-ilan-edildi/haber/42880/tr (`ilanlar/2026-12/meb-haber-bf2db2f00a703778.md`)
   > acak adaylar ilan edildi millî eğitim bakanlığınca, millî eğitim akademisinde uygulanacak öğretmenlik mesleğine hazırlık eğitimine alınacak asıl ve yedek adaylar duyuruldu. 17 aralık 2026
+- tarih yok · Erzincan · kamu · 01.12.2026 Valimiz Sayın Hamza Aydoğdu, Erzincan Sosyal Yardımlaşma ve Dayanışma Vakfımıza ait Aşevi'nde incelemelerde bulundu. · https://www.erzincan.gov.tr/valimiz-sayin-hamza-aydogdu-erzincan-sosyal-yardimlasma-ve-dayanisma-vakfimiza-ait-asevinde-incelemelerde-bulundu (`ilanlar/2026-12/yerel-valilik-erzincan.gov.tr-d94fbd1dbec290e6.md`)
+  > 01.12.2026 valimiz sayın hamza aydoğdu, erzincan sosyal yardımlaşma ve dayanışma vakfımıza ait aşevi'nde incelemelerde bulundu. modal content × t.c. içişleri bakanlığı web s
 - tarih yok · Tokat · isci · Engelli İşçi Kadrosunda Daimi İşçi Alımı 27 Kasım 2026 · https://www.niksar.bel.tr/duyurular/engelli-isci-kadrosunda-daimi-isci-alimi (`ilanlar/2026-11/yerel-belediye-niksar.bel.tr-aa3ecc663a450d28.md`)
   > ararası ilişkiler ve siyaset bilimi bölümünü tamamladı. niksar'da 3 yıl süreyle ingilizce öğretmenliği yaptı. öğretmenlik deneyimi sonrasında niksar'da çeşitli alanlarda ticari faaliyetler
 - tarih yok · Adana · isci · Adana İmamoğlu SYDV Geçici 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87128/ (`ilanlar/2026-12/memurlar-87128.md`)
@@ -1587,7 +1595,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1811)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1825)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -3452,3 +3460,17 @@ Ziyaretler, günün anısına çekilen hatıra fotoğraflarıyla tamamlandı. ·
 - 2026-12-17 · - · kamu · KPSS 2026/2 Tercih Kılavuzu Yayımlandı: 3.778 Kadro ve Tercih Robotu · https://kariyerbankasi.net/kpss-2026-2-tercih-kilavuzu-yayimlandi/ (`ilanlar/2026-12/kariyerbankasi-9425663a8cfc4955.md`)
 - 2026-12-17 · Bilecik · kamu · Bilecik Sulh Hukuk Mahkemesi Satış Memurluğu 2026/48 Düzeltme İlanı 17 Aralık 2026 · https://www.bilecik.bel.tr/sources/upload/duyurular/duyuru_3926_ilovepdf_merged.pdf (`ilanlar/2026-12/yerel-belediye-bilecik.bel.tr-57e83e948ffd147a.md`)
 - 2026-12-17 · Bartın · akademik · 17 ara 2026-2027 Akademik Yılı Bahar Yarıyılı II. Lisansüstü Uluslararası Öğrenci Alım İlanı · https://lisansustu.bartin.edu.tr/duyurular/20262027-akademik-yili-bahar-yariyili-ii.-lisansustu-uluslararasi-ogrenci-alim-ilani.html (`ilanlar/2026-12/uni-bartin.edu.tr-daf29579a3bd5ed6.md`)
+- 2026-12-17 · - · kamu · Örgün öğrenci · https://www.memurjet.com/forum/b/mwryd-orgun-ogrenci (`ilanlar/2026-12/memurjet-5bb8df30a3ae5992.md`)
+- 2026-12-17 · - · kamu · Merkezi atama · https://www.memurjet.com/forum/b/5qs6k-merkezi-atama (`ilanlar/2026-12/memurjet-ef055e6875d096cb.md`)
+- 2026-12-17 · - · kamu · merkezi atama · https://www.memurjet.com/forum/b/p2457-merkezi-atama (`ilanlar/2026-12/memurjet-666ca93e76970113.md`)
+- 2026-12-17 · - · kamu · Ege Üniversitesi 273 Personel Alımı Başladı · https://kariyerbankasi.net/ege-universitesi-273-personel-alimi-basladi/ (`ilanlar/2026-12/kariyerbankasi-3acdf4ceaf1079cc.md`)
+- 2026-12-17 · Erzincan · kamu · 01.12.2026 Valimiz Sayın Hamza Aydoğdu, Erzincan Sosyal Yardımlaşma ve Dayanışma Vakfımıza ait Aşevi'nde incelemelerde bulundu. · https://www.erzincan.gov.tr/valimiz-sayin-hamza-aydogdu-erzincan-sosyal-yardimlasma-ve-dayanisma-vakfimiza-ait-asevinde-incelemelerde-bulundu (`ilanlar/2026-12/yerel-valilik-erzincan.gov.tr-d94fbd1dbec290e6.md`)
+- 2026-12-17 · İstanbul · kamu · İstanbul Gelişim Üniversitesi (İGÜ) · https://www.gelisim.edu.tr/tr/gelisim-duyuru-ogretim-elemani-kadro-ilani-17-12-2026 (`ilanlar/2026-12/uni-gelisim.edu.tr-56559700aa093ad4.md`)
+- 2026-12-17 · İstanbul · kamu · İstanbul Gelişim Üniversitesi (İGÜ) · https://gelisim.edu.tr/tr/gelisim-duyuru-ogretim-elemani-kadro-ilani-17-12-2026 (`ilanlar/2026-12/uni-gelisim.edu.tr-d6455845e82e8e87.md`)
+- 2026-12-17 · - · akademik · Öğretim Elemanı Kadro İlanı 17.12.2026 · https://pdb.gelisim.edu.tr/tr/idari-duyuru-ogretim-elemani-kadro-ilani-17-12-2026 (`ilanlar/2026-12/uni-gelisim.edu.tr-4d6f31f190f1b2dd.md`)
+- 2026-12-17 · - · kamu · LİSANSÜSTÜ EĞİTİM ENSTİTÜSÜ · https://lee.iyte.edu.tr/duyuru/2026-20267-egitim-ogretim-yili-bahar-yariyili-icin-lisansustu-programlara-ogrenci-alimi-ilani/ (`ilanlar/2026-12/uni-iyte.edu.tr-ba691c11b4c3efad.md`)
+- 2026-12-17 · - · kamu · 17 Aralık Perşembe 2027 Yılı Lojman Tahsis Talep Duyurusu 3 Saat Önce 01 · https://www.kafkas.edu.tr/kau/tr/duyuru2/2027-Yili-Lojman-Tahsis-Talep-Duyurusu-29399 (`ilanlar/2026-12/uni-kafkas.edu.tr-cd0f8c378f64ec8b.md`)
+- 2026-12-17 · - · kamu · 17 Aralık Perşembe 2027 Yılı Lojman Tahsis Talep Duyurusu 3 Saat Önce 01 · https://kafkas.edu.tr/kau/tr/duyuru2/2027-Yili-Lojman-Tahsis-Talep-Duyurusu-29399 (`ilanlar/2026-12/uni-kafkas.edu.tr-cafaaf2aad674bd7.md`)
+- 2026-12-17 · - · akademik · Akademik Teşvik Ödeneği Başvuru Duyurusu · https://www.kilis.edu.tr/tr/duyuru/akademik-tesvik-odenegi-basvuru-duyurusu-U2scP (`ilanlar/2026-12/uni-kilis.edu.tr-c7eace7ee927ce95.md`)
+- 2026-12-17 · - · akademik · Akademik Teşvik Ödeneği Başvuru Duyurusu · https://kilis.edu.tr/tr/duyuru/akademik-tesvik-odenegi-basvuru-duyurusu-U2scP (`ilanlar/2026-12/uni-kilis.edu.tr-4f896c8f1776f60f.md`)
+- 2026-12-17 · Karaman · kamu · KMÜ’DE “YARININ HAFIZASI: EMANET VE AİDİYET” SERAMİK SERGİSİ AÇILDI · https://kmu.edu.tr/basin/haber/44138/kmu%E2%80%99de-%E2%80%9Cyarinin-hafizasi-emanet-ve-aidiyet%E2%80%9D-seramik-sergisi-acildi/tr (`ilanlar/2026-12/uni-kmu.edu.tr-23055fab30e844c0.md`)
