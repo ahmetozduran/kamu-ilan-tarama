@@ -1625,7 +1625,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1898)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1899)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -3577,3 +3577,4 @@ Ziyaretler, günün anısına çekilen hatıra fotoğraflarıyla tamamlandı. ·
 - 2026-12-18 · Samsun · kamu · Duyurular · https://bhi.nku.edu.tr/duyurular (`ilanlar/2026-12/uni-nku.edu.tr-pc-cf40604a016a1db8.md`)
 - 2026-12-18 · Aydın · akademik · Akademik Personel Şube Müdürlüğü Sayfa · https://personel.nku.edu.tr/AkademikPersonel%C5%9EubeM%C3%BCd%C3%BCrl%C3%BC%C4%9F%C3%BCSayfa/0/s/14794/4590 (`ilanlar/2026-12/uni-nku.edu.tr-pc-f2f4e665a3bb107e.md`)
 - 2026-12-18 · Mersin · kamu · Tarsus Üniversitesi’nin temelleri 1992 yılında Mersin Üniversitesi’ne bağlı olarak kurulan Tarsus Meslek Yüksekokulu ile atılmıştır. 2001 yılında Tarsus Teknik Eğitim Fakültesi, 2005 yılında Uygulamalı Teknoloji ve İşletmecilik Yüksekokulu kurulmasıyla eğitim faaliyetlerini genişletmiştir.Bugün itibari ile 4 fakülte, 1 enstitü, 1 yüksekokul ve 2 meslek yüksekokulu ile faaliyetlerini sürdürmektedir. · https://www.tarsus.edu.tr/Website/2977/1 (`ilanlar/2026-12/uni-tarsus.edu.tr-pc-e3b6365890348bf0.md`)
+- 2026-12-18 · - · kamu · TEİAŞ 174 Personel Alımı Yapacak · https://kariyerbankasi.net/teias-174-personel-alimi-yapacak/ (`ilanlar/2026-12/kariyerbankasi-9990207a8f51dd30.md`)
