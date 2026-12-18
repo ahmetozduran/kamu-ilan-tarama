@@ -879,7 +879,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-22 · Konya · isci · Konya Yunak Belediyesi 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87287/ (`ilanlar/2026-12/memurlar-87287.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 
-## Son başvurusu geçmemiş (720)
+## Son başvurusu geçmemiş (725)
 
 - 2026-12-18 · Ordu · kamu · Karatay Belediyesi 9 Memur Alacak · ocr:orta · https://ilan.memurlar.net/ilan/86821/ (`ilanlar/2026-11/memurlar-86821.md`)
 - 2026-12-18 · Afyonkarahisar · kamu · Zafer Kalkınma Ajansı 2 uzman personel alacak · ocr:iyi · https://ilan.memurlar.net/ilan/86872/ (`ilanlar/2026-11/memurlar-86872.md`)
@@ -1173,6 +1173,8 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-24 · - · kamu · EGE ÜNİVERSİTESİ 273 SÖZLEŞMELİ PERSONEL ALACAK ( 17 Aralık - 24 Aralık) · ocr:- · https://kamuilan.sbb.gov.tr/#2348CE0ACC17EA5D (`ilanlar/2026-12/kamuilan-sbb-pc-1e5b197267bef23f.md`)
 - 2026-12-24 · - · kamu · PAMUKKALE ÜNİVERSİTESİ 24 SÖZLEŞMELİ PERSONEL ALACAK ( 17 Aralık - 24 Aralık) · ocr:- · https://kamuilan.sbb.gov.tr/#9B4364540E068FB4 (`ilanlar/2026-12/kamuilan-sbb-pc-fad09f0d21f6b7cd.md`)
 - 2026-12-24 · Ankara · kamu · Ankara Yıldırım Beyazıt Üniversitesi 5 Sözleşmeli Personel Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/ankara-yildirim-beyazit-universitesi-5-sozlesmeli-personel-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-b1a45e12f4afd7fb.md`)
+- 2026-12-24 · Nevşehir · kamu · NEVŞEHİR HACI BEKTAŞ VELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (SÖZLEŞMELİ PERSONEL ALIMI ) · ocr:- · https://ais.osym.gov.tr/ (`ilanlar/2026-12/kariyerkapisi-pc-68b4a31f-65fc-48cc-bd15-eef8ff700446.md`)
+- 2026-12-24 · - · kamu · EGE ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (SÖZLEŞMELİ PERSONEL ALIMI ) · ocr:- · https://ais.osym.gov.tr  (`ilanlar/2026-12/kariyerkapisi-pc-f47c1f01-069e-42b9-b3f6-d656c9633777.md`)
 - 2026-12-25 · Antalya · kamu · Antalya Akseki Belediyesi 1 Memur Alacak · ocr:orta · https://ilan.memurlar.net/ilan/86914/ (`ilanlar/2026-11/memurlar-86914.md`) · GÜNCELLENDİ
 - 2026-12-25 · Bolu · kamu · Bolu Mudurnu Belediyesi 1 sözleşmeli personel alacak · ocr:iyi · https://ilan.memurlar.net/ilan/87022/ (`ilanlar/2026-11/memurlar-87022.md`)
 - 2026-12-25 · İstanbul · kamu · Türkiye Su Enstitüsü 1 Bilgisayar Mühendisi Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/turkiye-su-enstitusu-1-bilgisayar-muhendisi-alimi-2026 (`ilanlar/2026-11/memuralimilanlari-caeb78ab1c8202c3.md`)
@@ -1247,6 +1249,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-27 · - · kamu · DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ 8 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALACAK 17 Aralık - 27 Aralık · ocr:- · https://kamuilan.sbb.gov.tr/#53A3DBD4BC295556 (`ilanlar/2026-12/kamuilan-sbb-pc-d676a9d90c2525b6.md`)
 - 2026-12-27 · - · kamu · DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ 8 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALACAK ( 17 Aralık - 27 Aralık) · ocr:- · https://kamuilan.sbb.gov.tr/#1AB587A363CFCB73 (`ilanlar/2026-12/kamuilan-sbb-pc-f35bb08e22c98143.md`)
 - 2026-12-27 · - · kamu · Tarım ve Orman Bakanlığı 2 Sözleşmeli Gemi Adamı Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/tarim-ve-orman-bakanligi-2-sozlesmeli-gemi-adami-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-8cc6e45b309ed21b.md`)
+- 2026-12-27 · - · kamu · TARIM VE ORMAN BAKANLIĞI - TARIM VE ORMAN BAKANLIĞI - 4/B SÖZLEŞMELİ GEMİ ADAMI ALIM İLANI · ocr:- · https://kariyerkapisi.gov.tr/isealim (`ilanlar/2026-12/kariyerkapisi-pc-94601122-d801-4b92-903d-5af34ac94338.md`)
 - 2026-12-28 · İstanbul · kamu · İSKİ 5 Memur(Müfettiş Yardımıcısı) Alacak: Başvuru Şartları ve Sınav Tarihleri Açıklandı · ocr:- · https://kariyerbankasi.net/iski-5-memur-mufettis-yardimicisi-alacak-basvuru-sartlari-ve-sinav-tarihleri-aciklandi/ (`ilanlar/2026-11/kariyerbankasi-e79f6aca13b5a72b.md`)
 - 2026-12-28 · Ordu · kamu · İSKİ 5 Müfettiş Yardımcısı Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/iski-5-mufettis-yardimcisi-alimi-2026 (`ilanlar/2026-11/memuralimilanlari-cc3654ce3d5acb81.md`)
 - 2026-12-28 · İstanbul · kamu · İSTANBUL SU VE KANALİZASYON İDARESİ GENEL MÜDÜRLÜĞÜ 5 MÜFETTİŞ YARDIMCISI ALACAK ( 21 Aralık - 28 Aralık) · ocr:- · https://kamuilan.sbb.gov.tr/#6E0F5CBDD173EDA0 (`ilanlar/2026-12/kamuilan-sbb-pc-caedc555c6bbf6da.md`)
@@ -1551,6 +1554,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-01-14 · - · kamu · KUZEY ANADOLU KALKINMA AJANSI 4 ALACAK ( 24 Aralık - 14 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#D755239958A05971 (`ilanlar/2026-12/kamuilan-sbb-pc-1d792aa35e67a0f1.md`)
 - 2027-01-14 · - · kamu · KUZEY ANADOLU KALKINMA AJANSI - KUZEY ANADOLU KALKINMA AJANSI - 4 UZMAN PERSONEL ALIMI · ocr:- · https://kariyerkapisi.gov.tr/isealim (`ilanlar/2026-12/kariyerkapisi-pc-4090b0da-b407-421a-945e-53d9400f3571.md`)
 - 2027-01-15 · - · kamu · Hazine ve Maliye Bakanlığı 6 Müfettiş Yardımcısı Alımı 2027 · ocr:- · https://memuralimilanlari.com/ilan/hazine-ve-maliye-bakanligi-6-mufettis-yardimcisi-alimi-2027 (`ilanlar/2026-12/memuralimilanlari-d37d500bb73bb131.md`)
+- 2027-01-15 · - · kamu · HAZİNE VE MALİYE BAKANLIĞI - HAZİNE VE MALİYE MÜFETTİŞ YARDIMCILIĞI GİRİŞ SINAVI İLANI (2027) · ocr:- · https://kariyerkapisi.gov.tr/isealim (`ilanlar/2026-12/kariyerkapisi-pc-c2246833-293c-4aac-afe2-f450cb5d58ec.md`)
 - 2027-01-20 · Ankara · kamu · Gelir İdaresi 40 Devlet Gelir Uzman Yardımcısı Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/gelir-idaresi-40-devlet-gelir-uzman-yardimcisi-alimi (`ilanlar/2026-11/memurjet-e226da1a162df404.md`)
 - 2027-01-20 · - · kamu · GELİR İDARESİ BAŞKANLIĞI 40 DEVLET GELİR UZMAN YARDIMCISI ALACAK 13 Ocak - 20 Ocak · ocr:- · https://kamuilan.sbb.gov.tr/#B4CD48B6A77C7FE8 (`ilanlar/2026-12/kamuilan-sbb-pc-8e00e67141053805.md`)
 - 2027-01-20 · - · kamu · MUCUR BELEDİYE BAŞKANLIĞI 1 MEMUR ALACAK ( 18 Ocak - 20 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#3DE9D7C62A6DAB2D (`ilanlar/2026-12/kamuilan-sbb-pc-f2ae865e46d92eb5.md`)
@@ -1564,6 +1568,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-01-20 · - · kamu · İPEKYOLU KALKINMA AJANSI 2 SÖZLEŞMELİ PERSONEL ALACAK 6 Ocak - 20 Ocak · ocr:- · https://kamuilan.sbb.gov.tr/#BE55F48DD222809A (`ilanlar/2026-12/kamuilan-sbb-pc-f074bd4f1b34972a.md`)
 - 2027-01-20 · - · kamu · İPEKYOLU KALKINMA AJANSI 2 SÖZLEŞMELİ PERSONEL ALACAK ( 6 Ocak - 20 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#DE0E8E2F73048554 (`ilanlar/2026-12/kamuilan-sbb-pc-97025680066b2bf6.md`)
 - 2027-01-20 · Adıyaman · kamu · İpekyolu Kalkınma Ajansı 3 Personel Alımı 2027 · ocr:- · https://memuralimilanlari.com/ilan/ipekyolu-kalkinma-ajansi-3-personel-alimi-2027 (`ilanlar/2026-12/memuralimilanlari-968266f6ebecbd98.md`)
+- 2027-01-20 · - · kamu · İPEKYOLU KALKINMA AJANSI (İKA) - İPEKYOLU KALKINMA AJANSI-PERSONEL ALIM İLANI · ocr:- · https://kariyerkapisi.gov.tr/isealim (`ilanlar/2026-12/kariyerkapisi-pc-6feffd44-bc2b-44ce-99d3-a71e39292cb4.md`)
 - 2027-01-22 · - · kamu · Erasmus+ KA171 (ICM) Programla İlişkili Olmayan Üçüncü Ülkeler ile Doktora Öğrenim Hareketliliği 2026 Projesi İlanı · ocr:dusuk · https://gsu.edu.tr/tr/guncel/duyuru/erasmus-ka171-icm-programla-iliskili-olmayan-ucuncu-ulkeler-ile-doktora-ogrenim-hareketliligi-2026/75786970 (`ilanlar/2026-11/uni-gsu.edu.tr-b0071bacf6434b3d.md`)
 - 2027-01-22 · Ordu · kamu · Emirdağ Belediyesi 2 Sözleşmeli Personel Alacak · ocr:orta · https://ilan.memurlar.net/ilan/87268/ (`ilanlar/2026-12/memurlar-87268.md`)
 - 2027-01-22 · Afyonkarahisar · kamu · Emirdağ Belediyesi 2 Mühendis Sözleşmeli Personel Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/emirdag-belediyesi-2-muhendis-sozlesmeli-personel-alimi (`ilanlar/2026-12/memurjet-84ecf5837f76f375.md`)
@@ -1602,7 +1607,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1879)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1883)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -3535,3 +3540,7 @@ Ziyaretler, günün anısına çekilen hatıra fotoğraflarıyla tamamlandı. ·
 - 2026-12-18 · Antalya · akademik · Öğretim Görevlisi Mehmet Şelli, 10. Akdeniz Bilişim Zirvesi’nde Konuşmacı Olarak Yer Aldı 18.12.2026 · https://www.topkapi.edu.tr/tr-TR/news-detail/ogretim-gorevlisi-mehmet-selli-10-akdeniz-bilisim-zirvesinde-konusmaci-olarak-yer-aldi/13021/635483 (`ilanlar/2026-12/uni-topkapi.edu.tr-cfd0aa5a450292cc.md`)
 - 2026-12-18 · Antalya · akademik · Öğretim Görevlisi Mehmet Şelli, 10. Akdeniz Bilişim Zirvesi’nde Konuşmacı Olarak Yer Aldı 18.12.2026 · https://www.topkapi.edu.tr:443/tr-TR/news-detail/ogretim-gorevlisi-mehmet-selli-10-akdeniz-bilisim-zirvesinde-konusmaci-olarak-yer-aldi/13021/635483 (`ilanlar/2026-12/uni-topkapi.edu.tr-8e9321ff8ee84c94.md`)
 - 2026-12-18 · - · kamu · PERSONEL ALIM DUYURUSU · https://www.trakya.edu.tr/haber/personel-alim-duyurusu (`ilanlar/2026-12/uni-trakya.edu.tr-4839e184f2ce3e46.md`)
+- 2026-12-18 · Hatay · kamu · 18.12.2026 Valimiz Ali Hamza Pehlivan, AFAD’ın 17. Kuruluş Yıl Dönümü Münasebetiyle AFAD Personeli ve Gönüllüleriyle Bir Araya Geldi · https://www.hatay.gov.tr/valimiz-ali-hamza-pehlivan-afadin-17-kurulus-yil-donumu-munasebetiyle-afad-personeli-ve-gonulluleriyle-bir-araya-geldi (`ilanlar/2026-12/yerel-valilik-hatay.gov.tr-1461ac567bb37b61.md`)
+- 2026-12-18 · Iğdır · kamu · 18.12.2026 Valimiz İsmail Özkan, 68 Personelin Yemin Törenine Katıldı · https://www.igdir.gov.tr/valimiz-ismail-ozkan-68-personelin-yemin-torenine-katildi (`ilanlar/2026-12/yerel-valilik-igdir.gov.tr-dac2b299f5603149.md`)
+- 2026-12-18 · Adıyaman · kamu · ADIYAMAN ÜNİVERSİTESİ Bilimle Yüksel, Geleceğe Yön Ver! · https://adiyaman.edu.tr/tr/duyurular/2026/12/18/personel-alim-duyurusu (`ilanlar/2026-12/uni-adiyaman.edu.tr-ba5063e9ed1a8025.md`)
+- 2026-12-18 · Adıyaman · kamu · ADIYAMAN ÜNİVERSİTESİ Bilimle Yüksel, Geleceğe Yön Ver! · https://adiyaman.edu.tr/tr/duyurular/2026/12/18/lisansustu-ogrenci-alimi (`ilanlar/2026-12/uni-adiyaman.edu.tr-eb29a9ce4c92bde0.md`)
