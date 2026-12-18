@@ -4,7 +4,7 @@
 
 Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF dahil) yapılan kelime taramasıdır; başlığa bakılmaz. Her taramada üç ağdaki ilanların HEPSİ tek tek değerlendirilir. Alıntı yalnızca ipucudur (menü/kenar çubuğundan gelebilir); kararı ilan metninden ver. Aynı ilanın başka sitelerdeki kopyaları 'kopyalar' satırında; ilk satır resmî metni en iyi veren kopyadır.
 
-## AĞ 1 — Metninde 'Matematik' geçenler (201 ilan)
+## AĞ 1 — Metninde 'Matematik' geçenler (203 ilan)
 
 İşçi statüsündekiler dahil (belediye şirketi/İŞKUR öğretmen talepleri). '[şart bağlamında]' işaretliler (Matematik, lisans/mezun/kadro/şart sözcüklerinin yanında geçiyor) en üstte.
 
@@ -434,8 +434,12 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > ım (haliliye) \ öğretim elemanı - araştırmacı performansının değerlendirilmesi ilköğretim matematik öğretmenliği \ öğretim elemanı-araştırmacı performansının değerlendirilmesi imalat yürütm
 - tarih yok · Aydın · akademik · Harran Üniversitesi - Öğretim Elemanı/Araştırmacı Performansının Değerlendirilmesi · https://harran.edu.tr/ar-ge/arastirma-performansi/ogretim-elemani-arastirmaci-performansinin-degerlendirilmesi (`ilanlar/2026-12/uni-harran.edu.tr-pc-3be18df749e78041.md`)
   > ım (haliliye) \ öğretim elemanı - araştırmacı performansının değerlendirilmesi ilköğretim matematik öğretmenliği \ öğretim elemanı-araştırmacı performansının değerlendirilmesi imalat yürütm
+- tarih yok · Uşak · kamu · Deprem Enkazlarındaki PVC Atıklarının Çevresel ve Sağlık Riskleri Ele Alındı 18 Aralık 2026, Cuma Uşak Üniversitesi Enerji, Çevre ve Sürdürülebilirlik Uygulama ve Araştırma Merkezi tarafından “Deprem Sonrası Yapı Enkazlarında Bulunan PVC Esaslı Atıklardan Kurşun ve Ftalat Türevlerinin Çevreye Salımı ve Olası Çevresel ve Sağlık Risklerinin Değerlendirilmesi” başlıklı konferans düzenlendi. · https://www.usak.edu.tr/Home/Haber/3548/deprem-enkazlarindaki-pvc-atiklarinin-cevresel-ve-saglik-riskleri-ele-alindi (`ilanlar/2026-12/uni-usak.edu.tr-f0e3e31445167cc2.md`)
+  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
+- tarih yok · Uşak · kamu · Deprem Enkazlarındaki PVC Atıklarının Çevresel ve Sağlık Riskleri Ele Alındı 18 Aralık 2026, Cuma Uşak Üniversitesi Enerji, Çevre ve Sürdürülebilirlik Uygulama ve Araştırma Merkezi tarafından “Deprem Sonrası Yapı Enkazlarında Bulunan PVC Esaslı Atıklardan Kurşun ve Ftalat Türevlerinin Çevreye Salımı ve Olası Çevresel ve Sağlık Risklerinin Değerlendirilmesi” başlıklı konferans düzenlendi. · https://usak.edu.tr/Home/Haber/3548/deprem-enkazlarindaki-pvc-atiklarinin-cevresel-ve-saglik-riskleri-ele-alindi (`ilanlar/2026-12/uni-usak.edu.tr-3ef5761ecfe5c1ec.md`)
+  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
 
-## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (100 ilan)
+## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (101 ilan)
 
 'herhangi bir lisans', 'bölüm ayrımı yapılmaksızın', '4 yıllık lisans', 4001 vb.
 
@@ -506,6 +510,8 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
 - 2027-01-14 · Çankırı · kamu · Kuzey Anadolu Kalkınma Ajansı 4 Personel Alacak · https://ilan.memurlar.net/ilan/87159/ (`ilanlar/2026-12/memurlar-87159.md`)
   > lmiş olmak. 1.2 uzman personel için aranan özel şartlar a) başvuruda bulunacak adayların, en az dört yıllık lisans eğitimi veren yükseköğretim kuramlarının veya bunlara denkliği yükseköğretim kurulunca (y
   kopyalar: memuralimilanlari `ilanlar/2026-12/memuralimilanlari-e7c342e8062ebe0e.md`
+- 2027-01-15 · - · kamu · Hazine ve Maliye Bakanlığı 6 Müfettiş Yardımcısı Alımı 2027 · https://memuralimilanlari.com/ilan/hazine-ve-maliye-bakanligi-6-mufettis-yardimcisi-alimi-2027 (`ilanlar/2026-12/memuralimilanlari-d37d500bb73bb131.md`)
+  > k, süresi içinde ve ilanda belirtilen usullere uygun olarak başvurmuş olmak. özel şartlar en az 4 yıllık lisans eğitimi veren iktisat, siyasal bilgiler, işletme, iktisadi ve idarî bilimler fakültelerin
 - 2027-01-20 · Ankara · kamu · Gelir İdaresi 40 Devlet Gelir Uzman Yardımcısı Alımı · https://www.memurjet.com/is-ilanlari/gelir-idaresi-40-devlet-gelir-uzman-yardimcisi-alimi (`ilanlar/2026-11/memurjet-e226da1a162df404.md`)
   > ktisat, işletme, iktisadi ve idari bilimler fakülteleri veya denkliği yök'ce kabul edilen dört yıllık fakülteler lisans p17, p18, p22, p23, p47, p48 ≥ 70 ankara 40 kadro p17, p18, p22, p23, p47, p48
 - 2027-01-20 · Adıyaman · kamu · İpekyolu Kalkınma Ajansı 2 Personel Alacak · https://ilan.memurlar.net/ilan/87232/ (`ilanlar/2026-12/memurlar-87232.md`)
@@ -677,7 +683,7 @@ Tören sonunda öğretim üyelerinin eşliğinde beyaz önlüklerini giyen ve Do
 - tarih yok · Ordu · kamu · Haberler · https://www.isbilgileri.com/haber/kadikoy-belediyesi-zabita-memuru-alim-ilani-1979.html (`ilanlar/2026-12/isbilgileri-539fd9163eb38a58.md`)
   > kpss p94): mesleki ve teknik anadolu liseleri ya da teknik ve endüstri meslek liselerinin herhangi bir alanından mezun olmak ve en az (b) sınıfı sürücü belgesine sahip olmak. 8 erkek zabıta memuru
 
-## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (85 ilan)
+## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (86 ilan)
 
 Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücretli öğretmenlik, SYDV).
 
@@ -817,6 +823,8 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
   > acak adaylar ilan edildi millî eğitim bakanlığınca, millî eğitim akademisinde uygulanacak öğretmenlik mesleğine hazırlık eğitimine alınacak asıl ve yedek adaylar duyuruldu. 17 aralık 2026
 - tarih yok · Erzincan · kamu · 01.12.2026 Valimiz Sayın Hamza Aydoğdu, Erzincan Sosyal Yardımlaşma ve Dayanışma Vakfımıza ait Aşevi'nde incelemelerde bulundu. · https://www.erzincan.gov.tr/valimiz-sayin-hamza-aydogdu-erzincan-sosyal-yardimlasma-ve-dayanisma-vakfimiza-ait-asevinde-incelemelerde-bulundu (`ilanlar/2026-12/yerel-valilik-erzincan.gov.tr-d94fbd1dbec290e6.md`)
   > 01.12.2026 valimiz sayın hamza aydoğdu, erzincan sosyal yardımlaşma ve dayanışma vakfımıza ait aşevi'nde incelemelerde bulundu. modal content × t.c. içişleri bakanlığı web s
+- tarih yok · Sivas · kamu · Sivas İli SYDV Başkanlığından 2027 Yılı Mütevelli Heyeti Üyesi Seçimi Duyurusu · https://www.sivas.gov.tr/sivas-ili-sydv-baskanligindan-2027-yili-mutevelli-heyeti-uyesi-secimi-duyurusu (`ilanlar/2026-12/yerel-valilik-sivas.gov.tr-f9160ef03764b9ac.md`)
+  > sivas ili sydv başkanlığından 2027 yılı mütevelli heyeti üyesi seçimi duyurusu modal content × t.c. iç
 - tarih yok · Tokat · isci · Engelli İşçi Kadrosunda Daimi İşçi Alımı 27 Kasım 2026 · https://www.niksar.bel.tr/duyurular/engelli-isci-kadrosunda-daimi-isci-alimi (`ilanlar/2026-11/yerel-belediye-niksar.bel.tr-aa3ecc663a450d28.md`)
   > ararası ilişkiler ve siyaset bilimi bölümünü tamamladı. niksar'da 3 yıl süreyle ingilizce öğretmenliği yaptı. öğretmenlik deneyimi sonrasında niksar'da çeşitli alanlarda ticari faaliyetler
 - tarih yok · Adana · isci · Adana İmamoğlu SYDV Geçici 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87128/ (`ilanlar/2026-12/memurlar-87128.md`)
@@ -855,7 +863,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-22 · Konya · isci · Konya Yunak Belediyesi 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87287/ (`ilanlar/2026-12/memurlar-87287.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 
-## Son başvurusu geçmemiş (712)
+## Son başvurusu geçmemiş (717)
 
 - 2026-12-18 · Ordu · kamu · Karatay Belediyesi 9 Memur Alacak · ocr:orta · https://ilan.memurlar.net/ilan/86821/ (`ilanlar/2026-11/memurlar-86821.md`)
 - 2026-12-18 · Afyonkarahisar · kamu · Zafer Kalkınma Ajansı 2 uzman personel alacak · ocr:iyi · https://ilan.memurlar.net/ilan/86872/ (`ilanlar/2026-11/memurlar-86872.md`)
@@ -938,6 +946,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-18 · - · kamu · Mekatronik Mezunları İçin Kamu Alım İlanları 2026 · ocr:- · https://memuralimilanlari.com/bolum/mekatronik (`ilanlar/2026-12/memuralimilanlari-c0e904fb1dbf0f2d.md`)
 - 2026-12-18 · Ordu · kamu · Karatay Belediyesi 9 Zabıta Memuru Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/karatay-belediyesi-9-zabita-memuru-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-73afee7a8df86930.md`)
 - 2026-12-18 · Batman · kamu · Dicle Kalkınma Ajansı 4 Uzman Personel Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/dicle-kalkinma-ajansi-4-uzman-personel-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-9605a6276a6f5b0f.md`)
+- 2026-12-18 · - · kamu · İçişleri Bakanlığı 1.170 Personel Alımı Başvurularında Son Gün! · ocr:- · https://kariyerbankasi.net/icisleri-bakanligi-1-170-personel-alimi-basvurularinda-son-gun/ (`ilanlar/2026-12/kariyerbankasi-544c812da77a9204.md`)
 - 2026-12-20 · Adana · akademik · Adana Alparslan Türkeş Üni. 16 Öğretim Üyesi Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/adana-alparslan-turkes-uni-16-ogretim-uyesi-alimi (`ilanlar/2026-12/memurjet-d46201be6dd1fc86.md`)
 - 2026-12-20 · Adana · akademik · Adana Alparslan Türkeş BVTÜ 16 Öğretim Üyesi Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/adana-alparslan-turkes-bvtu-16-ogretim-uyesi-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-2f9009a2e5a56d80.md`)
 - 2026-12-20 · - · akademik · Üniversitemize Öğretim Elemanı ve Öğretim Üyesi Alınacaktır (06.11.2026 Tarihli) · ocr:dusuk · https://www.beykent.edu.tr/duyurular/detay/universitemize-ogretim-elemani-ve-ogretim-uyesi-alinacaktir-06112026-tarihli (`ilanlar/2026-12/uni-beykent.edu.tr-93152b0884df908f.md`)
@@ -1470,6 +1479,8 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-01-04 · Erzincan · akademik · Erzincan Binali Yıldırım Üniversitesi 18 Öğretim Üyesi Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/erzincan-binali-yildirim-universitesi-18-ogretim-uyesi-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-2709b4d1f168a711.md`)
 - 2027-01-04 · Gaziantep · akademik · Gaziantep Üniversitesi 40 Öğretim Üyesi Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/gaziantep-universitesi-40-ogretim-uyesi-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-e69c21b357734634.md`)
 - 2027-01-04 · - · akademik · Atılım Üniversitesi Öğretim Elemanı ve Öğretim Üyesi Alım İlanı · ocr:- · https://akademiktr.com/ilan/atilim-universitesi-ogretim-elemani-ve-ogretim-uyesi-alim-ilani-4 (`ilanlar/2026-12/akademiktr-9810c797132ae326.md`)
+- 2027-01-04 · - · akademik · Öğretim Görevlisi / Araştırma Görevlisi Alım İlanı (18.12.2026) · ocr:- · https://www.atilim.edu.tr/tr/home/announcement/14026/ogretim-gorevlisi-arastirma-gorevlisi-alim-ilani-18122026 (`ilanlar/2026-12/uni-atilim.edu.tr-c6cacf691d1f6e13.md`)
+- 2027-01-04 · - · akademik · Öğretim Üyesi Alım İlanı (18.12.2026) · ocr:- · https://www.atilim.edu.tr/tr/home/announcement/14025/ogretim-uyesi-alim-ilani-18122026 (`ilanlar/2026-12/uni-atilim.edu.tr-3fcbe05deb8acea6.md`)
 - 2027-01-05 · Antalya · kamu · Antalya Gündoğmuş Belediyesi 4 memur alacak · ocr:orta · https://ilan.memurlar.net/ilan/86900/ (`ilanlar/2026-11/memurlar-86900.md`) · GÜNCELLENDİ
 - 2027-01-05 · - · kamu · GÜNDOĞMUŞ BELEDİYE BAŞKANLIĞI 4 MEMUR ALACAK ( 21 Aralık - 5 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#9889E6BD8466E19F (`ilanlar/2026-12/kamuilan-sbb-pc-eeb4403ae930cc76.md`)
 - 2027-01-05 · Mardin · kamu · Mardin Artuklu Üniversitesi 2 Sözleşmeli Personel Alacak · ocr:orta · https://ilan.memurlar.net/ilan/87239/ (`ilanlar/2026-12/memurlar-87239.md`) · GÜNCELLENDİ
@@ -1521,6 +1532,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-01-14 · - · kamu · KUZEY ANADOLU KALKINMA AJANSI 4 ALACAK 24 Aralık - 14 Ocak · ocr:- · https://kamuilan.sbb.gov.tr/#3DFFD9A2902A39BE (`ilanlar/2026-12/kamuilan-sbb-pc-9cb3a2d1073b09d7.md`)
 - 2027-01-14 · - · kamu · KUZEY ANADOLU KALKINMA AJANSI 4 ALACAK ( 24 Aralık - 14 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#D755239958A05971 (`ilanlar/2026-12/kamuilan-sbb-pc-1d792aa35e67a0f1.md`)
 - 2027-01-14 · - · kamu · KUZEY ANADOLU KALKINMA AJANSI - KUZEY ANADOLU KALKINMA AJANSI - 4 UZMAN PERSONEL ALIMI · ocr:- · https://kariyerkapisi.gov.tr/isealim (`ilanlar/2026-12/kariyerkapisi-pc-4090b0da-b407-421a-945e-53d9400f3571.md`)
+- 2027-01-15 · - · kamu · Hazine ve Maliye Bakanlığı 6 Müfettiş Yardımcısı Alımı 2027 · ocr:- · https://memuralimilanlari.com/ilan/hazine-ve-maliye-bakanligi-6-mufettis-yardimcisi-alimi-2027 (`ilanlar/2026-12/memuralimilanlari-d37d500bb73bb131.md`)
 - 2027-01-20 · Ankara · kamu · Gelir İdaresi 40 Devlet Gelir Uzman Yardımcısı Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/gelir-idaresi-40-devlet-gelir-uzman-yardimcisi-alimi (`ilanlar/2026-11/memurjet-e226da1a162df404.md`)
 - 2027-01-20 · - · kamu · GELİR İDARESİ BAŞKANLIĞI 40 DEVLET GELİR UZMAN YARDIMCISI ALACAK 13 Ocak - 20 Ocak · ocr:- · https://kamuilan.sbb.gov.tr/#B4CD48B6A77C7FE8 (`ilanlar/2026-12/kamuilan-sbb-pc-8e00e67141053805.md`)
 - 2027-01-20 · - · kamu · MUCUR BELEDİYE BAŞKANLIĞI 1 MEMUR ALACAK ( 18 Ocak - 20 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#3DE9D7C62A6DAB2D (`ilanlar/2026-12/kamuilan-sbb-pc-f2ae865e46d92eb5.md`)
@@ -1559,6 +1571,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-03-12 · - · kamu · HAZİNE VE MALİYE BAKANLIĞI - VERGİ DENETİM KURULU BAŞKANLIĞI VERGİ MÜFETTİŞ YARDIMCILIĞI GİRİŞ SINAV DUYURUSU · ocr:- · https://kariyerkapisi.gov.tr/isealim (`ilanlar/2026-12/kariyerkapisi-pc-45d71c25-ba9a-4c3c-ba52-f008548990c9.md`)
 - 2027-03-12 · - · kamu · HAZİNE VE MALİYE BAKANLIĞI 100 VERGİ MÜFETTİŞ YARDIMCISI ALACAK 1 Mart - 12 Mart · ocr:- · https://kamuilan.sbb.gov.tr/#D9B2525089F323DE (`ilanlar/2026-12/kamuilan-sbb-pc-a75a8b72bfb2e945.md`)
 - 2027-03-12 · - · kamu · HAZİNE VE MALİYE BAKANLIĞI 100 VERGİ MÜFETTİŞ YARDIMCISI ALACAK ( 1 Mart - 12 Mart) · ocr:- · https://kamuilan.sbb.gov.tr/#ADBE676801C96682 (`ilanlar/2026-12/kamuilan-sbb-pc-93cfcde1ac46445c.md`)
+- 2027-03-17 · - · kamu · BDDK’dan Kredi Kartı ve İhtiyaç Kredisi Borçlarına 48 Ay Yapılandırma! Başvuru Şartları Belli Oldu · ocr:- · https://kariyerbankasi.net/bddk-dan-kredi-karti-ve-ihtiyac-kredisi-borclarina-48-ay-yapilandirma-basvuru-sartlari-belli-oldu/ (`ilanlar/2026-12/kariyerbankasi-087c54ca88d84186.md`)
 - 2027-03-19 · İstanbul · kamu · İstanbul Kadıköy Belediyesi 31 zabıta memuru alacak · ocr:orta · https://ilan.memurlar.net/ilan/87279/ (`ilanlar/2026-12/memurlar-87279.md`)
 - 2027-03-19 · İstanbul · kamu · Kadıköy Belediyesi 31 Zabıta Memuru Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/kadikoy-belediyesi-31-zabita-memuru-alimi (`ilanlar/2026-12/memurjet-a7a40036e53075ab.md`)
 - 2027-03-19 · İstanbul · kamu · KADIKÖY (İSTANBUL) BELEDİYE BAŞKANLIĞI 31 ZABITA MEMURU ALACAK ( 15 Mart - 19 Mart) · ocr:- · https://kamuilan.sbb.gov.tr/#4B8E2DBA2523CD0F (`ilanlar/2026-12/kamuilan-sbb-pc-b7eeb3007f3d4ddb.md`)
@@ -1570,7 +1583,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1844)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1850)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -3468,3 +3481,9 @@ Ziyaretler, günün anısına çekilen hatıra fotoğraflarıyla tamamlandı. ·
 - 2026-12-17 · Aydın · kamu · Harran Üniversitesi - 2026-1-TR01-KA131-HED-000416409’’ NOLU PROJEYE AİT ERASMUS PERSONEL HAREKETLİLİĞİ DUYURUSU · https://harran.edu.tr/Duyurular/2026-1-tr01-ka131-hed-000416409-nolu-projeye-ait-erasmus-personel-hareketliligi-duyurusu-4749 (`ilanlar/2026-12/uni-harran.edu.tr-pc-cf0a23f350e457eb.md`)
 - 2026-12-18 · Batman · kamu · Dicle Kalkınma Ajansı 4 Uzman Personel Alacak · https://kariyerbankasi.net/dicle-kalkinma-ajansi-4-uzman-personel-alacak-kpss-sarti-80-puan/ (`ilanlar/2026-12/kariyerbankasi-20142cbf1c4b75af.md`)
 - 2026-12-18 · Ordu · kamu · Haberler · https://www.isbilgileri.com/haber/kadikoy-belediyesi-zabita-memuru-alim-ilani-1979.html (`ilanlar/2026-12/isbilgileri-539fd9163eb38a58.md`)
+- 2026-12-18 · - · kamu · 2027–2028 Eğitim Öğretim Yılı Yıllık Tefrişat Alımı İhalesi · https://turkiyemaarif.org/news/20272028-egitim-ogretim-yili-yillik-tefrisat-alimi-ihalesi-20261218115539 (`ilanlar/2026-12/maarif-0347bdf687e5ccf0.md`)
+- 2026-12-18 · - · kamu · 2027 Asgari Ücret Ne Zaman Açıklanacak? Ne Kadar Olacak?Uzman Canlı Yayında Açıkladı · https://kariyerbankasi.net/2027-asgari-ucret-ne-zaman-aciklanacak-ne-kadar-olacak-uzman-canli-yayinda-acikladi/ (`ilanlar/2026-12/kariyerbankasi-2062a30a836c8536.md`)
+- 2026-12-18 · Sivas · kamu · Sivas İli SYDV Başkanlığından 2027 Yılı Mütevelli Heyeti Üyesi Seçimi Duyurusu · https://www.sivas.gov.tr/sivas-ili-sydv-baskanligindan-2027-yili-mutevelli-heyeti-uyesi-secimi-duyurusu (`ilanlar/2026-12/yerel-valilik-sivas.gov.tr-f9160ef03764b9ac.md`)
+- 2026-12-18 · Erzincan · akademik · 18.12.2026 Tarih ve 33464 Sayılı Resmi Gazetede Yayımlanan Öğretim Üyesi Alım İlanı · https://personel.ebyu.edu.tr/18-12-2026-tarih-ve-33464-sayili-resmi-gazetede-yayimlanan-ogretim-uyesi-alim-ilani/ (`ilanlar/2026-12/uni-ebyu.edu.tr-37f9b72460105ecd.md`)
+- 2026-12-18 · Uşak · kamu · Deprem Enkazlarındaki PVC Atıklarının Çevresel ve Sağlık Riskleri Ele Alındı 18 Aralık 2026, Cuma Uşak Üniversitesi Enerji, Çevre ve Sürdürülebilirlik Uygulama ve Araştırma Merkezi tarafından “Deprem Sonrası Yapı Enkazlarında Bulunan PVC Esaslı Atıklardan Kurşun ve Ftalat Türevlerinin Çevreye Salımı ve Olası Çevresel ve Sağlık Risklerinin Değerlendirilmesi” başlıklı konferans düzenlendi. · https://www.usak.edu.tr/Home/Haber/3548/deprem-enkazlarindaki-pvc-atiklarinin-cevresel-ve-saglik-riskleri-ele-alindi (`ilanlar/2026-12/uni-usak.edu.tr-f0e3e31445167cc2.md`)
+- 2026-12-18 · Uşak · kamu · Deprem Enkazlarındaki PVC Atıklarının Çevresel ve Sağlık Riskleri Ele Alındı 18 Aralık 2026, Cuma Uşak Üniversitesi Enerji, Çevre ve Sürdürülebilirlik Uygulama ve Araştırma Merkezi tarafından “Deprem Sonrası Yapı Enkazlarında Bulunan PVC Esaslı Atıklardan Kurşun ve Ftalat Türevlerinin Çevreye Salımı ve Olası Çevresel ve Sağlık Risklerinin Değerlendirilmesi” başlıklı konferans düzenlendi. · https://usak.edu.tr/Home/Haber/3548/deprem-enkazlarindaki-pvc-atiklarinin-cevresel-ve-saglik-riskleri-ele-alindi (`ilanlar/2026-12/uni-usak.edu.tr-3ef5761ecfe5c1ec.md`)
