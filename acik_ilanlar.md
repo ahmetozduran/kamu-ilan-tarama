@@ -4,7 +4,7 @@
 
 Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF dahil) yapılan kelime taramasıdır; başlığa bakılmaz. Her taramada üç ağdaki ilanların HEPSİ tek tek değerlendirilir. Alıntı yalnızca ipucudur (menü/kenar çubuğundan gelebilir); kararı ilan metninden ver. Aynı ilanın başka sitelerdeki kopyaları 'kopyalar' satırında; ilk satır resmî metni en iyi veren kopyadır.
 
-## AĞ 1 — Metninde 'Matematik' geçenler (203 ilan)
+## AĞ 1 — Metninde 'Matematik' geçenler (204 ilan)
 
 İşçi statüsündekiler dahil (belediye şirketi/İŞKUR öğretmen talepleri). '[şart bağlamında]' işaretliler (Matematik, lisans/mezun/kadro/şart sözcüklerinin yanında geçiyor) en üstte.
 
@@ -438,6 +438,8 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
 - tarih yok · Uşak · kamu · Deprem Enkazlarındaki PVC Atıklarının Çevresel ve Sağlık Riskleri Ele Alındı 18 Aralık 2026, Cuma Uşak Üniversitesi Enerji, Çevre ve Sürdürülebilirlik Uygulama ve Araştırma Merkezi tarafından “Deprem Sonrası Yapı Enkazlarında Bulunan PVC Esaslı Atıklardan Kurşun ve Ftalat Türevlerinin Çevreye Salımı ve Olası Çevresel ve Sağlık Risklerinin Değerlendirilmesi” başlıklı konferans düzenlendi. · https://usak.edu.tr/Home/Haber/3548/deprem-enkazlarindaki-pvc-atiklarinin-cevresel-ve-saglik-riskleri-ele-alindi (`ilanlar/2026-12/uni-usak.edu.tr-3ef5761ecfe5c1ec.md`)
   > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
+- tarih yok · - · akademik · 18.12.2026 Öğretim Üyesi Alım İlanı · https://btu.edu.tr/tr/duyuru/detay/55576/ogretim-uyesi-alim-i%CC%87lani (`ilanlar/2026-12/uni-btu.edu.tr-a95cd2b9b59b23e4.md`)
+  > makine mühendisliğikimya fakültesi fakültesi matematik makine mühendisliği makineişletme
 
 ## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (101 ilan)
 
@@ -1583,7 +1585,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1850)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1853)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -3487,3 +3489,6 @@ Ziyaretler, günün anısına çekilen hatıra fotoğraflarıyla tamamlandı. ·
 - 2026-12-18 · Erzincan · akademik · 18.12.2026 Tarih ve 33464 Sayılı Resmi Gazetede Yayımlanan Öğretim Üyesi Alım İlanı · https://personel.ebyu.edu.tr/18-12-2026-tarih-ve-33464-sayili-resmi-gazetede-yayimlanan-ogretim-uyesi-alim-ilani/ (`ilanlar/2026-12/uni-ebyu.edu.tr-37f9b72460105ecd.md`)
 - 2026-12-18 · Uşak · kamu · Deprem Enkazlarındaki PVC Atıklarının Çevresel ve Sağlık Riskleri Ele Alındı 18 Aralık 2026, Cuma Uşak Üniversitesi Enerji, Çevre ve Sürdürülebilirlik Uygulama ve Araştırma Merkezi tarafından “Deprem Sonrası Yapı Enkazlarında Bulunan PVC Esaslı Atıklardan Kurşun ve Ftalat Türevlerinin Çevreye Salımı ve Olası Çevresel ve Sağlık Risklerinin Değerlendirilmesi” başlıklı konferans düzenlendi. · https://www.usak.edu.tr/Home/Haber/3548/deprem-enkazlarindaki-pvc-atiklarinin-cevresel-ve-saglik-riskleri-ele-alindi (`ilanlar/2026-12/uni-usak.edu.tr-f0e3e31445167cc2.md`)
 - 2026-12-18 · Uşak · kamu · Deprem Enkazlarındaki PVC Atıklarının Çevresel ve Sağlık Riskleri Ele Alındı 18 Aralık 2026, Cuma Uşak Üniversitesi Enerji, Çevre ve Sürdürülebilirlik Uygulama ve Araştırma Merkezi tarafından “Deprem Sonrası Yapı Enkazlarında Bulunan PVC Esaslı Atıklardan Kurşun ve Ftalat Türevlerinin Çevreye Salımı ve Olası Çevresel ve Sağlık Risklerinin Değerlendirilmesi” başlıklı konferans düzenlendi. · https://usak.edu.tr/Home/Haber/3548/deprem-enkazlarindaki-pvc-atiklarinin-cevresel-ve-saglik-riskleri-ele-alindi (`ilanlar/2026-12/uni-usak.edu.tr-3ef5761ecfe5c1ec.md`)
+- 2026-12-18 · - · akademik · 18.12.2026 Öğretim Üyesi Alım İlanı · https://btu.edu.tr/tr/duyuru/detay/55576/ogretim-uyesi-alim-i%CC%87lani (`ilanlar/2026-12/uni-btu.edu.tr-a95cd2b9b59b23e4.md`)
+- 2026-12-18 · - · akademik · 18.12.2026 Öğretim Üyesi Alım İlanı · https://personel.btu.edu.tr/tr/duyuru/detay/55576/ogretim-uyesi-alim-i%CC%87lani (`ilanlar/2026-12/uni-btu.edu.tr-b2317a8b20479c95.md`)
+- 2026-12-18 · - · kamu · KPSS-2026/2 Sözleşmeli Personel Merkezi Yerleştirme Duyurusu Yeni · https://personeldb.ege.edu.tr/h-29523/kpss-2026_2_sozlesmeli_personel_merkezi_yerlestirme_.html (`ilanlar/2026-12/uni-ege.edu.tr-6b04e7010041cdb1.md`)
