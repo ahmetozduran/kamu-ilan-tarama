@@ -4,7 +4,7 @@
 
 Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF dahil) yapılan kelime taramasıdır; başlığa bakılmaz. Her taramada üç ağdaki ilanların HEPSİ tek tek değerlendirilir. Alıntı yalnızca ipucudur (menü/kenar çubuğundan gelebilir); kararı ilan metninden ver. Aynı ilanın başka sitelerdeki kopyaları 'kopyalar' satırında; ilk satır resmî metni en iyi veren kopyadır.
 
-## AĞ 1 — Metninde 'Matematik' geçenler (207 ilan)
+## AĞ 1 — Metninde 'Matematik' geçenler (208 ilan)
 
 İşçi statüsündekiler dahil (belediye şirketi/İŞKUR öğretmen talepleri). '[şart bağlamında]' işaretliler (Matematik, lisans/mezun/kadro/şart sözcüklerinin yanında geçiyor) en üstte.
 
@@ -446,6 +446,8 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > ğıdaki şekilde tanımlanmaktadır. a1 alanları: eğitim bilimleri, fen bilimleri ve matematik, mühendislik, sağlık bilimleri, ziraat, orman ve su ürünleri
 - tarih yok · - · kamu · Duyuru Detay · https://ktun.edu.tr/tr/Universite/DuyuruDetay/2026_yili_akademIk_teSvIk_OdeneGI_duyurusu_9273 (`ilanlar/2026-12/uni-ktun.edu.tr-09403e2ee139829a.md`)
   > ğıdaki şekilde tanımlanmaktadır. a1 alanları: eğitim bilimleri, fen bilimleri ve matematik, mühendislik, sağlık bilimleri, ziraat, orman ve su ürünleri
+- tarih yok · - · kamu · PERSONEL ALIM DUYURUSU · https://www.trakya.edu.tr/haber/personel-alim-duyurusu (`ilanlar/2026-12/uni-trakya.edu.tr-4839e184f2ce3e46.md`)
+  > 122 8 alanı 2 fen bilimleri ve matematik temel alanı 1952 4 108 7 3 meslek
 
 ## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (102 ilan)
 
@@ -693,7 +695,7 @@ Tören sonunda öğretim üyelerinin eşliğinde beyaz önlüklerini giyen ve Do
 - tarih yok · - · kamu · DHMİ KPSS 2026/2 İle 71 Memur Alımı Yapacak · https://kariyerbankasi.net/dhmi-kpss-2026-2-ile-71-memur-alimi-yapacak/ (`ilanlar/2026-12/kariyerbankasi-91c624a5c0b58213.md`)
   > 36 lisans mezunu personel alımı nitelik kodları kadro kontenjan nitelik kodları memur 15 4001, 7322 apron memuru 12 4493, 6506, 7300, 7302, 7321, 7322 mühendis 3 4629, 7322 mühendis 2
 
-## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (87 ilan)
+## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (88 ilan)
 
 Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücretli öğretmenlik, SYDV).
 
@@ -837,6 +839,8 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
   > sivas ili sydv başkanlığından 2027 yılı mütevelli heyeti üyesi seçimi duyurusu modal content × t.c. iç
 - tarih yok · - · kamu · T.C. MİLLİ EĞİTİM · https://akademi.meb.gov.tr/www/onemli-duyuru/icerik/298/tr (`ilanlar/2026-12/meb-akademi-402976099c1f8e03.md`)
   > .12.2026 16:33 yayın : 18.12.2026 16:27 millî eğitim akademisinde öğretmenlik mesleğine hazırlık eğitimi için belirlenen asıl ve yedek adaylardan kayıt hakkı kazana
+- tarih yok · Afyonkarahisar · kamu · Afyonkarahisar Sosyal Yardımlaşma ve Dayanışma Vakfının 2027 Yılı Mütevelli Heyeti Üye Seçimi İlanı · https://www.afyonkarahisar.gov.tr/afyonkarahisar-sosyal-yardimlasma-ve-dayanisma-vakfinin-2027-yili-mutevelli-heyeti-uye-secimi-ilani (`ilanlar/2026-12/yerel-valilik-afyonkarahisar.gov.tr-425838b39969a9ce.md`)
+  > afyonkarahisar sosyal yardımlaşma ve dayanışma vakfının 2027 yılı mütevelli heyeti üye seçimi ilanı modal content × t.c. içişleri bakanlığı
 - tarih yok · Tokat · isci · Engelli İşçi Kadrosunda Daimi İşçi Alımı 27 Kasım 2026 · https://www.niksar.bel.tr/duyurular/engelli-isci-kadrosunda-daimi-isci-alimi (`ilanlar/2026-11/yerel-belediye-niksar.bel.tr-aa3ecc663a450d28.md`)
   > ararası ilişkiler ve siyaset bilimi bölümünü tamamladı. niksar'da 3 yıl süreyle ingilizce öğretmenliği yaptı. öğretmenlik deneyimi sonrasında niksar'da çeşitli alanlarda ticari faaliyetler
 - tarih yok · Adana · isci · Adana İmamoğlu SYDV Geçici 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87128/ (`ilanlar/2026-12/memurlar-87128.md`)
@@ -1598,7 +1602,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1872)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1879)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -3524,3 +3528,10 @@ Ziyaretler, günün anısına çekilen hatıra fotoğraflarıyla tamamlandı. ·
 - 2026-12-18 · Konya · kamu · Duyuru Detay · https://ktun.edu.tr/tr/Universite/DuyuruDetay/2025_sOzleSme_dOnemI_personel_ders_verme_hareketl_9271 (`ilanlar/2026-12/uni-ktun.edu.tr-3d95f8bf3d697830.md`)
 - 2026-12-18 · Konya · kamu · Duyuru Detay · https://ktun.edu.tr/tr/Universite/DuyuruDetay/2025_sOzleSme_dOnemI_personel_eGItIm_alma_hareket_9270 (`ilanlar/2026-12/uni-ktun.edu.tr-267b6c5e72866e7c.md`)
 - 2026-12-18 · Konya · kamu · Duyuru Detay · https://ktun.edu.tr/tr/Universite/DuyuruDetay/2025_sOzleSme_dOnemI_kisa_dOnem_doktora_staj_hare_9269 (`ilanlar/2026-12/uni-ktun.edu.tr-4f0b3a22b4648bf1.md`)
+- 2026-12-18 · - · kamu · Kpss 2026 Ortaöğretim · https://www.memurjet.com/forum/b/gdw4s-kpss-2026-ortaogretim (`ilanlar/2026-12/memurjet-7de4b09d3bd002d7.md`)
+- 2026-12-18 · Hatay · kamu · Hatay Mustafa Kemal Üniversitesi 223 Personel Alımı Yapacak · https://kariyerbankasi.net/hatay-mustafa-kemal-universitesi-223-personel-alimi-yapacak/ (`ilanlar/2026-12/kariyerbankasi-c39e094ab58ab55b.md`)
+- 2026-12-18 · Afyonkarahisar · kamu · Afyonkarahisar Sosyal Yardımlaşma ve Dayanışma Vakfının 2027 Yılı Mütevelli Heyeti Üye Seçimi İlanı · https://www.afyonkarahisar.gov.tr/afyonkarahisar-sosyal-yardimlasma-ve-dayanisma-vakfinin-2027-yili-mutevelli-heyeti-uye-secimi-ilani (`ilanlar/2026-12/yerel-valilik-afyonkarahisar.gov.tr-425838b39969a9ce.md`)
+- 2026-12-18 · - · akademik · Üniversitemiz Öğretim Üyesi Doç. Dr. Hüsniye AKILLI, Sürdürülebilir Gelecek İçin Su ve Su Analizleri Projesinde. · https://nny.edu.tr/haber/universitemiz-ogretim-uyesi-doc-dr-husniye-akilli-surdurulebilir-gelecek-icin-su-ve-su-analizleri-projesinde/961 (`ilanlar/2026-12/uni-nny.edu.tr-1d0c2a577709c084.md`)
+- 2026-12-18 · Antalya · akademik · Öğretim Görevlisi Mehmet Şelli, 10. Akdeniz Bilişim Zirvesi’nde Konuşmacı Olarak Yer Aldı 18.12.2026 · https://www.topkapi.edu.tr/tr-TR/news-detail/ogretim-gorevlisi-mehmet-selli-10-akdeniz-bilisim-zirvesinde-konusmaci-olarak-yer-aldi/13021/635483 (`ilanlar/2026-12/uni-topkapi.edu.tr-cfd0aa5a450292cc.md`)
+- 2026-12-18 · Antalya · akademik · Öğretim Görevlisi Mehmet Şelli, 10. Akdeniz Bilişim Zirvesi’nde Konuşmacı Olarak Yer Aldı 18.12.2026 · https://www.topkapi.edu.tr:443/tr-TR/news-detail/ogretim-gorevlisi-mehmet-selli-10-akdeniz-bilisim-zirvesinde-konusmaci-olarak-yer-aldi/13021/635483 (`ilanlar/2026-12/uni-topkapi.edu.tr-8e9321ff8ee84c94.md`)
+- 2026-12-18 · - · kamu · PERSONEL ALIM DUYURUSU · https://www.trakya.edu.tr/haber/personel-alim-duyurusu (`ilanlar/2026-12/uni-trakya.edu.tr-4839e184f2ce3e46.md`)
