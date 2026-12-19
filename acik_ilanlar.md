@@ -1515,7 +1515,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1887)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1890)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -3456,3 +3456,6 @@ Ziyaretler, günün anısına çekilen hatıra fotoğraflarıyla tamamlandı. ·
 - 2026-12-18 · - · kamu · TEİAŞ 174 Personel Alımı Yapacak · https://kariyerbankasi.net/teias-174-personel-alimi-yapacak/ (`ilanlar/2026-12/kariyerbankasi-9990207a8f51dd30.md`)
 - 2026-12-19 · - · kamu · Main navigation · https://www.asbu.edu.tr/index.php/tr/node/3787 (`ilanlar/2026-12/uni-asbu.edu.tr-38cbbf8508cd7765.md`)
 - 2026-12-19 · Aydın · kamu · Aydın Adnan Menderes Üniversitesi 150 Personel Alımı Yapacak · https://kariyerbankasi.net/aydin-adnan-menderes-universitesi-150-personel-alimi-yapacak/ (`ilanlar/2026-12/kariyerbankasi-d4ff1b92a05327db.md`)
+- 2026-12-19 · - · kamu · Duyurular · https://www.yeditepe.edu.tr/tr/duyuru (`ilanlar/2026-12/uni-yeditepe.edu.tr-pc-4cea4d475df2b8ad.md`)
+- 2026-12-19 · - · kamu · Duyurular · https://yeditepe.edu.tr/tr/duyuru (`ilanlar/2026-12/uni-yeditepe.edu.tr-pc-1cfc0acf209d0741.md`)
+- 2026-12-19 · - · akademik · AFSÜ Lisansüstü Eğitim Enstitüsü 2026-2027 Akademik Bahar Yarıyılı Öğrenci Alım Kontenjan ve Şartları - AFSÜAFSÜ · https://afsu.edu.tr/afsu-lisansustu-egitim-enstitusu-2026-2027-akademik-bahar-yariyili-ogrenci-alim-kontenjan-ve-sartlari/ (`ilanlar/2026-12/uni-afsu.edu.tr-pc-e33bf19d4ee88f23.md`)
