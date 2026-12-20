@@ -1515,7 +1515,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1881)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1883)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -3450,3 +3450,5 @@ Ziyaretler, günün anısına çekilen hatıra fotoğraflarıyla tamamlandı. ·
 - 2026-12-19 · Ordu · kamu · 8. Dönem PAEM 75 Komiser Yardımcısı Alımı Yapacak · https://kariyerbankasi.net/8-donem-paem-75-komiser-yardimcisi-alimi-yapacak/ (`ilanlar/2026-12/kariyerbankasi-241b51ebf1947fab.md`)
 - 2026-12-20 · Erzurum · kamu · Atatürk Üniversitesi 110 Personel Alımı Başladı · https://kariyerbankasi.net/ataturk-universitesi-110-personel-alimi-basladi/ (`ilanlar/2026-12/kariyerbankasi-5f126bf38c8c7121.md`)
 - 2026-12-20 · Van · kamu · Van Muradiye’de Açık Öğretim Yazılı Sınavı Depremle Ertelendi · https://kariyerbankasi.net/van-muradiye-de-acik-ogretim-yazili-sinavi-depremle-ertelendi/ (`ilanlar/2026-12/kariyerbankasi-01eb6ca02c3cb374.md`)
+- 2026-12-20 · - · kamu · Kredi Kartı ve İhtiyaç Kredisi Borçlarına 48 Ay Yapılandırma: Kimler Yararlanabilecek? · https://kariyerbankasi.net/kredi-karti-ve-ihtiyac-kredisi-borclarina-48-ay-yapilandirma-kimler-yararlanabilecek/ (`ilanlar/2026-12/kariyerbankasi-da08af1241d17d5a.md`)
+- 2026-12-20 · - · kamu · TCDD 338 Memur Alımı Yapacak! Başvuru Şartları ve Kontenjanlar · https://kariyerbankasi.net/tcdd-338-memur-alimi-yapacak-basvuru-sartlari-ve-kontenjanlar/ (`ilanlar/2026-12/kariyerbankasi-49c39d97face93b9.md`)
