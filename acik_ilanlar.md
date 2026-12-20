@@ -435,7 +435,7 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
 - tarih yok · Bilecik · kamu · Kuzey Anadolu Kalkınma Ajansı Personel Alım Duyurusu · https://www.bilecik.edu.tr/main/Icerik/kuzey-anadolu-kalkinma-ajansi-personel-alim-duyurusu (`ilanlar/2026-12/uni-bilecik.edu.tr-8b7f003b3be6f6a5.md`)
   > ı* tek yazarlı makalelerde yazar tam puan alır. iki yazarlı makalelerde fen bilimleri ve matematik, başlıca yazar tam puanın 0.8'ini, ikinci yazar 0.5'ini alır. üç ve daha mühendislik bili
 
-## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (99 ilan)
+## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (101 ilan)
 
 'herhangi bir lisans', 'bölüm ayrımı yapılmaksızın', '4 yıllık lisans', 4001 vb.
 
@@ -486,6 +486,10 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
 - 2026-12-31 · - · kamu · Nükleer Düzenleme Kurumu 14 Personel Alacak · https://ilan.memurlar.net/ilan/87203/ (`ilanlar/2026-12/memurlar-87203.md`)
   > belirtilen taban puanlarını almış olmak, c) üniversitelerin yukarıdaki tabloda belirtilen en az dört yıllık lisans eğitimi veren fakültelerden ya da bunlara denkliği yükseköğretim kurulu tarafından kabul
   kopyalar: memuralimilanlari `ilanlar/2026-12/memuralimilanlari-1e79c11577425e19.md`; kariyerbankasi `ilanlar/2026-12/kariyerbankasi-d649475be51e4b9e.md`; memurjet `ilanlar/2026-12/memurjet-916f50473c6e1f19.md`
+- 2026-12-31 · Ankara · kamu · Devlet Arşivleri Bşk. 30 Sözleşmeli Personel Alımı · https://www.memurjet.com/is-ilanlari/devlet-arsivleri-bsk-30-sozlesmeli-personel-alimi (`ilanlar/2026-12/memurjet-9c0829dc6f60c11d.md`)
+  > istanbul 1 kadro p93 ≥ 60 ön lisans destek personeli (temizlik) ortaöğretim kurumlarının herhangi bir alanı cinsiyet: kadın/erkek ortaöğretim p94 ≥ 60 istanbul 4 kadro p94 ≥ 60 ortaöğretim destek
+- 2026-12-31 · Ordu · kamu · Devlet Arşivleri Başkanlığı 30 Sözleşmeli Personel Alımı 2026 · https://memuralimilanlari.com/ilan/devlet-arsivleri-baskanligi-30-sozlesmeli-personel-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-7a23dd1b045e62b6.md`)
+  > giriş sınavına çağrılır.) 12-destek personeli (temizlik): a) ortaöğretim kurumlarının herhangi bir alanından mezun olmak. b) ölçme, seçme ve yerleştirme merkezi (ösym) tarafından 2026 yılın
 - 2027-01-08 · Ankara · kamu · TCDD 3 Müfettiş Yardımcısı Alımı 2026 · https://memuralimilanlari.com/ilan/tcdd-3-mufettis-yardimcisi-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-2cb73304ad7bfd7f.md`)
   > ı 3 müfettiş yardımcısı kadro türü kariyer memurluk (müfettiş yardımcılığı) öğrenim şartı en az 4 yıllık lisans (hukuk, siyasal, iktisat, işletme, iibf) kpss şartı 2025 veya 2026 kpssp48 puan türünden
   kopyalar: memuralimilanlari-pc `ilanlar/2026-12/memuralimilanlari-pc-2cb73304ad7bfd7f.md`
@@ -672,7 +676,7 @@ Tören sonunda öğretim üyelerinin eşliğinde beyaz önlüklerini giyen ve Do
 - tarih yok · Ordu · kamu · KOMİSER YARDIMCISI ALIMI | EGM 75 KOMİSER YARDIMCISI ALIMI BAŞVURULARI NE ZAMAN? 2026-2027 PAEM POLİS ALIMI ŞARTLARI NELER? PAEM POLİS ALIMI BAŞVURUSU NASIL YAPILIR? EGM 75 KOMİSER YARDIMCISI ALIMI KPSS VE YAŞ ŞARTI NE? · https://www.posta.com.tr/galeri/komiser-yardimcisi-alimi-egm-75-komiser-yardimcisi-alimi-basvurulari-ne-zaman-2026-2027-paem-polis-alimi-sartlari-neler-paem-polis-3077938 (`ilanlar/2026-12/posta-d7f898dd2a6b0519.md`)
   > k yürürlüğe giren yönetmelik hükümleri doğrultusunda yapılacak alımda, örgün eğitim veren en az 4 yıllık fakülte mezunu adaylar yarışacak. eğitim sonunda başarılı olan adaylar emniyet teşkilatı bünyesin
 
-## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (86 ilan)
+## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (87 ilan)
 
 Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücretli öğretmenlik, SYDV).
 
@@ -680,6 +684,8 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
   > altın-gümüş işlemeciliğinde en az 5 yıl tecrübe; ilgili alanda yükseköğretim kurumlarında eğitmenlik 1 kadro — destek personeli (tespihçi) tespihçilik ustalık yeterlilik belgesi; tespih i
 - 2026-12-31 · Ankara · kamu · Milli Savunma Bakanlığı Personel Alımı 2026 : İş İlanları ve Memur Alımı · https://www.memurjet.com/kurumlar/milli-savunma-bakanligi (`ilanlar/2026-11/memurjet-b5cd30f6ec646d37.md`)
   > daki sayı ilan adedi) ve son 12 ayda en çok kadro açılanlar. özel nitelikli beden eğitimi öğretmeni (muvazzaf subay) ilanları 2 → deniz sınıfı (güverte) muvazzaf subay adayı ilanları 1 → d
+- 2026-12-31 · Ankara · kamu · Devlet Arşivleri Bşk. 30 Sözleşmeli Personel Alımı · https://www.memurjet.com/is-ilanlari/devlet-arsivleri-bsk-30-sozlesmeli-personel-alimi (`ilanlar/2026-12/memurjet-9c0829dc6f60c11d.md`)
+  > lisans ortaöğretim 14 pozisyon · 30 kadro ünvan il kadro kpss öğrenim arşiv uzmanı tarih öğretmenliği veya fars dili ve edebiyatı lisans bölümü cinsiyet: kadın/erkek lisans p3 ≥ 70 istanb
 - 2027-01-20 · Niğde · kamu · Bozköy Belediyesi 1 Zabıta Memuru Alımı · https://www.memurjet.com/is-ilanlari/bozkoy-belediyesi-1-zabita-memuru-alimi (`ilanlar/2026-12/memurjet-b8bf4e55f596dea3.md`)
   > adro ünvan il kadro kpss öğrenim zabıta memuru antrenörlük eğitimi, beden eğitimi ve spor öğretmenliği, spor yöneticiliği, egzersiz ve spor bilimleri, rekreasyon, engellilerde beden eğitim
 - tarih yok · Ordu · kamu · SAĞLIK BAKANLIĞI PERSONEL ALIMI SON DURUM NE? Sağlık Bakanlığı 26 bin 673 sözleşmeli personel alımı başvuruları ne zaman başlayacak, tarihler açıklandı mı? Kontenjan ve kadro dağılımı · https://www.milliyet.com.tr/galeri/saglik-bakanligi-personel-alimi-son-durum-ne-saglik-bakanligi-26-bin-673-sozlesmeli-personel-alimi-basvurulari-ne-zaman-7675621 (`ilanlar/2026-11/milliyet-5c9c6fa3cefc5f02.md`)
@@ -851,7 +857,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-23 · Tunceli · isci · Tunceli Gemişgezek Belediyesi 2 İşçi Alacak · https://ilan.memurlar.net/ilan/87299/ (`ilanlar/2026-12/memurlar-87299.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 
-## Son başvurusu geçmemiş (663)
+## Son başvurusu geçmemiş (666)
 
 - 2026-12-20 · Adana · akademik · Adana Alparslan Türkeş Üni. 16 Öğretim Üyesi Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/adana-alparslan-turkes-uni-16-ogretim-uyesi-alimi (`ilanlar/2026-12/memurjet-d46201be6dd1fc86.md`)
 - 2026-12-20 · Adana · akademik · Adana Alparslan Türkeş BVTÜ 16 Öğretim Üyesi Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/adana-alparslan-turkes-bvtu-16-ogretim-uyesi-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-2f9009a2e5a56d80.md`)
@@ -1383,6 +1389,8 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-31 · Samsun · akademik · 2026/11 Öğretim Elemanı Alım İlanı (17 Aralık 2026 tarihli ve 33463 sayılı Resmî Gazete) · ocr:- · https://samsun.edu.tr/202611-ogretim-elemani-alim-ilani-17-aralik-2026-tarihli-ve-33463-sayili-resmi-gazete/ (`ilanlar/2026-12/uni-samsun.edu.tr-pc-ab8bf0ff60f56530.md`)
 - 2026-12-31 · Samsun · akademik · 2026/11 Öğretim Elemanı Alım İlanı (17 Aralık 2026 tarihli ve 33463 sayılı Resmî Gazete) · ocr:- · https://pdb.samsun.edu.tr/202611-ogretim-elemani-alim-ilani-17-aralik-2026-tarihli-ve-33463-sayili-resmi-gazete/ (`ilanlar/2026-12/uni-samsun.edu.tr-pc-a8393b72a96fcbee.md`)
 - 2026-12-31 · Samsun · akademik · Samsun Üniversitesi 10 Öğretim Elemanı Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/samsun-universitesi-10-ogretim-elemani-alimi (`ilanlar/2026-12/memurjet-29e202342e722bf2.md`)
+- 2026-12-31 · Ankara · kamu · Devlet Arşivleri Bşk. 30 Sözleşmeli Personel Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/devlet-arsivleri-bsk-30-sozlesmeli-personel-alimi (`ilanlar/2026-12/memurjet-9c0829dc6f60c11d.md`)
+- 2026-12-31 · Ordu · kamu · Devlet Arşivleri Başkanlığı 30 Sözleşmeli Personel Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/devlet-arsivleri-baskanligi-30-sozlesmeli-personel-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-7a23dd1b045e62b6.md`)
 - 2027-01-01 · - · kamu · KGM 14 Personel Alımı Yapacak · ocr:- · https://kariyerbankasi.net/kgm-14-personel-alimi-yapacak/ (`ilanlar/2026-12/kariyerbankasi-779d29f4e0c35277.md`) · GÜNCELLENDİ
 - 2027-01-01 · - · kamu · KGM Mülakatsız 14 Sözleşmeli Personel Alımı Başvuruları Sürüyor · ocr:- · https://kariyerbankasi.net/kgm-mulakatsiz-14-sozlesmeli-personel-alimi-basvurulari-suruyor/ (`ilanlar/2026-12/kariyerbankasi-031d9de0b20a2baf.md`) · GÜNCELLENDİ
 - 2027-01-01 · - · kamu · KGM Mülakatsız 14 Personel Alımı Başvurularında Son Günler! · ocr:- · https://kariyerbankasi.net/kgm-mulakatsiz-14-personel-alimi-basvurularinda-son-gunler/ (`ilanlar/2026-12/kariyerbankasi-5001fdde366b21fc.md`) · GÜNCELLENDİ
@@ -1409,6 +1417,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-01-04 · Gaziantep · akademik · GAZİANTEP ÜNİVERSİTESİ 40 ÖĞRETİM ÜYESİ ALACAK ( 18 Aralık - 4 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#7FF1E9C6EF963B03 (`ilanlar/2026-12/kamuilan-sbb-pc-b91bbc5faa62abf5.md`)
 - 2027-01-04 · Erzincan · akademik · ERZİNCAN BİNALİ YILDIRIM ÜNİVERSİTESİ 18 ÖĞRETİM ÜYESİ ALACAK ( 18 Aralık - 4 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#1623D6FEF1F9DD34 (`ilanlar/2026-12/kamuilan-sbb-pc-8668d59a540e472a.md`)
 - 2027-01-04 · Zonguldak · akademik · Zonguldak Bülent Ecevit Üniversitesi 95 Öğretim Üyesi Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/zonguldak-bulent-ecevit-universitesi-95-ogretim-uyesi-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-7d9e0c9e647a6da0.md`)
+- 2027-01-04 · Ordu · kamu · Devlet Tiyatroları 3 Sözleşmeli Personel Alımı 2026 · ocr:- · https://memuralimilanlari.com/ilan/devlet-tiyatrolari-3-sozlesmeli-personel-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-997b16bd94f868a4.md`)
 - 2027-01-05 · Antalya · kamu · Antalya Gündoğmuş Belediyesi 4 memur alacak · ocr:orta · https://ilan.memurlar.net/ilan/86900/ (`ilanlar/2026-11/memurlar-86900.md`) · GÜNCELLENDİ
 - 2027-01-05 · - · kamu · GÜNDOĞMUŞ BELEDİYE BAŞKANLIĞI 4 MEMUR ALACAK ( 21 Aralık - 5 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#9889E6BD8466E19F (`ilanlar/2026-12/kamuilan-sbb-pc-eeb4403ae930cc76.md`)
 - 2027-01-05 · Mardin · kamu · Mardin Artuklu Üniversitesi 2 Sözleşmeli Personel Alacak · ocr:orta · https://ilan.memurlar.net/ilan/87239/ (`ilanlar/2026-12/memurlar-87239.md`) · GÜNCELLENDİ
