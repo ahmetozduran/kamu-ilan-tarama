@@ -435,7 +435,7 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
 - tarih yok · Bilecik · kamu · Kuzey Anadolu Kalkınma Ajansı Personel Alım Duyurusu · https://www.bilecik.edu.tr/main/Icerik/kuzey-anadolu-kalkinma-ajansi-personel-alim-duyurusu (`ilanlar/2026-12/uni-bilecik.edu.tr-8b7f003b3be6f6a5.md`)
   > ı* tek yazarlı makalelerde yazar tam puan alır. iki yazarlı makalelerde fen bilimleri ve matematik, başlıca yazar tam puanın 0.8'ini, ikinci yazar 0.5'ini alır. üç ve daha mühendislik bili
 
-## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (98 ilan)
+## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (99 ilan)
 
 'herhangi bir lisans', 'bölüm ayrımı yapılmaksızın', '4 yıllık lisans', 4001 vb.
 
@@ -669,6 +669,8 @@ Tören sonunda öğretim üyelerinin eşliğinde beyaz önlüklerini giyen ve Do
   > ayılı devlet memurları kanunu’nun 48’inci maddesinde yer alan genel şartları taşıması, b) en az dört yıllık lisans eğitimi veren iktisat, siyasal bilgiler, işletme, iktisadi ve idarî bilimler fakültelerin
 - tarih yok · Ordu · kamu · 8. Dönem PAEM 75 Komiser Yardımcısı Alımı Yapacak · https://kariyerbankasi.net/8-donem-paem-75-komiser-yardimcisi-alimi-yapacak/ (`ilanlar/2026-12/kariyerbankasi-241b51ebf1947fab.md`)
   > 600 paem başvuru şartları neler? türkiye cumhuriyeti vatandaşı olmak. örgün eğitim veren en az dört yıllık fakültelerin ilanda belirtilen bölümlerinden mezun olmak. 2025 veya 2026 kpssp3 puan türünden en
+- tarih yok · Ordu · kamu · KOMİSER YARDIMCISI ALIMI | EGM 75 KOMİSER YARDIMCISI ALIMI BAŞVURULARI NE ZAMAN? 2026-2027 PAEM POLİS ALIMI ŞARTLARI NELER? PAEM POLİS ALIMI BAŞVURUSU NASIL YAPILIR? EGM 75 KOMİSER YARDIMCISI ALIMI KPSS VE YAŞ ŞARTI NE? · https://www.posta.com.tr/galeri/komiser-yardimcisi-alimi-egm-75-komiser-yardimcisi-alimi-basvurulari-ne-zaman-2026-2027-paem-polis-alimi-sartlari-neler-paem-polis-3077938 (`ilanlar/2026-12/posta-d7f898dd2a6b0519.md`)
+  > k yürürlüğe giren yönetmelik hükümleri doğrultusunda yapılacak alımda, örgün eğitim veren en az 4 yıllık fakülte mezunu adaylar yarışacak. eğitim sonunda başarılı olan adaylar emniyet teşkilatı bünyesin
 
 ## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (86 ilan)
 
@@ -1515,7 +1517,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1883)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1885)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -3452,3 +3454,5 @@ Ziyaretler, günün anısına çekilen hatıra fotoğraflarıyla tamamlandı. ·
 - 2026-12-20 · Van · kamu · Van Muradiye’de Açık Öğretim Yazılı Sınavı Depremle Ertelendi · https://kariyerbankasi.net/van-muradiye-de-acik-ogretim-yazili-sinavi-depremle-ertelendi/ (`ilanlar/2026-12/kariyerbankasi-01eb6ca02c3cb374.md`)
 - 2026-12-20 · - · kamu · Kredi Kartı ve İhtiyaç Kredisi Borçlarına 48 Ay Yapılandırma: Kimler Yararlanabilecek? · https://kariyerbankasi.net/kredi-karti-ve-ihtiyac-kredisi-borclarina-48-ay-yapilandirma-kimler-yararlanabilecek/ (`ilanlar/2026-12/kariyerbankasi-da08af1241d17d5a.md`)
 - 2026-12-20 · - · kamu · TCDD 338 Memur Alımı Yapacak! Başvuru Şartları ve Kontenjanlar · https://kariyerbankasi.net/tcdd-338-memur-alimi-yapacak-basvuru-sartlari-ve-kontenjanlar/ (`ilanlar/2026-12/kariyerbankasi-49c39d97face93b9.md`)
+- 2026-12-20 · Ordu · kamu · KOMİSER YARDIMCISI ALIMI | EGM 75 KOMİSER YARDIMCISI ALIMI BAŞVURULARI NE ZAMAN? 2026-2027 PAEM POLİS ALIMI ŞARTLARI NELER? PAEM POLİS ALIMI BAŞVURUSU NASIL YAPILIR? EGM 75 KOMİSER YARDIMCISI ALIMI KPSS VE YAŞ ŞARTI NE? · https://www.posta.com.tr/galeri/komiser-yardimcisi-alimi-egm-75-komiser-yardimcisi-alimi-basvurulari-ne-zaman-2026-2027-paem-polis-alimi-sartlari-neler-paem-polis-3077938 (`ilanlar/2026-12/posta-d7f898dd2a6b0519.md`)
+- 2026-12-20 · Manisa · kamu · Manisa İstihdam Ofisi 425 Vatandaşı İş Sahibi Yaptı · https://www.manisa.bel.tr/Haberler/46526_manisa-istihdam-ofisi-425-vatandasi-is-sahibi-yapt.aspx (`ilanlar/2026-12/yerel-belediye-manisa.bel.tr-5081a11189238e19.md`)
