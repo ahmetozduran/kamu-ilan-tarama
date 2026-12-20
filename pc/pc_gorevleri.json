@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-20T09:58:48+00:00",
+ "zaman": "2026-12-20T11:20:51+00:00",
  "aciklama": "GitHub taramasının açamadığı (robots engeli olmayan) sayfalar; bilgisayar okuyucusu açar.",
  "gorevler": [
   {
@@ -129,6 +129,292 @@
    "yalniz_liste": true
   },
   {
+   "anahtar": "meb-haber",
+   "url": [
+    "https://www.meb.gov.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(akademi|haz[ıi]rl[ıi]k e[ğg]itimi|s[öo]zle[şs]meli [öo]ğretmen|[öo]ğretmen ata|ags|kontenjan|[üu]cretli [öo]ğretmen|personel al[ıi]m|s[öo]zle[şs]meli personel|uzman yard[ıi]mc|s[ıi]nav duyuru|ba[şs]vuru)",
+   "haric": "(yer de[ğg]i[şs]tir|il i[çc]i|iller aras[ıi]|mazeret|norm kadro|y[öo]netici g[öo]revlendir|bilsem|[öo]ğrenci|lgs|bursluluk|ders kitab|sonu[çc]lar[ıi] a[çc][ıi]kland|tebrik|ziyaret)",
+   "limit": 20,
+   "ek": {},
+   "tum_url": false,
+   "oncelik": 1
+  },
+  {
+   "anahtar": "maarif",
+   "url": [
+    "https://turkiyemaarif.org/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "([öo]ğretmen|e[ğg]itimci|istihdam|ilan|ba[şs]vuru|havuz|kariyer)",
+   "haric": "",
+   "limit": 20,
+   "ek": {},
+   "tum_url": false,
+   "oncelik": 1
+  },
+  {
+   "anahtar": "memuralimilanlari",
+   "url": [
+    "https://memuralimilanlari.com/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(al[ıi]m|alacak|al[ıi]nacak|personel|memur|s[öo]zle[şs]meli|uzman|kadro|ilan|[öo]ğretim|ara[şs]t[ıi]rma g[öo]revlisi|bili[şs]im|m[üu]fetti[şs]|denetç)",
+   "haric": "",
+   "limit": 20,
+   "ek": {},
+   "tum_url": false,
+   "oncelik": 1
+  },
+  {
+   "anahtar": "akademiktr",
+   "url": [
+    "https://akademiktr.com/ilan/ogretim-gorevlisi"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "/ilan/",
+   "haric": "",
+   "limit": 20,
+   "ek": {},
+   "tum_url": false,
+   "oncelik": 1
+  },
+  {
+   "anahtar": "omu-mezun",
+   "url": [
+    "https://mezun.omu.edu.tr/tr/is-hayati/is-staj/akademik-ilanlar"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(al[ıi]m|alacak|al[ıi]nacak|personel|memur|s[öo]zle[şs]meli|uzman|kadro|ilan|[öo]ğretim|ara[şs]t[ıi]rma g[öo]revlisi|bili[şs]im|m[üu]fetti[şs]|denetç)",
+   "haric": "",
+   "limit": 20,
+   "ek": {},
+   "tum_url": false,
+   "oncelik": 1
+  },
+  {
+   "anahtar": "yerel:belediye:ordu.bel.tr",
+   "url": [
+    "https://www.ordu.bel.tr/",
+    "https://ordu.bel.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Ordu",
+    "kurum_turu": "belediye"
+   },
+   "tum_url": false,
+   "oncelik": 2
+  },
+  {
+   "anahtar": "yerel:belediye:altinordu.bel.tr",
+   "url": [
+    "https://www.altinordu.bel.tr/",
+    "https://altinordu.bel.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Ordu",
+    "kurum_turu": "belediye"
+   },
+   "tum_url": false,
+   "oncelik": 2
+  },
+  {
+   "anahtar": "yerel:hem:altinorduhem.meb.k12.tr",
+   "url": [
+    "https://www.altinorduhem.meb.k12.tr/",
+    "https://altinorduhem.meb.k12.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(usta [öo]ğretici|[üu]cretli [öo]ğretmen|kurs [öo]ğretmen|e[ğg]itici ihtiya|e-yayg[ıi]n|^(?=.*(matematik|[öo]ğretmen|e[ğg]itmen|e[ğg]itici|usta))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Ordu",
+    "kurum_turu": "hem"
+   },
+   "tum_url": false,
+   "oncelik": 2
+  },
+  {
+   "anahtar": "yerel:belediye:fatsa.bel.tr",
+   "url": [
+    "https://www.fatsa.bel.tr/",
+    "https://fatsa.bel.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Ordu",
+    "kurum_turu": "belediye"
+   },
+   "tum_url": false,
+   "oncelik": 2
+  },
+  {
+   "anahtar": "yerel:hem:fatsahem.meb.k12.tr",
+   "url": [
+    "https://www.fatsahem.meb.k12.tr/",
+    "https://fatsahem.meb.k12.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(usta [öo]ğretici|[üu]cretli [öo]ğretmen|kurs [öo]ğretmen|e[ğg]itici ihtiya|e-yayg[ıi]n|^(?=.*(matematik|[öo]ğretmen|e[ğg]itmen|e[ğg]itici|usta))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Ordu",
+    "kurum_turu": "hem"
+   },
+   "tum_url": false,
+   "oncelik": 2
+  },
+  {
+   "anahtar": "yerel:hem:unyehem.meb.k12.tr",
+   "url": [
+    "https://www.unyehem.meb.k12.tr/",
+    "https://unyehem.meb.k12.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(usta [öo]ğretici|[üu]cretli [öo]ğretmen|kurs [öo]ğretmen|e[ğg]itici ihtiya|e-yayg[ıi]n|^(?=.*(matematik|[öo]ğretmen|e[ğg]itmen|e[ğg]itici|usta))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Ordu",
+    "kurum_turu": "hem"
+   },
+   "tum_url": false,
+   "oncelik": 2
+  },
+  {
+   "anahtar": "yerel:hem:persembehem.meb.k12.tr",
+   "url": [
+    "https://www.persembehem.meb.k12.tr/",
+    "https://persembehem.meb.k12.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(usta [öo]ğretici|[üu]cretli [öo]ğretmen|kurs [öo]ğretmen|e[ğg]itici ihtiya|e-yayg[ıi]n|^(?=.*(matematik|[öo]ğretmen|e[ğg]itmen|e[ğg]itici|usta))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Ordu",
+    "kurum_turu": "hem"
+   },
+   "tum_url": false,
+   "oncelik": 2
+  },
+  {
+   "anahtar": "yerel:hem:golkoyhem.meb.k12.tr",
+   "url": [
+    "https://www.golkoyhem.meb.k12.tr/",
+    "https://golkoyhem.meb.k12.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(usta [öo]ğretici|[üu]cretli [öo]ğretmen|kurs [öo]ğretmen|e[ğg]itici ihtiya|e-yayg[ıi]n|^(?=.*(matematik|[öo]ğretmen|e[ğg]itmen|e[ğg]itici|usta))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Ordu",
+    "kurum_turu": "hem"
+   },
+   "tum_url": false,
+   "oncelik": 2
+  },
+  {
+   "anahtar": "yerel:belediye:korgan.bel.tr",
+   "url": [
+    "https://www.korgan.bel.tr/",
+    "https://korgan.bel.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Ordu",
+    "kurum_turu": "belediye"
+   },
+   "tum_url": false,
+   "oncelik": 2
+  },
+  {
+   "anahtar": "yerel:hem:korganhem.meb.k12.tr",
+   "url": [
+    "https://www.korganhem.meb.k12.tr/",
+    "https://korganhem.meb.k12.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(usta [öo]ğretici|[üu]cretli [öo]ğretmen|kurs [öo]ğretmen|e[ğg]itici ihtiya|e-yayg[ıi]n|^(?=.*(matematik|[öo]ğretmen|e[ğg]itmen|e[ğg]itici|usta))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Ordu",
+    "kurum_turu": "hem"
+   },
+   "tum_url": false,
+   "oncelik": 2
+  },
+  {
+   "anahtar": "yerel:hem:kumruhem.meb.k12.tr",
+   "url": [
+    "https://www.kumruhem.meb.k12.tr/",
+    "https://kumruhem.meb.k12.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(usta [öo]ğretici|[üu]cretli [öo]ğretmen|kurs [öo]ğretmen|e[ğg]itici ihtiya|e-yayg[ıi]n|^(?=.*(matematik|[öo]ğretmen|e[ğg]itmen|e[ğg]itici|usta))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Ordu",
+    "kurum_turu": "hem"
+   },
+   "tum_url": false,
+   "oncelik": 2
+  },
+  {
+   "anahtar": "yerel:belediye:aybasti.bel.tr",
+   "url": [
+    "https://www.aybasti.bel.tr/",
+    "https://aybasti.bel.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Ordu",
+    "kurum_turu": "belediye"
+   },
+   "tum_url": false,
+   "oncelik": 2
+  },
+  {
+   "anahtar": "yerel:hem:aybastihem.meb.k12.tr",
+   "url": [
+    "https://www.aybastihem.meb.k12.tr/",
+    "https://aybastihem.meb.k12.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(usta [öo]ğretici|[üu]cretli [öo]ğretmen|kurs [öo]ğretmen|e[ğg]itici ihtiya|e-yayg[ıi]n|^(?=.*(matematik|[öo]ğretmen|e[ğg]itmen|e[ğg]itici|usta))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Ordu",
+    "kurum_turu": "hem"
+   },
+   "tum_url": false,
+   "oncelik": 2
+  },
+  {
    "anahtar": "yerel:mem:ulubey.meb.gov.tr",
    "url": [
     "https://www.ulubey.meb.gov.tr/",
@@ -146,10 +432,27 @@
    "oncelik": 2
   },
   {
-   "anahtar": "yerel:belediye:catalpinar.bel.tr",
+   "anahtar": "yerel:hem:ulubeyhem.meb.k12.tr",
    "url": [
-    "https://www.catalpinar.bel.tr/",
-    "https://catalpinar.bel.tr/"
+    "https://www.ulubeyhem.meb.k12.tr/",
+    "https://ulubeyhem.meb.k12.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(usta [öo]ğretici|[üu]cretli [öo]ğretmen|kurs [öo]ğretmen|e[ğg]itici ihtiya|e-yayg[ıi]n|^(?=.*(matematik|[öo]ğretmen|e[ğg]itmen|e[ğg]itici|usta))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Ordu",
+    "kurum_turu": "hem"
+   },
+   "tum_url": false,
+   "oncelik": 2
+  },
+  {
+   "anahtar": "yerel:belediye:mesudiye.bel.tr",
+   "url": [
+    "https://www.mesudiye.bel.tr/",
+    "https://mesudiye.bel.tr/"
    ],
    "href_deseni": "",
    "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
@@ -158,6 +461,193 @@
    "ek": {
     "il": "Ordu",
     "kurum_turu": "belediye"
+   },
+   "tum_url": false,
+   "oncelik": 2
+  },
+  {
+   "anahtar": "yerel:hem:mesudiyehem.meb.k12.tr",
+   "url": [
+    "https://www.mesudiyehem.meb.k12.tr/",
+    "https://mesudiyehem.meb.k12.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(usta [öo]ğretici|[üu]cretli [öo]ğretmen|kurs [öo]ğretmen|e[ğg]itici ihtiya|e-yayg[ıi]n|^(?=.*(matematik|[öo]ğretmen|e[ğg]itmen|e[ğg]itici|usta))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Ordu",
+    "kurum_turu": "hem"
+   },
+   "tum_url": false,
+   "oncelik": 2
+  },
+  {
+   "anahtar": "yerel:hem:akkushem.meb.k12.tr",
+   "url": [
+    "https://www.akkushem.meb.k12.tr/",
+    "https://akkushem.meb.k12.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(usta [öo]ğretici|[üu]cretli [öo]ğretmen|kurs [öo]ğretmen|e[ğg]itici ihtiya|e-yayg[ıi]n|^(?=.*(matematik|[öo]ğretmen|e[ğg]itmen|e[ğg]itici|usta))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Ordu",
+    "kurum_turu": "hem"
+   },
+   "tum_url": false,
+   "oncelik": 2
+  },
+  {
+   "anahtar": "yerel:hem:caybasihem.meb.k12.tr",
+   "url": [
+    "https://www.caybasihem.meb.k12.tr/",
+    "https://caybasihem.meb.k12.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(usta [öo]ğretici|[üu]cretli [öo]ğretmen|kurs [öo]ğretmen|e[ğg]itici ihtiya|e-yayg[ıi]n|^(?=.*(matematik|[öo]ğretmen|e[ğg]itmen|e[ğg]itici|usta))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Ordu",
+    "kurum_turu": "hem"
+   },
+   "tum_url": false,
+   "oncelik": 2
+  },
+  {
+   "anahtar": "yerel:hem:ikizcehem.meb.k12.tr",
+   "url": [
+    "https://www.ikizcehem.meb.k12.tr/",
+    "https://ikizcehem.meb.k12.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(usta [öo]ğretici|[üu]cretli [öo]ğretmen|kurs [öo]ğretmen|e[ğg]itici ihtiya|e-yayg[ıi]n|^(?=.*(matematik|[öo]ğretmen|e[ğg]itmen|e[ğg]itici|usta))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Ordu",
+    "kurum_turu": "hem"
+   },
+   "tum_url": false,
+   "oncelik": 2
+  },
+  {
+   "anahtar": "yerel:hem:kabaduzhem.meb.k12.tr",
+   "url": [
+    "https://www.kabaduzhem.meb.k12.tr/",
+    "https://kabaduzhem.meb.k12.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(usta [öo]ğretici|[üu]cretli [öo]ğretmen|kurs [öo]ğretmen|e[ğg]itici ihtiya|e-yayg[ıi]n|^(?=.*(matematik|[öo]ğretmen|e[ğg]itmen|e[ğg]itici|usta))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Ordu",
+    "kurum_turu": "hem"
+   },
+   "tum_url": false,
+   "oncelik": 2
+  },
+  {
+   "anahtar": "yerel:hem:kabatashem.meb.k12.tr",
+   "url": [
+    "https://www.kabatashem.meb.k12.tr/",
+    "https://kabatashem.meb.k12.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(usta [öo]ğretici|[üu]cretli [öo]ğretmen|kurs [öo]ğretmen|e[ğg]itici ihtiya|e-yayg[ıi]n|^(?=.*(matematik|[öo]ğretmen|e[ğg]itmen|e[ğg]itici|usta))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Ordu",
+    "kurum_turu": "hem"
+   },
+   "tum_url": false,
+   "oncelik": 2
+  },
+  {
+   "anahtar": "yerel:hem:camashem.meb.k12.tr",
+   "url": [
+    "https://www.camashem.meb.k12.tr/",
+    "https://camashem.meb.k12.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(usta [öo]ğretici|[üu]cretli [öo]ğretmen|kurs [öo]ğretmen|e[ğg]itici ihtiya|e-yayg[ıi]n|^(?=.*(matematik|[öo]ğretmen|e[ğg]itmen|e[ğg]itici|usta))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Ordu",
+    "kurum_turu": "hem"
+   },
+   "tum_url": false,
+   "oncelik": 2
+  },
+  {
+   "anahtar": "yerel:hem:catalpinarhem.meb.k12.tr",
+   "url": [
+    "https://www.catalpinarhem.meb.k12.tr/",
+    "https://catalpinarhem.meb.k12.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(usta [öo]ğretici|[üu]cretli [öo]ğretmen|kurs [öo]ğretmen|e[ğg]itici ihtiya|e-yayg[ıi]n|^(?=.*(matematik|[öo]ğretmen|e[ğg]itmen|e[ğg]itici|usta))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Ordu",
+    "kurum_turu": "hem"
+   },
+   "tum_url": false,
+   "oncelik": 2
+  },
+  {
+   "anahtar": "yerel:belediye:gulyali.bel.tr",
+   "url": [
+    "https://www.gulyali.bel.tr/",
+    "https://gulyali.bel.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Ordu",
+    "kurum_turu": "belediye"
+   },
+   "tum_url": false,
+   "oncelik": 2
+  },
+  {
+   "anahtar": "yerel:hem:gulyalihem.meb.k12.tr",
+   "url": [
+    "https://www.gulyalihem.meb.k12.tr/",
+    "https://gulyalihem.meb.k12.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(usta [öo]ğretici|[üu]cretli [öo]ğretmen|kurs [öo]ğretmen|e[ğg]itici ihtiya|e-yayg[ıi]n|^(?=.*(matematik|[öo]ğretmen|e[ğg]itmen|e[ğg]itici|usta))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Ordu",
+    "kurum_turu": "hem"
+   },
+   "tum_url": false,
+   "oncelik": 2
+  },
+  {
+   "anahtar": "yerel:hem:gurgentepehem.meb.k12.tr",
+   "url": [
+    "https://www.gurgentepehem.meb.k12.tr/",
+    "https://gurgentepehem.meb.k12.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(usta [öo]ğretici|[üu]cretli [öo]ğretmen|kurs [öo]ğretmen|e[ğg]itici ihtiya|e-yayg[ıi]n|^(?=.*(matematik|[öo]ğretmen|e[ğg]itmen|e[ğg]itici|usta))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Ordu",
+    "kurum_turu": "hem"
    },
    "tum_url": false,
    "oncelik": 2
@@ -181,6 +671,23 @@
    "oncelik": 2
   },
   {
+   "anahtar": "yerel:hem:giresunhem.meb.k12.tr",
+   "url": [
+    "https://www.giresunhem.meb.k12.tr/",
+    "https://giresunhem.meb.k12.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(usta [öo]ğretici|[üu]cretli [öo]ğretmen|kurs [öo]ğretmen|e[ğg]itici ihtiya|e-yayg[ıi]n|^(?=.*(matematik|[öo]ğretmen|e[ğg]itmen|e[ğg]itici|usta))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Giresun",
+    "kurum_turu": "hem"
+   },
+   "tum_url": false,
+   "oncelik": 3
+  },
+  {
    "anahtar": "yerel:ozelidare:giresunozelidare.gov.tr",
    "url": [
     "https://www.giresunozelidare.gov.tr/",
@@ -198,6 +705,23 @@
    "oncelik": 3
   },
   {
+   "anahtar": "yerel:belediye:bulancak.bel.tr",
+   "url": [
+    "https://www.bulancak.bel.tr/",
+    "https://bulancak.bel.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Giresun",
+    "kurum_turu": "belediye"
+   },
+   "tum_url": false,
+   "oncelik": 3
+  },
+  {
    "anahtar": "yerel:belediye:espiye.bel.tr",
    "url": [
     "https://www.espiye.bel.tr/",
@@ -210,6 +734,210 @@
    "ek": {
     "il": "Giresun",
     "kurum_turu": "belediye"
+   },
+   "tum_url": false,
+   "oncelik": 3
+  },
+  {
+   "anahtar": "yerel:belediye:sebinkarahisar.bel.tr",
+   "url": [
+    "https://www.sebinkarahisar.bel.tr/",
+    "https://sebinkarahisar.bel.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Giresun",
+    "kurum_turu": "belediye"
+   },
+   "tum_url": false,
+   "oncelik": 3
+  },
+  {
+   "anahtar": "yerel:hem:samsunhem.meb.k12.tr",
+   "url": [
+    "https://www.samsunhem.meb.k12.tr/",
+    "https://samsunhem.meb.k12.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(usta [öo]ğretici|[üu]cretli [öo]ğretmen|kurs [öo]ğretmen|e[ğg]itici ihtiya|e-yayg[ıi]n|^(?=.*(matematik|[öo]ğretmen|e[ğg]itmen|e[ğg]itici|usta))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Samsun",
+    "kurum_turu": "hem"
+   },
+   "tum_url": false,
+   "oncelik": 3
+  },
+  {
+   "anahtar": "yerel:belediye:samsun.bel.tr",
+   "url": [
+    "https://www.samsun.bel.tr/",
+    "https://samsun.bel.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Samsun",
+    "kurum_turu": "belediye"
+   },
+   "tum_url": false,
+   "oncelik": 3
+  },
+  {
+   "anahtar": "yerel:belediye:terme.bel.tr",
+   "url": [
+    "https://www.terme.bel.tr/",
+    "https://terme.bel.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Samsun",
+    "kurum_turu": "belediye"
+   },
+   "tum_url": false,
+   "oncelik": 3
+  },
+  {
+   "anahtar": "yerel:belediye:vezirkopru.bel.tr",
+   "url": [
+    "https://www.vezirkopru.bel.tr/",
+    "https://vezirkopru.bel.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Samsun",
+    "kurum_turu": "belediye"
+   },
+   "tum_url": false,
+   "oncelik": 3
+  },
+  {
+   "anahtar": "yerel:hem:trabzonhem.meb.k12.tr",
+   "url": [
+    "https://www.trabzonhem.meb.k12.tr/",
+    "https://trabzonhem.meb.k12.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(usta [öo]ğretici|[üu]cretli [öo]ğretmen|kurs [öo]ğretmen|e[ğg]itici ihtiya|e-yayg[ıi]n|^(?=.*(matematik|[öo]ğretmen|e[ğg]itmen|e[ğg]itici|usta))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Trabzon",
+    "kurum_turu": "hem"
+   },
+   "tum_url": false,
+   "oncelik": 3
+  },
+  {
+   "anahtar": "yerel:belediye:ortahisar.bel.tr",
+   "url": [
+    "https://www.ortahisar.bel.tr/",
+    "https://ortahisar.bel.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Trabzon",
+    "kurum_turu": "belediye"
+   },
+   "tum_url": false,
+   "oncelik": 3
+  },
+  {
+   "anahtar": "yerel:belediye:arakli.bel.tr",
+   "url": [
+    "https://www.arakli.bel.tr/",
+    "https://arakli.bel.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Trabzon",
+    "kurum_turu": "belediye"
+   },
+   "tum_url": false,
+   "oncelik": 3
+  },
+  {
+   "anahtar": "yerel:hem:amasyahem.meb.k12.tr",
+   "url": [
+    "https://www.amasyahem.meb.k12.tr/",
+    "https://amasyahem.meb.k12.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(usta [öo]ğretici|[üu]cretli [öo]ğretmen|kurs [öo]ğretmen|e[ğg]itici ihtiya|e-yayg[ıi]n|^(?=.*(matematik|[öo]ğretmen|e[ğg]itmen|e[ğg]itici|usta))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Amasya",
+    "kurum_turu": "hem"
+   },
+   "tum_url": false,
+   "oncelik": 3
+  },
+  {
+   "anahtar": "yerel:belediye:amasya.bel.tr",
+   "url": [
+    "https://www.amasya.bel.tr/",
+    "https://amasya.bel.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Amasya",
+    "kurum_turu": "belediye"
+   },
+   "tum_url": false,
+   "oncelik": 3
+  },
+  {
+   "anahtar": "yerel:belediye:suluova.bel.tr",
+   "url": [
+    "https://www.suluova.bel.tr/",
+    "https://suluova.bel.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Amasya",
+    "kurum_turu": "belediye"
+   },
+   "tum_url": false,
+   "oncelik": 3
+  },
+  {
+   "anahtar": "yerel:hem:tokathem.meb.k12.tr",
+   "url": [
+    "https://www.tokathem.meb.k12.tr/",
+    "https://tokathem.meb.k12.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(usta [öo]ğretici|[üu]cretli [öo]ğretmen|kurs [öo]ğretmen|e[ğg]itici ihtiya|e-yayg[ıi]n|^(?=.*(matematik|[öo]ğretmen|e[ğg]itmen|e[ğg]itici|usta))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Tokat",
+    "kurum_turu": "hem"
    },
    "tum_url": false,
    "oncelik": 3
@@ -249,10 +977,44 @@
    "oncelik": 3
   },
   {
-   "anahtar": "yerel:belediye:cayeli.bel.tr",
+   "anahtar": "yerel:belediye:erbaa.bel.tr",
    "url": [
-    "https://www.cayeli.bel.tr/",
-    "https://cayeli.bel.tr/"
+    "https://www.erbaa.bel.tr/",
+    "https://erbaa.bel.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Tokat",
+    "kurum_turu": "belediye"
+   },
+   "tum_url": false,
+   "oncelik": 3
+  },
+  {
+   "anahtar": "yerel:hem:rizehem.meb.k12.tr",
+   "url": [
+    "https://www.rizehem.meb.k12.tr/",
+    "https://rizehem.meb.k12.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(usta [öo]ğretici|[üu]cretli [öo]ğretmen|kurs [öo]ğretmen|e[ğg]itici ihtiya|e-yayg[ıi]n|^(?=.*(matematik|[öo]ğretmen|e[ğg]itmen|e[ğg]itici|usta))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Rize",
+    "kurum_turu": "hem"
+   },
+   "tum_url": false,
+   "oncelik": 3
+  },
+  {
+   "anahtar": "yerel:belediye:rize.bel.tr",
+   "url": [
+    "https://www.rize.bel.tr/",
+    "https://rize.bel.tr/"
    ],
    "href_deseni": "",
    "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
@@ -261,6 +1023,74 @@
    "ek": {
     "il": "Rize",
     "kurum_turu": "belediye"
+   },
+   "tum_url": false,
+   "oncelik": 3
+  },
+  {
+   "anahtar": "yerel:hem:gumushanehem.meb.k12.tr",
+   "url": [
+    "https://www.gumushanehem.meb.k12.tr/",
+    "https://gumushanehem.meb.k12.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(usta [öo]ğretici|[üu]cretli [öo]ğretmen|kurs [öo]ğretmen|e[ğg]itici ihtiya|e-yayg[ıi]n|^(?=.*(matematik|[öo]ğretmen|e[ğg]itmen|e[ğg]itici|usta))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Gümüşhane",
+    "kurum_turu": "hem"
+   },
+   "tum_url": false,
+   "oncelik": 3
+  },
+  {
+   "anahtar": "yerel:hem:sinophem.meb.k12.tr",
+   "url": [
+    "https://www.sinophem.meb.k12.tr/",
+    "https://sinophem.meb.k12.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(usta [öo]ğretici|[üu]cretli [öo]ğretmen|kurs [öo]ğretmen|e[ğg]itici ihtiya|e-yayg[ıi]n|^(?=.*(matematik|[öo]ğretmen|e[ğg]itmen|e[ğg]itici|usta))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Sinop",
+    "kurum_turu": "hem"
+   },
+   "tum_url": false,
+   "oncelik": 3
+  },
+  {
+   "anahtar": "yerel:belediye:boyabat.bel.tr",
+   "url": [
+    "https://www.boyabat.bel.tr/",
+    "https://boyabat.bel.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Sinop",
+    "kurum_turu": "belediye"
+   },
+   "tum_url": false,
+   "oncelik": 3
+  },
+  {
+   "anahtar": "yerel:hem:sivashem.meb.k12.tr",
+   "url": [
+    "https://www.sivashem.meb.k12.tr/",
+    "https://sivashem.meb.k12.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(usta [öo]ğretici|[üu]cretli [öo]ğretmen|kurs [öo]ğretmen|e[ğg]itici ihtiya|e-yayg[ıi]n|^(?=.*(matematik|[öo]ğretmen|e[ğg]itmen|e[ğg]itici|usta))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Sivas",
+    "kurum_turu": "hem"
    },
    "tum_url": false,
    "oncelik": 3
@@ -317,6 +1147,40 @@
    "oncelik": 3
   },
   {
+   "anahtar": "yerel:hem:bayburthem.meb.k12.tr",
+   "url": [
+    "https://www.bayburthem.meb.k12.tr/",
+    "https://bayburthem.meb.k12.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(usta [öo]ğretici|[üu]cretli [öo]ğretmen|kurs [öo]ğretmen|e[ğg]itici ihtiya|e-yayg[ıi]n|^(?=.*(matematik|[öo]ğretmen|e[ğg]itmen|e[ğg]itici|usta))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Bayburt",
+    "kurum_turu": "hem"
+   },
+   "tum_url": false,
+   "oncelik": 3
+  },
+  {
+   "anahtar": "yerel:hem:corumhem.meb.k12.tr",
+   "url": [
+    "https://www.corumhem.meb.k12.tr/",
+    "https://corumhem.meb.k12.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(usta [öo]ğretici|[üu]cretli [öo]ğretmen|kurs [öo]ğretmen|e[ğg]itici ihtiya|e-yayg[ıi]n|^(?=.*(matematik|[öo]ğretmen|e[ğg]itmen|e[ğg]itici|usta))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Çorum",
+    "kurum_turu": "hem"
+   },
+   "tum_url": false,
+   "oncelik": 3
+  },
+  {
    "anahtar": "yerel:belediye:corum.bel.tr",
    "url": [
     "https://www.corum.bel.tr/",
@@ -331,6 +1195,58 @@
     "kurum_turu": "belediye"
    },
    "tum_url": false,
+   "oncelik": 3
+  },
+  {
+   "anahtar": "yerel:belediye:sungurlu.bel.tr",
+   "url": [
+    "https://www.sungurlu.bel.tr/",
+    "https://sungurlu.bel.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Çorum",
+    "kurum_turu": "belediye"
+   },
+   "tum_url": false,
+   "oncelik": 3
+  },
+  {
+   "anahtar": "yerel:belediye:iskilip.bel.tr",
+   "url": [
+    "https://www.iskilip.bel.tr/",
+    "https://iskilip.bel.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Çorum",
+    "kurum_turu": "belediye"
+   },
+   "tum_url": false,
+   "oncelik": 3
+  },
+  {
+   "anahtar": "uni:omu.edu.tr",
+   "url": [
+    "https://www.omu.edu.tr/",
+    "https://omu.edu.tr/",
+    "https://personel.omu.edu.tr/",
+    "https://pdb.omu.edu.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(ilan|al[ıi]m|[öo]ğretim (g[öo]revlisi|eleman|[üu]yesi)|akademik personel|s[öo]zle[şs]meli|personel al|kadro|duyuru)",
+   "haric": "(yeme[ğk]|men[üu]|sat[ıi]n alma|ihale|kiralama|i[şs]g[üu]c[üu] uyum|sonu[çc]|kazanan|mezuniyet t[öo]ren|kutla|tebrik)",
+   "limit": 12,
+   "ek": {
+    "il": "Samsun"
+   },
+   "tum_url": true,
    "oncelik": 3
   },
   {
@@ -388,137 +1304,171 @@
    "oncelik": 3
   },
   {
-   "anahtar": "yerel:ozelidare:kutahyaozelidare.gov.tr",
+   "anahtar": "yerel:belediye:adana.bel.tr",
    "url": [
-    "https://www.kutahyaozelidare.gov.tr/",
-    "https://kutahyaozelidare.gov.tr/"
+    "https://www.adana.bel.tr/",
+    "https://adana.bel.tr/"
    ],
    "href_deseni": "",
    "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
    "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
    "limit": 8,
    "ek": {
-    "il": "Kütahya",
-    "kurum_turu": "ozelidare"
-   },
-   "tum_url": false,
-   "oncelik": 5
-  },
-  {
-   "anahtar": "yerel:belediye:malatya.bel.tr",
-   "url": [
-    "https://www.malatya.bel.tr/",
-    "https://malatya.bel.tr/"
-   ],
-   "href_deseni": "",
-   "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
-   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
-   "limit": 8,
-   "ek": {
-    "il": "Malatya",
+    "il": "Adana",
     "kurum_turu": "belediye"
    },
    "tum_url": false,
    "oncelik": 5
   },
   {
-   "anahtar": "yerel:belediye:mugla.bel.tr",
+   "anahtar": "yerel:belediye:afyon.bel.tr",
    "url": [
-    "https://www.mugla.bel.tr/",
-    "https://mugla.bel.tr/"
+    "https://www.afyon.bel.tr/",
+    "https://afyon.bel.tr/"
    ],
    "href_deseni": "",
    "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
    "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
    "limit": 8,
    "ek": {
-    "il": "Muğla",
+    "il": "Afyonkarahisar",
     "kurum_turu": "belediye"
    },
    "tum_url": false,
    "oncelik": 5
   },
   {
-   "anahtar": "yerel:belediye:mus.bel.tr",
+   "anahtar": "yerel:ozelidare:agriozelidare.gov.tr",
    "url": [
-    "https://www.mus.bel.tr/",
-    "https://mus.bel.tr/"
+    "https://www.agriozelidare.gov.tr/",
+    "https://agriozelidare.gov.tr/"
    ],
    "href_deseni": "",
    "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
    "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
    "limit": 8,
    "ek": {
-    "il": "Muş",
+    "il": "Ağrı",
+    "kurum_turu": "ozelidare"
+   },
+   "tum_url": false,
+   "oncelik": 5
+  },
+  {
+   "anahtar": "yerel:belediye:aksaray.bel.tr",
+   "url": [
+    "https://www.aksaray.bel.tr/",
+    "https://aksaray.bel.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Aksaray",
     "kurum_turu": "belediye"
    },
    "tum_url": false,
    "oncelik": 5
   },
   {
-   "anahtar": "yerel:ozelidare:musozelidare.gov.tr",
+   "anahtar": "yerel:belediye:ardahan.bel.tr",
    "url": [
-    "https://www.musozelidare.gov.tr/",
-    "https://musozelidare.gov.tr/"
+    "https://www.ardahan.bel.tr/",
+    "https://ardahan.bel.tr/"
    ],
    "href_deseni": "",
    "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
    "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
    "limit": 8,
    "ek": {
-    "il": "Muş",
-    "kurum_turu": "ozelidare"
-   },
-   "tum_url": false,
-   "oncelik": 5
-  },
-  {
-   "anahtar": "yerel:ozelidare:siirtozelidare.gov.tr",
-   "url": [
-    "https://www.siirtozelidare.gov.tr/",
-    "https://siirtozelidare.gov.tr/"
-   ],
-   "href_deseni": "",
-   "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
-   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
-   "limit": 8,
-   "ek": {
-    "il": "Siirt",
-    "kurum_turu": "ozelidare"
-   },
-   "tum_url": false,
-   "oncelik": 5
-  },
-  {
-   "anahtar": "yerel:ozelidare:usakozelidare.gov.tr",
-   "url": [
-    "https://www.usakozelidare.gov.tr/",
-    "https://usakozelidare.gov.tr/"
-   ],
-   "href_deseni": "",
-   "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
-   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
-   "limit": 8,
-   "ek": {
-    "il": "Uşak",
-    "kurum_turu": "ozelidare"
-   },
-   "tum_url": false,
-   "oncelik": 5
-  },
-  {
-   "anahtar": "yerel:belediye:van.bel.tr",
-   "url": [
-    "https://www.van.bel.tr/",
-    "https://van.bel.tr/"
-   ],
-   "href_deseni": "",
-   "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
-   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
-   "limit": 8,
-   "ek": {
-    "il": "Van",
+    "il": "Ardahan",
     "kurum_turu": "belediye"
+   },
+   "tum_url": false,
+   "oncelik": 5
+  },
+  {
+   "anahtar": "yerel:belediye:aydin.bel.tr",
+   "url": [
+    "https://www.aydin.bel.tr/",
+    "https://aydin.bel.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Aydın",
+    "kurum_turu": "belediye"
+   },
+   "tum_url": false,
+   "oncelik": 5
+  },
+  {
+   "anahtar": "yerel:belediye:batman.bel.tr",
+   "url": [
+    "https://www.batman.bel.tr/",
+    "https://batman.bel.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Batman",
+    "kurum_turu": "belediye"
+   },
+   "tum_url": false,
+   "oncelik": 5
+  },
+  {
+   "anahtar": "yerel:belediye:bingol.bel.tr",
+   "url": [
+    "https://www.bingol.bel.tr/",
+    "https://bingol.bel.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Bingöl",
+    "kurum_turu": "belediye"
+   },
+   "tum_url": false,
+   "oncelik": 5
+  },
+  {
+   "anahtar": "yerel:belediye:bitlis.bel.tr",
+   "url": [
+    "https://www.bitlis.bel.tr/",
+    "https://bitlis.bel.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Bitlis",
+    "kurum_turu": "belediye"
+   },
+   "tum_url": false,
+   "oncelik": 5
+  },
+  {
+   "anahtar": "yerel:ozelidare:boluozelidare.gov.tr",
+   "url": [
+    "https://www.boluozelidare.gov.tr/",
+    "https://boluozelidare.gov.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(sosyal yard[ıi]m ve inceleme g[öo]revlisi|^(?=.*(memur|personel|s[öo]zle[şs]meli|zab[ıi]ta|itfaiye|istihdam|kadro|g[öo]revli|sosyal yard[ıi]m ve inceleme|sydv|vakf|[öo]ğretmen|e[ğg]itmen|usta [öo]ğretici|kurs [öo]ğret|et[üu]t merkez|eleman|uzman|b[üu]ro))(?=.*(al[ıi]m|al[ıi]nacak|alacak|al[ıi]yor|ilan|ba[şs]vuru|s[ıi]nav|istihdam|aran[ıi]yor|ihtiya[çc]|g[öo]revlendir|i[şs]e al|m[üu]lakat|duyuru)))",
+   "haric": "(ihale|kiraya|kiralama|sat[ıi][şs] ilan|imar plan|meclis karar|asfalt|konser|festival|etkinli|yar[ıi][şs]ma|anma|tebrik|ziyaret|[öo]ğretmenler g[üu]n|mesaj|kutla|e[ğg]itimi ver|toplant|denetim|y[öo]netmeli|g[öo]revde y[üu]kselme|unvan de[ğg]i[şs]|sonu[çc]|kazanan|ba[şs][ıi]m[ıi]z sa[ğg]|ta[şs][ıi]n[ıi]r mal|as[ıi]l.{0,3}yedek|zirve|projeler)",
+   "limit": 8,
+   "ek": {
+    "il": "Bolu",
+    "kurum_turu": "ozelidare"
    },
    "tum_url": false,
    "oncelik": 5
@@ -560,12 +1510,30 @@
    "oncelik": 5
   },
   {
-   "anahtar": "uni:afsu.edu.tr",
+   "anahtar": "uni:duzce.edu.tr",
    "url": [
-    "https://www.afsu.edu.tr/",
-    "https://afsu.edu.tr/",
-    "https://personel.afsu.edu.tr/",
-    "https://pdb.afsu.edu.tr/"
+    "https://www.duzce.edu.tr/",
+    "https://duzce.edu.tr/",
+    "https://personel.duzce.edu.tr/",
+    "https://pdb.duzce.edu.tr/"
+   ],
+   "href_deseni": "",
+   "baglanti_deseni": "(ilan|al[ıi]m|[öo]ğretim (g[öo]revlisi|eleman|[üu]yesi)|akademik personel|s[öo]zle[şs]meli|personel al|kadro|duyuru)",
+   "haric": "(yeme[ğk]|men[üu]|sat[ıi]n alma|ihale|kiralama|i[şs]g[üu]c[üu] uyum|sonu[çc]|kazanan|mezuniyet t[öo]ren|kutla|tebrik)",
+   "limit": 12,
+   "ek": {
+    "il": "Düzce"
+   },
+   "tum_url": true,
+   "oncelik": 5
+  },
+  {
+   "anahtar": "uni:dicle.edu.tr",
+   "url": [
+    "https://www.dicle.edu.tr/",
+    "https://dicle.edu.tr/",
+    "https://personel.dicle.edu.tr/",
+    "https://pdb.dicle.edu.tr/"
    ],
    "href_deseni": "",
    "baglanti_deseni": "(ilan|al[ıi]m|[öo]ğretim (g[öo]revlisi|eleman|[üu]yesi)|akademik personel|s[öo]zle[şs]meli|personel al|kadro|duyuru)",
@@ -576,12 +1544,12 @@
    "oncelik": 5
   },
   {
-   "anahtar": "uni:ahap.edu.tr",
+   "anahtar": "uni:eskisehir.edu.tr",
    "url": [
-    "https://www.ahap.edu.tr/",
-    "https://ahap.edu.tr/",
-    "https://personel.ahap.edu.tr/",
-    "https://pdb.ahap.edu.tr/"
+    "https://www.eskisehir.edu.tr/",
+    "https://eskisehir.edu.tr/",
+    "https://personel.eskisehir.edu.tr/",
+    "https://pdb.eskisehir.edu.tr/"
    ],
    "href_deseni": "",
    "baglanti_deseni": "(ilan|al[ıi]m|[öo]ğretim (g[öo]revlisi|eleman|[üu]yesi)|akademik personel|s[öo]zle[şs]meli|personel al|kadro|duyuru)",
@@ -592,12 +1560,12 @@
    "oncelik": 5
   },
   {
-   "anahtar": "uni:ahievran.edu.tr",
+   "anahtar": "uni:etu.edu.tr",
    "url": [
-    "https://www.ahievran.edu.tr/",
-    "https://ahievran.edu.tr/",
-    "https://personel.ahievran.edu.tr/",
-    "https://pdb.ahievran.edu.tr/"
+    "https://www.etu.edu.tr/",
+    "https://etu.edu.tr/",
+    "https://personel.etu.edu.tr/",
+    "https://pdb.etu.edu.tr/"
    ],
    "href_deseni": "",
    "baglanti_deseni": "(ilan|al[ıi]m|[öo]ğretim (g[öo]revlisi|eleman|[üu]yesi)|akademik personel|s[öo]zle[şs]meli|personel al|kadro|duyuru)",
@@ -608,12 +1576,12 @@
    "oncelik": 5
   },
   {
-   "anahtar": "uni:aku.edu.tr",
+   "anahtar": "uni:gantep.edu.tr",
    "url": [
-    "https://www.aku.edu.tr/",
-    "https://aku.edu.tr/",
-    "https://personel.aku.edu.tr/",
-    "https://pdb.aku.edu.tr/"
+    "https://www.gantep.edu.tr/",
+    "https://gantep.edu.tr/",
+    "https://personel.gantep.edu.tr/",
+    "https://pdb.gantep.edu.tr/"
    ],
    "href_deseni": "",
    "baglanti_deseni": "(ilan|al[ıi]m|[öo]ğretim (g[öo]revlisi|eleman|[üu]yesi)|akademik personel|s[öo]zle[şs]meli|personel al|kadro|duyuru)",
@@ -624,12 +1592,12 @@
    "oncelik": 5
   },
   {
-   "anahtar": "uni:alanyaaku.edu.tr",
+   "anahtar": "uni:gidatarim.edu.tr",
    "url": [
-    "https://www.alanyaaku.edu.tr/",
-    "https://alanyaaku.edu.tr/",
-    "https://personel.alanyaaku.edu.tr/",
-    "https://pdb.alanyaaku.edu.tr/"
+    "https://www.gidatarim.edu.tr/",
+    "https://gidatarim.edu.tr/",
+    "https://personel.gidatarim.edu.tr/",
+    "https://pdb.gidatarim.edu.tr/"
    ],
    "href_deseni": "",
    "baglanti_deseni": "(ilan|al[ıi]m|[öo]ğretim (g[öo]revlisi|eleman|[üu]yesi)|akademik personel|s[öo]zle[şs]meli|personel al|kadro|duyuru)",
@@ -640,12 +1608,12 @@
    "oncelik": 5
   },
   {
-   "anahtar": "uni:ankaramedipol.edu.tr",
+   "anahtar": "uni:harran.edu.tr",
    "url": [
-    "https://www.ankaramedipol.edu.tr/",
-    "https://ankaramedipol.edu.tr/",
-    "https://personel.ankaramedipol.edu.tr/",
-    "https://pdb.ankaramedipol.edu.tr/"
+    "https://www.harran.edu.tr/",
+    "https://harran.edu.tr/",
+    "https://personel.harran.edu.tr/",
+    "https://pdb.harran.edu.tr/"
    ],
    "href_deseni": "",
    "baglanti_deseni": "(ilan|al[ıi]m|[öo]ğretim (g[öo]revlisi|eleman|[üu]yesi)|akademik personel|s[öo]zle[şs]meli|personel al|kadro|duyuru)",
@@ -656,12 +1624,12 @@
    "oncelik": 5
   },
   {
-   "anahtar": "uni:artuklu.edu.tr",
+   "anahtar": "uni:idu.edu.tr",
    "url": [
-    "https://www.artuklu.edu.tr/",
-    "https://artuklu.edu.tr/",
-    "https://personel.artuklu.edu.tr/",
-    "https://pdb.artuklu.edu.tr/"
+    "https://www.idu.edu.tr/",
+    "https://idu.edu.tr/",
+    "https://personel.idu.edu.tr/",
+    "https://pdb.idu.edu.tr/"
    ],
    "href_deseni": "",
    "baglanti_deseni": "(ilan|al[ıi]m|[öo]ğretim (g[öo]revlisi|eleman|[üu]yesi)|akademik personel|s[öo]zle[şs]meli|personel al|kadro|duyuru)",
@@ -672,12 +1640,12 @@
    "oncelik": 5
   },
   {
-   "anahtar": "uni:avrasya.edu.tr",
+   "anahtar": "uni:isikun.edu.tr",
    "url": [
-    "https://www.avrasya.edu.tr/",
-    "https://avrasya.edu.tr/",
-    "https://personel.avrasya.edu.tr/",
-    "https://pdb.avrasya.edu.tr/"
+    "https://www.isikun.edu.tr/",
+    "https://isikun.edu.tr/",
+    "https://personel.isikun.edu.tr/",
+    "https://pdb.isikun.edu.tr/"
    ],
    "href_deseni": "",
    "baglanti_deseni": "(ilan|al[ıi]m|[öo]ğretim (g[öo]revlisi|eleman|[üu]yesi)|akademik personel|s[öo]zle[şs]meli|personel al|kadro|duyuru)",
@@ -688,12 +1656,12 @@
    "oncelik": 5
   },
   {
-   "anahtar": "uni:aydin.edu.tr",
+   "anahtar": "uni:isparta.edu.tr",
    "url": [
-    "https://www.aydin.edu.tr/",
-    "https://aydin.edu.tr/",
-    "https://personel.aydin.edu.tr/",
-    "https://pdb.aydin.edu.tr/"
+    "https://www.isparta.edu.tr/",
+    "https://isparta.edu.tr/",
+    "https://personel.isparta.edu.tr/",
+    "https://pdb.isparta.edu.tr/"
    ],
    "href_deseni": "",
    "baglanti_deseni": "(ilan|al[ıi]m|[öo]ğretim (g[öo]revlisi|eleman|[üu]yesi)|akademik personel|s[öo]zle[şs]meli|personel al|kadro|duyuru)",
@@ -704,12 +1672,12 @@
    "oncelik": 5
   },
   {
-   "anahtar": "uni:bilgi.edu.tr",
+   "anahtar": "uni:istanbul.edu.tr",
    "url": [
-    "https://www.bilgi.edu.tr/",
-    "https://bilgi.edu.tr/",
-    "https://personel.bilgi.edu.tr/",
-    "https://pdb.bilgi.edu.tr/"
+    "https://www.istanbul.edu.tr/",
+    "https://istanbul.edu.tr/",
+    "https://personel.istanbul.edu.tr/",
+    "https://pdb.istanbul.edu.tr/"
    ],
    "href_deseni": "",
    "baglanti_deseni": "(ilan|al[ıi]m|[öo]ğretim (g[öo]revlisi|eleman|[üu]yesi)|akademik personel|s[öo]zle[şs]meli|personel al|kadro|duyuru)",
@@ -720,12 +1688,12 @@
    "oncelik": 5
   },
   {
-   "anahtar": "uni:bingol.edu.tr",
+   "anahtar": "uni:istanbulticaret.edu.tr",
    "url": [
-    "https://www.bingol.edu.tr/",
-    "https://bingol.edu.tr/",
-    "https://personel.bingol.edu.tr/",
-    "https://pdb.bingol.edu.tr/"
+    "https://www.istanbulticaret.edu.tr/",
+    "https://istanbulticaret.edu.tr/",
+    "https://personel.istanbulticaret.edu.tr/",
+    "https://pdb.istanbulticaret.edu.tr/"
    ],
    "href_deseni": "",
    "baglanti_deseni": "(ilan|al[ıi]m|[öo]ğretim (g[öo]revlisi|eleman|[üu]yesi)|akademik personel|s[öo]zle[şs]meli|personel al|kadro|duyuru)",
@@ -736,28 +1704,12 @@
    "oncelik": 5
   },
   {
-   "anahtar": "uni:bitlis.edu.tr",
+   "anahtar": "uni:iszu.edu.tr",
    "url": [
-    "https://www.bitlis.edu.tr/",
-    "https://bitlis.edu.tr/",
-    "https://personel.bitlis.edu.tr/",
-    "https://pdb.bitlis.edu.tr/"
-   ],
-   "href_deseni": "",
-   "baglanti_deseni": "(ilan|al[ıi]m|[öo]ğretim (g[öo]revlisi|eleman|[üu]yesi)|akademik personel|s[öo]zle[şs]meli|personel al|kadro|duyuru)",
-   "haric": "(yeme[ğk]|men[üu]|sat[ıi]n alma|ihale|kiralama|i[şs]g[üu]c[üu] uyum|sonu[çc]|kazanan|mezuniyet t[öo]ren|kutla|tebrik)",
-   "limit": 12,
-   "ek": {},
-   "tum_url": true,
-   "oncelik": 5
-  },
-  {
-   "anahtar": "uni:cbu.edu.tr",
-   "url": [
-    "https://www.cbu.edu.tr/",
-    "https://cbu.edu.tr/",
-    "https://personel.cbu.edu.tr/",
-    "https://pdb.cbu.edu.tr/"
+    "https://www.iszu.edu.tr/",
+    "https://iszu.edu.tr/",
+    "https://personel.iszu.edu.tr/",
+    "https://pdb.iszu.edu.tr/"
    ],
    "href_deseni": "",
    "baglanti_deseni": "(ilan|al[ıi]m|[öo]ğretim (g[öo]revlisi|eleman|[üu]yesi)|akademik personel|s[öo]zle[şs]meli|personel al|kadro|duyuru)",
