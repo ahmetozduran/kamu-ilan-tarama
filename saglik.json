@@ -1,6 +1,6 @@
 {
- "zaman": "2026-12-20T00:33:45+00:00",
- "sure_dk": 39.0,
+ "zaman": "2026-12-20T04:29:21+00:00",
+ "sure_dk": 71.6,
  "acik_ilan": 660,
  "memurlar": "güncel: en yeni ilan 87299, sonrası henüz yayımlanmamış",
  "pc_son_okuma_gun": 0,
@@ -9,7 +9,7 @@
   {
    "kod": "ordu-siteler",
    "seviye": "bilgi",
-   "mesaj": "GitHub'dan açılmayan Ordu siteleri (bilgisayar okuyucusuna devredildi): ulubey.meb.gov.tr",
+   "mesaj": "GitHub'dan açılmayan Ordu siteleri (bilgisayar okuyucusuna devredildi): aybasti.bel.tr, catalpinar.bel.tr, korgan.bel.tr, mesudiye.bel.tr, ulubey.meb.gov.tr",
    "bildir": false
   }
  ]
