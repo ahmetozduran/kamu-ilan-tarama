@@ -867,7 +867,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-23 · Tunceli · isci · Tunceli Gemişgezek Belediyesi 2 İşçi Alacak · https://ilan.memurlar.net/ilan/87299/ (`ilanlar/2026-12/memurlar-87299.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 
-## Son başvurusu geçmemiş (673)
+## Son başvurusu geçmemiş (674)
 
 - 2026-12-21 · Ordu · kamu · Savunma Sanayii Başkanlığı 26 sözleşmeli personel alacak · ocr:orta · https://ilan.memurlar.net/ilan/86963/ (`ilanlar/2026-11/memurlar-86963.md`)
 - 2026-12-21 · - · kamu · Rekabet Kurumu 55 Memur Alımı Yapacak · ocr:- · https://kariyerbankasi.net/rekabet-kurumu-55-memur-alimi-yapacak/ (`ilanlar/2026-11/kariyerbankasi-1a80387fca6a5198.md`)
@@ -1069,6 +1069,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-24 · Ankara · kamu · ANKARA YILDIRIM BEYAZIT ÜNİVERSİTESİ 15 SÖZLEŞMELİ PERSONEL ALACAK 17 Aralık - 24 Aralık · ocr:- · https://kamuilan.sbb.gov.tr/#4FE40C2945927C46 (`ilanlar/2026-12/kamuilan-sbb-pc-25825137da2c2eb2.md`)
 - 2026-12-24 · Ankara · kamu · ANKARA YILDIRIM BEYAZIT ÜNİVERSİTESİ 15 SÖZLEŞMELİ PERSONEL ALACAK ( 17 Aralık - 24 Aralık) · ocr:- · https://kamuilan.sbb.gov.tr/#A168B57F8058039D (`ilanlar/2026-12/kamuilan-sbb-pc-8330be3257cf533d.md`)
 - 2026-12-24 · - · kamu · TÜRKİYE ELEKTRİK İLETİM A.Ş. GENEL MÜDÜRLÜĞÜ (TEİAŞ) - ÖSYM Merkezi Yerleştirme · ocr:- · https://ais.osym.gov.tr/ (`ilanlar/2026-12/kariyerkapisi-pc-0ae7c3a2-7bb6-4593-a1e0-63f967f8b7f5.md`)
+- 2026-12-24 · Konya · kamu · Yunak Belediyesi 1 Elektronik Haberleşme Teknikeri Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/yunak-belediyesi-1-elektronik-haberlesme-teknikeri-alimi (`ilanlar/2026-12/memurjet-a8b043c03f7eb15f.md`) · GÜNCELLENDİ
 - 2026-12-25 · Antalya · kamu · Antalya Akseki Belediyesi 1 Memur Alacak · ocr:orta · https://ilan.memurlar.net/ilan/86914/ (`ilanlar/2026-11/memurlar-86914.md`) · GÜNCELLENDİ
 - 2026-12-25 · Bolu · kamu · Bolu Mudurnu Belediyesi 1 sözleşmeli personel alacak · ocr:iyi · https://ilan.memurlar.net/ilan/87022/ (`ilanlar/2026-11/memurlar-87022.md`)
 - 2026-12-25 · İstanbul · kamu · Türkiye Su Enstitüsü 1 Bilgisayar Mühendisi Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/turkiye-su-enstitusu-1-bilgisayar-muhendisi-alimi-2026 (`ilanlar/2026-11/memuralimilanlari-caeb78ab1c8202c3.md`)
@@ -1543,7 +1544,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (1986)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (1993)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -3573,3 +3574,10 @@ Ziyaretler, günün anısına çekilen hatıra fotoğraflarıyla tamamlandı. ·
 - 2026-12-21 · Eskişehir · kamu · Hasan Polatkan Havalimanı · https://hph.eskisehir.edu.tr/ (`ilanlar/2026-12/uni-eskisehir.edu.tr-ca0851d6f24582b6.md`)
 - 2026-12-21 · - · kamu · ESTÜ Duyurular · https://www.eskisehir.edu.tr/tr/Duyuru (`ilanlar/2026-12/uni-eskisehir.edu.tr-b5b8638746d92bab.md`)
 - 2026-12-21 · - · kamu · ESTÜ Duyurular · https://eskisehir.edu.tr/tr/Duyuru (`ilanlar/2026-12/uni-eskisehir.edu.tr-acef0a17bc9e8dee.md`)
+- 2026-12-21 · - · kamu · İçişleri 4 katı · https://www.memurjet.com/forum/b/ejzvv-icisleri-4-kati (`ilanlar/2026-12/memurjet-cceb2fb64aeced0b.md`)
+- 2026-12-21 · Mardin · kamu · 18.12.2026 Valimiz Sayın Dr. Süleyman Elban, Türkiye Gaziler ve Şehit Aileleri Vakfı Mardin Şube Başkanı ve Beraberindekileri Makamında Ağırladı · https://www.mardin.gov.tr/valimiz-sayin-dr-suleyman-elban-turkiye-gaziler-ve-sehit-aileleri-vakfi-mardin-sube-baskani-ve-beraberindekileri-makaminda-agirladi (`ilanlar/2026-12/yerel-valilik-mardin.gov.tr-91634d7fa0070fc0.md`)
+- 2026-12-21 · - · kamu · Kısa Dönem Doktora Staj İlanı · https://www.mehmetakif.edu.tr/content/13830/1/kisa-donem-doktora-staj-ilani (`ilanlar/2026-12/uni-mehmetakif.edu.tr-13a632c898fee442.md`)
+- 2026-12-21 · - · kamu · Kısa Dönem Doktora Staj İlanı · https://mehmetakif.edu.tr/content/13830/1/kisa-donem-doktora-staj-ilani (`ilanlar/2026-12/uni-mehmetakif.edu.tr-8db0a97186a774cc.md`)
+- 2026-12-21 · - · kamu · ETKİNLİKLER · https://www.nisantasi.edu.tr/etkinlik/-406238 (`ilanlar/2026-12/uni-nisantasi.edu.tr-0e32618943f463b8.md`)
+- 2026-12-21 · - · kamu · Lisansüstü Eğitim Enstitüsü 2026-2027 Eğitim Öğretim Yılı Bahar Dönemi Öğrenci Alım Başvuruları · https://www.ozal.edu.tr/page/announcement/lisansustu-egitim-enstitusu-2026-2027-egitim-ogretim-yili-bahar-donemi-ogrenci-alim-basvurulari-2310 (`ilanlar/2026-12/uni-ozal.edu.tr-245bc5dd4247f662.md`)
+- 2026-12-21 · - · kamu · Lisansüstü Eğitim Enstitüsü 2026-2027 Eğitim Öğretim Yılı Bahar Dönemi Öğrenci Alım Başvuruları · https://ozal.edu.tr/page/announcement/lisansustu-egitim-enstitusu-2026-2027-egitim-ogretim-yili-bahar-donemi-ogrenci-alim-basvurulari-2310 (`ilanlar/2026-12/uni-ozal.edu.tr-f86f1df79a7dbaea.md`)
