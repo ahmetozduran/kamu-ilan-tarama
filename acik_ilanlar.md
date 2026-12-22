@@ -692,7 +692,7 @@ Tören sonunda öğretim üyelerinin eşliğinde beyaz önlüklerini giyen ve Do
 - tarih yok · - · kamu · 2026-2027 Eğitim-Öğretim Yılı Bahar Yarıyılı Lisansüstü Yabancı Uyruklu Öğrenci Başvuru İlanı · https://www.bilecik.edu.tr/lisansustu/Icerik/2026_2027_E%C4%9Fitim_%C3%96%C4%9Fretim_Y%C4%B1l%C4%B1_Bahar_Yar%C4%B1y%C4%B1l%C4%B1_Lisans%C3%BCst%C3%BC_Yabanc%C4%B1_Uyruklu_%C3%96%C4%9Frenci_Ba%C5%9Fvuru_%C4%B0lan%C4%B1_c853e (`ilanlar/2026-12/uni-bilecik.edu.tr-1324b944783f928f.md`)
   > bilimleri veya tarım bilimleri ve teknolojileri fakültelerinin herhangi bir bölümü • fen fakültesi ve ilgili fakültelerin biyoloji, moleküler biyo
 
-## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (81 ilan)
+## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (82 ilan)
 
 Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücretli öğretmenlik, SYDV).
 
@@ -834,6 +834,8 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
   > veya yaşlılık aylığı almamak. pozisyonlara göre özel başvuru şartları arşiv uzmanı: tarih öğretmenliği veya fars dili ve edebiyatı mezunu olmak. büro personeli: ilanda belirtilen iibf, ikt
 - tarih yok · İzmir · kamu · Dış Paydaş Duyuruları · https://www.osmaniye.edu.tr/tr/dis-paydas-duyurulari (`ilanlar/2026-12/uni-osmaniye.edu.tr-2a1e2f9415fe8f48.md`)
   > tanıtımı 11.12.2026 insan kaynaklarında dijital dönüşüm ve yapay zekâ eğitimi 09.12.2026 öğretmen adaylarının türkiye yüzyılı maarif modeli program okuryazarlıklarının yapay zekâ destekli
+- tarih yok · İzmir · kamu · Akıllı Dijital Tahta Ve Gerekli Montaj Ekipmanları, Bağlantı Kabloları Ve Kurulum Hizmet Alımı · https://www.ieu.edu.tr/tr/announcements/type/read/id/13966 (`ilanlar/2026-12/uni-ieu.edu.tr-1f8c8abc588dc319.md`)
+  > 8 9 12 17 devamı whatsapp linkedin x facebook ingilizcede ‘süper zekâ’ hamlesi ingilizce öğretmenlerinin mesleki gelişimini desteklemek amacıyla izmir ekonomi üniversitesi (ieü) ve abd an
 - tarih yok · Tokat · isci · Engelli İşçi Kadrosunda Daimi İşçi Alımı 27 Kasım 2026 · https://www.niksar.bel.tr/duyurular/engelli-isci-kadrosunda-daimi-isci-alimi (`ilanlar/2026-11/yerel-belediye-niksar.bel.tr-aa3ecc663a450d28.md`)
   > ararası ilişkiler ve siyaset bilimi bölümünü tamamladı. niksar'da 3 yıl süreyle ingilizce öğretmenliği yaptı. öğretmenlik deneyimi sonrasında niksar'da çeşitli alanlarda ticari faaliyetler
 - tarih yok · Adana · isci · Adana İmamoğlu SYDV Geçici 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87128/ (`ilanlar/2026-12/memurlar-87128.md`)
@@ -1491,7 +1493,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (2019)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (2028)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -3554,3 +3556,12 @@ Ziyaretler, günün anısına çekilen hatıra fotoğraflarıyla tamamlandı. ·
 - 2026-12-22 · Eskişehir · akademik · Öğretim Elemanımız Avrupa Birliği Destekli COST Aksiyonu Çalışma Gruplarına Kabul Edildi · https://www.eskisehir.edu.tr/tr/Haber/Detay/ogretim-elemanimiz-avrupa-birligi-destekli-cost-aksiyonu-calisma-gruplarina-kabul-edildi (`ilanlar/2026-12/uni-eskisehir.edu.tr-443f69740a3c6d08.md`)
 - 2026-12-22 · Eskişehir · akademik · Eskişehir Teknik Üniversitesi Öğretim Üyesinin Projesine TÜBİTAK 1005 Desteği · https://eskisehir.edu.tr/tr/Haber/Detay/eskisehir-teknik-universitesi-ogretim-uyesinin-projesine-tubitak-1005-destegi (`ilanlar/2026-12/uni-eskisehir.edu.tr-5e3ee3187e87351b.md`)
 - 2026-12-22 · Eskişehir · akademik · Öğretim Elemanımız Avrupa Birliği Destekli COST Aksiyonu Çalışma Gruplarına Kabul Edildi · https://eskisehir.edu.tr/tr/Haber/Detay/ogretim-elemanimiz-avrupa-birligi-destekli-cost-aksiyonu-calisma-gruplarina-kabul-edildi (`ilanlar/2026-12/uni-eskisehir.edu.tr-aac9d63de7fed22e.md`)
+- 2026-12-22 · - · kamu · SAĞLIK BAKANLIĞI 12.966 HEMŞİRE ALIMI BAŞVURUSU NE ZAMAN, ŞARTLARI NELER? ÖSYM TERCİH KILAVUZU YAYIMLANDI MI, HEMŞİRE BAŞVURUSU NASIL YAPILIR? · https://www.posta.com.tr/galeri/saglik-bakanligi-12-966-hemsire-alimi-basvurusu-ne-zaman-sartlari-neler-osym-tercih-kilavuzu-yayimlandi-mi-hemsire-basvurusu-3078843 (`ilanlar/2026-12/posta-fe6ed33dbcbd618d.md`)
+- 2026-12-22 · Mardin · kamu · 22.12.2026 Valimiz Sayın Dr. Süleyman Elban, KADEM Vakfı  İl Temsilcisi Av. Muazzez Çeçen ve Beraberindeki Yürütme Kurulu Üyelerini Makamında Kabul Etti · https://www.mardin.gov.tr/valimiz-sayin-dr-suleyman-elban-kadem-vakfi-il-temsilcisi-av-muazzez-cecen-ve-beraberindeki-yurutme-kurulu-uyelerini-makaminda-kabul-etti (`ilanlar/2026-12/yerel-valilik-mardin.gov.tr-b3f044685301e5b0.md`)
+- 2026-12-22 · İzmir · kamu · Akıllı Dijital Tahta Ve Gerekli Montaj Ekipmanları, Bağlantı Kabloları Ve Kurulum Hizmet Alımı · https://www.ieu.edu.tr/tr/announcements/type/read/id/13966 (`ilanlar/2026-12/uni-ieu.edu.tr-1f8c8abc588dc319.md`)
+- 2026-12-22 · - · akademik · 22 Aralık Salı ÖĞRETİM ELEMANI DÜZELTME İLANI 10 Saat Önce 02 · https://www.kafkas.edu.tr/kau/tr/duyuru2/ogRETiM-ELEMANi-DuZELTME-iLANi-29433 (`ilanlar/2026-12/uni-kafkas.edu.tr-55b68932d1cb4f71.md`)
+- 2026-12-22 · - · akademik · 22 Aralık Salı ÖĞRETİM ELEMANI DÜZELTME İLANI 10 Saat Önce 02 · https://kafkas.edu.tr/kau/tr/duyuru2/ogRETiM-ELEMANi-DuZELTME-iLANi-29433 (`ilanlar/2026-12/uni-kafkas.edu.tr-5e508b3217d6ef39.md`)
+- 2026-12-22 · İstanbul · kamu · Sabiha Gökçen Uluslararası Havalimanı Teknik Gezisi · https://kapadokya.edu.tr/etkinlikler/sabiha-gokcen-uluslararasi-havalimani-teknik-gezisi (`ilanlar/2026-12/uni-kapadokya.edu.tr-1712f5304f586886.md`)
+- 2026-12-22 · - · kamu · Final Haftası Kütüphane Çalışma Saatleri Hakkında Duyuru · https://www.kilis.edu.tr/tr/duyuru/final-haftasi-kutuphane-calisma-saatleri-hakkinda-duyuru-9O5zp (`ilanlar/2026-12/uni-kilis.edu.tr-e57b18256cd5044f.md`)
+- 2026-12-22 · - · kamu · Final Haftası Kütüphane Çalışma Saatleri Hakkında Duyuru · https://kilis.edu.tr/tr/duyuru/final-haftasi-kutuphane-calisma-saatleri-hakkinda-duyuru-9O5zp (`ilanlar/2026-12/uni-kilis.edu.tr-2d0b352766d8f5c1.md`)
+- 2026-12-22 · - · kamu · Araştırma · https://www.ksu.edu.tr/default?BId=259 (`ilanlar/2026-12/uni-ksu.edu.tr-6a07100e2791309e.md`)

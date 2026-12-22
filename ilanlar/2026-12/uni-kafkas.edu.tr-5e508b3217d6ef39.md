@@ -1,0 +1,33 @@
+# 22 Aralık Salı ÖĞRETİM ELEMANI DÜZELTME İLANI 10 Saat Önce 02
+
+- kaynak: uni-kafkas.edu.tr
+- adres: https://kafkas.edu.tr/kau/tr/duyuru2/ogRETiM-ELEMANi-DuZELTME-iLANi-29433
+- alındı: 2026-12-22T17:30:33+00:00
+- gorseller: https://kafkas.edu.tr/tema/kafkasEymen/images/mahmut-back-shadow.png https://kafkas.edu.tr/tema/kafkasEymen/menu/images/rektor.jpeg https://kafkas.edu.tr/tema/kafkasEymen/menu/images/havuz.jpg https://kafkas.edu.tr/tema/kafkasEymen/menu/images/sosyal.jpg https://kafkas.edu.tr/tema/kafkasEymen/menu/images/yurt.jpg https://kafkas.edu.tr/tema/kafkasEymen/menu/images/beslenme.jpg https://kafkas.edu.tr/tema/kafkasEymen/menu/images/health-menu-img04.jpg https://kafkas.edu.tr/tema/kafkasEymen/menu/images/health-menu-img02.jpg https://kafkas.edu.tr/tema/kafkasEymen/menu/images/health-menu-img03.jpg https://kafkas.edu.tr/tema/kafkasEymen/images/google-play-badge.png https://kafkas.edu.tr/tema/kafkasEymen/images/appstore-badge.png
+- tur: akademik
+
+## Metin
+
+
+
+## Ekler (görsel/PDF metni)
+
+--- GÖRSEL (bu çalışmada başka kayıtta okundu): https://kafkas.edu.tr/tema/kafkasEymen/images/mahmut-back-shadow.png
+
+--- GÖRSEL (bu çalışmada başka kayıtta okundu): https://kafkas.edu.tr/tema/kafkasEymen/menu/images/rektor.jpeg
+
+--- GÖRSEL (bu çalışmada başka kayıtta okundu): https://kafkas.edu.tr/tema/kafkasEymen/menu/images/havuz.jpg
+
+--- GÖRSEL (bu çalışmada başka kayıtta okundu): https://kafkas.edu.tr/tema/kafkasEymen/menu/images/sosyal.jpg
+
+--- GÖRSEL (bu çalışmada başka kayıtta okundu): https://kafkas.edu.tr/tema/kafkasEymen/menu/images/yurt.jpg
+
+--- GÖRSEL (bu çalışmada başka kayıtta okundu): https://kafkas.edu.tr/tema/kafkasEymen/menu/images/beslenme.jpg
+
+--- PDF (bu çalışmada başka kayıtta okundu): https://www.kafkas.edu.tr/belgeler/65d827f1-34d4-4749-991b-9fa7f77d0bdf..pdf
+
+--- PDF (bu çalışmada başka kayıtta okundu): https://www.kafkas.edu.tr/belgeler/file/duyuru_metni/KA%C3%9C%20%20%20%20%20%20%20%20%202018-2022%20Stratejik%20Plan%C4%B1-11_07_2017%20-%20Kopya%20(2).pdf
+
+--- PDF (bu çalışmada başka kayıtta okundu): https://kafkas.edu.tr/dosyalar/bidb/file/KAUGEP/27%20FINAL%20KAUGEP%20TEMPLATE%20EN.pdf
+
+--- PDF (bu çalışmada başka kayıtta okundu): https://www.kafkas.edu.tr/dosyalar/bidb/file/BGYS_Politikası.pdf
