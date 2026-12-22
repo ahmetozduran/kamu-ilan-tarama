@@ -863,7 +863,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-23 · Tunceli · isci · Tunceli Gemişgezek Belediyesi 2 İşçi Alacak · https://ilan.memurlar.net/ilan/87299/ (`ilanlar/2026-12/memurlar-87299.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 
-## Son başvurusu geçmemiş (627)
+## Son başvurusu geçmemiş (628)
 
 - 2026-12-22 · İstanbul · kamu · İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA 59 ADET SÖZLEŞMELİ PERSONEL ALACAK 5 Aralık - 22 Aralık · ocr:- · https://kamuilan.sbb.gov.tr/#33A7A68B8CDF491E (`ilanlar/2026-12/kamuilan-sbb-pc-c9908e01b2de280c.md`)
 - 2026-12-22 · İstanbul · kamu · İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA 59 ADET SÖZLEŞMELİ PERSONEL ALACAK ( 5 Aralık - 22 Aralık) · ocr:- · https://kamuilan.sbb.gov.tr/#975B6987E90514A8 (`ilanlar/2026-12/kamuilan-sbb-pc-37a204d7062f8050.md`)
@@ -998,6 +998,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-24 · Ankara · kamu · ANKARA YILDIRIM BEYAZIT ÜNİVERSİTESİ 15 SÖZLEŞMELİ PERSONEL ALACAK ( 17 Aralık - 24 Aralık) · ocr:- · https://kamuilan.sbb.gov.tr/#A168B57F8058039D (`ilanlar/2026-12/kamuilan-sbb-pc-8330be3257cf533d.md`)
 - 2026-12-24 · - · kamu · TÜRKİYE ELEKTRİK İLETİM A.Ş. GENEL MÜDÜRLÜĞÜ (TEİAŞ) - ÖSYM Merkezi Yerleştirme · ocr:- · https://ais.osym.gov.tr/ (`ilanlar/2026-12/kariyerkapisi-pc-0ae7c3a2-7bb6-4593-a1e0-63f967f8b7f5.md`)
 - 2026-12-24 · Konya · kamu · Yunak Belediyesi 1 Elektronik Haberleşme Teknikeri Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/yunak-belediyesi-1-elektronik-haberlesme-teknikeri-alimi (`ilanlar/2026-12/memurjet-a8b043c03f7eb15f.md`) · GÜNCELLENDİ
+- 2026-12-24 · - · kamu · TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI TAŞIMACILIK ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ - KPSS 2026/2 MERKEZİ YERLEŞTİRME İLE SÖZLEŞMELİ PERSONEL ALIMI · ocr:- · https://osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi (`ilanlar/2026-12/kariyerkapisi-pc-a38592c5-c8a7-4599-8629-468c6c9e98f3.md`)
 - 2026-12-25 · Antalya · kamu · Antalya Akseki Belediyesi 1 Memur Alacak · ocr:orta · https://ilan.memurlar.net/ilan/86914/ (`ilanlar/2026-11/memurlar-86914.md`) · GÜNCELLENDİ
 - 2026-12-25 · Bolu · kamu · Bolu Mudurnu Belediyesi 1 sözleşmeli personel alacak · ocr:iyi · https://ilan.memurlar.net/ilan/87022/ (`ilanlar/2026-11/memurlar-87022.md`)
 - 2026-12-25 · İstanbul · kamu · Türkiye Su Enstitüsü 1 Bilgisayar Mühendisi Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/turkiye-su-enstitusu-1-bilgisayar-muhendisi-alimi-2026 (`ilanlar/2026-11/memuralimilanlari-caeb78ab1c8202c3.md`)
@@ -1493,7 +1494,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (2028)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (2030)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -3565,3 +3566,5 @@ Ziyaretler, günün anısına çekilen hatıra fotoğraflarıyla tamamlandı. ·
 - 2026-12-22 · - · kamu · Final Haftası Kütüphane Çalışma Saatleri Hakkında Duyuru · https://www.kilis.edu.tr/tr/duyuru/final-haftasi-kutuphane-calisma-saatleri-hakkinda-duyuru-9O5zp (`ilanlar/2026-12/uni-kilis.edu.tr-e57b18256cd5044f.md`)
 - 2026-12-22 · - · kamu · Final Haftası Kütüphane Çalışma Saatleri Hakkında Duyuru · https://kilis.edu.tr/tr/duyuru/final-haftasi-kutuphane-calisma-saatleri-hakkinda-duyuru-9O5zp (`ilanlar/2026-12/uni-kilis.edu.tr-2d0b352766d8f5c1.md`)
 - 2026-12-22 · - · kamu · Araştırma · https://www.ksu.edu.tr/default?BId=259 (`ilanlar/2026-12/uni-ksu.edu.tr-6a07100e2791309e.md`)
+- 2026-12-22 · - · kamu · 18 Aralık Yeni 2026-2027 Güz Dönemi Ortak Zorunlu Dersler Final Sınavı Duyurusu · https://www.mu.edu.tr/tr/duyuru/20262027-guz-donemi-ortak-zorunlu-dersler-final-sinavi-duyurusu-79327 (`ilanlar/2026-12/uni-mu.edu.tr-02b8f3aee41b13ba.md`)
+- 2026-12-22 · - · kamu · PAMUKKALE ÜNİVERSİTESİ · https://www.pau.edu.tr/pau/tr/duyuru/erasmus-2027-yabanci-dil-sinavi-duyurusu (`ilanlar/2026-12/uni-pau.edu.tr-329737057f035112.md`)
