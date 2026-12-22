@@ -461,7 +461,7 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
 - tarih yok · Zonguldak · akademik · Zonguldak Bülent Ecevit Üniversitesi Öğretim Üyesi Alım İlanı · https://www.ilan.gov.tr/ilan/2332338/kamu-akademik-personel-akademik-personel-alimlari-zonguldak-bulent-ecevit-universitesi-ogretim-uyesi-alim-ilani (`ilanlar/2026-12/ilangovtr-pc-6b34538a7ebd9dc9.md`)
   > e moleküler dinamik ve kuantum mekaniksel simülasyon çalışmaları yapmış olmak. uygulamalı matematik 1 matematik bilim alanında doçent ünvanı almış olmak. kınetik denklemler için ters proble
 
-## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (104 ilan)
+## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (105 ilan)
 
 'herhangi bir lisans', 'bölüm ayrımı yapılmaksızın', '4 yıllık lisans', 4001 vb.
 
@@ -509,6 +509,8 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > giriş sınavına çağrılır.) 12-destek personeli (temizlik): a) ortaöğretim kurumlarının herhangi bir alanından mezun olmak. b) ölçme, seçme ve yerleştirme merkezi (ösym) tarafından 2026 yılın
 - 2027-01-04 · - · kamu · Koruma ve Güvenlik Görevlisi Alımı 2026: Şartlar, KPSS Puanları ve Başvuru · https://www.memurjet.com/is-ilanlari/koruma-ve-guvenlik-gorevlisi (`ilanlar/2026-12/memurjet-4d67ddee6d0e1f96.md`)
   > bu ifade 63 ilanın 4'ünde "lise ve dengi" olarak, 2'sinde "ortaöğretim" olarak, 2'sinde "herhangi bir alan" olarak geçmektedir. bazı ilanlarda ön lisans mezunu olmak aranmaktadır; 2 ilanda "herhan
+- 2027-01-06 · Balıkesir · kamu · Balıkesir Üniversitesi 2 Koruma ve Güvenlik Görevlisi Alımı · https://www.memurjet.com/is-ilanlari/balikesir-universitesi-2-koruma-ve-guvenlik-gorevlisi-alimi (`ilanlar/2026-12/memurjet-cbe3371e29accc78.md`)
+  > u şartları şartları okurken nelere dikkat etmeli? tüm adaylar için ✓ öğrenim: ön lisans · herhangi bir alanda ✓ deneyim: tecrübe şartı yok · özel güvenlik görevlilerinde 14. maddede belirtilen özel
 - 2027-01-08 · Ankara · kamu · TCDD 3 Müfettiş Yardımcısı Alımı 2026 · https://memuralimilanlari.com/ilan/tcdd-3-mufettis-yardimcisi-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-2cb73304ad7bfd7f.md`)
   > ı 3 müfettiş yardımcısı kadro türü kariyer memurluk (müfettiş yardımcılığı) öğrenim şartı en az 4 yıllık lisans (hukuk, siyasal, iktisat, işletme, iibf) kpss şartı 2025 veya 2026 kpssp48 puan türünden
   kopyalar: memuralimilanlari-pc `ilanlar/2026-12/memuralimilanlari-pc-2cb73304ad7bfd7f.md`
@@ -878,7 +880,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-23 · Tunceli · isci · Tunceli Gemişgezek Belediyesi 2 İşçi Alacak · https://ilan.memurlar.net/ilan/87299/ (`ilanlar/2026-12/memurlar-87299.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 
-## Son başvurusu geçmemiş (663)
+## Son başvurusu geçmemiş (664)
 
 - 2026-12-22 · İstanbul · kamu · İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA 59 ADET SÖZLEŞMELİ PERSONEL ALACAK 5 Aralık - 22 Aralık · ocr:- · https://kamuilan.sbb.gov.tr/#33A7A68B8CDF491E (`ilanlar/2026-12/kamuilan-sbb-pc-c9908e01b2de280c.md`)
 - 2026-12-22 · İstanbul · kamu · İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA 59 ADET SÖZLEŞMELİ PERSONEL ALACAK ( 5 Aralık - 22 Aralık) · ocr:- · https://kamuilan.sbb.gov.tr/#975B6987E90514A8 (`ilanlar/2026-12/kamuilan-sbb-pc-37a204d7062f8050.md`)
@@ -1439,6 +1441,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-01-06 · Ağrı · akademik · AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ 8 ÖĞRETİM ELEMANI ALACAK ( 22 Aralık - 6 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#570334E0B40B3137 (`ilanlar/2026-12/kamuilan-sbb-pc-9e92d4cf6516b370.md`)
 - 2027-01-06 · Ağrı · akademik · AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ 1 ÖĞRETİM ELEMANI ALACAK ( 22 Aralık - 6 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#554A7BF4A0D98E53 (`ilanlar/2026-12/kamuilan-sbb-pc-fddc373f231003d2.md`)
 - 2027-01-06 · Eskişehir · akademik · ESKİŞEHİR TEKNİK ÜNİVERSİTESİ 2 ÖĞRETİM ELEMANI ALACAK ( 22 Aralık - 6 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#AFC3E36AEFF37584 (`ilanlar/2026-12/kamuilan-sbb-pc-34f63e533bda70ed.md`)
+- 2027-01-06 · Balıkesir · kamu · Balıkesir Üniversitesi 2 Koruma ve Güvenlik Görevlisi Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/balikesir-universitesi-2-koruma-ve-guvenlik-gorevlisi-alimi (`ilanlar/2026-12/memurjet-cbe3371e29accc78.md`)
 - 2027-01-08 · Bursa · kamu · Bursa Büyükşehir Belediyesi 90 Zabıta Memuru Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/bursa-buyuksehir-belediyesi-90-zabita-memuru-alimi (`ilanlar/2026-11/memurjet-a7dfacd602a43024.md`)
 - 2027-01-08 · Karaman · kamu · Başyayla Belediye 1 Mühendis Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/basyayla-belediye-1-muhendis-alimi (`ilanlar/2026-11/memurjet-455abf970a8d1ffc.md`)
 - 2027-01-08 · Bursa · kamu · Bursa Büyükşehir Belediyesi 90 Memur Alımı Yapacak · ocr:- · https://kariyerbankasi.net/bursa-buyuksehir-belediyesi-90-memur-alimi-yapacak/ (`ilanlar/2026-11/kariyerbankasi-5a4af100d902afbe.md`)
