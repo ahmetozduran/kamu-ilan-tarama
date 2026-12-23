@@ -864,7 +864,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-23 · Tunceli · isci · Tunceli Gemişgezek Belediyesi 2 İşçi Alacak · https://ilan.memurlar.net/ilan/87299/ (`ilanlar/2026-12/memurlar-87299.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 
-## Son başvurusu geçmemiş (632)
+## Son başvurusu geçmemiş (633)
 
 - 2026-12-23 · Ordu · kamu · Ula Belediyesi 4 zabıta memuru alacak · ocr:- · https://ilan.memurlar.net/ilan/86898/ (`ilanlar/2026-11/memurlar-86898.md`)
 - 2026-12-23 · Ordu · kamu · Bozköy Belediyesi 1 İrfaiye Eri Alacak · ocr:orta · https://ilan.memurlar.net/ilan/86913/ (`ilanlar/2026-11/memurlar-86913.md`)
@@ -1393,6 +1393,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-01-06 · Eskişehir · akademik · ESKİŞEHİR TEKNİK ÜNİVERSİTESİ 2 ÖĞRETİM ELEMANI ALACAK ( 22 Aralık - 6 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#AFC3E36AEFF37584 (`ilanlar/2026-12/kamuilan-sbb-pc-34f63e533bda70ed.md`)
 - 2027-01-06 · Balıkesir · kamu · Balıkesir Üniversitesi 2 Koruma ve Güvenlik Görevlisi Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/balikesir-universitesi-2-koruma-ve-guvenlik-gorevlisi-alimi (`ilanlar/2026-12/memurjet-cbe3371e29accc78.md`)
 - 2027-01-06 · Balıkesir · kamu · Balıkesir Üniversitesi 2 Güvenlik Görevlisi Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/balikesir-universitesi-2-guvenlik-gorevlisi-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-be26f839276c7e83.md`)
+- 2027-01-06 · - · akademik · Sağlık Bilimleri Üniversitesi 113 Öğretim Üyesi Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/saglik-bilimleri-universitesi-113-ogretim-uyesi-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-60c65c4fa0314109.md`)
 - 2027-01-07 · Ordu · akademik · Necmettin Erbakan Üniversitesi 22 Öğretim Üyesi Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/necmettin-erbakan-universitesi-22-ogretim-uyesi-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-c781adec1e873807.md`)
 - 2027-01-08 · Bursa · kamu · Bursa Büyükşehir Belediyesi 90 Zabıta Memuru Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/bursa-buyuksehir-belediyesi-90-zabita-memuru-alimi (`ilanlar/2026-11/memurjet-a7dfacd602a43024.md`)
 - 2027-01-08 · Karaman · kamu · Başyayla Belediye 1 Mühendis Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/basyayla-belediye-1-muhendis-alimi (`ilanlar/2026-11/memurjet-455abf970a8d1ffc.md`)
@@ -1499,7 +1500,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (2045)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (2047)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -3588,3 +3589,5 @@ Ziyaretler, günün anısına çekilen hatıra fotoğraflarıyla tamamlandı. ·
 - 2026-12-22 · Ordu · kamu · T.C. Ordu Üniversitesi FEN BİLİMLERİ ENSTİTÜSÜ · https://fbe.odu.edu.tr/Duyurular/295/2026_2027_egitim_ogretim_yili_bahar_yariyili_lisansustu_ogrenci_alimlari (`ilanlar/2026-12/odu-ana-pc-37c96f3f8849b98c.md`)
 - 2026-12-22 · Ordu · kamu · T.C. Ordu Üniversitesi SOSYAL BİLİMLER ENSTİTÜSÜ · https://sbe.odu.edu.tr/Page/261/lisansustu-egitim-basvurulari (`ilanlar/2026-12/odu-ana-pc-5c69e8ad331fcdac.md`)
 - 2026-12-22 · Sivas · kamu · Duyuru · https://www.cumhuriyet.edu.tr/duyuru/38353-akademik-tesvik-odenegi-basvurularina-iliskin-duyuru (`ilanlar/2026-12/uni-cumhuriyet.edu.tr-pc-d2e728b9088289e0.md`)
+- 2026-12-23 · - · kamu · 2027 Kıdem Tazminatı Tabanı Belli Oldu: 5 ve 10 Yıl Çalışan Ne Kadar Alacak? · https://kariyerbankasi.net/2027-kidem-tazminati-tabani-belli-oldu-5-ve-10-yil-calisan-ne-kadar-alacak/ (`ilanlar/2026-12/kariyerbankasi-aae632c3f10bea31.md`)
+- 2026-12-23 · Manisa · kamu · Zabıta Dairesi Başkanlığı İlanen Tebliğ Duyurusu · https://www.manisa.bel.tr/Duyurular/3398_zabita-dairesi-baskanligi-ilanen-teblig-duyurusu.aspx (`ilanlar/2026-12/yerel-belediye-manisa.bel.tr-f1df3f7d9f967319.md`)
