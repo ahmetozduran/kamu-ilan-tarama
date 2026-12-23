@@ -4,7 +4,7 @@
 
 Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF dahil) yapılan kelime taramasıdır; başlığa bakılmaz. Her taramada üç ağdaki ilanların HEPSİ tek tek değerlendirilir. Alıntı yalnızca ipucudur (menü/kenar çubuğundan gelebilir); kararı ilan metninden ver. Aynı ilanın başka sitelerdeki kopyaları 'kopyalar' satırında; ilk satır resmî metni en iyi veren kopyadır.
 
-## AĞ 1 — Metninde 'Matematik' geçenler (216 ilan)
+## AĞ 1 — Metninde 'Matematik' geçenler (217 ilan)
 
 İşçi statüsündekiler dahil (belediye şirketi/İŞKUR öğretmen talepleri). '[şart bağlamında]' işaretliler (Matematik, lisans/mezun/kadro/şart sözcüklerinin yanında geçiyor) en üstte.
 
@@ -463,8 +463,10 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
 - tarih yok · - · kamu · I. Komşu Sinema Uluslararası Film  Festivali Duyurusu · https://usak.edu.tr/Home/Duyuru/2/17127 (`ilanlar/2026-12/uni-usak.edu.tr-29a25b039ee8fede.md`)
   > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
+- tarih yok · Samsun · kamu · 22.12.2026 2026-2027 Eğitim-Öğretim Yılı Bahar  ve  2027-2028 Güz Yarıyılı için Doktora Öğrencisi Alım İlanı · https://btu.edu.tr/tr/duyuru/detay/55624/2026-2027-egitim-ogretim-yili-bahar-ve-2027-2028-guz-yariyili-icin-doktora-ogrencisi-alim-i%CC%87lani (`ilanlar/2026-12/uni-btu.edu.tr-c51e7ba056585ca4.md`)
+  > makine mühendisliğikimya fakültesi fakültesi matematik makine mühendisliği makineişletme
 
-## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (106 ilan)
+## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (107 ilan)
 
 'herhangi bir lisans', 'bölüm ayrımı yapılmaksızın', '4 yıllık lisans', 4001 vb.
 
@@ -714,6 +716,8 @@ Tören sonunda öğretim üyelerinin eşliğinde beyaz önlüklerini giyen ve Do
   > da giriş sınavına çağrılır.) 12-destek personeli (temizlik): a) ortaöğretim kurumlarının herhangi bir alanından mezun olmak. b) ölçme, seçme ve yerleştirme merkezi (ösym) tarafından 2026 yılında y
 - tarih yok · - · kamu · KPSS 2026/2 Lisans Mezunu 2.180 Personel Alımı Başvuruları Sona Eriyor · https://kariyerbankasi.net/kpss-2026-2-lisans-mezunu-2-180-personel-alimi-basvurulari-sona-eriyor/ (`ilanlar/2026-12/kariyerbankasi-4e0e3a66cb4fcddc.md`)
   > ayımladığı 55 sayfalık lisans tercih tablosundaki 982 tercih satırı üzerinden hesaplandı. herhangi bir lisans mezunu 27 personel alınacak herhangi bir lisans programından mezun olmak anlamına gelen 4
+- tarih yok · - · kamu · Hava Kuvvetlerine 120 pilot subay adayı: Ön başvuru 28 Aralık’ta bitiyor · https://kariyerbankasi.net/hava-kuvvetleri-120-pilot-subay-adayi-alimi-2026/ (`ilanlar/2026-12/kariyerbankasi-144a0333dd0123f2.md`)
+  > , hava kuvvetleri komutanlığı için pilot sınıfında 120 muvazzaf subay adayı temin edecek. en az dört yıllık lisans öğrenimi görmüş ve cpl, ppl ya da atpl lisansı bulunan adayların ön başvurusu 28 aralık 2
 
 ## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (76 ilan)
 
@@ -874,7 +878,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-23 · Tunceli · isci · Tunceli Gemişgezek Belediyesi 2 İşçi Alacak · https://ilan.memurlar.net/ilan/87299/ (`ilanlar/2026-12/memurlar-87299.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 
-## Son başvurusu geçmemiş (642)
+## Son başvurusu geçmemiş (643)
 
 - 2026-12-23 · Ordu · kamu · Ula Belediyesi 4 zabıta memuru alacak · ocr:- · https://ilan.memurlar.net/ilan/86898/ (`ilanlar/2026-11/memurlar-86898.md`)
 - 2026-12-23 · Ordu · kamu · Bozköy Belediyesi 1 İrfaiye Eri Alacak · ocr:orta · https://ilan.memurlar.net/ilan/86913/ (`ilanlar/2026-11/memurlar-86913.md`)
@@ -1411,6 +1415,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-01-06 · Adana · akademik · Sağlık Bilimleri Üniversitesi 143 Öğretim Üyesi Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/saglik-bilimleri-universitesi-143-ogretim-uyesi-alimi (`ilanlar/2026-12/memurjet-71d3cc9759391d62.md`)
 - 2027-01-06 · Ağrı · akademik · Ağrı İbrahim Çeçen Üniversitesi 10 Öğretim Elemanı Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/agri-ibrahim-cecen-universitesi-10-ogretim-elemani-alimi (`ilanlar/2026-12/memurjet-d634385683dd7b1a.md`)
 - 2027-01-06 · Balıkesir · kamu · Balıkesir Üniversitesi Rektörlüğü Sözleşmeli Personel Alımı İlanı · ocr:iyi · https://personel.balikesir.edu.tr/duyurular/balikesir-universitesi-rektorlugu-sozlesmeli-personel-alimi-ilani-202612230859 (`ilanlar/2026-12/uni-balikesir.edu.tr-810d193b8791b324.md`)
+- 2027-01-06 · Balıkesir · kamu · BALIKESİR ÜNİVERSİTESİ REKTÖRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIM İLANI · ocr:- · https://kariyerkapisi.gov.tr/isealim (`ilanlar/2026-12/kariyerkapisi-pc-77de54d9-3a42-4d02-95f7-5d843fba5a11.md`)
 - 2027-01-07 · Ordu · akademik · Necmettin Erbakan Üniversitesi 22 Öğretim Üyesi Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/necmettin-erbakan-universitesi-22-ogretim-uyesi-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-c781adec1e873807.md`)
 - 2027-01-07 · Konya · akademik · Necmettin Erbakan Üniversitesi 22 Öğretim Üyesi Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/necmettin-erbakan-universitesi-22-ogretim-uyesi-alimi (`ilanlar/2026-12/memurjet-a7a83683f94f486b.md`)
 - 2027-01-08 · Bursa · kamu · Bursa Büyükşehir Belediyesi 90 Zabıta Memuru Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/bursa-buyuksehir-belediyesi-90-zabita-memuru-alimi (`ilanlar/2026-11/memurjet-a7dfacd602a43024.md`)
@@ -1519,7 +1524,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (2073)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (2078)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -3636,3 +3641,8 @@ Ziyaretler, günün anısına çekilen hatıra fotoğraflarıyla tamamlandı. ·
 - 2026-12-23 · Ordu · akademik · Üniversitemiz Öğretim Üyesine Uluslararası Spor Federasyonunda İki Önemli Görev 23 Aralık 2026, Çarşamba Spor Bilimleri Fakültesi öğretim üyesi Doç. Dr. Bahar Ateş Çakır, merkezi Roma’da bulunan Uluslararası Herkes İçin Spor Federasyonu (World Sport for All) bünyesinde iki ayrı komisyona üye olarak atandı. · https://usak.edu.tr/Home/Haber/3555/universitemiz-ogretim-uyesine-uluslararasi-spor-federasyonunda-iki-onemli-gorev (`ilanlar/2026-12/uni-usak.edu.tr-f4859d62f95ac411.md`)
 - 2026-12-23 · - · kamu · KPSS 2026/2 Lisans Mezunu 2.180 Personel Alımı Başvuruları Sona Eriyor · https://kariyerbankasi.net/kpss-2026-2-lisans-mezunu-2-180-personel-alimi-basvurulari-sona-eriyor/ (`ilanlar/2026-12/kariyerbankasi-4e0e3a66cb4fcddc.md`)
 - 2026-12-23 · Ağrı · kamu · Lisansüstü Öğrenci Alımı Başvuruları (2026-2027 Bahar Dönemi) · https://www.agri.edu.tr/detail.aspx?id=67072&bid=1&tid=17 (`ilanlar/2026-12/uni-agri.edu.tr-0fd7c27d0224c7fb.md`)
+- 2026-12-23 · - · kamu · Türkiye Kamu-Sen’den 2027 memur maaşı için ek zam çağrısı · https://kariyerbankasi.net/kamu-sen-2027-memur-maasi-ek-zam-cagrisi/ (`ilanlar/2026-12/kariyerbankasi-14c40765c3eb6896.md`)
+- 2026-12-23 · - · kamu · Hava Kuvvetlerine 120 pilot subay adayı: Ön başvuru 28 Aralık’ta bitiyor · https://kariyerbankasi.net/hava-kuvvetleri-120-pilot-subay-adayi-alimi-2026/ (`ilanlar/2026-12/kariyerbankasi-144a0333dd0123f2.md`)
+- 2026-12-23 · - · kamu · 22.12.2026 2026-2027 Eğitim-Öğretim Yılı Bahar Yarıyılı Yüksek Lisans Öğrenci Alım İlanı · https://btu.edu.tr/tr/duyuru/detay/55620/2026-2027-egitim-ogretim-yili-bahar-yariyili-yuksek-lisans-ogrenci-alim-i%CC%87lani (`ilanlar/2026-12/uni-btu.edu.tr-0dc8577999dd176f.md`)
+- 2026-12-23 · Samsun · kamu · 22.12.2026 2026-2027 Eğitim-Öğretim Yılı Bahar  ve  2027-2028 Güz Yarıyılı için Doktora Öğrencisi Alım İlanı · https://btu.edu.tr/tr/duyuru/detay/55624/2026-2027-egitim-ogretim-yili-bahar-ve-2027-2028-guz-yariyili-icin-doktora-ogrencisi-alim-i%CC%87lani (`ilanlar/2026-12/uni-btu.edu.tr-c51e7ba056585ca4.md`)
+- 2026-12-23 · Samsun · kamu · 23.12.2026 2026-2027 Eğitim-Öğretim Yılı Bahar Yarıyılı Lisansüstü Yabancı Uyruklu Öğrenci Alım İlanı · https://btu.edu.tr/tr/duyuru/detay/55633/2026-2027-egitim-ogretim-yili-bahar-yariyili-lisansustu-yabanci-uyruklu-ogrenci-alim-i%CC%87lani (`ilanlar/2026-12/uni-btu.edu.tr-53a288c67ae2d53a.md`)
