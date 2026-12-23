@@ -4,7 +4,7 @@
 
 Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF dahil) yapılan kelime taramasıdır; başlığa bakılmaz. Her taramada üç ağdaki ilanların HEPSİ tek tek değerlendirilir. Alıntı yalnızca ipucudur (menü/kenar çubuğundan gelebilir); kararı ilan metninden ver. Aynı ilanın başka sitelerdeki kopyaları 'kopyalar' satırında; ilk satır resmî metni en iyi veren kopyadır.
 
-## AĞ 1 — Metninde 'Matematik' geçenler (212 ilan)
+## AĞ 1 — Metninde 'Matematik' geçenler (213 ilan)
 
 İşçi statüsündekiler dahil (belediye şirketi/İŞKUR öğretmen talepleri). '[şart bağlamında]' işaretliler (Matematik, lisans/mezun/kadro/şart sözcüklerinin yanında geçiyor) en üstte.
 
@@ -455,6 +455,8 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
 - tarih yok · Zonguldak · akademik · Zonguldak Bülent Ecevit Üniversitesi Öğretim Üyesi Alım İlanı · https://www.ilan.gov.tr/ilan/2332338/kamu-akademik-personel-akademik-personel-alimlari-zonguldak-bulent-ecevit-universitesi-ogretim-uyesi-alim-ilani (`ilanlar/2026-12/ilangovtr-pc-6b34538a7ebd9dc9.md`)
   > e moleküler dinamik ve kuantum mekaniksel simülasyon çalışmaları yapmış olmak. uygulamalı matematik 1 matematik bilim alanında doçent ünvanı almış olmak. kınetik denklemler için ters proble
+- tarih yok · Samsun · kamu · 23 Aralık Çarşamba KBS DUYURUSU 2 Saat Önce 01 · https://www.kafkas.edu.tr/kau/tr/duyuru2/KBS-DUYURUSU-29452 (`ilanlar/2026-12/uni-kafkas.edu.tr-b2cb87a2ec3005fc.md`)
+  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
 
 ## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (105 ilan)
 
@@ -1500,7 +1502,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (2047)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (2052)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -3591,3 +3593,8 @@ Ziyaretler, günün anısına çekilen hatıra fotoğraflarıyla tamamlandı. ·
 - 2026-12-22 · Sivas · kamu · Duyuru · https://www.cumhuriyet.edu.tr/duyuru/38353-akademik-tesvik-odenegi-basvurularina-iliskin-duyuru (`ilanlar/2026-12/uni-cumhuriyet.edu.tr-pc-d2e728b9088289e0.md`)
 - 2026-12-23 · - · kamu · 2027 Kıdem Tazminatı Tabanı Belli Oldu: 5 ve 10 Yıl Çalışan Ne Kadar Alacak? · https://kariyerbankasi.net/2027-kidem-tazminati-tabani-belli-oldu-5-ve-10-yil-calisan-ne-kadar-alacak/ (`ilanlar/2026-12/kariyerbankasi-aae632c3f10bea31.md`)
 - 2026-12-23 · Manisa · kamu · Zabıta Dairesi Başkanlığı İlanen Tebliğ Duyurusu · https://www.manisa.bel.tr/Duyurular/3398_zabita-dairesi-baskanligi-ilanen-teblig-duyurusu.aspx (`ilanlar/2026-12/yerel-belediye-manisa.bel.tr-f1df3f7d9f967319.md`)
+- 2026-12-23 · Samsun · kamu · 23 Aralık Çarşamba KBS DUYURUSU 2 Saat Önce 01 · https://www.kafkas.edu.tr/kau/tr/duyuru2/KBS-DUYURUSU-29452 (`ilanlar/2026-12/uni-kafkas.edu.tr-b2cb87a2ec3005fc.md`)
+- 2026-12-23 · Samsun · kamu · 23 Aralık Çarşamba KBS DUYURUSU 2 Saat Önce 01 · https://kafkas.edu.tr/kau/tr/duyuru2/KBS-DUYURUSU-29452 (`ilanlar/2026-12/uni-kafkas.edu.tr-73b72b4aba026332.md`)
+- 2026-12-23 · - · kamu · ICAEH 2027 Kongre Duyurusu · https://kku.edu.tr/Anasayfa/Duyuru/Index/40376 (`ilanlar/2026-12/uni-kku.edu.tr-9952159251401f55.md`)
+- 2026-12-23 · İstanbul · kamu · Duyurular · https://www.medeniyet.edu.tr/tr/duyurular/ingilizceispanyolcaarapcaalmanca-ara-donem-yeterlik-sinavi-hakkinda-duyuru (`ilanlar/2026-12/uni-medeniyet.edu.tr-d72c66a139a3c244.md`)
+- 2026-12-23 · İstanbul · kamu · Duyurular · https://medeniyet.edu.tr/tr/duyurular/ingilizceispanyolcaarapcaalmanca-ara-donem-yeterlik-sinavi-hakkinda-duyuru (`ilanlar/2026-12/uni-medeniyet.edu.tr-9e5f7d4976534436.md`)
