@@ -4,7 +4,7 @@
 
 Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF dahil) yapılan kelime taramasıdır; başlığa bakılmaz. Her taramada üç ağdaki ilanların HEPSİ tek tek değerlendirilir. Alıntı yalnızca ipucudur (menü/kenar çubuğundan gelebilir); kararı ilan metninden ver. Aynı ilanın başka sitelerdeki kopyaları 'kopyalar' satırında; ilk satır resmî metni en iyi veren kopyadır.
 
-## AĞ 1 — Metninde 'Matematik' geçenler (216 ilan)
+## AĞ 1 — Metninde 'Matematik' geçenler (218 ilan)
 
 İşçi statüsündekiler dahil (belediye şirketi/İŞKUR öğretmen talepleri). '[şart bağlamında]' işaretliler (Matematik, lisans/mezun/kadro/şart sözcüklerinin yanında geçiyor) en üstte.
 
@@ -464,6 +464,10 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
 - tarih yok · Samsun · kamu · 22.12.2026 2026-2027 Eğitim-Öğretim Yılı Bahar  ve  2027-2028 Güz Yarıyılı için Doktora Öğrencisi Alım İlanı · https://btu.edu.tr/tr/duyuru/detay/55624/2026-2027-egitim-ogretim-yili-bahar-ve-2027-2028-guz-yariyili-icin-doktora-ogrencisi-alim-i%CC%87lani (`ilanlar/2026-12/uni-btu.edu.tr-c51e7ba056585ca4.md`)
   > makine mühendisliğikimya fakültesi fakültesi matematik makine mühendisliği makineişletme
+- tarih yok · Nevşehir · kamu · Rektör Aktekin, MEB Talim ve Terbiye Kurulu Başkanlığının 100. Yılı Programı’na Katıldı · https://www.nevsehir.edu.tr/tr/60433 (`ilanlar/2026-12/uni-nevsehir.edu.tr-f4c3c83a9b909053.md`)
+  > ından takip edilen bir ülke hâline geldiğini belirtti. türkiye’nin pısa 2025 sonuçlarında matematik, fen bilimleri ve okuma becerilerinde oecd ortalamalarının üzerinde yer aldığını ifade ed
+- tarih yok · Nevşehir · kamu · Rektör Aktekin, MEB Talim ve Terbiye Kurulu Başkanlığının 100. Yılı Programı’na Katıldı · https://nevsehir.edu.tr/tr/60433 (`ilanlar/2026-12/uni-nevsehir.edu.tr-04b19e83ce0614c8.md`)
+  > ından takip edilen bir ülke hâline geldiğini belirtti. türkiye’nin pısa 2025 sonuçlarında matematik, fen bilimleri ve okuma becerilerinde oecd ortalamalarının üzerinde yer aldığını ifade ed
 
 ## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (102 ilan)
 
@@ -708,7 +712,7 @@ Tören sonunda öğretim üyelerinin eşliğinde beyaz önlüklerini giyen ve Do
 - tarih yok · - · kamu · KPSS 2026/2 ile 3.778 Memur Alımı Başvurularında Son Gün! · https://kariyerbankasi.net/kpss-2026-2-ile-3-778-memur-alimi-basvurularinda-son-gun/ (`ilanlar/2026-12/kariyerbankasi-0309c75196cf855d.md`)
   > rtı kontenjan 2001 herhangi bir lise programı 329 3001 herhangi bir ön lisans programı 93 4001 herhangi bir lisans programı 27 toplam 449 adayların ilgili kadrolara ilişkin diğer özel
 
-## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (71 ilan)
+## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (73 ilan)
 
 Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücretli öğretmenlik, SYDV).
 
@@ -848,6 +852,10 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
   > 8 9 12 17 devamı whatsapp linkedin x facebook ingilizcede ‘süper zekâ’ hamlesi ingilizce öğretmenlerinin mesleki gelişimini desteklemek amacıyla izmir ekonomi üniversitesi (ieü) ve abd an
 - tarih yok · - · kamu · 2027 Ocak Memur Maaşları Hesaplandı: Yüzde 8,30 Zamla Yeni Maaşlar Ne Kadar Olacak? · https://kariyerbankasi.net/2027-ocak-memur-maaslari-hesaplandi-yuzde-8-30-zamla-yeni-maaslar-ne-kadar-olacak/ (`ilanlar/2026-12/kariyerbankasi-41090808b9be509b.md`)
   > 35 tl 110.612 tl başkomiser 101.242 tl 109.645 tl polis memuru 92.618 tl 100.305 tl uzman öğretmen 92.166 tl 99.816 tl vaiz 86.983 tl 94.203 tl hemşire 84.845 tl 91.887 tl öğretmen 83.254
+- tarih yok · - · kamu · Aile Bakanlığı 7 Bin Personel Alımı Kadroları Belli Oldu · https://kariyerbankasi.net/aile-bakanligi-2027-de-7-bin-sozlesmeli-personel-alacak-2/ (`ilanlar/2026-12/kariyerbankasi-6287dc331acd5730.md`)
+  > rak çocuk, engelli ve yaşlı bakım personeli ile sosyal hizmet, psikoloji, çocuk gelişimi, öğretmenlik ve sosyoloji lisans mezunlarının yer aldığı meslek elemanları istihdam edilecek. kamu
+- tarih yok · - · kamu · MEB uzman ve başöğretmenlik başvuruları 30 Aralık’ta başlıyor · https://kariyerbankasi.net/meb-uzman-ve-basogretmenlik-basvurulari-30-aralik-ta-basliyor/ (`ilanlar/2026-12/kariyerbankasi-1a5bc3e3bcc63155.md`)
+  > meb uzman ve başöğretmenlik başvuruları 30 aralık’ta başlıyor haberi dinle kaydet a yazı boyutu paylaş haberin ö
 - tarih yok · Tokat · isci · Engelli İşçi Kadrosunda Daimi İşçi Alımı 27 Kasım 2026 · https://www.niksar.bel.tr/duyurular/engelli-isci-kadrosunda-daimi-isci-alimi (`ilanlar/2026-11/yerel-belediye-niksar.bel.tr-aa3ecc663a450d28.md`)
   > ararası ilişkiler ve siyaset bilimi bölümünü tamamladı. niksar'da 3 yıl süreyle ingilizce öğretmenliği yaptı. öğretmenlik deneyimi sonrasında niksar'da çeşitli alanlarda ticari faaliyetler
 - tarih yok · Adana · isci · Adana İmamoğlu SYDV Geçici 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87128/ (`ilanlar/2026-12/memurlar-87128.md`)
@@ -1480,7 +1488,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (2070)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (2080)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -3594,3 +3602,13 @@ Ziyaretler, günün anısına çekilen hatıra fotoğraflarıyla tamamlandı. ·
 - 2026-12-24 · Sivas · kamu · Personel Daire Başkanlığı · https://personel.sivas.edu.tr/duyurular/dr-ogr-uyesi-ebubekir-siddik-aydin-docent-kadrosuna-atanmistir-63e96608a542d0cd (`ilanlar/2026-12/uni-sivas.edu.tr-f1d4b5b4c94370b4.md`)
 - 2026-12-24 · Sivas · kamu · Personel Daire Başkanlığı · https://personel.sivas.edu.tr/duyurular/dr-ogr-uyesi-hale-gunacti-docent-kadrosuna-atanmistir-ad0a83515db2a97c (`ilanlar/2026-12/uni-sivas.edu.tr-f85602e564918239.md`)
 - 2026-12-24 · Sivas · kamu · Personel Daire Başkanlığı · https://personel.sivas.edu.tr/duyurular/dr-ogr-uyesi-mustafa-akbaba-docent-kadrosuna-atanmistir-77552f793e7af7d2 (`ilanlar/2026-12/uni-sivas.edu.tr-bd4583251d6b9920.md`)
+- 2026-12-24 · Ankara · kamu · T.C. MİLLİ EĞİTİM · https://akademi.meb.gov.tr/www/milli-egitim-akademisi-sozlesmeli-egitim-personeli-sozlu-sinav-uygulama-kilavuzu-yayimlandi-sinava-katilmaya-hak-kazanan-adaylar-aciklandi/icerik/308/tr (`ilanlar/2026-12/meb-akademi-e2875c1579b9e9c1.md`)
+- 2026-12-24 · - · kamu · Aile Bakanlığı 7 Bin Personel Alımı Kadroları Belli Oldu · https://kariyerbankasi.net/aile-bakanligi-2027-de-7-bin-sozlesmeli-personel-alacak-2/ (`ilanlar/2026-12/kariyerbankasi-6287dc331acd5730.md`)
+- 2026-12-24 · - · kamu · MEB uzman ve başöğretmenlik başvuruları 30 Aralık’ta başlıyor · https://kariyerbankasi.net/meb-uzman-ve-basogretmenlik-basvurulari-30-aralik-ta-basliyor/ (`ilanlar/2026-12/kariyerbankasi-1a5bc3e3bcc63155.md`)
+- 2026-12-24 · - · kamu · Araştırma · https://www.ksu.edu.tr/default?BId=264 (`ilanlar/2026-12/uni-ksu.edu.tr-6c2e36fce1e4e976.md`)
+- 2026-12-24 · - · kamu · DUYURULAR · https://www.ksu.edu.tr/default?DId=103603 (`ilanlar/2026-12/uni-ksu.edu.tr-088c15fba634ca3d.md`)
+- 2026-12-24 · - · kamu · DUYURULAR · https://www.ksu.edu.tr/default?DId=103602 (`ilanlar/2026-12/uni-ksu.edu.tr-1b9c6208bad5900a.md`)
+- 2026-12-24 · - · kamu · Duyuru Detay · https://www.ktun.edu.tr/tr/Universite/DuyuruDetay/4_b_sOzleSmelI_personel_Ilani_yedek_aday_duyurusu_9288 (`ilanlar/2026-12/uni-ktun.edu.tr-adb9b93e18543303.md`)
+- 2026-12-24 · - · kamu · Duyuru Detay · https://ktun.edu.tr/tr/Universite/DuyuruDetay/4_b_sOzleSmelI_personel_Ilani_yedek_aday_duyurusu_9288 (`ilanlar/2026-12/uni-ktun.edu.tr-d54195086ba4241d.md`)
+- 2026-12-24 · Nevşehir · kamu · Rektör Aktekin, MEB Talim ve Terbiye Kurulu Başkanlığının 100. Yılı Programı’na Katıldı · https://www.nevsehir.edu.tr/tr/60433 (`ilanlar/2026-12/uni-nevsehir.edu.tr-f4c3c83a9b909053.md`)
+- 2026-12-24 · Nevşehir · kamu · Rektör Aktekin, MEB Talim ve Terbiye Kurulu Başkanlığının 100. Yılı Programı’na Katıldı · https://nevsehir.edu.tr/tr/60433 (`ilanlar/2026-12/uni-nevsehir.edu.tr-04b19e83ce0614c8.md`)
