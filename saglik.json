@@ -1,6 +1,6 @@
 {
- "zaman": "2026-12-24T02:14:04+00:00",
- "sure_dk": 41.7,
+ "zaman": "2026-12-24T04:00:00+00:00",
+ "sure_dk": 42.4,
  "acik_ilan": 616,
  "memurlar": "art arda 15 erişim hatası: site bu çalışmada kapalı sayıldı",
  "pc_son_okuma_gun": 0,
@@ -15,13 +15,13 @@
   {
    "kod": "memurlar-durgun",
    "seviye": "yuksek",
-   "mesaj": "memurlar.net'te 118 saattir yeni ilan numarası bulunamadı (son: 87299); site yapısı değişmiş olabilir, tara.py denetlenmeli.",
+   "mesaj": "memurlar.net'te 120 saattir yeni ilan numarası bulunamadı (son: 87299); site yapısı değişmiş olabilir, tara.py denetlenmeli.",
    "bildir": false
   },
   {
    "kod": "ordu-siteler",
    "seviye": "bilgi",
-   "mesaj": "GitHub'dan açılmayan Ordu siteleri (bilgisayar okuyucusuna devredildi): ulubey.meb.gov.tr",
+   "mesaj": "GitHub'dan açılmayan Ordu siteleri (bilgisayar okuyucusuna devredildi): catalpinar.bel.tr, golkoy.bel.tr, gurgentepe.bel.tr, persembe.bel.tr, ulubey.meb.gov.tr",
    "bildir": false
   }
  ]
