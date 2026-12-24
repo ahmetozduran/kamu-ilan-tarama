@@ -1,7 +1,7 @@
 {
- "zaman": "2026-12-24T17:14:20+00:00",
- "sure_dk": 39.0,
- "acik_ilan": 620,
+ "zaman": "2026-12-24T19:43:57+00:00",
+ "sure_dk": 42.0,
+ "acik_ilan": 624,
  "memurlar": "art arda 15 erişim hatası: site bu çalışmada kapalı sayıldı",
  "pc_son_okuma_gun": 0,
  "token_bitis": "2027-11-26T21:00:00",
@@ -15,7 +15,7 @@
   {
    "kod": "memurlar-durgun",
    "seviye": "yuksek",
-   "mesaj": "memurlar.net'te 133 saattir yeni ilan numarası bulunamadı (son: 87299); site yapısı değişmiş olabilir, tara.py denetlenmeli.",
+   "mesaj": "memurlar.net'te 136 saattir yeni ilan numarası bulunamadı (son: 87299); site yapısı değişmiş olabilir, tara.py denetlenmeli.",
    "bildir": false
   },
   {
