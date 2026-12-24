@@ -463,7 +463,7 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
 - tarih yok · Samsun · kamu · 22.12.2026 2026-2027 Eğitim-Öğretim Yılı Bahar  ve  2027-2028 Güz Yarıyılı için Doktora Öğrencisi Alım İlanı · https://btu.edu.tr/tr/duyuru/detay/55624/2026-2027-egitim-ogretim-yili-bahar-ve-2027-2028-guz-yariyili-icin-doktora-ogrencisi-alim-i%CC%87lani (`ilanlar/2026-12/uni-btu.edu.tr-c51e7ba056585ca4.md`)
   > makine mühendisliğikimya fakültesi fakültesi matematik makine mühendisliği makineişletme
 
-## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (100 ilan)
+## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (101 ilan)
 
 'herhangi bir lisans', 'bölüm ayrımı yapılmaksızın', '4 yıllık lisans', 4001 vb.
 
@@ -701,6 +701,8 @@ Tören sonunda öğretim üyelerinin eşliğinde beyaz önlüklerini giyen ve Do
   > ayımladığı 55 sayfalık lisans tercih tablosundaki 982 tercih satırı üzerinden hesaplandı. herhangi bir lisans mezunu 27 personel alınacak herhangi bir lisans programından mezun olmak anlamına gelen 4
 - tarih yok · - · kamu · Hava Kuvvetlerine 120 pilot subay adayı: Ön başvuru 28 Aralık’ta bitiyor · https://kariyerbankasi.net/hava-kuvvetleri-120-pilot-subay-adayi-alimi-2026/ (`ilanlar/2026-12/kariyerbankasi-144a0333dd0123f2.md`)
   > , hava kuvvetleri komutanlığı için pilot sınıfında 120 muvazzaf subay adayı temin edecek. en az dört yıllık lisans öğrenimi görmüş ve cpl, ppl ya da atpl lisansı bulunan adayların ön başvurusu 28 aralık 2
+- tarih yok · - · kamu · KPSS 2026/2 ile 3.778 Memur Alımı Başvurularında Son Gün! · https://kariyerbankasi.net/kpss-2026-2-ile-3-778-memur-alimi-basvurularinda-son-gun/ (`ilanlar/2026-12/kariyerbankasi-0309c75196cf855d.md`)
+  > rtı kontenjan 2001 herhangi bir lise programı 329 3001 herhangi bir ön lisans programı 93 4001 herhangi bir lisans programı 27 toplam 449 adayların ilgili kadrolara ilişkin diğer özel
 
 ## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (70 ilan)
 
@@ -849,7 +851,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-28 · Erzurum · isci · Erzurum Türkiye Ulusal Gözlemevleri 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87252/ (`ilanlar/2026-12/memurlar-87252.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 
-## Son başvurusu geçmemiş (616)
+## Son başvurusu geçmemiş (618)
 
 - 2026-12-24 · Sinop · akademik · Sinop Üniversitesi 7 Öğretim Üyesi Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/sinop-universitesi-7-ogretim-uyesi-alimi (`ilanlar/2026-12/memurjet-e28b188a96f67847.md`)
 - 2026-12-24 · Sinop · akademik · Sinop Üniversitesi 7 Öğretim Elemanı Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/sinop-universitesi-7-ogretim-elemani-alimi (`ilanlar/2026-12/memurjet-befec345f279075b.md`)
@@ -907,6 +909,8 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-24 · - · kamu · TÜRKİYE ELEKTRİK İLETİM A.Ş. GENEL MÜDÜRLÜĞÜ (TEİAŞ) - ÖSYM Merkezi Yerleştirme · ocr:- · https://ais.osym.gov.tr/ (`ilanlar/2026-12/kariyerkapisi-pc-0ae7c3a2-7bb6-4593-a1e0-63f967f8b7f5.md`)
 - 2026-12-24 · Konya · kamu · Yunak Belediyesi 1 Elektronik Haberleşme Teknikeri Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/yunak-belediyesi-1-elektronik-haberlesme-teknikeri-alimi (`ilanlar/2026-12/memurjet-a8b043c03f7eb15f.md`) · GÜNCELLENDİ
 - 2026-12-24 · - · kamu · TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI TAŞIMACILIK ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ - KPSS 2026/2 MERKEZİ YERLEŞTİRME İLE SÖZLEŞMELİ PERSONEL ALIMI · ocr:- · https://osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi (`ilanlar/2026-12/kariyerkapisi-pc-a38592c5-c8a7-4599-8629-468c6c9e98f3.md`)
+- 2026-12-24 · - · kamu · DSİ 58 Personel Alımı Başvurularında Son Gün · ocr:- · https://kariyerbankasi.net/dsi-58-personel-alimi-basvurularinda-son-gun/ (`ilanlar/2026-12/kariyerbankasi-28eaf262cc5daf02.md`)
+- 2026-12-24 · - · kamu · TEİAŞ 174 Personel Alımı Başvuruları Sona Eriyor · ocr:- · https://kariyerbankasi.net/teias-174-personel-alimi-basvurulari-sona-eriyor/ (`ilanlar/2026-12/kariyerbankasi-1b1b3cd675e7bf00.md`)
 - 2026-12-25 · Antalya · kamu · Antalya Akseki Belediyesi 1 Memur Alacak · ocr:orta · https://ilan.memurlar.net/ilan/86914/ (`ilanlar/2026-11/memurlar-86914.md`) · GÜNCELLENDİ
 - 2026-12-25 · Bolu · kamu · Bolu Mudurnu Belediyesi 1 sözleşmeli personel alacak · ocr:iyi · https://ilan.memurlar.net/ilan/87022/ (`ilanlar/2026-11/memurlar-87022.md`)
 - 2026-12-25 · İstanbul · kamu · Türkiye Su Enstitüsü 1 Bilgisayar Mühendisi Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/turkiye-su-enstitusu-1-bilgisayar-muhendisi-alimi-2026 (`ilanlar/2026-11/memuralimilanlari-caeb78ab1c8202c3.md`)
@@ -1468,7 +1472,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (2043)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (2054)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -3555,3 +3559,14 @@ Ziyaretler, günün anısına çekilen hatıra fotoğraflarıyla tamamlandı. ·
 - 2026-12-23 · - · kamu · SAĞLIK HUKUKU DERSİ TELAFİ DUYURUSU · https://avrasya.edu.tr/2026/12/saglik-hukuku-dersi-telafi-duyurusu/ (`ilanlar/2026-12/uni-avrasya.edu.tr-pc-9e5a39aaf0e9fff4.md`)
 - 2026-12-23 · - · kamu · Türkiye Maarif Vakfı Ev Sahipliğinde Dünya Türk Dili Ailesi Günü Programı · https://turkiyemaarif.org/news/turkiye-maarif-vakfi-ev-sahipliginde-dunya-turk-dili-ailesi-gunu-programi (`ilanlar/2026-12/maarif-bec40ff99cafaca6.md`)
 - 2026-12-24 · Giresun · akademik · Önemli 24.12.2026 Tarihli Öğretim Üyesi Alım İlanı · https://pdb.giresun.edu.tr/tr/news-detail/24-12-2026-tarihli-ogretim-uyesi-alim-ilani/10793 (`ilanlar/2026-12/uni-giresun.edu.tr-1396b161a338b518.md`)
+- 2026-12-24 · - · kamu · Asgari Ücreti Doğru Tahmin Eden Uzmandan 2027 Emekli Maaşı Tahmini · https://kariyerbankasi.net/asgari-ucreti-dogru-tahmin-eden-uzmandan-2027-emekli-maasi-tahmini/ (`ilanlar/2026-12/kariyerbankasi-141cfd4690d6e1f5.md`)
+- 2026-12-24 · Ankara · kamu · Kültür Bakanlığı 162 Personel Alımı Hakkında Yeni Duyuru · https://kariyerbankasi.net/kultur-bakanligi-162-personel-alimi-hakkinda-yeni-duyuru/ (`ilanlar/2026-12/kariyerbankasi-3dabe1a4a5a5f0f2.md`)
+- 2026-12-24 · - · kamu · KPSS 2026/2 ile 3.778 Memur Alımı Başvurularında Son Gün! · https://kariyerbankasi.net/kpss-2026-2-ile-3-778-memur-alimi-basvurularinda-son-gun/ (`ilanlar/2026-12/kariyerbankasi-0309c75196cf855d.md`)
+- 2026-12-24 · Hatay · kamu · 23.12.2026 Valimiz Ali Hamza Pehlivan, Türkiye Gençlik Vakfı Hatay İl Temsilcisi Mehmet Emin Sağanak ile Görüştü · https://www.hatay.gov.tr/valimiz-ali-hamza-pehlivan-turkiye-genclik-vakfi-hatay-il-temsilcisi-mehmet-emin-saganak-ile-gorustu (`ilanlar/2026-12/yerel-valilik-hatay.gov.tr-53ea2371d8719d56.md`)
+- 2026-12-24 · Giresun · akademik · Giresun Üniversitesi Öğretim Üyesi Alım İlanı · https://www.giresun.edu.tr/tr/announcement-detail/giresun-universitesi-ogretim-uyesi-alim-ilani/7990 (`ilanlar/2026-12/uni-giresun.edu.tr-83fe19e1edb6b1dc.md`)
+- 2026-12-24 · Giresun · akademik · Giresun Üniversitesi Öğretim Üyesi Alım İlanı · https://giresun.edu.tr/tr/announcement-detail/giresun-universitesi-ogretim-uyesi-alim-ilani/7990 (`ilanlar/2026-12/uni-giresun.edu.tr-ac2b6893c9f39b32.md`)
+- 2026-12-24 · Trabzon · kamu · 24 Aralık Doğum Yardımı ile Devlet Memurlarına Ödenecek Zam ve Tazminatlar Hakkında Duyuru Personel Daire Başkanlığı · https://www.ktu.edu.tr/personel/duyuru/dogum-yardimi-ile-devlet-memurlarina-odenecek-zam-ve-tazminatlar-hakkinda-duyuru (`ilanlar/2026-12/uni-ktu.edu.tr-cabc9c3be9caf979.md`)
+- 2026-12-24 · Trabzon · kamu · 24 Aralık Doğum Yardımı ile Devlet Memurlarına Ödenecek Zam ve Tazminatlar Hakkında Duyuru Personel Daire Başkanlığı · https://ktu.edu.tr/personel/duyuru/dogum-yardimi-ile-devlet-memurlarina-odenecek-zam-ve-tazminatlar-hakkinda-duyuru (`ilanlar/2026-12/uni-ktu.edu.tr-28c7d0de39b7cd4b.md`)
+- 2026-12-24 · Mersin · kamu · Tarsus Üniversitesi’nin temelleri 1992 yılında Mersin Üniversitesi’ne bağlı olarak kurulan  Tarsus Meslek Yüksekokulu ile atılmıştır. 2001 yılında Tarsus Teknik Eğitim Fakültesi, 2005 yılında Uygulamalı Teknoloji ve İşletmecilik Yüksekokulu kurulmasıyla eğitim faaliyetlerini genişletmiştir.Bugün itibari ile 4 fakülte, 1 enstitü, 1 yüksekokul ve 2 meslek yüksekokulu ile faaliyetlerini sürdürmektedir. · https://www.tarsus.edu.tr/Website/Duyurular/30566/1/ogretim-uyesi-ilani (`ilanlar/2026-12/uni-tarsus.edu.tr-2e3878f22539f370.md`)
+- 2026-12-24 · Mersin · kamu · Tarsus Üniversitesi’nin temelleri 1992 yılında Mersin Üniversitesi’ne bağlı olarak kurulan  Tarsus Meslek Yüksekokulu ile atılmıştır. 2001 yılında Tarsus Teknik Eğitim Fakültesi, 2005 yılında Uygulamalı Teknoloji ve İşletmecilik Yüksekokulu kurulmasıyla eğitim faaliyetlerini genişletmiştir.Bugün itibari ile 4 fakülte, 1 enstitü, 1 yüksekokul ve 2 meslek yüksekokulu ile faaliyetlerini sürdürmektedir. · https://tarsus.edu.tr/Website/Duyurular/30566/1/ogretim-uyesi-ilani (`ilanlar/2026-12/uni-tarsus.edu.tr-c3794aaaed1e1f2a.md`)
+- 2026-12-24 · - · akademik · Öğretim Üyesi İlanı · https://personel.tarsus.edu.tr/tr/news-detail/ogretim-uyesi-ilani/18932 (`ilanlar/2026-12/uni-tarsus.edu.tr-8d9e7b4d339f4860.md`)
