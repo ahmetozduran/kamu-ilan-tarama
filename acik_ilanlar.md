@@ -886,7 +886,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-28 · Erzurum · isci · Erzurum Türkiye Ulusal Gözlemevleri 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87252/ (`ilanlar/2026-12/memurlar-87252.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 
-## Son başvurusu geçmemiş (611)
+## Son başvurusu geçmemiş (616)
 
 - 2026-12-25 · Antalya · kamu · Antalya Akseki Belediyesi 1 Memur Alacak · ocr:orta · https://ilan.memurlar.net/ilan/86914/ (`ilanlar/2026-11/memurlar-86914.md`) · GÜNCELLENDİ
 - 2026-12-25 · Bolu · kamu · Bolu Mudurnu Belediyesi 1 sözleşmeli personel alacak · ocr:iyi · https://ilan.memurlar.net/ilan/87022/ (`ilanlar/2026-11/memurlar-87022.md`)
@@ -1339,6 +1339,8 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-01-06 · - · kamu · Devlet Hava Meydanları İşletmesi 82 Personel Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/devlet-hava-meydanlari-isletmesi-82-personel-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-dedcf12c677197a5.md`)
 - 2027-01-06 · Adıyaman · kamu · DHMI 30 Hava Trafik Kontrolörü Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/dhmi-30-hava-trafik-kontroloru-alimi (`ilanlar/2026-12/memurjet-ea45c8aa07454709.md`)
 - 2027-01-06 · Adıyaman · kamu · Devlet Hava Meydanları İşletmesi 52 ARFF Memuru Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/devlet-hava-meydanlari-isletmesi-52-arff-memuru-alimi (`ilanlar/2026-12/memurjet-722c48a235d366e6.md`)
+- 2027-01-06 · - · kamu · DEVLET HAVA MEYDANLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ - DHMİ - STAJYER HAVA TRAFİK KONTROLÖRÜ VE ASİSTAN HAVA TRAFİK KONTROLÖRÜ ALIM İLANI (ARALIK 2026) · ocr:- · https://kariyerkapisi.gov.tr/isealim (`ilanlar/2026-12/kariyerkapisi-pc-e158058d-46df-47ab-9964-82895bb858f9.md`)
+- 2027-01-06 · - · kamu · DEVLET HAVA MEYDANLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ - ARFF MEMURU ALIM İLANI (2026) · ocr:- · https://kariyerkapisi.gov.tr/isealim (`ilanlar/2026-12/kariyerkapisi-pc-e2d24671-a4dc-414a-9e13-b3d048d1c770.md`)
 - 2027-01-07 · Ordu · akademik · Necmettin Erbakan Üniversitesi 22 Öğretim Üyesi Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/necmettin-erbakan-universitesi-22-ogretim-uyesi-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-c781adec1e873807.md`)
 - 2027-01-07 · Konya · akademik · Necmettin Erbakan Üniversitesi 22 Öğretim Üyesi Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/necmettin-erbakan-universitesi-22-ogretim-uyesi-alimi (`ilanlar/2026-12/memurjet-a7a83683f94f486b.md`)
 - 2027-01-07 · - · akademik · NECMETTİN ERBAKAN ÜNİVERSİTESİ 22 ÖĞRETİM ÜYESİ ALACAK ( 23 Aralık - 7 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#D5C5536AEE399334 (`ilanlar/2026-12/kamuilan-sbb-pc-9e33c2048b38fe79.md`)
@@ -1403,6 +1405,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-01-08 · - · kamu · BOĞAZİÇİ ÜNİVERSİTESİ Personel Daire Başkanlığı · ocr:dusuk · https://personel.bogazici.edu.tr/tr/announcements/arastirma-gorevlisi-alim-ilani/10282 (`ilanlar/2026-12/uni-bogazici.edu.tr-7db14f39118a0a4e.md`)
 - 2027-01-08 · Ankara · kamu · Kültür ve Turizm Bakanlığı Dösimm 7 Personel Alımı Başvuruları Başladı · ocr:- · https://kariyerbankasi.net/kultur-ve-turizm-bakanligi-dosimm-7-personel-alimi-basvurulari-basladi/ (`ilanlar/2026-12/kariyerbankasi-cd3c8ce6c5114bea.md`)
 - 2027-01-08 · Balıkesir · akademik · 25 Aralık 2026 Tarihli Resmi Gazetede Yayımlanan Öğretim Üyesi İlanı · ocr:iyi · https://bhi.nku.edu.tr/haberler/25-aralik-2026-tarihli-resmi-gazetede-yayimlanan-ogretim-uyesi-ilani/s/73634 (`ilanlar/2026-12/uni-nku.edu.tr-0db61b15b39c46b7.md`)
+- 2027-01-08 · - · kamu · KÜLTÜR VE TURİZM BAKANLIĞI - KÜLTÜR VE TURİZM BAKANLIĞI DÖNER SERMAYE İŞLETMESİ MERKEZ MÜDÜRLÜĞÜ 7 SÖZLEŞMELİ PERSONEL ALIMI HAKKINDA DUYURU · ocr:- · https://kariyerkapisi.gov.tr/isealim (`ilanlar/2026-12/kariyerkapisi-pc-1606f1a2-d08b-4b51-8414-052dd4924818.md`)
 - 2027-01-09 · - · akademik · Milli Savunma Üniversitesi Öğretim Elemanı ve Öğretim Üyesi Alım İlanı · ocr:- · https://akademiktr.com/ilan/milli-savunma-universitesi-ogretim-elemani-ve-ogretim-uyesi-alim-ilani-2 (`ilanlar/2026-12/akademiktr-dbd80970913629d8.md`)
 - 2027-01-11 · Ankara · kamu · Ankara Kalkınma Ajansı 2 Sözleşmeli Personel Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/ankara-kalkinma-ajansi-2-sozlesmeli-personel-alimi (`ilanlar/2026-12/memurjet-ad14888b064c168f.md`)
 - 2027-01-11 · Ankara · kamu · Ankara Kalkınma Ajansı 2 Personel Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/ankara-kalkinma-ajansi-2-personel-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-635cada2e4bcae1f.md`)
@@ -1416,6 +1419,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-01-11 · Ordu · akademik · Gebze Teknik Üniversitesi Öğretim Elemanı ve Öğretim Üyesi Alım İlanı · ocr:- · https://akademiktr.com/ilan/gebze-teknik-universitesi-ogretim-elemani-ve-ogretim-uyesi-alim-ilani-4 (`ilanlar/2026-12/akademiktr-49d872621f58f6ca.md`)
 - 2027-01-11 · Şırnak · kamu · Şırnak Üniversitesi 16 Sözleşmeli Personel Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/sirnak-universitesi-16-sozlesmeli-personel-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-6cbfbb2c8d1a0494.md`)
 - 2027-01-11 · Şırnak · kamu · Şırnak Üniversitesi 16 Sözleşmeli Personel Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/sirnak-universitesi-16-sozlesmeli-personel-alimi (`ilanlar/2026-12/memurjet-9797d04ae3588fdd.md`)
+- 2027-01-11 · Şırnak · kamu · ŞIRNAK ÜNİVERSİTESİ REKTÖRLÜĞÜ - SÖZLEŞMELİ (657 S.K. 4/B) PERSONEL ALIM İLANI · ocr:- · https://kariyerkapisi.gov.tr/isealim  (`ilanlar/2026-12/kariyerkapisi-pc-2f53c74a-2c45-4002-9d62-4c7a08b8bfff.md`)
 - 2027-01-13 · İstanbul · kamu · Zeytinburnu Belediye Başkanlığı 30 Zabıta Memuru Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/zeytinburnu-belediye-baskanligi-30-zabita-memuru-alimi (`ilanlar/2026-12/memurjet-7a1cc03a533a0a0f.md`)
 - 2027-01-13 · Ordu · kamu · Zeytinburnu Belediyesi 30 Memur Alımı Duyurusu Yayımlandı · ocr:- · https://kariyerbankasi.net/zeytinburnu-belediyesi-30-memur-alimi-duyurusu-yayimlandi/ (`ilanlar/2026-12/kariyerbankasi-393da1b47c9ffd5d.md`)
 - 2027-01-13 · - · kamu · ZEYTİNBURNU BELEDİYE BAŞKANLIĞI 30 ZABITA MEMURU ALACAK ( 11 Ocak - 13 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#F285A506F77A3FD8 (`ilanlar/2026-12/kamuilan-sbb-pc-a33e46811aa8d7db.md`)
@@ -1471,6 +1475,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-02-03 · - · kamu · SARAYKENT BELEDİYE BAŞKANLIĞI 5 İTFAİYE ERİ ALACAK ( 1 Şubat - 3 Şubat) · ocr:- · https://kamuilan.sbb.gov.tr/#574816F619D5332C (`ilanlar/2026-12/kamuilan-sbb-pc-f78be5f28af800e3.md`)
 - 2027-02-05 · Tekirdağ · kamu · TEKİRDAĞ BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI 12 MEMUR ALACAK ( 1 Şubat - 5 Şubat) · ocr:- · https://kamuilan.sbb.gov.tr/#396A709571EE18FC (`ilanlar/2026-12/kamuilan-sbb-pc-4cac98f1b307a9b0.md`)
 - 2027-02-05 · Tekirdağ · kamu · Tekirdağ Büyükşehir Belediyesi 12 Mühendis Alımı 2026 · ocr:- · https://memuralimilanlari.com/ilan/tekirdag-buyuksehir-belediyesi-12-muhendis-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-496830c942522ac7.md`)
+- 2027-02-05 · Tekirdağ · kamu · TEKİRDAĞ BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI - İLK DEFA ATANMAK ÜZERE MEMUR ALIM İLANI · ocr:- · https://kariyerkapisi.gov.tr/isealim (`ilanlar/2026-12/kariyerkapisi-pc-222e49ae-d762-4b37-85ee-3c06c9487059.md`)
 - 2027-02-10 · İzmir · kamu · DİKİLİ (İZMİR) BELEDİYE BAŞKANLIĞI 3 MEMUR ALACAK ( 8 Şubat - 10 Şubat) · ocr:- · https://kamuilan.sbb.gov.tr/#F402AD439E5B9801 (`ilanlar/2026-12/kamuilan-sbb-pc-7942cfb5311ba4c3.md`)
 - 2027-02-11 · Konya · kamu · Konya Büyükşehir Belediyesi 246 Memur Alımı Yapacak! Başvuru Şartları ve Kontenjanlar · ocr:- · https://kariyerbankasi.net/konya-buyuksehir-belediyesi-246-memur-alimi-yapacak-basvuru-sartlari-ve-kontenjanlar/ (`ilanlar/2026-12/kariyerbankasi-cb2cc9b2c94855d7.md`) · GÜNCELLENDİ
 - 2027-02-11 · Konya · kamu · Konya Büyükşehir Belediyesi 146 Memur Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/konya-buyuksehir-belediyesi-146-memur-alimi (`ilanlar/2026-12/memurjet-d5101dc28e1e2d83.md`)
