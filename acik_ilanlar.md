@@ -1478,7 +1478,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (2046)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (2049)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -3560,3 +3560,6 @@ Ziyaretler, günün anısına çekilen hatıra fotoğraflarıyla tamamlandı. ·
 - 2026-12-25 · Trabzon · kamu · 30 Kasım 267.Dönem Konut Dağıtım İlanı İdari ve Mali İşler Daire Başkanlığı · https://www.ktu.edu.tr/idarimali/duyuru/267donem-konut-dagitim-ilani (`ilanlar/2026-12/uni-ktu.edu.tr-d958d94b1daff8d8.md`)
 - 2026-12-25 · Trabzon · kamu · 30 Kasım 267.Dönem Konut Dağıtım İlanı İdari ve Mali İşler Daire Başkanlığı · https://ktu.edu.tr/idarimali/duyuru/267donem-konut-dagitim-ilani (`ilanlar/2026-12/uni-ktu.edu.tr-7a38f279e7850704.md`)
 - 2026-12-25 · Ankara · kamu · ÜNİLİG Kick Boks Türkiye Şampiyonası’nda Dereceye Giren Öğrencilerimiz Makamda Ağırlandı · https://ankarabilim.edu.tr/haber/unilig-kick-boks-turkiye-sampiyonasi-nda-dereceye-giren-ogrencilerimiz-makamda-agirlandi (`ilanlar/2026-12/uni-ankarabilim.edu.tr-c2fd972f55ae851d.md`)
+- 2026-12-25 · - · akademik · Öğretim Elemanı Alım İlanı (25.12.2026) · https://www.gtu.edu.tr/icerik/9/32508/display.aspx (`ilanlar/2026-12/uni-gtu.edu.tr-b544573ac613e5ba.md`)
+- 2026-12-25 · - · akademik · Öğretim Üyesi Alım İlanı (25.12.2026) · https://www.gtu.edu.tr/icerik/9/32507/display.aspx (`ilanlar/2026-12/uni-gtu.edu.tr-dd89f615c4e4eedb.md`)
+- 2026-12-25 · - · kamu · Sosyal Bilimler Enstitüsü 2026-2027 Eğitim Öğretim Yılı Bahar Dönemi Lisansüstü Öğrenci Alım İlanı · https://ikcu.edu.tr/Duyuru/40829/sosyal-bilimler-enstitusu-2026-2027-egitim-ogretim-yili-bahar-donemi-lisansustu-ogrenci-alim-ilani (`ilanlar/2026-12/uni-ikcu.edu.tr-b0faf875c2c06813.md`)
