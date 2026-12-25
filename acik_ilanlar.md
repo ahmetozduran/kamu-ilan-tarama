@@ -886,7 +886,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-28 · Erzurum · isci · Erzurum Türkiye Ulusal Gözlemevleri 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87252/ (`ilanlar/2026-12/memurlar-87252.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 
-## Son başvurusu geçmemiş (610)
+## Son başvurusu geçmemiş (611)
 
 - 2026-12-25 · Antalya · kamu · Antalya Akseki Belediyesi 1 Memur Alacak · ocr:orta · https://ilan.memurlar.net/ilan/86914/ (`ilanlar/2026-11/memurlar-86914.md`) · GÜNCELLENDİ
 - 2026-12-25 · Bolu · kamu · Bolu Mudurnu Belediyesi 1 sözleşmeli personel alacak · ocr:iyi · https://ilan.memurlar.net/ilan/87022/ (`ilanlar/2026-11/memurlar-87022.md`)
@@ -1355,6 +1355,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-01-07 · Samsun · kamu · SAMSUN ÜNİVERSİTESİ 1 SÖZLEŞMELİ PERSONEL ALACAK ( 24 Aralık - 7 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#8C7486BCDD2BAB4F (`ilanlar/2026-12/kamuilan-sbb-pc-e366c53cd64a78ba.md`)
 - 2027-01-07 · Samsun · kamu · 4/B Sözleşmeli Personel Alım İlanı (24.12.2026 Tarihli ve 33470 Sayılı Resmî Gazete) · ocr:- · https://samsun.edu.tr/4b-sozlesmeli-personel-alim-ilani-24122026-tarihli-ve-33470-sayili-resmi-gazete/ (`ilanlar/2026-12/uni-samsun.edu.tr-pc-9cc57612eb76ed3a.md`)
 - 2027-01-07 · Samsun · kamu · 4/B Sözleşmeli Personel Alım İlanı (24.12.2026 Tarihli ve 33470 Sayılı Resmî Gazete) · ocr:- · https://pdb.samsun.edu.tr/4b-sozlesmeli-personel-alim-ilani-24122026-tarihli-ve-33470-sayili-resmi-gazete/ (`ilanlar/2026-12/uni-samsun.edu.tr-pc-851d91fe65016afc.md`)
+- 2027-01-07 · Ankara · kamu · Ankara HBV 13 Personel Alıyor: Başvurular Başladı · ocr:- · https://kariyerbankasi.net/ankara-hbv-13-personel-aliyor-basvurular-basladi/ (`ilanlar/2026-12/kariyerbankasi-edbc49b0999c6b8c.md`)
 - 2027-01-08 · Bursa · kamu · Bursa Büyükşehir Belediyesi 90 Zabıta Memuru Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/bursa-buyuksehir-belediyesi-90-zabita-memuru-alimi (`ilanlar/2026-11/memurjet-a7dfacd602a43024.md`)
 - 2027-01-08 · Karaman · kamu · Başyayla Belediye 1 Mühendis Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/basyayla-belediye-1-muhendis-alimi (`ilanlar/2026-11/memurjet-455abf970a8d1ffc.md`)
 - 2027-01-08 · Bursa · kamu · Bursa Büyükşehir Belediyesi 90 Memur Alımı Yapacak · ocr:- · https://kariyerbankasi.net/bursa-buyuksehir-belediyesi-90-memur-alimi-yapacak/ (`ilanlar/2026-11/kariyerbankasi-5a4af100d902afbe.md`)
@@ -1499,7 +1500,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (2070)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (2077)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -3605,3 +3606,10 @@ Ziyaretler, günün anısına çekilen hatıra fotoğraflarıyla tamamlandı. ·
 - 2026-12-25 · - · kamu · İklimlendirme Sistemleri Bakım ve Onarım Hizmet Alımı-1 Doğrudan Temin İlan Duyurusu · https://www.munzur.edu.tr/duyurular/i-klimlendirme-sistemleri-bakim-ve-onarim-hizmet-alimi-1-dogrudan-temin-i-lan-duyurusu (`ilanlar/2026-12/uni-munzur.edu.tr-6fa261ca90e24299.md`)
 - 2026-12-25 · - · kamu · Sosyal Bilimler Enstitüsü 2026-2027 Eğitim-Öğretim Yılı Bahar Yarıyılı Öğrenci Alım İlanı · https://www.ogu.edu.tr/Web/DuyuruDetay/13678 (`ilanlar/2026-12/uni-ogu.edu.tr-27dd9b824817a9ad.md`)
 - 2026-12-25 · - · kamu · Sosyal Bilimler Enstitüsü 2026-2027 Eğitim-Öğretim Yılı Bahar Yarıyılı Öğrenci Alım İlanı · https://ogu.edu.tr/Web/DuyuruDetay/13678 (`ilanlar/2026-12/uni-ogu.edu.tr-4e2fdb10df68b738.md`)
+- 2026-12-25 · - · kamu · SÖZLEŞMELİ (657 S.K. 4/B) PERSONEL ALIM İLANI · https://www.sirnak.edu.tr/tr/aktivite/sozlesmeli-657-sk-4b-personel-alim-ilani/54020 (`ilanlar/2026-12/uni-sirnak.edu.tr-43bda7d65c283f56.md`)
+- 2026-12-25 · - · kamu · SÖZLEŞMELİ (657 S.K. 4/B) PERSONEL ALIM İLANI · https://sirnak.edu.tr/tr/aktivite/sozlesmeli-657-sk-4b-personel-alim-ilani/54020 (`ilanlar/2026-12/uni-sirnak.edu.tr-89bd80410381ac34.md`)
+- 2026-12-25 · - · kamu · Önemli Duyuru: İngilizce Hazırlık Google Classroom Kaydı · https://www.topkapi.edu.tr/tr/duyurular/onemli-duyuru-ingilizce-hazirlik-google-classroom-kaydi (`ilanlar/2026-12/uni-topkapi.edu.tr-c05ec930aef3b98f.md`)
+- 2026-12-25 · - · kamu · 2026-2027 EĞİTİM-ÖĞRETİM YILI BAHAR DÖNEMİ LİSANSÜSTÜ PROGRAMLARA ÖĞRENCİ ALIMI BAŞVURU DUYURUSU · https://www.trakya.edu.tr/haber/2026-2027-egitim-ogretim-yili-bahar-donemi-lisansustu-programlara-ogrenci-alimi-basvuru-duyurusu (`ilanlar/2026-12/uni-trakya.edu.tr-c949859ef5512d90.md`)
+- 2026-12-25 · - · kamu · 2026-2027 EĞİTİM-ÖĞRETİM YILI BAHAR DÖNEMİ ÖĞRENCİ ALIM İLANI · https://www.trakya.edu.tr/haber/2026-2027-egitim-ogretim-yili-bahar-donemi-ogrenci-alim-ilani (`ilanlar/2026-12/uni-trakya.edu.tr-3f0c18e2dde748a7.md`)
+- 2026-12-25 · Adıyaman · kamu · ADIYAMAN ÜNİVERSİTESİ Bilimle Yüksel, Geleceğe Yön Ver! · https://adiyaman.edu.tr/tr/duyurular/2026/12/25/2026-2027-egitim-ogretim-yili-bahar-donemi-ogrenci-alim-ilani (`ilanlar/2026-12/uni-adiyaman.edu.tr-d2199dfdab661c6a.md`)
+- 2026-12-25 · Adıyaman · kamu · ADIYAMAN ÜNİVERSİTESİ Bilimle Yüksel, Geleceğe Yön Ver! · https://adiyaman.edu.tr/tr/duyurular/2026/12/25/lisansustu-ogrenci-alim-ilani (`ilanlar/2026-12/uni-adiyaman.edu.tr-fce78041ea4b8e73.md`)
