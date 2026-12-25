@@ -1,0 +1,126 @@
+# Doktor Öğretim Üyesi Görev Süresi Uzatımı | PERSONEL DAİRE BAŞKANLIĞI
+
+- kaynak: uni-tarsus.edu.tr-pc
+- adres: https://personel.tarsus.edu.tr/tr/page/doktor-ogretim-uyesi-gorev-suresi-uzatimi/7948
+- alındı: 2026-12-25T20:51:51+00:00
+- bilgisayardan: 2026-12-25T22:13:10
+- liste: https://www.tarsus.edu.tr/
+- tur: akademik
+
+## Metin
+
+-->
+PERSONEL DAİRE BAŞKANLIĞI
+TR
+TR
+EN
+⚲
+Hakkımızda Tarihçe/Kuruluş
+Misyon ve Vizyon
+Yetki, Görev ve Sorumluluklar
+Teşkilat Yapısı
+Organizasyon Şeması
+İK Politikamız
+Personel
+Şube Müdürlükleri İdari Personel Şube Müdürlüğü Görüş Yazıları
+Kamu Görevlileri Sendika İşlemleri
+Akademik Personel Şube Müdürlüğü Norm Kadro Planlaması
+Dağıtımlı Yazı
+Akademik İlan Başvuru Süreçleri Profesör
+Doçent
+Doktor Öğretim Üyesi
+Öğretim Görevlisi
+Araştırma Görevlisi
+Akademik Personel Görev Süresi Uzatma Süreçleri
+Doktor Öğretim Üyesi Görev Süresi Uzatımı
+Akademik Personel Görevlendirme Süreçleri 2547 S.K. 38. Maddesi Kapsamında
+2547 S.K. Ek 34. Maddesi Kapsamında
+2547 S.K. Ek 46. Maddesi Kapsamında
+Kefalet Senetleri
+Akademik İlan Dokümanları
+Yabancı Uyruklu Personel İşlemleri İlk Defa Yabancı Uyruklu Personel Alımı
+Yabancı Uyruklu Personel Görev Süresi Uzatma İşlemleri
+Yabancı Uyruklu Personel Alımı ile İlgili Esaslar ve YÖK Yazıları
+YÖK Yazıları
+YÖK Eşdeğerlik Yazıları
+Akademik Teşvik Ödeneği İşlemleri Akademik Teşvik Ödeneği Formları
+Akademik Teşvik Ödeneği Yönetmeliği
+2019 Yılı Ek Akademik Teşvik Başvuruları
+Disiplin İşleri ve Hizmet İçi Eğitim Şube Müdürlüğü Hizmet İçi Eğitim Haberleri
+Hizmet İçi Eğitimler ve İstatistikler
+Hizmet İçi Eğitim Değerlendirme Anketleri
+Hizmet İçi Eğitim Anket Raporları
+Hizmet İçi Eğitim Planları
+Hizmet İçi Eğitim Yönergesi
+Hizmet İçi Eğitim Kurulu Üyeleri
+Hizmet İçi Eğitim Talep Formu
+Uzaktan Eğitim Kapısı (CBİKO)
+2025 Yılı Faaliyet Dergisi
+Hizmet İçi Eğitim
+Hizmet İçi Eğitim Anketleri
+Anket Değerlendirme Raporları
+Tahakkuk, Sözleşmeli Personel ve İşçi Şube Müdürlüğü
+Hizmet İçi Eğitim Hizmet İçi Eğitim Haberleri
+Hizmet İçi Eğitimler ve İstatistikler
+Hizmet İçi Eğitim Anketleri
+Anket Değerlendirme Raporları
+Hizmet İçi Eğitim Planları
+Hizmet İçi Eğitim Yönergesi
+Hizmet İçi Eğitim Kurulu Üyeleri
+Hizmet İçi Eğitim Talep Formu
+Uzaktan Eğitim Kapısı (CBİKO)
+2025 Yılı Faaliyet Dergisi
+Disiplin Soruşturma Dilekçe Örnekleri
+Gizli Sayı Alma
+Disiplin Soruşturması Rehberi
+Ceza Gerektiren Fiiler
+Kalite Birim Kalite Komisyonu
+Organizasyon Şeması
+Görev Tanımları
+İş Akış Şemaları
+Birim Faaliyet Raporları
+Birim İç Değerlendirme Raporu (BİDR)
+Çalışan Memnuniyet Anketi Raporları
+İyileştirme Eylem Planları
+Oryantasyon El Kitapları
+Hassas Görevler
+Kalite Toplantı Tutanakları
+Formlar
+Mevzuat
+KVKK Politikalar
+Mevzuat
+Rehberler
+Tanıtım Filmi
+Sıkça Sorulan Sorular
+İletişim
+Doktor Öğretim Üyesi Görev Süresi Uzatımı
+DOKTOR ÖĞRETİM ÜYESİ GÖREV SÜRESİ UZATMADA İZLENECEK YOL
+GÖREV SÜRESİ UZATIMINDA İSTENEN BELGELER
+Başvuru Dilekçesi
+İlgili öğretim üyesinin görev süresi uzatma dilekçesi.
+Özgeçmiş ve Eserler Listesi
+Özgeçmiş ve Eserler Listesi (YÖKSİS üzerinden alınan belge)
+Genel Puanlama Tablosu
+Genel Puanlama Tablosu doldurulmalı ve aday tarafından imzalı olmalıdır.
+Flash Bellek
+Tüm Akademik Faaliyetler (1 adet Flash Bellek)
+GÖREV SÜRESİ UZATMA ÖLÇÜTÜ;
+2547 sayılı Yükseköğretim Kanunu’nun 23/a maddesi
+Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği’nin 7/2 maddesi
+Tarsus Üniversitesi Öğretim Üyeliğine Yükseltilme ve Atanma Ölçütleri Yönergesi’nin 4.maddesinde belirtilen “ Doktor öğretim üyesi kadrosuna yeniden atanabilmek için doktor öğretim üyesi kadrosuna son atandığı tarihten itibaren geçen süre içerisinde ilk atanma için tanımlanan asgari koşulların yeniden sağlanması gerekir.” hükmü kapsamında işlem yapılması gerekmektedir.
+GÖREV SÜRESİ UZATMA SÜRECİ:
+İlgili birimin personel birimi görev süresi bitimi yaklaşan öğretim üyesini, Bölüm Bakanlığına bildirir.
+Bölüm Başkanı, ilgili öğretim üyesinden akademik çalışma ve yayınlarını içeren iki takım (1 adet Flash Bellek) dosyanın hazırlanmasını ister ve öğretim üyesinden gelen dosyayı Dekanlığa/Müdürlüğe sunar.
+Doktor öğretim üyelerinin yeniden atanmak üzere yaptıkları başvuruları idari açıdan incelemek üzere ilgili akademik birimin üst yöneticisi tarafından görevlendirilen üç profesör veya doçent kadrosundaki doçentten oluşan Ön İnceleme ve Değerlendirme Komisyonu kurulması sağlanır ve yazılı görüş istenir.
+Dekan/Müdür, Ön İnceleme ve Değerlendirme Komisyonu görüşü üzerine ilgili öğretim üyesinin durumunu incelemek üzere birim yönetim kurulunu toplantıya çağırır.
+İlgili yönetim kurulunun uygun görüşü üzerine adayın dosyası ilgili birim tarafından Rektörlük Personel Dairesi Bakanlığına bildirilir.
+Rektörlük Personel Dairesi Bakanlığı tarafından Görev Süresi Uzatma Kararnamesi hazırlanır. Kararname Rektörlük Makamının onayına sunulur. Atama onayı, ilgili öğretim üyesine tebliğ edilmek üzere Görev Süresi Uzatma Kararnamesi ilgili birime bildirilir.
+Dekanlığın görüşü olumsuz ise Rektörlük Personel Dairesi Bakanlığına bildirilir ve Görev Süresi uzatılmaz.
+GÖREV SÜRESİ UZATMA TEKLİF DOSYASINDA BULUNMASI GEREKEN EVRAKLAR
+Dekan veya Müdürün atama için görüşünü içeren üst yazı
+Atanma önerisi için ilgili birimin Yönetim Kurulu Kararı
+İnceleme ve Değerlendirme Komisyonu yazılı görüşü
+Özgeçmiş ve Eserler Listesi
+Genel Puanlama Tablosu (Her sayfası paraflı son sayfası imzalı olacak şekilde)
+Flash Bellek (Yayın dosyasını içeren)
+İlgili öğretim üyesinin dilekçesi, anabilim dalı başkanı (varsa) ve bölüm başkanının görev süresi uzatımı yazıları

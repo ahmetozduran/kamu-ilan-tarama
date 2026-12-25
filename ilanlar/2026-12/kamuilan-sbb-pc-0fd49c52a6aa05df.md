@@ -1,0 +1,15 @@
+# DÜZCE ÜNİVERSİTESİ 42 ÖĞRETİM ÜYESİ ALACAK ( 25 Aralık - 8 Ocak)
+
+- kaynak: kamuilan-sbb-pc
+- adres: https://kamuilan.sbb.gov.tr/#AB8BAF8FF95A4971
+- alındı: 2026-12-25T20:51:51+00:00
+- bilgisayardan: 2026-12-25T22:02:49
+- liste: https://kamuilan.sbb.gov.tr/
+- son_basvuru: 2027-01-08
+- son_basvuru_iso: 2027-01-08
+- il: Düzce
+- tur: akademik
+
+## Metin
+
+DÜZCE ÜNİVERSİTESİ 42 ÖĞRETİM ÜYESİ ALACAK ( 25 Aralık - 8 Ocak)
