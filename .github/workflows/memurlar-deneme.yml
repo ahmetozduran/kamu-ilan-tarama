@@ -1,0 +1,36 @@
+name: memurlar-deneme
+# Geçici: GitHub sunucularından memurlar.net'in yeni ilan adresi açılıyor mu? (depoya yazmaz)
+on:
+  push:
+    branches: [claude/project-thread-7uyg31]
+permissions:
+  contents: read
+jobs:
+  dene:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q requests
+      - run: |
+          python3 - <<'PY'
+          import requests, time, gzip, base64
+          UA = "kamu-ilan-tarama/2.0 (kisisel ilan takibi; github.com/ahmetozduran/kamu-ilan-tarama)"
+          s = requests.Session(); s.headers["User-Agent"] = UA
+          for u in ["https://memurlar.net/robots.txt", "https://common.memurlar.net/robots.txt", "https://ilan.memurlar.net/robots.txt",
+                    "https://ilan.memurlar.net/ilan/87374/", "https://memurlar.net/ilan/87374/",
+                    "https://memurlar.net/ilan/87371/", "https://memurlar.net/ilan/99999/", "https://memurlar.net/ilan/87299/",
+                    "https://common.memurlar.net/job/advert/documents/87374/43920ba782094be0a4ee7561c70a092d.jpg"]:
+              try:
+                  r = s.get(u, timeout=20)
+              except Exception as e:
+                  print("##", u, repr(e)); continue
+              print("##", u, r.status_code, r.url, [h.status_code for h in r.history], len(r.content),
+                    {k: v for k, v in r.headers.items() if k.lower() in ("server", "cf-mitigated", "content-type", "retry-after")})
+              if u.endswith("robots.txt"): print(r.text[:1500])
+              elif r.status_code != 200: print(r.text[:400].replace("\n", " "))
+              elif "html" in r.headers.get("content-type", ""):
+                  print("B64", u, base64.b64encode(gzip.compress(r.content, 9)).decode())
+              time.sleep(2)
+          PY
