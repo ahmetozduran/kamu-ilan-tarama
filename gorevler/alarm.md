@@ -48,6 +48,10 @@ iletmek.
    veren haber sitesi/kurum sitesi/ilan.gov.tr arama özeti (WebSearch allowed_domains=['ilan.gov.tr']) ile
    doğrulamaya çalış; doğrulayamazsan "emin olamadım" say. Bölüm şartını YALNIZCA resmî ilan metninden oku
    (`kurallar.md` → Doğrulama).
+4b. `saglik.json`'da `memurlar-engel` ya da `memurlar-durgun` uyarısı varsa memurlar.net'in yeni ilanlarını kendin
+   oku: https://memurlar.net/ilan/<no>/ (WebFetch). 87374'ten ya da bildiğin daha yeni bir numaradan başlayıp
+   sayfalardaki en büyük ilan numarasına çık, sonra "İlan Giriş" 24 saatten eski olana kadar geriye her numarayı aç
+   ("client_error" = ilan yok) ve 3. adımdaki kurallarla değerlendir. Site reddederse zorlama ya da dolanma.
 5. Kısa ek kontrol (en fazla 7 WebSearch): "belediye memur alımı başvuru [gün ay yıl]", "SYDV personel alımı
    [ay yıl]", "Ordu memur alımı [ay yıl]", "belediye öğretmen alımı [ay yıl]", "Millî Eğitim Akademisi başvuru
    [ay yıl]", WebSearch allowed_domains=['ilan.gov.tr'] "personel alım ilanı" ve "Matematik". Son 24 saatte

@@ -3,7 +3,7 @@
 Kamu ilan tarama botu (GitHub Actions'ta her gün çalışır).  Sürüm 2
 
 Ne yapar:
-  1) ilan.memurlar.net'te son bakılan numaradan itibaren her ilanı sırayla açar.
+  1) memurlar.net/ilan/ altında son bakılan numaradan itibaren her ilanı sırayla açar.
      İlandaki görsel tabloları OCR ile, PDF ekleri pdftotext ile metne çevirir.
      OCR kalitesini ölçer; düşükse kayda "ocr_kalite: dusuk" yazar (doğrulama gerekir).
   2) İlan listesi veren sitelerin (haber/ilan siteleri, akademiktr) liste sayfalarındaki
@@ -66,9 +66,12 @@ BASLANGIC_ZAMANI = time.time()
 # Başvuru süresi uzun ilanları da yakalamak için ~Eylül ortasından başlanır; ilk günlerde süre
 # bütçesi dolarsa kalan numaralar ertesi günlere bölünür.
 MEMURLAR_BASLANGIC = 86300
+# İlanlar 19-21 Aralık 2026'da ilan.memurlar.net'ten buraya taşındı; eski adres yanlış yere yönleniyor (404).
+MEMURLAR_ILAN_ADRESI = "https://memurlar.net/ilan/{n}/"
 MEMURLAR_TUR_LIMIT = 600     # bir çalışmada en fazla kaç numara denensin
 MEMURLAR_ARDISIK_BOS = 40    # art arda bu kadar YOK numara görülürse dur
 MEMURLAR_ARDISIK_HATA = 15   # art arda bu kadar ağ/erişim hatası olursa site kapalı say, dur
+MEMURLAR_ENGEL_SINIRI = 3    # ilk istekler art arda bu kadar 403 dönerse site bizi engelliyor say, zorlamadan dur
 MEMURLAR_PAY = 0.45          # süre bütçesinin en fazla bu kadarı memurlar.net'e
 
 # Hiç istek atılmayacak alanlar (bu alan adları ve alt alan adları)
@@ -881,6 +884,13 @@ def durumu_yaz(durum):
 
 
 # ---------------------------------------------------------------- 1) memurlar.net
+def memurlar_engelli():
+    """Bu çalışmada memurlar.net'e giden her istek 403 aldıysa True (21.12.2026'dan beri Cloudflare engeli).
+    Engel dolanılmaz: birkaç istekle denenir, kalkmışsa tarama kaldığı numaradan kendiliğinden sürer."""
+    k = kaynak["memurlar"]
+    return k["istek"] >= MEMURLAR_ENGEL_SINIRI and k["kodlar"].get("403", 0) == k["istek"]
+
+
 def memurlar(durum):
     ad = "memurlar"
     son = durum.get("memurlar_son", MEMURLAR_BASLANGIC)
@@ -888,7 +898,7 @@ def memurlar(durum):
     log(f"[memurlar] {son + 1} numarasından başlanıyor; {len(tekrar)} numara yeniden denenecek")
     hatali = []
     for n in tekrar:
-        if sure_bitti(MEMURLAR_PAY):
+        if sure_bitti(MEMURLAR_PAY) or memurlar_engelli():
             hatali.append(n)
             continue
         if memurlar_tek(n) is None:
@@ -902,6 +912,9 @@ def memurlar(durum):
         if sonuc is None:          # ağ/sunucu/erişim hatası: sonra tekrar dene
             hatali.append(n)
             ardisik_hata += 1
+            if ardisik_hata >= MEMURLAR_ENGEL_SINIRI and memurlar_engelli():
+                kaynak[ad]["not"] = "site GitHub sunucularını engelliyor (403); yeni ilanlar buradan okunamıyor"
+                break
             if ardisik_hata >= MEMURLAR_ARDISIK_HATA:
                 kaynak[ad]["not"] = f"art arda {ardisik_hata} erişim hatası: site bu çalışmada kapalı sayıldı"
                 break
@@ -938,7 +951,7 @@ def memurlar_bosluklar(durum):
     13 boşluk vardı). Son MEMURLAR_BOSLUK_PENCERE numaradaki boşluklar günde bir kez yeniden denenir."""
     ad = "memurlar"
     son = durum.get("memurlar_son")
-    if not son:
+    if not son or memurlar_engelli():
         return
     bilinen = set()
     for dosya in (INDEX_DOSYASI, ELENEN_DOSYASI):
@@ -971,10 +984,21 @@ def memurlar_bosluklar(durum):
         log(f"[memurlar] boşluk denetimi: {len(adaylar)} boş numara, {yeni} geç yayımlanan ilan")
 
 
+_MEMURLAR_DIGER = re.compile(r"^\s*(?:[İi]lgili [İi]lanlar|[ÇC]ok Okunan(?: [İi]lanlar)?)\s*$", re.I | re.M)
+
+
+def memurlar_kirp(metin):
+    """Yeni sayfa düzeninde ilanın altında başka ilanların kartları var ("İlgili İlanlar", "Çok Okunan İlanlar");
+    onların tarihi ve başlığı bu ilana karışmasın diye metin orada kesilir."""
+    giris = re.search(r"[İI]lan Giri[şs]", metin)
+    m = _MEMURLAR_DIGER.search(metin, giris.end() if giris else 0)
+    return metin[:m.start()].rstrip() if giris and m else metin
+
+
 def memurlar_tek(n):
     """True: kaydedildi, False: ilan yok, None: hata (sonra tekrar denenmeli)."""
     ad = "memurlar"
-    url = f"https://ilan.memurlar.net/ilan/{n}/"
+    url = MEMURLAR_ILAN_ADRESI.format(n=n)
     r = getir(url, ad)
     if r is None:
         return None
@@ -987,9 +1011,12 @@ def memurlar_tek(n):
     # Var olmayan numara ana sayfaya ya da başka ilana yönlenebilir
     if f"/ilan/{n}/" not in r.url or not baslik:
         return False
-    tam = temiz_metin(BeautifulSoup(r.text, "html.parser"))
-    metin = temiz_metin(ana_icerik(BeautifulSoup(r.text, "html.parser")))
-    sb_on = tarih_iso(bul(r"Son Ba[şs]vuru(?: Tarihi)?\s*:?\s*([0-9]{1,2}[\s./]+\w+[\s./]+[0-9]{4})", tam))
+    tam = memurlar_kirp(temiz_metin(BeautifulSoup(r.text, "html.parser")))
+    metin = memurlar_kirp(temiz_metin(ana_icerik(BeautifulSoup(r.text, "html.parser"))))
+    aciklama = soup.find("meta", attrs={"name": "description"})
+    sb_metni = ((aciklama.get("content") or "") if aciklama else "") + "\n" + tam   # açıklama her zaman bu ilana ait
+    sb = bul(r"Son Ba[şs]vuru(?: Tarihi)?\s*:?\s*([0-9]{1,2}[\s./]+\w+,?[\s./]+[0-9]{4})", sb_metni).replace(",", "")
+    sb_on = tarih_iso(sb)
     # memurlar.net başlık tarihi bazen yanlış (ör. Gündoğmuş Bld.: başlık 19 Kasım, metin 21.12–05.01):
     # metinde daha geç bir başvuru bitişi varsa ilan kapanmış sayılmaz
     if sb_on:
@@ -1010,7 +1037,6 @@ def memurlar_tek(n):
             if g2:
                 ek, kalite, gorseller = ek2, k2, g2
     giris = bul(r"[İI]lan Giri[şs]\s*:?\s*([0-9]{1,2}\s+\w+\s+[0-9]{4}|20\d\d-\d\d-\d\d)", tam)
-    sb = bul(r"Son Ba[şs]vuru(?: Tarihi)?\s*:?\s*([0-9]{1,2}[\s./]+\w+[\s./]+[0-9]{4})", tam)
     meta = {
         "ilan_no": n,
         "ilan_giris": giris,
@@ -1031,7 +1057,7 @@ def memurlar_yeniden_ocr(durum):
     görsellerini okur; mevcut dosyaya Ekler bölümünü yazar ve index'teki ocr_kalite'yi günceller."""
     ad = "memurlar"
     kuyruk = list(durum.get("ocr_bekleyen", []))
-    if not kuyruk:
+    if not kuyruk or memurlar_engelli():
         return
     with open(INDEX_DOSYASI, encoding="utf-8") as f:
         satirlar = [json.loads(x) for x in f if x.strip()]
@@ -1039,7 +1065,7 @@ def memurlar_yeniden_ocr(durum):
     for n in kuyruk:
         if sure_bitti(MEMURLAR_PAY + 0.05):
             break
-        r = getir(f"https://ilan.memurlar.net/ilan/{n}/", ad)
+        r = getir(MEMURLAR_ILAN_ADRESI.format(n=n), ad)
         if r is None or r.status_code != 200:
             continue
         ek, kalite, gorseller = ekleri_coz(BeautifulSoup(r.text, "html.parser"), r.url, ad,
@@ -1683,6 +1709,10 @@ def pc_sonuclari(durum):
 SAGLIK_DOSYASI = os.path.join(KOK, "saglik.json")
 
 
+def durum_son(durum):
+    return (durum or {}).get("memurlar_son") or MEMURLAR_BASLANGIC
+
+
 def saglik_yaz(acik_sayi, durum=None):
     """Sistemin kendi sağlık raporu (30.11.2026 denetimi). Günlük alarm bu dosyayı okur:
     'bildir': true olan uyarıları LogiX'e iletir; dosyanın 'zaman'ı 12 saatten eskiyse GitHub taraması
@@ -1695,7 +1725,12 @@ def saglik_yaz(acik_sayi, durum=None):
 
     # memurlar.net (Resmî Gazete ilanlarının ana kaynağı)
     mn = kaynak["memurlar"]["not"] if "memurlar" in kaynak else ""
-    if not kaynak["memurlar"]["ok"]:
+    engelli = memurlar_engelli()
+    if engelli:
+        # Bilinen durum: haftalık görevler bu ilanları kendileri okur (gorevler/*.md, B-1); her raporda uyarılmaz.
+        uyar("memurlar-engel", "orta", f"memurlar.net GitHub taramasını engelliyor (403); {durum_son(durum)} "
+             "sonrası ilanlar zamanlanmış görevlerde tek tek okunmalı.", False)
+    elif not kaynak["memurlar"]["ok"]:
         uyar("memurlar", "yuksek", f"memurlar.net bu taramada okunamadı ({mn or 'erişim yok'}).", True)
     elif "kalındı" in mn:
         uyar("memurlar-gecikme", "orta", f"memurlar.net taraması güne yetişemedi: {mn}.", False)
@@ -1708,7 +1743,7 @@ def saglik_yaz(acik_sayi, durum=None):
     else:
         try:
             saat = (simdi - dt.datetime.fromisoformat(ilerleme)).total_seconds() / 3600
-            if saat >= 36:
+            if saat >= 36 and not engelli:
                 gun = int(saat // 24)
                 uyar("memurlar-durgun", "yuksek",
                      f"memurlar.net'te {int(saat)} saattir yeni ilan numarası bulunamadı (son: "

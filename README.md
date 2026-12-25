@@ -3,7 +3,7 @@
 Her gün otomatik çalışan kamu ilanı toplayıcısı (GitHub Actions, 06:17 Türkiye saati).
 
 - **Kaynaklar:**
-  - ilan.memurlar.net'teki her ilan numarası tek tek açılır.
+  - memurlar.net/ilan/ altındaki her ilan numarası tek tek açılır. Site 21 Aralık 2026'dan beri GitHub sunucularını engelliyor (403); engel dolanılmaz, `memurlar-engel` uyarısı yazılır ve yeni ilanları zamanlanmış görevler okur (`gorevler/*.md`, B-1). Engel kalkarsa tarama kaldığı numaradan sürer.
   - Haber ve ilan sitelerinin liste sayfaları ile akademiktr taranır.
   - Üniversiteler (tüm Türkiye, ~200): Karadeniz ve çevresindeki 25 üniversite her çalışmada, diğerleri her çalışmada 45'er sırayla (yaklaşık 2 günde bir tam tur) ana sayfa ve personel sayfalarından taranır.
   - Yerel kurumlar — tüm Türkiye: Karadeniz dışındaki 69 ilin belediye, valilik, il MEM ve il özel idaresi siteleri her çalışmada 70'er sırayla (yaklaşık 2 günde bir tam tur). Ayrıntılı olarak 12 Karadeniz ili: belediyeler (Ordu'nun 19 ilçesi ve diğer illerin büyük ilçeleri dâhil), il özel idareleri, valilik ve kaymakamlıklar (SYDV duyuruları dâhil), il ve ilçe milli eğitim müdürlükleri (ücretli/sözleşmeli öğretmen duyuruları). Yerel kayıtların `kurum_turu` alanı vardır.
