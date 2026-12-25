@@ -1547,7 +1547,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (2110)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (2111)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -3693,3 +3693,4 @@ Ziyaretler, günün anısına çekilen hatıra fotoğraflarıyla tamamlandı. ·
 - 2026-12-25 · - · akademik · Doktor Öğretim Üyesi Görev Süresi Uzatımı | PERSONEL DAİRE BAŞKANLIĞI · https://personel.tarsus.edu.tr/tr/page/doktor-ogretim-uyesi-gorev-suresi-uzatimi/7948 (`ilanlar/2026-12/uni-tarsus.edu.tr-pc-089bd7fb55b6e743.md`)
 - 2026-12-25 · - · kamu · Kefalet Senetleri | PERSONEL DAİRE BAŞKANLIĞI · https://personel.tarsus.edu.tr/tr/page/kefalet-senetleri/11845 (`ilanlar/2026-12/uni-tarsus.edu.tr-pc-5f32dfdff4c59bb4.md`)
 - 2026-12-25 · - · akademik · Akademik İlan İşlemleri | PERSONEL DAİRE BAŞKANLIĞI · https://personel.tarsus.edu.tr/tr/page/akademik-ilan-islemleri/5769 (`ilanlar/2026-12/uni-tarsus.edu.tr-pc-6023231f392cae11.md`)
+- 2026-12-25 · - · kamu · DUYURULAR · https://www.ksu.edu.tr/default?DId=103614 (`ilanlar/2026-12/uni-ksu.edu.tr-5c05f787c1768579.md`)
