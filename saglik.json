@@ -1,21 +1,15 @@
 {
- "zaman": "2026-12-25T03:55:21+00:00",
- "sure_dk": 38.0,
- "acik_ilan": 592,
- "memurlar": "art arda 15 erişim hatası: site bu çalışmada kapalı sayıldı",
+ "zaman": "2026-12-25T09:59:22+00:00",
+ "sure_dk": 41.7,
+ "acik_ilan": 599,
+ "memurlar": "site GitHub sunucularını engelliyor (403); yeni ilanlar buradan okunamıyor",
  "pc_son_okuma_gun": 0,
  "token_bitis": "2027-11-26T21:00:00",
  "uyarilar": [
   {
-   "kod": "memurlar",
-   "seviye": "yuksek",
-   "mesaj": "memurlar.net bu taramada okunamadı (art arda 15 erişim hatası: site bu çalışmada kapalı sayıldı).",
-   "bildir": true
-  },
-  {
-   "kod": "memurlar-durgun",
-   "seviye": "yuksek",
-   "mesaj": "memurlar.net'te 144 saattir yeni ilan numarası bulunamadı (son: 87299); site yapısı değişmiş olabilir, tara.py denetlenmeli.",
+   "kod": "memurlar-engel",
+   "seviye": "orta",
+   "mesaj": "memurlar.net GitHub taramasını engelliyor (403); 87299 sonrası ilanlar zamanlanmış görevlerde tek tek okunmalı.",
    "bildir": false
   },
   {
