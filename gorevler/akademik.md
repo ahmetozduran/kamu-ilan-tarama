@@ -55,8 +55,8 @@ kaynağı açılıp açılmadığına göre not et (KAYNAK SATIRI için).
 
 ### A) Birincil kaynak: depo
 
-GitHub Actions her gün 00:17, 06:17, 12:17 ve 18:17'de (TR) ilan.memurlar.net'i ilan numarasına göre tek tek
-tarıyor (Resmî Gazete'de yayımlanan tüm devlet ve vakıf üniversitesi öğretim elemanı ilanları buraya düşer;
+GitHub Actions her gün 00:17, 06:17, 12:17 ve 18:17'de (TR) memurlar.net'i ilan numarasına göre tek tek
+tarıyor (21.12.2026'dan beri site engelliyor, bkz. B-1; Resmî Gazete'de yayımlanan tüm devlet ve vakıf üniversitesi öğretim elemanı ilanları buraya düşer;
 başvurusu açık ilanların görsel kadro tablolarını OCR'lıyor; geç yayımlanan numaraları günde bir yeniden
 deniyor), PDF'leri metne çeviriyor; ayrıca akademiktr öğretim görevlisi ve Matematik listelerini, OMÜ mezun
 akademik ilanlar sayfasını ve TÜM TÜRKİYE'deki ~200 üniversitenin ana sayfa ve personel sayfalarındaki
@@ -92,9 +92,16 @@ altında görsel OCR/PDF metni), `elenenler.jsonl` (eski/süreç duyuruları; de
    İşe yaramadığı görülenler (tekrar deneme): rehberpanda.com (açılmıyor), isinolsa.com toplu liste
    makaleleri (eski tarihli), sabah/tgrthaber/hurriyet/haber7 etiket sayfaları. Keşif sonuçlarını raporda
    YAZMA (yalnızca KAYNAK SATIRI'nda say).
-1. Depo güncel değilse ya da depoda olmayan günler varsa son 8 günün her günü için
-   https://ilan.memurlar.net/arsiv/YYYY/MM/DD/ sayfasını WebFetch ile aç ve yalnızca üniversite akademik
-   personel ilanlarını listele. "Yeni İlanlar" kenar çubuğu o günün arşivi değildir.
+1. MEMURLAR.NET (her hafta ZORUNLU; `saglik.json`'da `memurlar-engel` ya da `memurlar-durgun` uyarısı yoksa ve
+   depoda son 2 günün memurlar kayıtları varsa atla): site 21 Aralık 2026'dan beri GitHub taramasını engelliyor
+   (403), bu yüzden yeni ilanları görev kendisi okur. Adres: https://memurlar.net/ilan/<no>/ (başlık eki
+   gerekmez; eski ilan.memurlar.net adresleri ve /arsiv/ sayfaları açılmıyor). WebFetch ile:
+   (i) En yeni numarayı bul: 87374'ten ya da bildiğin daha yeni bir numaradan başla, sayfadaki diğer ilan
+   bağlantılarındaki en büyük numaraya geç, büyümeyene kadar yinele; sonra ardından gelen 10 numarayı da dene.
+   (ii) Oradan geriye, "İlan Giriş" tarihi 8 günden eski olana kadar HER numarayı aç (28.12.2026 haftasında 87300'e kadar in). "client_error" o numarada
+   ilan yok demektir, geç. Paralel açabilirsin. (iii) Yalnızca üniversite akademik personel ilanlarını değerlendir; kadro tablosu görselse 2. adımdaki
+   kaynaklarda metnini ara.
+   Site WebFetch'i de reddederse zorlama ya da dolanma; KAYNAK SATIRI'na "memurlar.net okunamadı" yaz.
 1b. ilan.gov.tr ARAMASI (her hafta): WebSearch allowed_domains=['ilan.gov.tr'] ile en az 4 sorgu ("öğretim
    görevlisi alım ilanı", "öğretim elemanı alım ilanı", "meslek yüksekokulu öğretim görevlisi alım ilanı",
    "Matematik"). Depoda olmayanları da değerlendir.

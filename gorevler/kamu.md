@@ -100,7 +100,7 @@ kaynağı açılıp açılmadığına göre not et (KAYNAK SATIRI için).
 ### A) Birincil kaynak: depo
 
 GitHub Actions her gün 00:17, 06:17, 12:17 ve 18:17'de (TR) tarıyor: memurlar.net'i ilan numarasına göre tek
-tek (Türkiye geneli; başvurusu açık ilanların görsel tablolarını OCR'lıyor, kapanmış ve işçi ilanlarında OCR'ı
+tek (21.12.2026'dan beri site engelliyor, bkz. B-1; Türkiye geneli; başvurusu açık ilanların görsel tablolarını OCR'lıyor, kapanmış ve işçi ilanlarında OCR'ı
 atlıyor: ocr_kalite='atlandi'; geç yayımlanan numaraları günde bir yeniden deniyor), PDF'leri metne
 çeviriyor, kamuilan.sbb.gov.tr, MEB, Türkiye Maarif Vakfı, haber/ilan sitelerini, ~200 üniversitenin
 sayfalarını ve YEREL kurum sitelerini topluyor: 12 Karadeniz ilinde ayrıntılı (~170 site: Ordu Büyükşehir +
@@ -138,9 +138,16 @@ kurum_turu=belediye/valilik/kaymakamlik/ozelidare/mem/hem), `ilanlar/AAAA-AA/*.m
    güncel ilan LİSTESİ veren sayfaları çıkar; bilinen kaynaklarda olmayan en fazla 5 aday sayfayı WebFetch ile
    birer kez aç; uygun bulunanları bu çalıştırmada tara. Robots/engel veren siteyi başka yoldan açmaya çalışma.
    Keşif sonuçlarını raporda YAZMA (yalnızca KAYNAK SATIRI'nda say).
-1. Günlük ilan arşivi: depo güncel değilse ya da depoda olmayan günler varsa son 8 günün her günü için
-   https://ilan.memurlar.net/arsiv/YYYY/MM/DD/ sayfasını WebFetch ile dene (bazı oturumlarda
-   URL_NOT_ON_ALLOWLIST ile reddediliyor). "Yeni İlanlar" kenar çubuğu o günün arşivi değildir.
+1. MEMURLAR.NET (her hafta ZORUNLU; `saglik.json`'da `memurlar-engel` ya da `memurlar-durgun` uyarısı yoksa ve
+   depoda son 2 günün memurlar kayıtları varsa atla): site 21 Aralık 2026'dan beri GitHub taramasını engelliyor
+   (403), bu yüzden yeni ilanları görev kendisi okur. Adres: https://memurlar.net/ilan/<no>/ (başlık eki
+   gerekmez; eski ilan.memurlar.net adresleri ve /arsiv/ sayfaları açılmıyor). WebFetch ile:
+   (i) En yeni numarayı bul: 87374'ten ya da bildiğin daha yeni bir numaradan başla, sayfadaki diğer ilan
+   bağlantılarındaki en büyük numaraya geç, büyümeyene kadar yinele; sonra ardından gelen 10 numarayı da dene.
+   (ii) Oradan geriye, "İlan Giriş" tarihi 8 günden eski olana kadar HER numarayı aç (28.12.2026 haftasında 87300'e kadar in). "client_error" o numarada
+   ilan yok demektir, geç. Paralel açabilirsin. (iii) Başlığa göre eleme A-3 ile aynıdır; kadro tablosu yalnızca görselse 3. adımdaki metin veren
+   sayfalarda ara, bulamazsan "emin olamadım" say.
+   Site WebFetch'i de reddederse zorlama ya da dolanma; KAYNAK SATIRI'na "memurlar.net okunamadı" yaz.
 1b. ilan.gov.tr ARAMASI (her hafta ZORUNLU): WebSearch allowed_domains=['ilan.gov.tr'] ile en az 6 sorgu
    ("personel alım ilanı", "sözleşmeli personel alım ilanı", "memur alım ilanı", "belediye memur alım ilanı",
    "öğretmen alım ilanı", "Matematik"; Karadeniz için "Ordu personel alım ilanı", "Samsun personel alım ilanı",
@@ -160,7 +167,7 @@ kurum_turu=belediye/valilik/kaymakamlik/ozelidare/mem/hem), `ilanlar/AAAA-AA/*.m
    "uzman yardımcısı alımı yazılı sınav [ay yıl]", "ALES ile personel alımı [ay yıl]", "Kariyer Kapısı başvuru
    [ay yıl]", "kalkınma ajansı personel alımı [ay yıl]", "matematik öğretmeni sözleşmeli kamu", "MEB öğretmen
    ataması [yıl] duyuru", "matematikçi istatistikçi bilişim kamu alımı", "belediye memur alımı [ay yıl]", "il
-   özel idaresi memur alımı [ay yıl]". ilan.memurlar.net/ilan/... sayfaları WebFetch ile açılıyor. Şart tablosu
+   özel idaresi memur alımı [ay yıl]". memurlar.net/ilan/<no>/ sayfaları WebFetch ile açılıyor. Şart tablosu
    görsel olan ilanlarda isinolsa.com, milligazete.com.tr, politikam.com, ntv.com.tr, gzt.com, memuralimilanlari.com
    gibi sayfalar ve ilan PDF'leri metin olarak açılıyor.
 3a. TÜRKİYE GENELİ BÖLGE ARAMASI (her hafta ZORUNLU): 7 coğrafi bölgenin HER BİRİ için "<Bölge> belediye memur

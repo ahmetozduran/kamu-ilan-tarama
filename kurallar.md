@@ -121,7 +121,8 @@ Bunlardan biri varsa ilan bildirilmez:
 
 ## Kaynaklar (1 Aralık 2026 denetimi sonrası)
 
-GitHub taraması (6 saatte bir): memurlar.net (Resmî Gazete ilanları; geç yayımlanan numaralar günde bir
+GitHub taraması (6 saatte bir): memurlar.net (Resmî Gazete ilanları; 21.12.2026'dan beri site GitHub'ı engelliyor: `memurlar-engel`,
+yeni ilanları görevler memurlar.net/ilan/<no>/ adresinden okur; geç yayımlanan numaralar günde bir
 yeniden denenir), kamuilan.sbb.gov.tr, MEB (personel.meb.gov.tr, akademi.meb.gov.tr, meb.gov.tr),
 Türkiye Maarif Vakfı, haber/toplayıcı siteler, akademiktr, ~200 üniversite, 12 Karadeniz ilinde ~170 yerel
 kurum (belediye, valilik/kaymakamlık, MEM, özel idare, Halk Eğitim Merkezi), diğer 69 ilde il kurumları.
