@@ -4,7 +4,7 @@
 
 Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF dahil) yapılan kelime taramasıdır; başlığa bakılmaz. Her taramada üç ağdaki ilanların HEPSİ tek tek değerlendirilir. Alıntı yalnızca ipucudur (menü/kenar çubuğundan gelebilir); kararı ilan metninden ver. Aynı ilanın başka sitelerdeki kopyaları 'kopyalar' satırında; ilk satır resmî metni en iyi veren kopyadır.
 
-## AĞ 1 — Metninde 'Matematik' geçenler (225 ilan)
+## AĞ 1 — Metninde 'Matematik' geçenler (226 ilan)
 
 İşçi statüsündekiler dahil (belediye şirketi/İŞKUR öğretmen talepleri). '[şart bağlamında]' işaretliler (Matematik, lisans/mezun/kadro/şart sözcüklerinin yanında geçiyor) en üstte.
 
@@ -29,7 +29,7 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   kopyalar: kariyerbankasi `ilanlar/2026-12/kariyerbankasi-2f1493f52baf025b.md`
 - 2026-12-30 · Ordu · kamu · Hacettepe Üniversitesi 3 Sözleşmeli Personel Alacak · https://ilan.memurlar.net/ilan/87236/ (`ilanlar/2026-12/memurlar-87236.md`) · GÜNCELLENDİ 2026-12-15T03:56
   > [şart bağlamında] ri fakültelerinin, bilgisayar ve teknoloji üzerine eğitim veren bölümleri ile istatistik, matematik ve fizik bölümlerinden ya da bunlara denkliği yükseköğretim kurulunca kabul edilmiş yurt
-  kopyalar: memuralimilanlari `ilanlar/2026-12/memuralimilanlari-95694a8b4a876812.md`
+  kopyalar: memuralimilanlari `ilanlar/2026-12/memuralimilanlari-95694a8b4a876812.md`; memurjet `ilanlar/2026-12/memurjet-3c0f30e106497deb.md`
 - 2026-12-30 · Bolu · akademik · Bolu Abant İzzet Baysal Üniversitesi Öğretim Üyesi Alım İlanı · https://ilan.memurlar.net/ilan/87263/ (`ilanlar/2026-12/memurlar-87263.md`)
   > 1 malzemeler ve radyasyon sensörü uygulamaları üzerine çalışmaları olmak. . doçentliğini matematik alanında almış olmak. genelleştirilmiş kesirli ou/2026-63 | fen edebiyat fakültesi matema
   kopyalar: memuralimilanlari `ilanlar/2026-12/memuralimilanlari-f0585c2443072aa8.md`; kariyerbankasi `ilanlar/2026-12/kariyerbankasi-73ea576c20958c16.md`; ilangovtr-pc `ilanlar/2026-12/ilangovtr-pc-a459cd6c81e818b0.md`
@@ -72,6 +72,8 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
 - 2027-01-08 · İstanbul · kamu · T.C. İstanbul Kültür Üniversitesi · https://www.iku.edu.tr/tr/duyurular/istanbul-kultur-universitesi-ogretim-uyesi-alim-ilani-25-aralik-2026 (`ilanlar/2026-12/uni-iku.edu.tr-61562436e15ec32e.md`)
   > [şart bağlamında] işim sistemleri mühendisliği, bilgisayar bilimleri, elektrik-elektronik mühendisliği veya matematik ve bilgisayar bilimleri alanlarından birinden lisans mezun olmak. aynı alanların birinde
   kopyalar: uni-iku.edu.tr `ilanlar/2026-12/uni-iku.edu.tr-c5842aa4602a5510.md`
+- 2027-01-08 · Ankara · akademik · Milli Savunma Üniversitesi 61 Öğretim Elemanı Alımı · https://www.memurjet.com/is-ilanlari/milli-savunma-universitesi-61-ogretim-elemani-alimi (`ilanlar/2026-12/memurjet-3daf8ff800614f72.md`)
+  > [şart bağlamında] olmak. yüksek lisans ankara 1 kadro yüksek lisans öğretim görevlisi temel bilimler bölümü matematik ana bilim dalı birim: kara harp okulu dekanlığı · aranan nitelikler: matematik veya matem
 - 2027-01-09 · - · akademik · Milli Savunma Üniversitesi Öğretim Elemanı ve Öğretim Üyesi Alım İlanı · https://akademiktr.com/ilan/milli-savunma-universitesi-ogretim-elemani-ve-ogretim-uyesi-alim-ilani-2 (`ilanlar/2026-12/akademiktr-dbd80970913629d8.md`)
   > [şart bağlamında] ği bölümü mezunu olmak. alanında en az yüksek lisans yapmış olmak. temel bilimler bölümü -matematik ana bilim dalı öğretim görevlisi (1 kontenjan) özel şartlar: matematik veya matematik öğr
 - 2027-01-09 · Konya · akademik · Konya Teknik Üniversitesi 10 Öğretim Üyesi Alımı 2026 · https://memuralimilanlari.com/ilan/konya-teknik-universitesi-10-ogretim-uyesi-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-5c446a27cac85929.md`)
@@ -885,7 +887,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-28 · Erzurum · isci · Erzurum Türkiye Ulusal Gözlemevleri 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87252/ (`ilanlar/2026-12/memurlar-87252.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 
-## Son başvurusu geçmemiş (586)
+## Son başvurusu geçmemiş (590)
 
 - 2026-12-26 · - · akademik · Mudanya Üniversitesi Öğretim Elemanı ve Öğretim Üyesi Alım İlanı · ocr:- · https://akademiktr.com/ilan/mudanya-universitesi-ogretim-elemani-ve-ogretim-uyesi-alim-ilani-8 (`ilanlar/2026-12/akademiktr-d9547cd7e7e94b4c.md`)
 - 2026-12-26 · Kırklareli · akademik · Kırklareli Üniversitesi 25 Öğretim Elemanı Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/kirklareli-universitesi-25-ogretim-elemani-alimi (`ilanlar/2026-12/memurjet-1a188227b5a172e5.md`)
@@ -1001,6 +1003,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-28 · - · kamu · EMNİYET GENEL MÜDÜRLÜĞÜ 75 KOMİSER YARDIMCISI ALACAK ( 23 Aralık - 28 Aralık) · ocr:- · https://kamuilan.sbb.gov.tr/#F653A5D12AF4EB9F (`ilanlar/2026-12/kamuilan-sbb-pc-1c458f9b843cd9d7.md`)
 - 2026-12-28 · Ordu · kamu · MSB 2026/3 Sözleşmeli Er Alımı Sürüyor: İşte Başvuru Şartları · ocr:- · https://kariyerbankasi.net/msb-2026-3-sozlesmeli-er-alimi-suruyor-iste-basvuru-sartlari/ (`ilanlar/2026-12/kariyerbankasi-1d0fab165319ea92.md`)
 - 2026-12-28 · - · kamu · Sağlık Bakanlığı 874 Güvenlik Görevlisi Alımı Başvuru Şartları · ocr:- · https://kariyerbankasi.net/saglik-bakanligi-874-guvenlik-gorevlisi-alimi-basvuru-sartlari/ (`ilanlar/2026-12/kariyerbankasi-7a2ea55b9206bf78.md`)
+- 2026-12-28 · - · kamu · Diyanet 20 Memur Alımı Başvurularında Son Günler · ocr:- · https://kariyerbankasi.net/diyanet-20-memur-alimi-basvurularinda-son-gunler/ (`ilanlar/2026-12/kariyerbankasi-43a5aee3914f13a8.md`)
 - 2026-12-29 · - · kamu · Türkiye Su Enstitüsü Başkanlığı 1 sözleşmeli personel alacak · ocr:- · https://ilan.memurlar.net/ilan/87086/ (`ilanlar/2026-11/memurlar-87086.md`)
 - 2026-12-29 · İstanbul · kamu · İstanbul Su ve Kanalizasyon İdaresi 5 Müfettiş Yardımcısı Alacak · ocr:- · https://ilan.memurlar.net/ilan/87125/ (`ilanlar/2026-11/memurlar-87125.md`)
 - 2026-12-29 · - · kamu · Bireysel Danışmanlık Hizmeti Alım İlanı · ocr:- · https://www.ilan.gov.tr/ilan/2307838/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bireysel-danismanlik-hizmeti-alim-ilani (`ilanlar/2026-12/ilangovtr-pc-8ba837ccd659dbf8.md`)
@@ -1111,6 +1114,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-30 · Bolu · akademik · 16/12/2026 Tarihli Öğretim Üyesi Alım İlanı | PERSONEL DAİRE BAŞKANLIĞI · ocr:- · https://pdb.ibu.edu.tr/tr/news-detail/16-12-2026-tarihli-ogretim-uyesi-alim-ilani/13086 (`ilanlar/2026-12/uni-ibu.edu.tr-pc-2ad258fbc014844e.md`)
 - 2026-12-30 · Bolu · akademik · 16/12/2026 Tarihli öğretim üyesi alım ilanı · ocr:iyi · https://ajanda.ibu.edu.tr/16-12-2026-tarihli-ogretim-uyesi-alimi-ilani/ (`ilanlar/2026-12/uni-ibu.edu.tr-e8a903166f2cc736.md`)
 - 2026-12-30 · Bolu · akademik · 16/12/2026 Tarihli Öğretim Üyesi Alım İlanı · ocr:iyi · https://pdb.ibu.edu.tr/tr/news-detail/16-12-2026-tarihli-ogretim-uyesi-alim-ilani/13086 (`ilanlar/2026-12/uni-ibu.edu.tr-2ad258fbc014844e.md`)
+- 2026-12-30 · Ankara · kamu · Hacettepe Üniversitesi 3 Bilişim Personeli Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/hacettepe-universitesi-3-bilisim-personeli-alimi (`ilanlar/2026-12/memurjet-3c0f30e106497deb.md`)
 - 2026-12-31 · Ankara · kamu · Milli Savunma Bakanlığı Personel Alımı 2026 : İş İlanları ve Memur Alımı · ocr:- · https://www.memurjet.com/kurumlar/milli-savunma-bakanligi (`ilanlar/2026-11/memurjet-b5cd30f6ec646d37.md`)
 - 2026-12-31 · Ankara · kamu · Sağlık Bakanlığı 35 müfettiş yardımcısı alacak · ocr:orta · https://ilan.memurlar.net/ilan/87103/ (`ilanlar/2026-11/memurlar-87103.md`) · GÜNCELLENDİ
 - 2026-12-31 · - · kamu · Sağlık Bakanlığı 35 Personel Alacak! Başvuru Şartları Açıklandı · ocr:- · https://kariyerbankasi.net/saglik-bakanligi-35-personel-alacak-basvuru-sartlari-aciklandi/ (`ilanlar/2026-11/kariyerbankasi-bf01f0baad85c7e5.md`)
@@ -1362,6 +1366,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-01-08 · - · kamu · KÜLTÜR VE TURİZM BAKANLIĞI 7 SÖZLEŞMELİ PERSONEL ALACAK ( 25 Aralık - 8 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#917BDE4C31625CAF (`ilanlar/2026-12/kamuilan-sbb-pc-434692c3cb7a0819.md`)
 - 2027-01-08 · Tekirdağ · akademik · TEKİRDAĞ NAMIK KEMAL ÜNİVERSİTESİ 28 ÖĞRETİM ÜYESİ ALACAK ( 25 Aralık - 8 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#61AC8C13CDBCFA98 (`ilanlar/2026-12/kamuilan-sbb-pc-ef5a2e11357fe825.md`)
 - 2027-01-08 · - · akademik · MİLLİ SAVUNMA ÜNİVERSİTESİ 61 ÖĞRETİM ELEMANI ALACAK ( 25 Aralık - 8 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#B228B788D85E384D (`ilanlar/2026-12/kamuilan-sbb-pc-0fcc66b28b489b26.md`)
+- 2027-01-08 · Ankara · akademik · Milli Savunma Üniversitesi 61 Öğretim Elemanı Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/milli-savunma-universitesi-61-ogretim-elemani-alimi (`ilanlar/2026-12/memurjet-3daf8ff800614f72.md`)
 - 2027-01-09 · - · akademik · Milli Savunma Üniversitesi Öğretim Elemanı ve Öğretim Üyesi Alım İlanı · ocr:- · https://akademiktr.com/ilan/milli-savunma-universitesi-ogretim-elemani-ve-ogretim-uyesi-alim-ilani-2 (`ilanlar/2026-12/akademiktr-dbd80970913629d8.md`)
 - 2027-01-09 · Konya · akademik · Konya Teknik Üniversitesi 10 Öğretim Üyesi Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/konya-teknik-universitesi-10-ogretim-uyesi-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-5c446a27cac85929.md`)
 - 2027-01-11 · Ankara · kamu · Ankara Kalkınma Ajansı 2 Sözleşmeli Personel Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/ankara-kalkinma-ajansi-2-sozlesmeli-personel-alimi (`ilanlar/2026-12/memurjet-ad14888b064c168f.md`)
@@ -1382,6 +1387,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-01-11 · - · akademik · GEBZE TEKNİK ÜNİVERSİTESİ 5 ADET ÖĞRETİM ÜYESİ ALACAK ( 25 Aralık - 11 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#E71C4CFD6AB753AC (`ilanlar/2026-12/kamuilan-sbb-pc-5a525a4115c92723.md`)
 - 2027-01-11 · - · akademik · GEBZE TEKNİK ÜNİVERSİTESİ 5 ADET ÖĞRETİM ELEMANI ALACAK ( 25 Aralık - 11 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#7FA872F6250939ED (`ilanlar/2026-12/kamuilan-sbb-pc-e509f4a5c3672b6f.md`)
 - 2027-01-11 · Şırnak · kamu · ŞIRNAK ÜNİVERSİTESİ 16 SÖZLEŞMELİ PERSONEL ALACAK ( 25 Aralık - 11 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#3C798E17F56A8AB2 (`ilanlar/2026-12/kamuilan-sbb-pc-1a050bbdc7bb0345.md`)
+- 2027-01-11 · - · kamu · Kültür Bakanlığı KAB 15 Personel Alımı Başvuruları Başlıyor · ocr:- · https://kariyerbankasi.net/kultur-bakanligi-kab-15-personel-alimi-basvurulari-basliyor/ (`ilanlar/2026-12/kariyerbankasi-406fc6093d2ef14e.md`)
 - 2027-01-12 · - · akademik · Avrasya Üniversitesi Öğretim Elemanı ve Öğretim Üyesi Alım İlanı · ocr:- · https://akademiktr.com/ilan/avrasya-universitesi-ogretim-elemani-ve-ogretim-uyesi-alim-ilani-4 (`ilanlar/2026-12/akademiktr-3c4320cf53c4d443.md`)
 - 2027-01-13 · İstanbul · kamu · Zeytinburnu Belediye Başkanlığı 30 Zabıta Memuru Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/zeytinburnu-belediye-baskanligi-30-zabita-memuru-alimi (`ilanlar/2026-12/memurjet-7a1cc03a533a0a0f.md`)
 - 2027-01-13 · Ordu · kamu · Zeytinburnu Belediyesi 30 Memur Alımı Duyurusu Yayımlandı · ocr:- · https://kariyerbankasi.net/zeytinburnu-belediyesi-30-memur-alimi-duyurusu-yayimlandi/ (`ilanlar/2026-12/kariyerbankasi-393da1b47c9ffd5d.md`)
@@ -1474,7 +1480,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (2085)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (2086)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -3595,3 +3601,4 @@ Ziyaretler, günün anısına çekilen hatıra fotoğraflarıyla tamamlandı. ·
 - 2026-12-26 · İstanbul · kamu · İstanbul Gelişim Üniversitesi (İGÜ) · https://gelisim.edu.tr/tr/gelisim-duyuru-ogretim-gorevlisi-son-degerlendirme-sonuclari-01-09-2026 (`ilanlar/2026-12/uni-gelisim.edu.tr-9823be6dfb6c6db1.md`)
 - 2026-12-26 · - · kamu · Duyuru Detay · https://www.ktun.edu.tr/tr/Universite/DuyuruDetay/OGretIm_UyesI_Ilani_9293 (`ilanlar/2026-12/uni-ktun.edu.tr-a549782fd82cecfc.md`)
 - 2026-12-26 · - · kamu · Duyuru Detay · https://ktun.edu.tr/tr/Universite/DuyuruDetay/OGretIm_UyesI_Ilani_9293 (`ilanlar/2026-12/uni-ktun.edu.tr-f6fcf54f0a07eefa.md`)
+- 2026-12-26 · Adıyaman · kamu · Adıyaman’da Üreten Kadınlar Çarşısı’nda Yılbaşı Alışveriş Festivali başladı · https://adiyaman.bel.tr/adiyamanda-ureten-kadinlar-carsisinda (`ilanlar/2026-12/yerel-belediye-adiyaman.bel.tr-f242f4652ce565ba.md`)
