@@ -1480,7 +1480,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (2086)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (2087)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -3602,3 +3602,4 @@ Ziyaretler, günün anısına çekilen hatıra fotoğraflarıyla tamamlandı. ·
 - 2026-12-26 · - · kamu · Duyuru Detay · https://www.ktun.edu.tr/tr/Universite/DuyuruDetay/OGretIm_UyesI_Ilani_9293 (`ilanlar/2026-12/uni-ktun.edu.tr-a549782fd82cecfc.md`)
 - 2026-12-26 · - · kamu · Duyuru Detay · https://ktun.edu.tr/tr/Universite/DuyuruDetay/OGretIm_UyesI_Ilani_9293 (`ilanlar/2026-12/uni-ktun.edu.tr-f6fcf54f0a07eefa.md`)
 - 2026-12-26 · Adıyaman · kamu · Adıyaman’da Üreten Kadınlar Çarşısı’nda Yılbaşı Alışveriş Festivali başladı · https://adiyaman.bel.tr/adiyamanda-ureten-kadinlar-carsisinda (`ilanlar/2026-12/yerel-belediye-adiyaman.bel.tr-f242f4652ce565ba.md`)
+- 2026-12-26 · Kütahya · kamu · Personel Daire Başkanlığı · https://pdb.dpu.edu.tr/tr/index/duyuru/23520/4b-sozlesmeli-personelin-kadroya-gecirilmesine-iliskin-duyuru (`ilanlar/2026-12/uni-dpu.edu.tr-b06fd5a5a3a41345.md`)
