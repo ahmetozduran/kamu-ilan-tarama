@@ -4,7 +4,7 @@
 
 Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF dahil) yapılan kelime taramasıdır; başlığa bakılmaz. Her taramada üç ağdaki ilanların HEPSİ tek tek değerlendirilir. Alıntı yalnızca ipucudur (menü/kenar çubuğundan gelebilir); kararı ilan metninden ver. Aynı ilanın başka sitelerdeki kopyaları 'kopyalar' satırında; ilk satır resmî metni en iyi veren kopyadır.
 
-## AĞ 1 — Metninde 'Matematik' geçenler (226 ilan)
+## AĞ 1 — Metninde 'Matematik' geçenler (227 ilan)
 
 İşçi statüsündekiler dahil (belediye şirketi/İŞKUR öğretmen talepleri). '[şart bağlamında]' işaretliler (Matematik, lisans/mezun/kadro/şart sözcüklerinin yanında geçiyor) en üstte.
 
@@ -487,6 +487,8 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > yüksekokulu segmentasyon ve matematiksel modelleme
 - tarih yok · - · kamu · Duyuru Detay · https://ktun.edu.tr/tr/Universite/DuyuruDetay/OGretIm_UyesI_Ilani_9293 (`ilanlar/2026-12/uni-ktun.edu.tr-f6fcf54f0a07eefa.md`)
   > yüksekokulu segmentasyon ve matematiksel modelleme
+- tarih yok · İstanbul · akademik · Montessori Eğitimindeki Güncel Yaklaşımlara Üniversitemizden Yakın Takip Montessori Eğitimindeki Güncel Yaklaşımlara Üniversitemizden Yakın Takip 26.12.2026 Kapadokya Üniversitesi Sağlık Bilimleri Yüksekokulu Çocuk Gelişimi Bölümü Öğretim Üyesi ve Çocuk Gelişimi Uygulama ve Araştırma Merkezi Müdürü Dr. Öğr. Üyesi Fatma Özkür, İstanbul Gelişim Üniversitesi ve Uluslararası Montessori Okulları Eğitim Derneği tarafından düzenlenen 3. Uluslararası Montessori Konferansı’na katıldı. · https://kapadokya.edu.tr/haberler/montessori-egitimindeki-guncel-yaklasimlara-universitemizden-yakin-takip (`ilanlar/2026-12/uni-kapadokya.edu.tr-a5c26e8ab0a82500.md`)
+  > lı maarif modeli ile ilişkisi, özel gereksinimli çocukların eğitiminde kullanımı ve erken matematik öğretimine katkıları ele alındı. montessori eğitiminden anaokulu uygulamalarına erken çoc
 
 ## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (106 ilan)
 
@@ -1480,7 +1482,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (2087)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (2094)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -3603,3 +3605,10 @@ Ziyaretler, günün anısına çekilen hatıra fotoğraflarıyla tamamlandı. ·
 - 2026-12-26 · - · kamu · Duyuru Detay · https://ktun.edu.tr/tr/Universite/DuyuruDetay/OGretIm_UyesI_Ilani_9293 (`ilanlar/2026-12/uni-ktun.edu.tr-f6fcf54f0a07eefa.md`)
 - 2026-12-26 · Adıyaman · kamu · Adıyaman’da Üreten Kadınlar Çarşısı’nda Yılbaşı Alışveriş Festivali başladı · https://adiyaman.bel.tr/adiyamanda-ureten-kadinlar-carsisinda (`ilanlar/2026-12/yerel-belediye-adiyaman.bel.tr-f242f4652ce565ba.md`)
 - 2026-12-26 · Kütahya · kamu · Personel Daire Başkanlığı · https://pdb.dpu.edu.tr/tr/index/duyuru/23520/4b-sozlesmeli-personelin-kadroya-gecirilmesine-iliskin-duyuru (`ilanlar/2026-12/uni-dpu.edu.tr-b06fd5a5a3a41345.md`)
+- 2026-12-26 · Ordu · kamu · Haberler · https://www.isbilgileri.com/haber/gama-insaat-yurt-disi-isci-alimi-is-basvurusu-834.html (`ilanlar/2026-12/isbilgileri-bb3ae162d1a8ef3c.md`)
+- 2026-12-26 · Iğdır · kamu · Üniversitemiz Personeli Doç. Dr. Mehmet Harbi Çalımlı'nın Kayınvalidesi Vefat Etmiştir · https://www.igdir.edu.tr/haberler/universitemiz-personeli-doc-dr-mehmet-harbi-calimlinin-kayinvalidesi-vefat-etmistir (`ilanlar/2026-12/uni-igdir.edu.tr-10b469b3132ebad2.md`)
+- 2026-12-26 · Iğdır · kamu · Duyurular · https://www.igdir.edu.tr/duyurular (`ilanlar/2026-12/uni-igdir.edu.tr-2c528f9c90546418.md`)
+- 2026-12-26 · Iğdır · akademik · Akademik Teşvik Başvuru İlanı · https://www.igdir.edu.tr/duyurular/akademik-tesvik-basvuru-ilani (`ilanlar/2026-12/uni-igdir.edu.tr-9198ef8c900797df.md`)
+- 2026-12-26 · Iğdır · akademik · Iğdır Üniversitesi Akademik Personel Alım İlanı · https://www.igdir.edu.tr/duyurular/igdir-universitesi-akademik-personel-alim-ilani (`ilanlar/2026-12/uni-igdir.edu.tr-96556c9d2b1c3955.md`)
+- 2026-12-26 · - · kamu · 2 Sayılı Genel Kadro ve Usulü Hakkında Cumhurbaşkanlığı Kararı · https://personel.igdir.edu.tr/media/4207/reader (`ilanlar/2026-12/uni-igdir.edu.tr-74095166a7772e74.md`)
+- 2026-12-26 · İstanbul · akademik · Montessori Eğitimindeki Güncel Yaklaşımlara Üniversitemizden Yakın Takip Montessori Eğitimindeki Güncel Yaklaşımlara Üniversitemizden Yakın Takip 26.12.2026 Kapadokya Üniversitesi Sağlık Bilimleri Yüksekokulu Çocuk Gelişimi Bölümü Öğretim Üyesi ve Çocuk Gelişimi Uygulama ve Araştırma Merkezi Müdürü Dr. Öğr. Üyesi Fatma Özkür, İstanbul Gelişim Üniversitesi ve Uluslararası Montessori Okulları Eğitim Derneği tarafından düzenlenen 3. Uluslararası Montessori Konferansı’na katıldı. · https://kapadokya.edu.tr/haberler/montessori-egitimindeki-guncel-yaklasimlara-universitemizden-yakin-takip (`ilanlar/2026-12/uni-kapadokya.edu.tr-a5c26e8ab0a82500.md`)
