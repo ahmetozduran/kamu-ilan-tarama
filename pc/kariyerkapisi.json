@@ -1,5 +1,5 @@
 {
-    "zaman":  "2026-12-25T22:00:08",
+    "zaman":  "2026-12-26T22:00:08",
     "bilgisayar":  "LOGIX",
     "surum":  3,
     "token_bitis":  "2027-11-26T21:00:00",
@@ -7,78 +7,10 @@
                       "kariyerkapisi":  {
                                             "durum":  200,
                                             "hata":  "",
-                                            "ilan_sayisi":  44
+                                            "ilan_sayisi":  40
                                         }
                   },
     "kariyerkapisi_ilanlar":  [
-                                  {
-                                      "guid":  "0e649e12-a1b8-4d2f-a855-540f983ac98e",
-                                      "kurumAdi":  "TÜRKİYE SU ENSTİTÜSÜ BAŞKANLIĞI",
-                                      "birimAdi":  "İDARİ VE MALİ İŞLER KOORDİNATÖRLÜĞÜ",
-                                      "ilanBaslik":  "TÜRKİYE SU ENSTİTÜSÜ BAŞKANLIĞI - SÖZLEŞMELİ PERSONEL ALIM İLANI - BİLGİSAYAR MÜHENDİSİ (İSTANBUL)",
-                                      "ilanTipi":  1,
-                                      "ilanTuru":  "Sözleşmeli Personel İlanları",
-                                      "sonDurumu":  "Aktif",
-                                      "basTarih":  "2026-11-26T00:01:00",
-                                      "bitTarih":  "2026-12-25T23:59:00",
-                                      "onay":  1,
-                                      "onayAciklama":  null,
-                                      "onayDate":  "2026-11-19T16:07:52.127",
-                                      "logo_Path":  "05de1d5f-4b20-459e-be84-0537c6bea45a.png",
-                                      "basvuruLinki":  "",
-                                      "closestIlanStartDate":  "2026-12-28T00:00:00"
-                                  },
-                                  {
-                                      "guid":  "54ca1398-d1f3-4153-b224-432afdb2fbfc",
-                                      "kurumAdi":  "SİBER GÜVENLİK BAŞKANLIĞI",
-                                      "birimAdi":  "YÖNETİM HİZMETLERİ GENEL MÜDÜRLÜĞÜ",
-                                      "ilanBaslik":  "SİBER GÜVENLİK BAŞKANLIĞI - 2026 YILI SÖZLEŞMELİ PERSONEL ALIM İLANI",
-                                      "ilanTipi":  1,
-                                      "ilanTuru":  "Sözleşmeli Personel İlanları",
-                                      "sonDurumu":  "Aktif",
-                                      "basTarih":  "2026-12-14T00:00:00",
-                                      "bitTarih":  "2026-12-25T23:59:00",
-                                      "onay":  1,
-                                      "onayAciklama":  "",
-                                      "onayDate":  "2026-12-22T15:47:36.91",
-                                      "logo_Path":  "d87648fc-4de2-4b88-9b81-e829d7b95d40.png",
-                                      "basvuruLinki":  "",
-                                      "closestIlanStartDate":  "2026-12-28T00:00:00"
-                                  },
-                                  {
-                                      "guid":  "8ca8433e-0245-4e67-b8e2-391d25512311",
-                                      "kurumAdi":  "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ ",
-                                      "birimAdi":  "PERSONEL DAİRESİ BAŞKANLIĞI",
-                                      "ilanBaslik":  "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ - 77 SÜREKLİ İŞÇİ ALIMI",
-                                      "ilanTipi":  2,
-                                      "ilanTuru":  "İşçi İlanları,",
-                                      "sonDurumu":  "Aktif",
-                                      "basTarih":  "2026-12-21T00:01:00",
-                                      "bitTarih":  "2026-12-25T23:59:00",
-                                      "onay":  1,
-                                      "onayAciklama":  null,
-                                      "onayDate":  "2026-12-18T08:45:42.157",
-                                      "logo_Path":  "e89f94d0-a649-43a6-86dd-68453e214ee7.png",
-                                      "basvuruLinki":  "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx",
-                                      "closestIlanStartDate":  "2026-12-28T00:00:00"
-                                  },
-                                  {
-                                      "guid":  "bb122087-4ebe-45f8-81b7-81511740466f",
-                                      "kurumAdi":  "KIYI EMNİYETİ GENEL MÜDÜRLÜĞÜ",
-                                      "birimAdi":  "PERSONEL VE EĞİTİM DAİRESİ BAŞKANLIĞI",
-                                      "ilanBaslik":  "KIYI EMNİYETİ GENEL MÜDÜRLÜĞÜ - PERSONEL ALIM İLANI (12 KİŞİLİK)",
-                                      "ilanTipi":  2,
-                                      "ilanTuru":  "Sürekli İşçi,",
-                                      "sonDurumu":  "Aktif",
-                                      "basTarih":  "2026-12-21T00:00:00",
-                                      "bitTarih":  "2026-12-25T23:59:00",
-                                      "onay":  1,
-                                      "onayAciklama":  null,
-                                      "onayDate":  "2026-12-21T15:07:40.41",
-                                      "logo_Path":  "57942f57-5004-4956-ad48-d5c30ed6d453.png",
-                                      "basvuruLinki":  "https://esube.iskur.gov.tr/istihdam/AcikisilanAra.aspx",
-                                      "closestIlanStartDate":  "2026-12-28T00:00:00"
-                                  },
                                   {
                                       "guid":  "5136b022-b233-438f-bba7-6bcfa2c22b13",
                                       "kurumAdi":  "TARIM VE ORMAN BAKANLIĞI",
