@@ -4,7 +4,7 @@
 
 Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF dahil) yapılan kelime taramasıdır; başlığa bakılmaz. Her taramada üç ağdaki ilanların HEPSİ tek tek değerlendirilir. Alıntı yalnızca ipucudur (menü/kenar çubuğundan gelebilir); kararı ilan metninden ver. Aynı ilanın başka sitelerdeki kopyaları 'kopyalar' satırında; ilk satır resmî metni en iyi veren kopyadır.
 
-## AĞ 1 — Metninde 'Matematik' geçenler (223 ilan)
+## AĞ 1 — Metninde 'Matematik' geçenler (225 ilan)
 
 İşçi statüsündekiler dahil (belediye şirketi/İŞKUR öğretmen talepleri). '[şart bağlamında]' işaretliler (Matematik, lisans/mezun/kadro/şart sözcüklerinin yanında geçiyor) en üstte.
 
@@ -481,6 +481,10 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > er kitle iletişim proses kimyası bilgi güvenliği matematik elektrokimya nesnelerin interneti üroloji
 - tarih yok · Düzce · akademik · Düzce Üniversitesi Öğretim Üyesi Alım İlanı · https://www.ilan.gov.tr/ilan/2338470/kamu-akademik-personel-akademik-personel-alimlari-duzce-universitesi-ogretim-uyesi-alim-ilani (`ilanlar/2026-12/ilangovtr-pc-26692cdbfa36ac7a.md`)
   > almış, aile danışmanlığı ve manevi rehberlik alanında çalışmış olmak. 7 eğitim fakültesi matematik ve fen bilimleri eğitimi matematik eğitimi doktor öğretim üyesi 1 1 doktorasını ilköğreti
+- tarih yok · - · kamu · Duyuru Detay · https://www.ktun.edu.tr/tr/Universite/DuyuruDetay/OGretIm_UyesI_Ilani_9293 (`ilanlar/2026-12/uni-ktun.edu.tr-a549782fd82cecfc.md`)
+  > yüksekokulu segmentasyon ve matematiksel modelleme
+- tarih yok · - · kamu · Duyuru Detay · https://ktun.edu.tr/tr/Universite/DuyuruDetay/OGretIm_UyesI_Ilani_9293 (`ilanlar/2026-12/uni-ktun.edu.tr-f6fcf54f0a07eefa.md`)
+  > yüksekokulu segmentasyon ve matematiksel modelleme
 
 ## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (106 ilan)
 
@@ -1470,7 +1474,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (2083)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (2085)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -3589,3 +3593,5 @@ Ziyaretler, günün anısına çekilen hatıra fotoğraflarıyla tamamlandı. ·
 - 2026-12-25 · - · kamu · DUYURULAR · https://www.ksu.edu.tr/default?DId=103614 (`ilanlar/2026-12/uni-ksu.edu.tr-5c05f787c1768579.md`)
 - 2026-12-26 · İstanbul · kamu · İstanbul Gelişim Üniversitesi (İGÜ) · https://www.gelisim.edu.tr/tr/gelisim-duyuru-ogretim-gorevlisi-son-degerlendirme-sonuclari-01-09-2026 (`ilanlar/2026-12/uni-gelisim.edu.tr-d06767578a602ba0.md`)
 - 2026-12-26 · İstanbul · kamu · İstanbul Gelişim Üniversitesi (İGÜ) · https://gelisim.edu.tr/tr/gelisim-duyuru-ogretim-gorevlisi-son-degerlendirme-sonuclari-01-09-2026 (`ilanlar/2026-12/uni-gelisim.edu.tr-9823be6dfb6c6db1.md`)
+- 2026-12-26 · - · kamu · Duyuru Detay · https://www.ktun.edu.tr/tr/Universite/DuyuruDetay/OGretIm_UyesI_Ilani_9293 (`ilanlar/2026-12/uni-ktun.edu.tr-a549782fd82cecfc.md`)
+- 2026-12-26 · - · kamu · Duyuru Detay · https://ktun.edu.tr/tr/Universite/DuyuruDetay/OGretIm_UyesI_Ilani_9293 (`ilanlar/2026-12/uni-ktun.edu.tr-f6fcf54f0a07eefa.md`)
