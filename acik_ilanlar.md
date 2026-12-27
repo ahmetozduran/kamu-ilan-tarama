@@ -864,7 +864,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-28 · Erzurum · isci · Erzurum Türkiye Ulusal Gözlemevleri 1 İşçi Alacak · https://ilan.memurlar.net/ilan/87252/ (`ilanlar/2026-12/memurlar-87252.md`)
   > kpss-a ilanları kpss-b ilanları mahalli ilanlar öğrenci alım ilanları özel okul ilanları sydv ilanları terörle mücadelede yaralanan işçi yatay geçiş ilanları yök duyuruları yurt dışı
 
-## Son başvurusu geçmemiş (585)
+## Son başvurusu geçmemiş (586)
 
 - 2026-12-27 · - · kamu · Doğa Koruma ve Milli Parklar Genel Müdürlüğü 8 Sözleşmeli Personel Alacak · ocr:- · https://ilan.memurlar.net/ilan/87273/ (`ilanlar/2026-12/memurlar-87273.md`)
 - 2026-12-27 · Ankara · kamu · Doğa Koruma ve Milli Parklar 8 Bilişim Personeli Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/doga-koruma-ve-milli-parklar-8-bilisim-personeli-alimi (`ilanlar/2026-12/memurjet-e4a99e1c6a029af8.md`)
@@ -1041,6 +1041,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-29 · - · akademik · ORTA DOĞU TEKNİK ÜNİVERSİTESİ 4 ÖĞRETİM ÜYESİ ALACAK ( 15 Aralık - 29 Aralık) · ocr:- · https://kamuilan.sbb.gov.tr/#F5987124F76BB91B (`ilanlar/2026-12/kamuilan-sbb-pc-f53ab391f023b41a.md`)
 - 2026-12-29 · - · akademik · ODTÜ 30 Araştırma Görevlisi Alımı Başvuruları Başladı! Başvuru Şartları ve Kontenjanlar · ocr:- · https://kariyerbankasi.net/odtu-30-arastirma-gorevlisi-alimi-basvurulari-basladi-basvuru-sartlari-ve-kontenjanlar/ (`ilanlar/2026-12/kariyerbankasi-2f1493f52baf025b.md`)
 - 2026-12-29 · Mersin · kamu · MERSİN ÜNİVERSİTESİ İPTAL İLANI ( 22 Aralık - 29 Aralık) · ocr:- · https://kamuilan.sbb.gov.tr/#1F1BDEA6624B6A9A (`ilanlar/2026-12/kamuilan-sbb-pc-484cff8a2edd8875.md`)
+- 2026-12-29 · - · kamu · Gazi Üniversitesi mülakatsız 20 personel alımı başvuruları sürüyor · ocr:- · https://kariyerbankasi.net/gazi-universitesi-mulakatsiz-20-personel-alimi-basvurulari-suruyor/ (`ilanlar/2026-12/kariyerbankasi-f2cd111e61c01780.md`)
 - 2026-12-30 · Ankara · akademik · Ankara Akademik Kadro İlanları · ocr:- · https://akademiktr.com/ilan/ankara (`ilanlar/2026-11/akademiktr-bdc2956e0c886fdc.md`)
 - 2026-12-30 · - · kamu · Kültür ve Turizm Bakanlığı 6 sözleşmeli personel alacak · ocr:- · https://ilan.memurlar.net/ilan/87192/ (`ilanlar/2026-12/memurlar-87192.md`)
 - 2026-12-30 · Ankara · kamu · Kültür ve Turizm Bak. 6 Sözleşmeli Restoratör Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/kultur-ve-turizm-bak-6-sozlesmeli-restorator-alimi (`ilanlar/2026-12/memurjet-bf4b98a87958e44f.md`)
