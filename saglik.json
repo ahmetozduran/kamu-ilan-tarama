@@ -1,6 +1,6 @@
 {
- "zaman": "2026-12-27T16:01:01+00:00",
- "sure_dk": 43.4,
+ "zaman": "2026-12-27T16:56:12+00:00",
+ "sure_dk": 37.4,
  "acik_ilan": 593,
  "memurlar": "site GitHub sunucularını engelliyor (403); yeni ilanlar buradan okunamıyor",
  "pc_son_okuma_gun": 0,
@@ -15,7 +15,7 @@
   {
    "kod": "ordu-siteler",
    "seviye": "bilgi",
-   "mesaj": "GitHub'dan açılmayan Ordu siteleri (bilgisayar okuyucusuna devredildi): catalpinar.bel.tr, golkoy.bel.tr, gurgentepe.bel.tr, persembe.bel.tr, ulubey.meb.gov.tr",
+   "mesaj": "GitHub'dan açılmayan Ordu siteleri (bilgisayar okuyucusuna devredildi): ulubey.meb.gov.tr",
    "bildir": false
   }
  ]
