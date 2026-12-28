@@ -143,6 +143,7 @@ SONRAKI_SAYFA_RE = re.compile(r"(?:[?&](?:sayfa|page)=|/(?:page|sayfa)/)(\d+)/?$
 # kapalı ('/*?*'), form PDF'leri (/medya/) açık; bağlantıları bu sayfa topluyor.
 ISKUR_LISTESI = "https://kariyeragaci.com/kamu-isci-alimi/"
 ISKUR_LIMIT = 60
+ISKUR_AYLAR = ["oca", "sub", "mar", "nis", "may", "haz", "tem", "agu", "eyl", "eki", "kas", "ara"]
 
 # Üniversite sayfaları: ana alan adı; ana sayfa + personel/pdb alt alanları denenir.
 # Sıra = öncelik (Ordu'dan uzaklaşarak). Açılmayanlar kaynak_durumu.json'da görünür.
@@ -1187,7 +1188,11 @@ def iskur_formlari(durum):
             continue   # görüldü sayılmaz, sonraki taramada yeniden denenir
         gorulen.add(h)
         m, k = pdf_metin(r2.content)
-        kaydet(ad, h, u, yazi, "", f"--- PDF (kalite {k}): {u}\n{m}", {"ocr_kalite": kalite_etiketi(k)})
+        # Listede son gün kısaltılmış ay adıyla yazıyor: "4 Oca 2027, 17:30"
+        t = re.search(r"(\d{1,2}) (oca|[şs]ub|mar|nis|may|haz|tem|a[ğg]u|eyl|eki|kas|ara)[a-zçğıöşü]* (20\d\d)", kucuk(yazi))
+        son = _gun_yap(int(t.group(3)), ISKUR_AYLAR.index(t.group(2).replace("ş", "s").replace("ğ", "g")) + 1, int(t.group(1))) if t else ""
+        kaydet(ad, h, u, yazi, "", f"--- PDF (kalite {k}): {u}\n{m}",
+               {"ocr_kalite": kalite_etiketi(k), "son_basvuru_iso": son})
     durum["iskur_gorulen"] = list(gorulen)[-5000:]
 
 
