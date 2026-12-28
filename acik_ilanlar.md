@@ -1004,7 +1004,7 @@ Tören sonunda öğretim üyelerinin eşliğinde beyaz önlüklerini giyen ve Do
 - tarih yok · Uşak · kamu · Uşak Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı · https://www.ilan.gov.tr/ilan/2340395/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-usak-universitesi-rektorlugunden-sozlesmeli-personel-alim-ilani (`ilanlar/2026-12/ilangovtr-pc-1a21a64da09e625a.md`)
   > sp2026-5 büro personeli lisans 2026 kpss p3 (en az 70 puan) 3 -yükseköğretim kurumlarının herhangi bir lisans programından mezun olmak. sp2026-6 destek personeli ortaöğretim 2026 kpss p94 (en az 70 p
 
-## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (120 ilan)
+## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (121 ilan)
 
 Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücretli öğretmenlik, SYDV).
 
@@ -1252,8 +1252,10 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
   > yavuzeli sydv başkanlığı — hasta ve yaşlı hizmetleri bakımı (kamu işçi alımı) gaziantep · son başvuru:
 - 2027-01-07 · Kırıkkale · isci · Kırıkkale Bahşılı Sosyal Yardımlaşma ve Dayanışma Vakfı Başkanlığı — Yaşlı ve Engelli Bakımı / (kamu işçi alımı) Kırıkkale · Son başvuru: 5 Ocak 2027, 17:00 · İŞKUR Kurumdışı Kamu İşçi Alımı · https://www.iskur.gov.tr/medya/odeeiorb/bahs-%C4%B1l%C4%B1-sydv.pdf (`ilanlar/2026-12/iskur-95bf24f39afafae9.md`) · GÜNCELLENDİ 2026-12-28T16:07
   > kırıkkale bahşılı sosyal yardımlaşma ve dayanışma vakfı başkanlığı — yaşlı ve engelli bakımı / (kamu işçi alımı) kırıkkale · son başvuru: 5 ocak
+- tarih yok · - · isci · İşçi alımı robotları · https://www.isinolsa.com/isci-alimi-robotu/ (`ilanlar/2026-12/isinolsa-29b60012bab226f7.md`)
+  > ur bilgi bankası polis alımı işçi alımı ekonomi kamu maaşlar nasıl olunur? sınavlar ek iş sydv personeli kamu maaş hesaplama akaryakıt fiyatları son dakika kamu ilanları günün ilanları
 
-## Son başvurusu geçmemiş (739)
+## Son başvurusu geçmemiş (741)
 
 - 2026-12-28 · İstanbul · kamu · İSKİ 5 Memur(Müfettiş Yardımıcısı) Alacak: Başvuru Şartları ve Sınav Tarihleri Açıklandı · ocr:- · https://kariyerbankasi.net/iski-5-memur-mufettis-yardimicisi-alacak-basvuru-sartlari-ve-sinav-tarihleri-aciklandi/ (`ilanlar/2026-11/kariyerbankasi-e79f6aca13b5a72b.md`)
 - 2026-12-28 · Ordu · kamu · İSKİ 5 Müfettiş Yardımcısı Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/iski-5-mufettis-yardimcisi-alimi-2026 (`ilanlar/2026-11/memuralimilanlari-cc3654ce3d5acb81.md`)
@@ -1786,6 +1788,8 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-01-08 · Ankara · kamu · TCDD 70 KPSS ile 3 Müfettiş Yardımcısı Alacak · ocr:iyi · https://www.isinolsa.com/tcdd-70-kpss-ile-3-mufettis-yardimcisi-alacak/ (`ilanlar/2026-12/isinolsa-4aace72a2a71ed1e.md`)
 - 2027-01-08 · Karaman · kamu · Başyayla Belediyesi 1 İnşaat Mühendisi Sözleşmeli Personel Alımı · ocr:iyi · https://www.isinolsa.com/pdf-ilan/basyayla-belediyesi-1-insaat-muhendisi-sozlesmeli-personel-alimi/ (`ilanlar/2026-12/isinolsa-67770a4965d19734.md`)
 - 2027-01-08 · Iğdır · kamu · IĞDIR ÜNİVERSİTESİ DÜZELTME İLANI ( 24 Aralık - 8 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#73E92072F0B661D0 (`ilanlar/2026-12/kamuilan-sbb-pc-ecd4dcf4a06acc44.md`)
+- 2027-01-08 · İstanbul · kamu · T.C. İstanbul Kültür Üniversitesi · ocr:iyi · https://www.iku.edu.tr/tr/duyurular/istanbul-kultur-universitesi-arastirma-gorevlisi-alimi-ilani-25122026 (`ilanlar/2026-12/uni-iku.edu.tr-2bd6cf30a462fbd8.md`)
+- 2027-01-08 · İstanbul · kamu · T.C. İstanbul Kültür Üniversitesi · ocr:- · https://iku.edu.tr/tr/duyurular/istanbul-kultur-universitesi-arastirma-gorevlisi-alimi-ilani-25122026 (`ilanlar/2026-12/uni-iku.edu.tr-30916889dcffc3d1.md`)
 - 2027-01-09 · - · akademik · Milli Savunma Üniversitesi Öğretim Elemanı ve Öğretim Üyesi Alım İlanı · ocr:- · https://akademiktr.com/ilan/milli-savunma-universitesi-ogretim-elemani-ve-ogretim-uyesi-alim-ilani-2 (`ilanlar/2026-12/akademiktr-dbd80970913629d8.md`)
 - 2027-01-09 · Konya · akademik · Konya Teknik Üniversitesi 10 Öğretim Üyesi Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/konya-teknik-universitesi-10-ogretim-uyesi-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-5c446a27cac85929.md`)
 - 2027-01-09 · Konya · akademik · KONYA TEKNİK ÜNİVERSİTESİ 10 ÖĞRETİM ÜYESİ ALACAK ( 26 Aralık - 9 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#E89B0C1D0C8FF7CB (`ilanlar/2026-12/kamuilan-sbb-pc-f40c03dae51dd7e3.md`)
@@ -1995,7 +1999,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (2372)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (2383)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -4403,3 +4407,14 @@ Ziyaretler, günün anısına çekilen hatıra fotoğraflarıyla tamamlandı. ·
 - 2026-12-28 · - · akademik · Öğretim Üyesi İlanı · https://personel.tarsus.edu.tr/tr/news-detail/ogretim-uyesi-ilani/18932 (`ilanlar/2026-12/uni-tarsus.edu.tr-pc-8d9e7b4d339f4860.md`)
 - 2026-12-28 · - · akademik · Öğretim Elemanı İlanı · https://personel.tarsus.edu.tr/tr/news-detail/ogretim-elemani-ilani/17895 (`ilanlar/2026-12/uni-tarsus.edu.tr-pc-beb0fba514fe77f5.md`)
 - 2026-12-28 · - · kamu · Oryantasyon El Kitapları | KALİTE KOORDİNATÖRLÜĞÜ · https://kalite.tarsus.edu.tr/tr/page/oryantasyon-el-kitaplari/11626 (`ilanlar/2026-12/uni-tarsus.edu.tr-pc-3661a8a25eede358.md`)
+- 2026-12-28 · Bilecik · kamu · 2026-2027 Yılı 4/B Sözleşmeli Personel Alımı Sözlü Sınavı Tarih/Saat/Yer Bilgisine İlişkin Duyuru · https://www.bilecik.gov.tr/2026-2027-yili-4b-sozlesmeli-personel-alimi-sozlu-sinavi-tarihsaatyer-bilgisine-iliskin-duyuru-merkezicerik (`ilanlar/2026-12/yerel-valilik-bilecik.gov.tr-904c3e1cadab49e0.md`)
+- 2026-12-28 · Bingöl · kamu · 2026-2027 Yılı 4/B Sözleşmeli Personel Alımı Sözlü Sınavı Tarih/Saat/Yer Bilgisine İlişkin Duyuru · https://www.bingol.gov.tr/2026-2027-yili-4b-sozlesmeli-personel-alimi-sozlu-sinavi-tarihsaatyer-bilgisine-iliskin-duyuru-merkezicerik (`ilanlar/2026-12/yerel-valilik-bingol.gov.tr-831e4fde0981b223.md`)
+- 2026-12-28 · Bitlis · kamu · 2026-2027 Yılı 4/B Sözleşmeli Personel Alımı Sözlü Sınavı Tarih/Saat/Yer Bilgisine İlişkin Duyuru · https://www.bitlis.gov.tr/2026-2027-yili-4b-sozlesmeli-personel-alimi-sozlu-sinavi-tarihsaatyer-bilgisine-iliskin-duyuru-merkezicerik (`ilanlar/2026-12/yerel-valilik-bitlis.gov.tr-214e51cf631e04b3.md`)
+- 2026-12-28 · Bolu · kamu · 2026-2027 Yılı 4/B Sözleşmeli Personel Alımı Sözlü Sınavı Tarih/Saat/Yer Bilgisine İlişkin Duyuru · https://www.bolu.gov.tr/2026-2027-yili-4b-sozlesmeli-personel-alimi-sozlu-sinavi-tarihsaatyer-bilgisine-iliskin-duyuru-merkezicerik (`ilanlar/2026-12/yerel-valilik-bolu.gov.tr-b916df1f86101c7c.md`)
+- 2026-12-28 · Burdur · kamu · 28.12.2026 VALİMİZ MEHMET YILDIZ EMŞAV VAKFI BURDUR İL BAŞKANLIĞININ AÇILIŞINA KATILDI · https://www.burdur.gov.tr/valimiz-mehmet-yildiz-emsav-vakfi-burdur-il-baskanliginin-acilisina-katildi (`ilanlar/2026-12/yerel-valilik-burdur.gov.tr-dfa536fc6be085ef.md`)
+- 2026-12-28 · Burdur · kamu · 2026-2027 Yılı 4/B Sözleşmeli Personel Alımı Sözlü Sınavı Tarih/Saat/Yer Bilgisine İlişkin Duyuru · https://www.burdur.gov.tr/2026-2027-yili-4b-sozlesmeli-personel-alimi-sozlu-sinavi-tarihsaatyer-bilgisine-iliskin-duyuru-merkezicerik (`ilanlar/2026-12/yerel-valilik-burdur.gov.tr-d1f350ef9adda078.md`)
+- 2026-12-28 · Bursa · kamu · 2026-2027 Yılı 4/B Sözleşmeli Personel Alımı Sözlü Sınavı Tarih/Saat/Yer Bilgisine İlişkin Duyuru · https://www.bursa.gov.tr/2026-2027-yili-4b-sozlesmeli-personel-alimi-sozlu-sinavi-tarihsaatyer-bilgisine-iliskin-duyuru-merkezicerik (`ilanlar/2026-12/yerel-valilik-bursa.gov.tr-98801c95cdb631b6.md`)
+- 2026-12-28 · Çanakkale · kamu · 2026-2027 Yılı 4/B Sözleşmeli Personel Alımı Sözlü Sınavı Tarih/Saat/Yer Bilgisine İlişkin Duyuru · https://www.canakkale.gov.tr/2026-2027-yili-4b-sozlesmeli-personel-alimi-sozlu-sinavi-tarihsaatyer-bilgisine-iliskin-duyuru-merkezicerik (`ilanlar/2026-12/yerel-valilik-canakkale.gov.tr-06620eb388dbf181.md`)
+- 2026-12-28 · Çankırı · kamu · 2026-2027 Yılı 4/B Sözleşmeli Personel Alımı Sözlü Sınavı Tarih/Saat/Yer Bilgisine İlişkin Duyuru · https://www.cankiri.gov.tr/2026-2027-yili-4b-sozlesmeli-personel-alimi-sozlu-sinavi-tarihsaatyer-bilgisine-iliskin-duyuru-merkezicerik (`ilanlar/2026-12/yerel-valilik-cankiri.gov.tr-e6fcfd69e688a381.md`)
+- 2026-12-28 · Denizli · kamu · 2026-2027 Yılı 4/B Sözleşmeli Personel Alımı Sözlü Sınavı Tarih/Saat/Yer Bilgisine İlişkin Duyuru · https://www.denizli.gov.tr/2026-2027-yili-4b-sozlesmeli-personel-alimi-sozlu-sinavi-tarihsaatyer-bilgisine-iliskin-duyuru-merkezicerik (`ilanlar/2026-12/yerel-valilik-denizli.gov.tr-101928f4c9e6a385.md`)
+- 2026-12-28 · Diyarbakır · kamu · 2026-2027 Yılı 4/B Sözleşmeli Personel Alımı Sözlü Sınavı Tarih/Saat/Yer Bilgisine İlişkin Duyuru · https://www.diyarbakir.gov.tr/2026-2027-yili-4b-sozlesmeli-personel-alimi-sozlu-sinavi-tarihsaatyer-bilgisine-iliskin-duyuru-merkezicerik (`ilanlar/2026-12/yerel-valilik-diyarbakir.gov.tr-743d340f52744d6c.md`)
