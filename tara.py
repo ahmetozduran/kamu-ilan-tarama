@@ -119,6 +119,31 @@ LISTE_SAYFALARI = [
     ("omu-mezun", "https://mezun.omu.edu.tr/tr/is-hayati/is-staj/akademik-ilanlar", ILAN_DESENI),
 ]
 
+# Her taramada açık ilanların TAMAMI görülsün (LogiX'in 28 Aralık 2026 talimatı: "önce güncel ilanların hepsini
+# tara, ardından yeni çıkan her ilanı"). Yukarıdaki ana sayfalar yalnızca son 10-20 ilanı gösteriyordu
+# (memurjet 112 açık ilanın 10'u); bu liste ve kategori sayfaları sayfa sayfa sonuna kadar gezilir.
+LISTE_TAM_SAYFALAR = {
+    "memurjet": ["https://www.memurjet.com/is-ilanlari"],
+    "memuralimilanlari": ["https://memuralimilanlari.com/kategori/" + k for k in (
+        "sozlesmeli-personel", "kadrolu-memur", "akademik-personel", "uzman-yardimcisi", "ogretmen",
+        "surekli-isci", "gecici-isci", "diger")],
+    "kariyerbankasi": ["https://kariyerbankasi.net/kategori/kamu-personeli-alimlari/" + k for k in (
+        "", "memur-alimi/", "sozlesmeli-personel-alimlari/", "isci-alimi/")],
+    "isbilgileri": ["https://www.isbilgileri.com/haberler/" + k + "/" for k in (
+        "kamu-personeli-alimi", "akademik-personel", "belediye-is-ilanlari")],
+    "isinolsa": ["https://www.isinolsa.com/" + k + "/" for k in (
+        "guncel-kamu-ilanlari", "memur-alimi", "sozlesmeli-personel-alimi", "belediye-personel-alimi",
+        "sydv-personel-alimi", "personel-alimi")],
+}
+LISTE_SAYFALARI.append(("isinolsa", "https://www.isinolsa.com/", ILAN_DESENI))
+LISTE_SAYFA_SINIRI = 15      # bir listenin en fazla kaç sayfası gezilsin
+LISTE_LINK_LIMIT = 150       # bir kaynaktan bir taramada en fazla kaç yeni ilan açılsın (kalanı sonraki taramada)
+SONRAKI_SAYFA_RE = re.compile(r"(?:[?&](?:sayfa|page)=|/(?:page|sayfa)/)(\d+)/?$", re.I)
+# İŞKUR "kurum dışı kamu işçi alımı" ilan formları (SYDV, belediye şirketi). İŞKUR'un kendi il listesi robots.txt ile
+# kapalı ('/*?*'), form PDF'leri (/medya/) açık; bağlantıları bu sayfa topluyor.
+ISKUR_LISTESI = "https://kariyeragaci.com/kamu-isci-alimi/"
+ISKUR_LIMIT = 60
+
 # Üniversite sayfaları: ana alan adı; ana sayfa + personel/pdb alt alanları denenir.
 # Sıra = öncelik (Ordu'dan uzaklaşarak). Açılmayanlar kaynak_durumu.json'da görünür.
 UNIVERSITELER = [
@@ -1098,8 +1123,78 @@ def memurlar_yeniden_ocr(durum):
 
 
 # ---------------------------------------------------------------- 2) liste sayfaları
+def _sonraki_sayfalar(soup, taban):
+    """Aynı listenin sayfalama bağlantıları: [(sayfa no, adres)]. Başka listelerin sayfaları alınmaz."""
+    kok = SONRAKI_SAYFA_RE.sub("", taban).rstrip("/")
+    bulunan = {}
+    for a in soup.find_all("a", href=True):
+        u = urljoin(taban, a["href"]).split("#")[0]
+        m = SONRAKI_SAYFA_RE.search(u)
+        if m and SONRAKI_SAYFA_RE.sub("", u).rstrip("/") == kok:
+            bulunan[int(m.group(1))] = u
+    return sorted(bulunan.items())
+
+
+def _liste_gez(ad, baslangic):
+    """Bir listeyi ilk sayfadan son sayfasına (en fazla LISTE_SAYFA_SINIRI) kadar gezer; (soup, adres) verir."""
+    bekleyen, acilan = {1: baslangic}, set()
+    while bekleyen and len(acilan) < LISTE_SAYFA_SINIRI and not sure_bitti(0.60):
+        no = min(bekleyen)
+        u = bekleyen.pop(no)
+        acilan.add(no)
+        r = getir(u, ad)
+        if r is None or r.status_code != 200:
+            kaynak[ad]["not"] = f"liste sayfası açılmadı: {u}"
+            continue
+        soup = BeautifulSoup(r.text, "html.parser")
+        yield soup, r.url
+        for n, adres in _sonraki_sayfalar(soup, r.url):
+            if n not in acilan:
+                bekleyen.setdefault(n, adres)
+    if bekleyen:
+        kaynak[ad]["not"] = f"liste {LISTE_SAYFA_SINIRI} sayfadan uzun, kalanı gezilmedi: {baslangic}"
+
+
+def iskur_formlari(durum):
+    """İŞKUR'da ilan edilen SYDV ve belediye şirketi alımlarının resmî ilan formları (PDF, çoğu taranmış)."""
+    ad = "iskur"
+    gorulen = set(durum.get("iskur_gorulen", []))
+    r = getir(ISKUR_LISTESI, ad)
+    if r is None or r.status_code != 200:
+        kaynak[ad]["not"] = "ilan formu listesi açılmadı"
+        return
+    adaylar = []
+    for a in BeautifulSoup(r.text, "html.parser").find_all("a", href=True):
+        u = urljoin(r.url, a["href"]).split("#")[0]
+        if not re.search(r"^https?://(?:www\.|web\.)?iskur\.gov\.tr/medya/.+\.pdf$", u, re.I):
+            continue
+        h = hashlib.sha1(u.encode()).hexdigest()[:16]
+        if h in gorulen or any(h == x[2] for x in adaylar):
+            continue
+        satir = a.find_parent(["tr", "li", "article"]) or a.parent
+        yazi = re.sub(r"\s+", " ", satir.get_text(" ", strip=True))[:220] or a.get_text(" ", strip=True)
+        adaylar.append((u, yazi, h))
+    # Lisans mezunu alabilen vakıf ve eğitmen ilanları önce okunur
+    adaylar.sort(key=lambda x: not re.search(r"sydv|yard[ıi]mla[şs]ma|[öo]ğret|e[ğg]it", kucuk(x[1])))
+    log(f"[{ad}] {len(adaylar)} yeni ilan formu")
+    if not adaylar:
+        kaynak[ad]["not"] = "açıldı, yeni form yok"
+    for u, yazi, h in adaylar[:ISKUR_LIMIT]:
+        if sure_bitti(0.70):
+            break
+        r2 = getir(u, ad)
+        if r2 is None or r2.status_code != 200:
+            continue   # görüldü sayılmaz, sonraki taramada yeniden denenir
+        gorulen.add(h)
+        m, k = pdf_metin(r2.content)
+        kaydet(ad, h, u, yazi, "", f"--- PDF (kalite {k}): {u}\n{m}", {"ocr_kalite": kalite_etiketi(k)})
+    durum["iskur_gorulen"] = list(gorulen)[-5000:]
+
+
 def liste_sayfalari(durum):
     gorulen = set(durum.get("gorulen", []))
+    gezilen = set()
+    liste_adresleri = {u.rstrip("/") for liste in LISTE_TAM_SAYFALAR.values() for u in liste}
     for oge in LISTE_SAYFALARI:
         ad, ana, desen = oge[:3]
         haric = oge[3] if len(oge) > 3 else None
@@ -1113,28 +1208,35 @@ def liste_sayfalari(durum):
             pc_gorev_ekle(ad, [ana], desen, haric, 200 if yl else 20, oncelik=1,   # ulusal liste kaynağı
                           yalniz_liste=yl)
             continue
-        soup = BeautifulSoup(r.text, "html.parser")
         kok_alan = kurum_alani(urlparse(r.url).hostname or "")
-        adaylar = []
-        for a in soup.find_all("a", href=True):
-            u = urljoin(r.url, a["href"]).split("#")[0]
-            yazi = a.get_text(" ", strip=True)
-            uh = urlparse(u).hostname or ""
-            if not (uh == kok_alan or uh.endswith("." + kok_alan)) or u.rstrip("/") == ana.rstrip("/"):
-                continue
-            yk = kucuk(yazi)   # Türkçe 'İ/I' büyük harfleri için önce küçült
-            if len(yazi) < 15 or not (re.search(desen, yk, re.I) or re.search(desen, kucuk(u), re.I)):
-                continue
-            if haric and re.search(haric, yk, re.I):
-                continue
-            h = hashlib.sha1(u.encode()).hexdigest()[:16]
-            if h in gorulen or any(h == x[2] for x in adaylar):
-                continue
-            adaylar.append((u, yazi, h))
+        adaylar, aday_ozetleri = [], set()
+        sayfalar = [(BeautifulSoup(r.text, "html.parser"), r.url)]
+        for liste in LISTE_TAM_SAYFALAR.get(ad, []) if ad not in gezilen else []:
+            sayfalar.extend(_liste_gez(ad, liste))
+        gezilen.add(ad)
+        for soup, sayfa_url in sayfalar:
+            for a in soup.find_all("a", href=True):
+                u = urljoin(sayfa_url, a["href"]).split("#")[0]
+                yazi = a.get_text(" ", strip=True)
+                uh = urlparse(u).hostname or ""
+                if not (uh == kok_alan or uh.endswith("." + kok_alan)) or u.rstrip("/") == ana.rstrip("/"):
+                    continue
+                if SONRAKI_SAYFA_RE.search(u) or u.rstrip("/") in liste_adresleri:
+                    continue   # listenin kendisi ilan değildir
+                yk = kucuk(yazi)   # Türkçe 'İ/I' büyük harfleri için önce küçült
+                if len(yazi) < 15 or not (re.search(desen, yk, re.I) or re.search(desen, kucuk(u), re.I)):
+                    continue
+                if haric and re.search(haric, yk, re.I):
+                    continue
+                h = hashlib.sha1(u.encode()).hexdigest()[:16]
+                if h in gorulen or h in aday_ozetleri:
+                    continue
+                aday_ozetleri.add(h)
+                adaylar.append((u, yazi, h))
         log(f"[{ad}] {len(adaylar)} yeni bağlantı")
         if not adaylar and not kaynak[ad]["not"]:
             kaynak[ad]["not"] = "açıldı, yeni bağlantı yok"
-        for u, yazi, h in adaylar[:40]:
+        for u, yazi, h in adaylar[:LISTE_LINK_LIMIT]:
             if sure_bitti(0.60):
                 break
             r2 = getir(u, ad)
@@ -1844,7 +1946,7 @@ def main():
         log(f"[tarih] beklenmeyen hata: {e!r}")
     # Yerel kurumlar üniversitelerden önce: kısa süreli belediye/SYDV ilanları önceliklidir (28.11.2026:
     # üniversitelerin ilk tur birikimi süreyi doldurup yerel siteleri tümden atlatmıştı)
-    adimlar = [kariyerkapisi_pc, memurlar, memurlar_bosluklar, memurlar_yeniden_ocr, liste_sayfalari, yerel_kurumlar, universiteler, pc_sonuclari]
+    adimlar = [kariyerkapisi_pc, memurlar, memurlar_bosluklar, memurlar_yeniden_ocr, liste_sayfalari, iskur_formlari, yerel_kurumlar, universiteler, pc_sonuclari]
     for adim in adimlar:
         try:
             adim(durum)

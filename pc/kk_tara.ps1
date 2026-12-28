@@ -5,7 +5,7 @@
 #     dahil) bilgisayardaki Edge tarayıcısıyla, ekran açmadan, normal bir ziyaretçi gibi açar; ilan
 #     bağlantılarını ve metinlerini toplar (pc/pc_sonuclar.json).
 # Kurallar: robots.txt'nin yasakladığı sayfalara girmez; giriş yapmaz; site başına istekler arasında bekler;
-# çalışma başına en fazla 100 sayfa / 20 dakika. Her çalışmada GitHub'daki en yeni sürüme kendini günceller.
+# çalışma başına en fazla 500 sayfa / 60 dakika. Her çalışmada GitHub'daki en yeni sürüme kendini günceller.
 # Kurulum: pc/kur.ps1. Kaldırma: pc/kaldir.ps1.
 
 $ErrorActionPreference = "Stop"
@@ -23,12 +23,12 @@ $Basla   = Get-Date
 # Kendini güncelleyince yeni sürüm alt süreçte başlar; süre sınırı ana sürecin başladığı andan sayılsın
 if ($env:KK_TARA_BASLA) { try { $Basla = [datetime]::Parse($env:KK_TARA_BASLA, [Globalization.CultureInfo]::InvariantCulture, [Globalization.DateTimeStyles]::RoundtripKind) } catch { } }
 $env:KK_TARA_BASLA = $Basla.ToString("o")
-# Günde bir okuma (1.12.2026, LogiX'in önerisi): tek okuma her şeyi kapsasın diye sınırlar geniş
-$SayfaSiniri = 250
-$SureSiniriDk = 30
+# Günde üç okuma (28.12.2026: LogiX'in bilgisayarı artık sürekli açık; sınırlar açık ilanların hepsine yetsin)
+$SayfaSiniri = 500
+$SureSiniriDk = 60
 # Bir görev bir çalışmada en fazla bu kadar ayrıntı sayfası açar; kalanlar sonraki çalışmada (görülmedikleri için) alınır.
 # İlk günlerde biriken ilan.gov.tr bağlantıları bütün süreyi yiyip Ordu Üniversitesi/Kariyer Kapısı/kamuilan sırasını kaçırmasın.
-$GorevTurSiniri = 25
+$GorevTurSiniri = 60
 $GorevSiniri = ""
 New-Item -ItemType Directory -Force -Path $Klasor | Out-Null
 
@@ -63,12 +63,12 @@ for ($i = 0; $i -lt 10; $i++) {
 }
 if (-not $bagli) { Yaz "İnternet yok; çıkıldı."; exit 0 }
 
-# Zamanlanmış görevin saatlerini güncel tut: oturum açılışı + 22:00 (günde bir, gece okuma: LogiX bilgisayarı
-# ~21:00'de açar; sonuç sabah 09:37 alarmından önce GitHub'da işlenmiş olur; 3 saat kuralı açılışla çakışmayı önler)
+# Zamanlanmış görevin saatlerini güncel tut: oturum açılışı + 07:30, 14:30 ve 22:00. İlk ikisi 09:37 ve 16:37
+# taramalarından önce GitHub'da işlenmiş olur; 3 saat kuralı açılışla çakışmayı önler.
 try {
     $gorev = Get-ScheduledTask -TaskName "Kamu ilan okuyucu" -ErrorAction Stop
     $saatler = @($gorev.Triggers | Where-Object { $_.StartBoundary } | ForEach-Object { ([datetime]$_.StartBoundary).ToString("HH:mm") })
-    $istenen = @("22:00")
+    $istenen = @("07:30", "14:30", "22:00")
     if ((@($istenen | Where-Object { $saatler -notcontains $_ }).Count -gt 0) -or
         (@($saatler | Where-Object { $istenen -notcontains $_ }).Count -gt 0)) {
         $t1 = New-ScheduledTaskTrigger -AtLogOn -User "$env:USERDOMAIN\$env:USERNAME"; $t1.Delay = "PT2M"
@@ -78,17 +78,17 @@ try {
     }
     $sinir = [string]$gorev.Settings.ExecutionTimeLimit
     $GorevSiniri = $sinir
-    if ($sinir -and $sinir -ne "PT45M" -and $sinir -ne "PT0S") {
+    if ($sinir -and $sinir -ne "PT1H30M" -and $sinir -ne "PT0S") {
         # Bu çalışma eski sınırla başladı (yeni sınır bir sonraki çalışmada geçerli): iç sınırı ona göre kıs
         try {
             $eskiDk = ([Xml.XmlConvert]::ToTimeSpan($sinir)).TotalMinutes
-            if ($eskiDk -gt 0 -and $eskiDk -lt 45) { $SureSiniriDk = [Math]::Max(5, [Math]::Min($SureSiniriDk, [int]$eskiDk - 6)) }
+            if ($eskiDk -gt 0 -and $eskiDk -lt 90) { $SureSiniriDk = [Math]::Max(5, [Math]::Min($SureSiniriDk, [int]$eskiDk - 6)) }
         } catch { }
         $ayar = $gorev.Settings
-        $ayar.ExecutionTimeLimit = "PT45M"
+        $ayar.ExecutionTimeLimit = "PT1H30M"
         Set-ScheduledTask -TaskName "Kamu ilan okuyucu" -Settings $ayar | Out-Null
-        $GorevSiniri = "PT45M (önceki $sinir, bu çalışma eski sınırla)"
-        Yaz "Zamanlanmış görevin süre sınırı 45 dakikaya çıkarıldı (önceki: $sinir)."
+        $GorevSiniri = "PT1H30M (önceki $sinir, bu çalışma eski sınırla)"
+        Yaz "Zamanlanmış görevin süre sınırı 90 dakikaya çıkarıldı (önceki: $sinir)."
     }
 } catch { Yaz "Zamanlanmış görev saatleri denetlenemedi: $($_.Exception.Message)" }
 

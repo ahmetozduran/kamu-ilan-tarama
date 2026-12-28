@@ -3,7 +3,7 @@
 # Yaptiklari: 1) kk_tara.ps1'i %LOCALAPPDATA%\kamu-ilan klasorune indirir,
 # 2) GitHub token'ini sorar ve yalnizca bu Windows kullanicisinin acabilecegi sekilde sifreli saklar,
 # 3) "Kamu ilan okuyucu" adli zamanlanmis gorevi kurar: her oturum acilisinda (2 dk sonra) ve
-#    her gun 09:00 / 13:00 / 17:00 / 21:00'de (bilgisayar o saatte kapaliysa acilinca) calisir,
+#    her gun 07:30 / 14:30 / 22:00'de (bilgisayar o saatte kapaliysa acilinca) calisir,
 # 4) hemen bir kez calistirip sonucu gosterir.
 
 $ErrorActionPreference = "Stop"
@@ -27,11 +27,11 @@ $eylem = New-ScheduledTaskAction -Execute "powershell.exe" `
     -Argument "-NoProfile -WindowStyle Hidden -ExecutionPolicy Bypass -File `"$Betik`""
 $t1 = New-ScheduledTaskTrigger -AtLogOn -User "$env:USERDOMAIN\$env:USERNAME"
 $t1.Delay = "PT2M"
-$t2 = New-ScheduledTaskTrigger -Daily -At "22:00"   # günde bir, gece okuma (+ oturum açılışı)
+$t2 = @("07:30", "14:30", "22:00") | ForEach-Object { New-ScheduledTaskTrigger -Daily -At $_ }
 $ayar = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries `
-    -ExecutionTimeLimit (New-TimeSpan -Minutes 45) -MultipleInstances IgnoreNew
+    -ExecutionTimeLimit (New-TimeSpan -Minutes 90) -MultipleInstances IgnoreNew
 $kim = New-ScheduledTaskPrincipal -UserId "$env:USERDOMAIN\$env:USERNAME" -LogonType Interactive -RunLevel Limited
-Register-ScheduledTask -TaskName "Kamu ilan okuyucu" -Action $eylem -Trigger @($t1, $t2) `
+Register-ScheduledTask -TaskName "Kamu ilan okuyucu" -Action $eylem -Trigger (@($t1) + $t2) `
     -Settings $ayar -Principal $kim -Force | Out-Null
 Write-Host "      Tamam: 'Kamu ilan okuyucu' gorevi kuruldu."
 

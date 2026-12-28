@@ -4,7 +4,8 @@ Her gün otomatik çalışan kamu ilanı toplayıcısı (GitHub Actions, 06:17 T
 
 - **Kaynaklar:**
   - memurlar.net/ilan/ altındaki her ilan numarası tek tek açılır. Site 21 Aralık 2026'dan beri GitHub sunucularını engelliyor (403); engel dolanılmaz, `memurlar-engel` uyarısı yazılır ve yeni ilanları zamanlanmış görevler okur (`gorevler/*.md`, B-1). Engel kalkarsa tarama kaldığı numaradan sürer.
-  - Haber ve ilan sitelerinin liste sayfaları ile akademiktr taranır.
+  - Haber ve ilan sitelerinin liste sayfaları ile akademiktr taranır. `LISTE_TAM_SAYFALAR` içindeki sitelerde (memurjet, memuralimilanlari, kariyerbankasi, isbilgileri, isinolsa) liste ve kategori sayfaları son sayfaya kadar gezilir; böylece ilk çalışmada açık ilanların tamamı, sonrakilerde yeni çıkanlar alınır.
+  - İŞKUR'un "kurum dışı kamu işçi alımı" ilan formları (SYDV, belediye şirketi): İŞKUR'un il listesi robots.txt ile kapalı olduğu için form bağlantıları kariyeragaci.com'dan alınır, PDF'in kendisi iskur.gov.tr'den okunur.
   - Üniversiteler (tüm Türkiye, ~200): Karadeniz ve çevresindeki 25 üniversite her çalışmada, diğerleri her çalışmada 45'er sırayla (yaklaşık 2 günde bir tam tur) ana sayfa ve personel sayfalarından taranır.
   - Yerel kurumlar — tüm Türkiye: Karadeniz dışındaki 69 ilin belediye, valilik, il MEM ve il özel idaresi siteleri her çalışmada 70'er sırayla (yaklaşık 2 günde bir tam tur). Ayrıntılı olarak 12 Karadeniz ili: belediyeler (Ordu'nun 19 ilçesi ve diğer illerin büyük ilçeleri dâhil), il özel idareleri, valilik ve kaymakamlıklar (SYDV duyuruları dâhil), il ve ilçe milli eğitim müdürlükleri (ücretli/sözleşmeli öğretmen duyuruları). Yerel kayıtların `kurum_turu` alanı vardır.
 - **Ekler:** Görsel tablolar büyütülüp OCR'lanır; PDF'ler pdftotext ile metne çevrilir. Her OCR için bir kalite puanı tutulur. `ocr_kalite: dusuk` olan ilan başka bir kaynaktan doğrulanmalıdır.
@@ -24,8 +25,8 @@ Elle çalıştırmak için: **Actions** sekmesinde **ilan-tarama**'yı aç, **Ru
 ## Bilgisayar okuyucusu (Kariyer Kapısı)
 
 Kariyer Kapısı'nın ilan servisi yurt dışından (GitHub sunucuları) yanıt vermiyor. Bu yüzden LogiX'in
-Windows bilgisayarında `pc/kk_tara.ps1` çalışıyor (oturum açılışında ve her gün 22:00'de; en sık 3 saatte
-bir; 1 Aralık 2026'dan beri günde bir, gece okuma; tek okumada görev başına 25, toplam 250 sayfa, 30 dk). Kamu işe alım sayfasının herkese açık ilan listesini bir kez okuyup `pc/kariyerkapisi.json`
+Windows bilgisayarında `pc/kk_tara.ps1` çalışıyor (oturum açılışında ve her gün 07:30, 14:30 ve 22:00'de; en sık 3 saatte
+bir; 28 Aralık 2026'dan beri günde üç okuma; tek okumada görev başına 60, toplam 500 sayfa, 60 dk). Kamu işe alım sayfasının herkese açık ilan listesini bir kez okuyup `pc/kariyerkapisi.json`
 olarak buraya yükler; `tara.py` bunu `kariyerkapisi-pc` kaynağıyla index'e ekler.
 Sürüm 2'den itibaren ayrıca `pc/pc_gorevleri.json`'daki sayfaları (ilan.gov.tr personel listesi her zaman,
 artı o gün GitHub'dan açılamayan ve robots.txt yasağı olmayan üniversite/yerel/liste sayfaları) Edge'i
@@ -54,8 +55,8 @@ Kaldırma: `irm https://raw.githubusercontent.com/ahmetozduran/kamu-ilan-tarama/
   alınır; kapanmış sanılıp tablosu okunmamış ilanların tabloları yeniden OCR'lanır. Değişen kayıtlar
   `guncellendi` alanı alır ve alarm onları yeni gibi değerlendirir.
 - **Bilgisayar okuyucusu (sürüm 3):** token süresini GitHub'a bildirir (süresi dolarsa masaüstüne uyarı dosyası
-  bırakır), üniversite görevlerinde ana sayfa + personel sayfalarının hepsini okur, çalışma başına 250 sayfa /
-  30 dakika (görev başına 25 sayfa), zamanlanmış görev süre sınırı 45 dakika; günde bir, gece (açılış + 22:00). `ps-denetim` iş akışı her değişiklikte betiği Windows
+  bırakır), üniversite görevlerinde ana sayfa + personel sayfalarının hepsini okur, çalışma başına 500 sayfa /
+  60 dakika (görev başına 60 sayfa), zamanlanmış görev süre sınırı 90 dakika; açılış + 07:30, 14:30, 22:00. `ps-denetim` iş akışı her değişiklikte betiği Windows
   PowerShell 5.1 ile sözdizimi denetiminden geçirir.
 - **Son gün hatırlatmaları:** Claude Docs'taki "İlan takip listesi (otomatik)" notunda "Hatırlatılacaklar"
   bölümü var. Görevler doğrulanmış (başvurulabilir) ilanları oraya yazar; günlük alarm (her sabah 09:37)
