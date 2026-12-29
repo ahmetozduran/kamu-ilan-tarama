@@ -1,21 +1,15 @@
 {
- "zaman": "2026-12-29T11:42:46+00:00",
- "sure_dk": 48.6,
- "acik_ilan": 690,
- "memurlar": "site GitHub sunucularını engelliyor (403); yeni ilanlar buradan okunamıyor",
+ "zaman": "2026-12-29T12:39:00+00:00",
+ "sure_dk": 55.6,
+ "acik_ilan": 812,
+ "memurlar": "güncel: en yeni ilan 87415, sonrası henüz yayımlanmamış",
  "pc_son_okuma_gun": 0,
  "token_bitis": "2027-11-26T21:00:00",
  "uyarilar": [
   {
-   "kod": "memurlar-engel",
-   "seviye": "orta",
-   "mesaj": "memurlar.net GitHub taramasını engelliyor (403); 87299 sonrası ilanlar zamanlanmış görevlerde tek tek okunmalı.",
-   "bildir": false
-  },
-  {
    "kod": "ordu-siteler",
    "seviye": "bilgi",
-   "mesaj": "GitHub'dan açılmayan Ordu siteleri (bilgisayar okuyucusuna devredildi): ulubey.meb.gov.tr",
+   "mesaj": "GitHub'dan açılmayan Ordu siteleri (bilgisayar okuyucusuna devredildi): aybasti.bel.tr, mesudiye.bel.tr, ulubey.meb.gov.tr",
    "bildir": false
   }
  ]
