@@ -2138,7 +2138,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (2451)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (2455)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -4625,3 +4625,7 @@ Ziyaretler, günün anısına çekilen hatıra fotoğraflarıyla tamamlandı. ·
 - 2026-12-29 · Ankara · akademik · ABÜ’de Akademik Personele Yönelik “Eğitimde Kalite” Hizmet İçi Eğitimi Gerçekleştirildi · https://ankarabilim.edu.tr/duyuru/abu-de-akademik-personele-yonelik-egitimde-kalite-hizmet-ici-egitimi-gerceklestirildi (`ilanlar/2026-12/uni-ankarabilim.edu.tr-80967ac8b8231a3a.md`)
 - 2026-12-29 · Ankara · kamu · KPSS - 2026/2 Merkezi Yerleştirme Evrak Teslim Duyurusu · https://www.aybu.edu.tr/aybu/tr/duyuru/29351/KPSS---2026%2F2-Merkezi-Yerle%C5%9Ftirme-Evrak-Teslim-Duyurusu (`ilanlar/2026-12/uni-aybu.edu.tr-0c6cc70561fa6cd0.md`)
 - 2026-12-29 · Ankara · kamu · KPSS - 2026/2 Merkezi Yerleştirme Evrak Teslim Duyurusu · https://aybu.edu.tr/aybu/tr/duyuru/29351/KPSS---2026%2F2-Merkezi-Yerle%C5%9Ftirme-Evrak-Teslim-Duyurusu (`ilanlar/2026-12/uni-aybu.edu.tr-fe0b998b1d187a51.md`)
+- 2026-12-29 · - · kamu · Kurumsal atamalar · https://www.memurjet.com/forum/b/fwx2d-kurumsal-atamalar (`ilanlar/2026-12/memurjet-426b0546d13ce4e3.md`)
+- 2026-12-29 · - · kamu · 2027 memur ve emekli zammı için geri sayım başladı! Ek zam gelecek mi? · https://kariyerbankasi.net/2027-memur-ve-emekli-zammi-icin-geri-sayim-basladi-ek-zam-gelecek-mi/ (`ilanlar/2026-12/kariyerbankasi-2a6385918c3dcded.md`)
+- 2026-12-29 · Ordu · kamu · Haberler · https://www.isbilgileri.com/haber/kiyi-emniyeti-genel-mudurlugu-daimi-isci-alimi-1986.html (`ilanlar/2026-12/isbilgileri-b6f9ccef7a30e86b.md`)
+- 2026-12-29 · - · akademik · Öncelikli Alanlardaki Doktora Programlarına Öğrenci Seçilmesi ve Araştırma Görevlisi Kadrolarına Atama İşlemleri (?) · https://pdb.itu.edu.tr/haberler/2026/12/29/%C3%B6ncelikli-alanlardaki-doktora-programlar%C4%B1na-%C3%B6%C4%9Frenci-se%C3%A7ilmesi-ve-ara%C5%9Ft%C4%B1rma-g%C3%B6revlisi-kadrolar%C4%B1na-atama-i-%C5%9Flemleri (`ilanlar/2026-12/uni-itu.edu.tr-0194f18d1a32bd90.md`)
