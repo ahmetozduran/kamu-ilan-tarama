@@ -1868,7 +1868,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (2342)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (2349)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -4246,3 +4246,10 @@ Ziyaretler, günün anısına çekilen hatıra fotoğraflarıyla tamamlandı. ·
 - 2026-12-29 · Gaziantep · akademik · Gaziantep İslam Bilim ve Teknoloji Üniversitesi 14 Öğretim Üyesi Alım İlanı · https://www.isinolsa.com/pdf-ilan/gaziantep-islam-bilim-ve-teknoloji-universitesi-14-ogretim-uyesi-alim-ilani/ (`ilanlar/2026-12/isinolsa-286cfbbe3adc1178.md`)
 - 2026-12-29 · Edirne · akademik · Trakya Üniversitesi 65 Öğretim Üyesi ve Elemanı Alım İlanı 2026 · https://www.isinolsa.com/pdf-ilan/trakya-universitesi-65-ogretim-uyesi-ve-elemani-alim-ilani-2026/ (`ilanlar/2026-12/isinolsa-3beb4c265a51602c.md`)
 - 2026-12-29 · Antalya · akademik · Akdeniz Üniversitesi 23 Öğretim Üyesi Alım İlanı 2027 · https://www.isinolsa.com/pdf-ilan/akdeniz-universitesi-23-ogretim-uyesi-alim-ilani-2027/ (`ilanlar/2026-12/isinolsa-7c6481d9a8c26176.md`)
+- 2026-12-29 · Hatay · kamu · Ortaöğretim 67 · https://www.memurjet.com/forum/b/fh43h-ortaogretim-67 (`ilanlar/2026-12/memurjet-5cac338036910845.md`)
+- 2026-12-29 · Rize · akademik · Recep Tayyip Erdoğan Üniversitesi 41 Öğretim Üyesi ve 4/B Personel Alımı · https://www.isinolsa.com/pdf-ilan/recep-tayyip-erdogan-universitesi-41-ogretim-uyesi-ve-4-b-personel-alimi/ (`ilanlar/2026-12/isinolsa-faa07e995790a57d.md`)
+- 2026-12-29 · Ankara · akademik · Ankara Hacı Bayram Veli Üniversitesi 21 Öğretim Üyesi Alım İlanı · https://www.isinolsa.com/pdf-ilan/ankara-haci-bayram-veli-universitesi-21-ogretim-uyesi-alim-ilani/ (`ilanlar/2026-12/isinolsa-1d06359eca429609.md`)
+- 2026-12-29 · Bilecik · akademik · Bilecik Şeyh Edebali Üniversitesi 18 Öğretim Üyesi Alım İlanı · https://www.isinolsa.com/pdf-ilan/bilecik-seyh-edebali-universitesi-18-ogretim-uyesi-alim-ilani/ (`ilanlar/2026-12/isinolsa-85724cc26761fee0.md`)
+- 2026-12-29 · İzmir · akademik · Ege Üniversitesi 81 Öğretim Üyesi Alım İlanı 2026 · https://www.isinolsa.com/pdf-ilan/ege-universitesi-81-ogretim-uyesi-alim-ilani-2026/ (`ilanlar/2026-12/isinolsa-def13aedcef9f5f0.md`)
+- 2026-12-29 · Muş · akademik · Muş Alparslan Üniversitesi 57 Öğretim Üyesi ve Görevlisi Alım İlanı · https://www.isinolsa.com/pdf-ilan/mus-alparslan-universitesi-57-ogretim-uyesi-ve-gorevlisi-alim-ilani/ (`ilanlar/2026-12/isinolsa-fa0b2060013c9632.md`)
+- 2026-12-29 · Karaman · akademik · Karamanoğlu Mehmetbey Üniversitesi 46 Öğretim Üyesi Alım İlanı · https://www.isinolsa.com/pdf-ilan/karamanoglu-mehmetbey-universitesi-46-ogretim-uyesi-alim-ilani/ (`ilanlar/2026-12/isinolsa-a80358707b7346a8.md`)
