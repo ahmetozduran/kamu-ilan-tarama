@@ -1,7 +1,7 @@
 {
- "zaman": "2026-12-29T10:10:18+00:00",
- "sure_dk": 52.2,
- "acik_ilan": 681,
+ "zaman": "2026-12-29T11:42:46+00:00",
+ "sure_dk": 48.6,
+ "acik_ilan": 690,
  "memurlar": "site GitHub sunucularını engelliyor (403); yeni ilanlar buradan okunamıyor",
  "pc_son_okuma_gun": 0,
  "token_bitis": "2027-11-26T21:00:00",
@@ -15,7 +15,7 @@
   {
    "kod": "ordu-siteler",
    "seviye": "bilgi",
-   "mesaj": "GitHub'dan açılmayan Ordu siteleri (bilgisayar okuyucusuna devredildi): korgan.bel.tr, ulubey.meb.gov.tr",
+   "mesaj": "GitHub'dan açılmayan Ordu siteleri (bilgisayar okuyucusuna devredildi): ulubey.meb.gov.tr",
    "bildir": false
   }
  ]
