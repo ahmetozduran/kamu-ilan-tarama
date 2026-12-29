@@ -1,114 +1,55 @@
 {
-    "zaman":  "2026-12-29T14:42:53",
+    "zaman":  "2026-12-29T22:07:13",
     "surum":  3,
     "edge":  true,
-    "acilan_sayfa":  149,
+    "acilan_sayfa":  63,
     "kapatma":  "",
-    "sure_dk":  12.8,
+    "sure_dk":  7.2,
     "ic_sinir_dk":  60,
     "gorev_siniri":  "PT1H30M",
     "gorevler":  {
-                     "ilangovtr":  "açıldı: 24 yeni bağlantı, 24 sayfa alındı",
-                     "ilangovtr-matematik":  "açıldı: 12 yeni bağlantı, 12 sayfa alındı",
-                     "ilangovtr-ogretim-gorevlisi":  "açıldı: 7 yeni bağlantı, 7 sayfa alındı",
-                     "ilangovtr-ogretmen":  "açıldı: 7 yeni bağlantı, 7 sayfa alındı",
+                     "ilangovtr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "ilangovtr-matematik":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "ilangovtr-ogretim-gorevlisi":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "ilangovtr-ogretmen":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "odu-pdb":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "odu-fatsa-myo":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "odu-unye-myo":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "odu-ana":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "kamuilan-sbb":  "açıldı: 11 yeni bağlantı, 11 sayfa alındı",
-                     "memuralimilanlari":  "açıldı: 23 yeni bağlantı, 19 sayfa alındı",
-                     "akademiktr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "yerel:belediye:korgan.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "kamuilan-sbb":  "açıldı: 1 yeni bağlantı, 1 sayfa alındı",
                      "yerel:mem:ulubey.meb.gov.tr":  "robots.txt izin vermiyor",
                      "uni:odu.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "yerel:ozelidare:giresunozelidare.gov.tr":  "robots.txt izin vermiyor",
                      "yerel:belediye:espiye.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "yerel:belediye:vezirkopru.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "yerel:belediye:arakli.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "yerel:belediye:suluova.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "yerel:belediye:tokat.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "yerel:ozelidare:tokatozelidare.gov.tr":  "robots.txt izin vermiyor",
                      "yerel:belediye:turhal.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "yerel:belediye:boyabat.bel.tr":  "robots.txt izin vermiyor",
+                     "yerel:belediye:cayeli.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "yerel:belediye:sivas.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "yerel:ozelidare:sivasozelidare.gov.tr":  "robots.txt izin vermiyor",
                      "yerel:belediye:corum.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "uni:samsun.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "uni:erdogan.edu.tr":  "açıldı: 6 yeni bağlantı, 6 sayfa alındı",
+                     "uni:samsun.edu.tr":  "açıldı: 1 yeni bağlantı, 1 sayfa alındı",
+                     "uni:erdogan.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
                      "uni:cumhuriyet.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "yerel:ozelidare:kirikkaleozelidare.gov.tr":  "robots.txt izin vermiyor",
-                     "yerel:ozelidare:kirklareliozelidare.gov.tr":  "robots.txt izin vermiyor",
-                     "yerel:ozelidare:kutahyaozelidare.gov.tr":  "robots.txt izin vermiyor",
-                     "yerel:belediye:malatya.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "yerel:belediye:mugla.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "yerel:belediye:mus.bel.tr":  "robots.txt izin vermiyor",
-                     "yerel:ozelidare:musozelidare.gov.tr":  "robots.txt izin vermiyor",
+                     "yerel:ozelidare:agriozelidare.gov.tr":  "robots.txt izin vermiyor",
+                     "yerel:belediye:aydin.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "yerel:belediye:bitlis.bel.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "yerel:ozelidare:boluozelidare.gov.tr":  "robots.txt izin vermiyor",
+                     "yerel:ozelidare:burdurozelidare.gov.tr":  "robots.txt izin vermiyor",
                      "uni:artvin.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "uni:ostimteknik.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "uni:ozu.edu.tr":  "robots.txt izin vermiyor",
-                     "uni:sanko.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "uni:sau.edu.tr":  "robots.txt izin vermiyor",
-                     "uni:selcuk.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "uni:siirt.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "uni:tarsus.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "uni:tau.edu.tr":  "açıldı: 37 yeni bağlantı, 0 sayfa alındı",
-                     "uni:thk.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "uni:yasar.edu.tr":  "robots.txt izin vermiyor",
-                     "uni:ybu.edu.tr":  "robots.txt izin vermiyor",
-                     "uni:yeditepe.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
-                     "uni:zonguldak.edu.tr":  "robots.txt izin vermiyor"
+                     "uni:ahap.edu.tr":  "robots.txt izin vermiyor",
+                     "uni:ahievran.edu.tr":  "açıldı: 2 yeni bağlantı, 2 sayfa alındı",
+                     "uni:alanyaaku.edu.tr":  "robots.txt izin vermiyor",
+                     "uni:ankaramedipol.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "uni:artuklu.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "uni:avrasya.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "uni:aydin.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "uni:bilgi.edu.tr":  "açıldı: 0 yeni bağlantı, 0 sayfa alındı",
+                     "uni:bingol.edu.tr":  "açıldı: 3 yeni bağlantı, 0 sayfa alındı",
+                     "uni:bitlis.edu.tr":  "robots.txt izin vermiyor",
+                     "uni:cbu.edu.tr":  "açıldı: 2 yeni bağlantı, 0 sayfa alındı"
                  },
     "kayitlar":  [
-                     {
-                         "anahtar":  "yerel:valilik:istanbul.gov.tr",
-                         "url":  "https://www.istanbul.gov.tr/2026-yili-4b-sozlesmeli-personel-alimi-4-kati-aday-belirlemesine-iliskin-duyuru--merkezicerik",
-                         "liste":  "https://www.istanbul.gov.tr/",
-                         "baslik":  "T.C. İstanbul Valiliği - 2026 Yılı 4/B Sözleşmeli Personel Alımı 4 Katı Aday Belirlemesine İlişkin Duyuru",
-                         "baglanti_yazisi":  "2026 Yılı 4/B Sözleşmeli Personel Alımı 4 Katı Aday Belirlemesine İlişkin Duyuru",
-                         "metin":  "Modal content\n×\nT.C. İÇİŞLERİ BAKANLIĞI\nWEB SİTESİ GİZLİLİK VE ÇEREZ POLİTİKASI\nWeb sitemizi ziyaret edenlerin kişisel verilerini 6698 sayılı Kişisel Verilerin Korunması Kanunu uyarınca işlemekte ve gizliliğini korumaktayız. Bu Web Sitesi Gizlilik ve Çerez Politikası ile ziyaretçilerin kişisel verilerinin işlenmesi, çerez politikası ve internet sitesi gizlilik ilkeleri belirlenmektedir.\nÇerezler (cookies), küçük bilgileri saklayan küçük metin dosyalarıdır. Çerezler, ziyaret ettiğiniz internet siteleri tarafından, tarayıcılar aracılığıyla cihazınıza veya ağ sunucusuna depolanır. İnternet sitesi tarayıcınıza yüklendiğinde çerezler cihazınızda saklanır. Çerezler, internet sitesinin düzgün çalışmasını, daha güvenli hale getirilmesini, daha iyi kullanıcı deneyimi sunmasını sağlar. Oturum ve yerel depolama alanları da çerezlerle aynı amaç için kullanılır. İnternet sitemizde çerez bulunmamakta, oturum ve yerel depolama alanları çalışmaktadır.\nWeb sitemizin ziyaretçiler tarafından en verimli şekilde faydalanılması için çerezler kullanılmaktadır. Çerezler tercih edilmemesi halinde tarayıcı ayarlarından silinebilir ya da engellenebilir. Ancak bu web sitemizin performansını olumsuz etkileyebilir. Ziyaretçi tarayıcıdan çerez ayarlarını değiştirmediği sürece bu sitede çerez kullanımını kabul ettiği varsayılır.\n1.Kişisel Verilerin İşlenme Amacı\nWeb sitemizi ziyaret etmeniz dolayısıyla elde edilen kişisel verileriniz aşağıda sıralanan amaçlarla T.C. İçişleri Bakanlığı tarafından Kanun’un 5. ve 6. maddelerine uygun olarak işlenmektedir:\nT.C. İçişleri Bakanlığı tarafından yürütülen ticari faaliyetlerin yürütülmesi için gerekli çalışmaların yapılması ve buna bağlı iş süreçlerinin gerçekleştirilmesi,\nT.C. İçişleri Bakanlığı tarafından sunulan ürün ve hizmetlerden ilgili kişileri faydalandırmak için gerekli çalışmaların yapılması ve ilgili iş süreçlerinin gerçekleştirilmesi,\nT.C. İçişleri Bakanlığı tarafından sunulan ürün ve hizmetlerin ilgili kişilerin beğeni, kullanım alışkanlıkları ve ihtiyaçlarına göre özelleştirilerek ilgili kişilere önerilmesi ve tanıtılması.\n2.Kişisel Verilerin Aktarıldığı Taraflar ve Aktarım Amacı\nWeb sitemizi ziyaret etmeniz dolayısıyla elde edilen kişisel verileriniz, kişisel verilerinizin işlenme amaçları doğrultusunda, iş ortaklarımıza, tedarikçilerimize kanunen yetkili kamu kurumlarına ve özel kişilere Kanun’un 8. ve 9. maddelerinde belirtilen kişisel veri işleme şartları ve amaçları kapsamında aktarılabilmektedir.\n3.Kişisel Verilerin Toplanma Yöntemi\nÇerezler, ziyaret edilen internet siteleri tarafından tarayıcılar aracılığıyla cihaza veya ağ sunucusuna depolanan küçük metin dosyalarıdır. Web sitemiz ziyaret edildiğinde, kişisel verilerin saklanması için herhangi bir çerez kullanılmamaktadır.\n4.Çerezleri Kullanım Amacı\nWeb sitemiz birinci ve üçüncü taraf çerezleri kullanır. Birinci taraf çerezleri çoğunlukla web sitesinin doğru şekilde çalışması için gereklidir, kişisel verilerinizi tutmazlar. Üçüncü taraf çerezleri, web sitemizin performansını, etkileşimini, güvenliğini, reklamları ve sonucunda daha iyi bir hizmet sunmak için kullanılır. Kullanıcı deneyimi ve web sitemizle gelecekteki etkileşimleri hızlandırmaya yardımcı olur. Bu kapsamda çerezler;\nİşlevsel: Bunlar, web sitemizdeki bazı önemli olmayan işlevlere yardımcı olan çerezlerdir. Bu işlevler arasında videolar gibi içerik yerleştirme veya web sitesindeki içerikleri sosyal medya platformlarında paylaşma yer alır.\nTeknik olarak web sitemizde kullanılan çerez türleri aşağıdaki tabloda gösterilmektedir.\nOturum Çerezleri\n(Session Cookies)\nOturum çerezleri ziyaretçilerimizin web sitemizi ziyaretleri süresince kullanılan, tarayıcı kapatıldıktan sonra silinen geçici çerezlerdir. Amacı ziyaretiniz süresince İnternet Sitesinin düzgün bir biçimde çalışmasının teminini sağlamaktır.\nWeb sitemizde çerez kullanılmasının başlıca amaçları aşağıda sıralanmaktadır:\n• İnternet sitesinin işlevselliğini ve performansını arttırmak yoluyla sizlere sunulan hizmetleri geliştirmek,\n5.Çerez Tercihlerini Kontrol Etme\nFarklı tarayıcılar web siteleri tarafından kullanılan çerezleri engellemek ve silmek için farklı yöntemler sunar. Çerezleri engellemek / silmek için tarayıcı ayarları değiştirilmelidir. Tanımlama bilgilerinin nasıl yönetileceği ve silineceği hakkında daha fazla bilgi edinmek için www.allaboutcookies.org adresi ziyaret edilebilir. Ziyaretçi, tarayıcı ayarlarını değiştirerek çerezlere ilişkin tercihlerini kişiselleştirme imkânına sahiptir.\n6.Veri Sahiplerinin Hakları\nKanunun ilgili kişinin haklarını düzenleyen 11 inci maddesi kapsamındaki talepleri, Politika’da düzenlendiği şekilde, ayrıntısını Bakanlığımıza ileterek yapabilir. Talebin niteliğine göre en kısa sürede ve en geç otuz gün içinde başvuruları ücretsiz olarak sonuçlandırılır; ancak işlemin ayrıca bir maliyet gerektirmesi halinde Kişisel Verileri Koruma Kurulu tarafından belirlenecek tarifeye göre ücret talep edilebilir.\ne-Devlet\nİçişleri Bakanlığı\nDiğer Valilikler\nValilikler\ntemizle\nAra\n2026 Yılı 4/B Sözleşmeli Personel Alımı 4 Katı Aday Belirlemesine İlişkin Duyuru\n21.12.2026\n657 sayılı Devlet Memurları Kanunu’nun 4’üncü maddesinin (B) fıkrası ile 06/06/1978 tarihli ve 7/15754 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar çerçevesinde, Bakanlığımız merkez ve taşra teşkilatında istihdam edilmek üzere toplam 1.170 adet sözleşmeli personel alımı yapılacağı ilan edilmiş olup başvurular, 07-18 Aralık 2026 tarihleri arasında e-Devlet üzerinden elektronik ortamda alınmıştır.\nİlan edilen pozisyon sayısının dört katı aday belirleme işlemi; KPSS puanına göre en yüksek puan alan adaydan başlanarak, adayların tercih sıralamaları dikkate alınmak suretiyle yalnızca bir merkez veya taşra birimi ile pozisyon ünvanı için belirlenmesi şeklinde gerçekleştirilmiştir.\nAdaylar, başvurularına ilişkin durumlarını e-Devlet üzerinden, “İçişleri Bakanlığı/e-Devlet Kapısı Üzerinden Sunulan Hizmetler” başlığı altında yer alan “İçişleri Bakanlığı Aday Profil Bilgileri Düzenleme ve Sınav Başvuru” bağlantısı aracılığıyla erişilen uygulamanın “Başvurularım” sekmesinden takip edebileceklerdir.\nSınav sürecine ilişkin bilgilendirmeler için adaylara ayrıca herhangi bir yazılı bildirim yapılmayacaktır.\nİlgililere ilanen duyurulur.\nPERSONEL GENEL MÜDÜRLÜĞÜ\nİçişleri Bakanlığı Aday Profil Bilgileri Düzenleme ve Sınav Başvuru: https://www.turkiye.gov.tr/icisleri-bakanligi-personel-sinav-basvurusu\nBizi Takip Edin\nBilgi Edinme\nResmi Gazete\nYİKOB\nAnkara Caddesi 34110 Cağaloğlu-Fatih/İstanbul\nTelefon: +90 212 455 59 00 Belgegeçer : +90 212 512 20 86\nSizlere daha iyi hizmet verebilmek için sitemizde çerezlere yer veriyoruz 🍪 Çerez politikamız hakkında bilgi edinmek için tıklayınız\nKabul et\nErişilebilirlik Menüsü (Ctrl + y)\nErişilebilirlik Menüsü Ctrl + y ile açılır\nEkran Okuyucu\nMetni sesli okur\nSatır Aralığı\nMetin satırları arasındaki boşluğu artırır\nBağlantı Vurgula\nBağlantıları renkli arka planla vurgular\nBüyük Metin\nMetin boyutunu artırır\nMetni Hizala\nTüm metni sola hizalar\nBüyük İmleç\nDaha büyük bir imleç kullanır\nOkuma Kılavuzu\nOkumayı kolaylaştırmak için yatay bir kılavuz ekler\nOkuma Maskesi\nOkuma alanını vurgulamak için maske ekler\nDisleksi Dostu\nDisleksi dostu bir yazı tipi uygular\nKontrast\nRenk kontrastını artırır\nSolgunlaştırma\nRenk doygunluğunu kaldırır\nDüşük Doygunluk\nRenk doygunluğunu azaltır\nYüksek Doygunluk\nRenk doygunluğunu artırır\nResimleri Gizle\nTüm resimleri ve arka plan resimlerini gizler\nErişilebilirlik Ayarlarını Temizle\nTüm erişilebilirlik ayarlarını sıfırlar.\nClose menu",
-                         "zaman":  "2026-12-23T22:03:30",
-                         "ek":  {
-                                    "il":  "İstanbul",
-                                    "kurum_turu":  "valilik"
-                                }
-                     },
-                     {
-                         "anahtar":  "uni:ahievran.edu.tr",
-                         "url":  "https://www.ahievran.edu.tr/arsiv-genel-duyurular/10297-4-b-sozlesmeli-personel-merkezi-yerlestirme-basvurulari-kpss-2026-2",
-                         "liste":  "https://www.ahievran.edu.tr/",
-                         "baslik":  "4/B Sözleşmeli Personel Merkezi Yerleştirme Başvuruları (KPSS-2026/2) - Kırşehir Ahi Evran Üniversitesi",
-                         "baglanti_yazisi":  "4/B Sözleşmeli Personel Merkezi Yerleştirme Başvuruları (KPSS-2026/2)",
-                         "metin":  "EN\nKIRŞEHİR\nAHİ EVRAN ÜNİVERSİTESİ\nAhiliğin İzinde; İlim, Sanat, Ahlâk...\nAnasayfa \u003e\nGenel Duyuru Arşivi\n4/B Sözleşmeli Personel Merkezi Yerleştirme Başvuruları (KPSS-2026/2)\nKırşehir Ahi Evran Üniversitesi sözleşmeli Mühendis, Diyetisyen, Teknisyen ve Destek Personeli pozisyonlarına, 657 sayılı Devlet Memurları Kanunu’nun 4/B maddesi kapsamında istihdam edilmek üzere ÖSYM tarafından yerleştirme yapılacaktır.\nAdaylar tercihlerini, 17-24 Aralık 2026 tarihleri arasında yapabilecektir. Tercih işlemleri, 17 Aralık 2026 tarihinde başlayacak ve 24 Aralık 2026 tarihinde saat 23.59’da sona erecektir.\nTercih işlemleri KPSS-2026/2 Tercih Kılavuzu kurallarına göre ÖSYM’nin https://ais.osym.gov.tr adresinden T.C. kimlik numaraları ve aday şifreleriyle bireysel olarak yapılacaktır. Adayların tercih işlemleri için Kılavuz’u dikkatle incelemeleri gerekmektedir.\nPosta yoluyla gönderilen veya elden verilen tercih listeleri geçerli olmayacaktır.\nYerleştirme işlemleri, yazılı veya sözlü sınav yapılmaksızın, ilgili KPSS puanı ve tercih kılavuzunda belirtilen yerleştirme esaslarına göre gerçekleştirilecektir.\nKPSS-2026/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar\nAdayların tercih işlemlerinden önce ÖSYM tarafından yayımlanan KPSS-2026/2 Tercih Kılavuzunu dikkatle incelemeleri önemle duyurulur.\n17 Aralık 2026 tarihinde yayınlandı. FaLang translation system by Faboba\n© 2026, Kırşehir Ahi Evran Üniversitesi\nGeliştirme Ekibi\nErişilebilirlik Menüsü\n×\nGörünüm Ayarları\n👁️\nYüksek Kontrast\nRenkleri siyah ve sarı olarak ayarlar.\n🔍\nBüyük Metin\nYazı boyutlarını %110 oranında büyütür.\n🔤\nDisleksi Dostu Font\nOkumayı kolaylaştıran özel yazı tipi.\nAyarları Sıfırla",
-                         "zaman":  "2026-12-23T22:05:54",
-                         "ek":  {
-
-                                }
-                     },
-                     {
-                         "anahtar":  "uni:ahievran.edu.tr",
-                         "url":  "https://ahievran.edu.tr/arsiv-genel-duyurular/10297-4-b-sozlesmeli-personel-merkezi-yerlestirme-basvurulari-kpss-2026-2",
-                         "liste":  "https://www.ahievran.edu.tr/",
-                         "baslik":  "4/B Sözleşmeli Personel Merkezi Yerleştirme Başvuruları (KPSS-2026/2) - Kırşehir Ahi Evran Üniversitesi",
-                         "baglanti_yazisi":  "4/B Sözleşmeli Personel Merkezi Yerleştirme Başvuruları (KPSS-2026/2)",
-                         "metin":  "EN\nKIRŞEHİR\nAHİ EVRAN ÜNİVERSİTESİ\nAhiliğin İzinde; İlim, Sanat, Ahlâk...\nAnasayfa \u003e\nGenel Duyuru Arşivi\n4/B Sözleşmeli Personel Merkezi Yerleştirme Başvuruları (KPSS-2026/2)\nKırşehir Ahi Evran Üniversitesi sözleşmeli Mühendis, Diyetisyen, Teknisyen ve Destek Personeli pozisyonlarına, 657 sayılı Devlet Memurları Kanunu’nun 4/B maddesi kapsamında istihdam edilmek üzere ÖSYM tarafından yerleştirme yapılacaktır.\nAdaylar tercihlerini, 17-24 Aralık 2026 tarihleri arasında yapabilecektir. Tercih işlemleri, 17 Aralık 2026 tarihinde başlayacak ve 24 Aralık 2026 tarihinde saat 23.59’da sona erecektir.\nTercih işlemleri KPSS-2026/2 Tercih Kılavuzu kurallarına göre ÖSYM’nin https://ais.osym.gov.tr adresinden T.C. kimlik numaraları ve aday şifreleriyle bireysel olarak yapılacaktır. Adayların tercih işlemleri için Kılavuz’u dikkatle incelemeleri gerekmektedir.\nPosta yoluyla gönderilen veya elden verilen tercih listeleri geçerli olmayacaktır.\nYerleştirme işlemleri, yazılı veya sözlü sınav yapılmaksızın, ilgili KPSS puanı ve tercih kılavuzunda belirtilen yerleştirme esaslarına göre gerçekleştirilecektir.\nKPSS-2026/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar\nAdayların tercih işlemlerinden önce ÖSYM tarafından yayımlanan KPSS-2026/2 Tercih Kılavuzunu dikkatle incelemeleri önemle duyurulur.\n17 Aralık 2026 tarihinde yayınlandı. FaLang translation system by Faboba\n© 2026, Kırşehir Ahi Evran Üniversitesi\nGeliştirme Ekibi\nErişilebilirlik Menüsü\n×\nGörünüm Ayarları\n👁️\nYüksek Kontrast\nRenkleri siyah ve sarı olarak ayarlar.\n🔍\nBüyük Metin\nYazı boyutlarını %110 oranında büyütür.\n🔤\nDisleksi Dostu Font\nOkumayı kolaylaştıran özel yazı tipi.\nAyarları Sıfırla",
-                         "zaman":  "2026-12-23T22:05:58",
-                         "ek":  {
-
-                                }
-                     },
-                     {
-                         "anahtar":  "uni:aku.edu.tr",
-                         "url":  "https://aku.edu.tr/2026/12/22/2026-2027-egitim-ogretim-yili-bahar-yariyili-lisansustu-programlara-ogrenci-alim-sartlari-ve-kontenjanlari/",
-                         "liste":  "https://www.aku.edu.tr/",
-                         "baslik":  "DUYURULAR",
-                         "baglanti_yazisi":  "22 ARALIK 2026 – 2027 Eğitim–Öğretim Yılı BAHAR Yarıyılı Lisansüstü Programlara Öğrenci Alım Şartları ve Kontenjanları",
-                         "metin":  "Toggle global navigation\nToggle global navigation\nHızlı Erişim\n×\nÖğrenci Bilgi Sistemi (OBS)\nElektronik Belge Yönetim Sistemi (EBYS)\nBilgi Yönetim Sistemi (BYS)\nKurumsal E-Posta\nAkademik Takvim\nUzaktan Eğitim Sistemi\nKütüphane\nArıza Talep\nYemekhane \u0026 Rezervasyon\nTelefon Rehberi\nKariyer Merkezi\nAday Öğrenci Bilgi\nUluslararası İlişkiler/Erasmus+\nİstek, Öneri ve Şikayet\nSitemizden en iyi şekilde faydalanabilmeniz için çerezleri kullanıyoruz. Bu siteye giriş yaparak, çerez kullanımını ve çerez politikamızı kabul etmiş sayılıyorsunuz. Daha fazla bilgi için tıklayınız.\nTAMAM\nTurkish ▼\nArabic Dutch English French German Italian Portuguese Russian Spanish Turkish\nHAKKIMIZDA\nGENEL BİLGİLER\nTarihçe\nMisyon \u0026 Vizyonumuz\nTemel Değerlerimiz\nAKÜ Marşı\nLogomuz\n30. Yıl Web Sitemiz ve Logomuz\nEtkinlik Alanlarımız\nAtatürk’ün Afyonkarahisar Ziyaretleri\nYERLEŞKELER\nAhmet Necdet Sezer Yerleşkesi\nBolvadin Kırkgöz Yerleşkesi\nSandıklı Yunus Emre Yerleşkesi\nAhmet Karahisari İlahiyat Yerleşkesi\nREKTÖRLÜK\nREKTÖRLÜK\nRektör\nRektörümüzün Mesajı\nRektör Yardımcıları\nRektör Danışmanları\nÜniversite Danışma Kurulu\nYÖNETİM\nYönetim Kurulu\nÜniversite Senatosu\nGenel Sekreter\nOrganizasyon Şeması\nAKADEMİK\nENSTİTÜLER\nFen Bilimleri Enstitüsü\nSağlık Bilimleri Enstitüsü\nSosyal Bilimler Enstitüsü\nFAKÜLTELER\nBolvadin Uygulamalı Bilimler Fakültesi\nEğitim Fakültesi\nFen-Edebiyat Fakültesi\nGüzel Sanatlar Fak.\nHukuk Fakültesi\nİktisadi ve İdari Bil. Fak.\nİlahiyat Fakültesi\nMühendislik Fakültesi\nSpor Bilimleri Fakültesi\nTeknik Eğitim Fakültesi\n--\u003e\nTeknoloji Fakültesi\nTurizm Fakültesi\nVeteriner Fakültesi\nYÜKSEKOKULLAR\nDevlet Konservatuvarı\nDinar Uygulamalı Bilimler YO\nSandıklı Uygulamalı Bilimler Yüksekokulu\nYabancı Diller YO\nMYO\nAfyon MYO\nBaşmakçı MYO\nBayat MYO\nBilişim Teknolojileri MYO\nBolvadin MYO\nÇay MYO\nDazkırı MYO\nDinar MYO\nEmirdağ MYO\nİscehisar MYO\nSandıklı MYO\nSinanpaşa MYO\nSultandağı MYO\nŞuhut MYO\nUzaktan Eğitim MYO\n--\u003e\nBÖLÜM BAŞKANLIKLARI\nRektörlük Türk Dili Bölüm Başkanlığı\nAtatürk İlkeleri ve İnkılap Tarihi Bölüm Başkanlığı\nEnformatik Bölüm Başkanlığı\nKURULLAR VE KOMİSYONLAR\nKOORDİNATÖRLÜKLER\nAraştırma ve Geliştirme (Ar-Ge) Koordinatörlüğü\nBilim İletişimi Koordinatörlüğü\nBilimsel Araştırma Projeleri Koordinasyon Birimi\nBilimsel Yayınlar Koordinatörlüğü\nFarabi Değişim Programı\nİş Sağlığı ve Güvenliği Koordinatörlüğü\nKalite Koordinatörlüğü\nMeslek Yüksekokulları\nÖğretim Üyesi Yetiştirme Programı\nTeknoloji Transfer Ofisi\nTeknoloji Yarışmaları Koordinatörlüğü\nUluslararası Öğrenciler Birimi\nYabancı Dil Destek Birimi\n1416 Bursları Koordinatörlüğü\nMisafir Araştırmacı Koordinatörlüğü (MİSAK)\nSürdürülebilirlik Koordinatörlüğü\nARAŞTIRMA\nPOLİTİKAMIZ\nAraştırma Politikası\nAr-Ge Organizasyon Şeması\nAr-Ge Yönetişim Modeli\nARAŞTIRMA BİRİMLERİ\nAraştırma ve Geliştirme (Ar-Ge) Koordinatörlüğü\nUygulama ve Araştırma Merkezleri\nBilimsel Araştırma Projeleri Koordinasyon Birimi (BAPK)\nKocatepe Hayvan Hastanesi\nTeknoloji Transfer Ofisi (TTO)\nTeknopark\nLaboratuvar Bilgi Sistemi (LABSİS)\nMisafir Araştırmacı Koordinatörlüğü (MİSAK)\nBİLİMSEL DERGİLER\nAKÜ Akademik Müzik Araştırmaları Dergisi\nAKÜ Fen ve Mühendislik Bilimleri Dergisi\nAKÜ İktisadi ve İdari Bilimler Fakültesi Dergisi\nAKÜ Sosyal Bilimler Dergisi\nEurasian Journal of Comparative Law\nJournal of Technology Management and Information Systems\nKocatepe Applied Economics\nKocatepe Beşeri Bilimler Dergisi\nKocatepe Futbol Bilimleri Dergisi\nKocatepe İslami İlimler Dergisi\nKocatepe Sanat, Tasarım ve İletişim Dergisi\nKocatepe Turizm Araştırmaları Dergisi\nKocatepe Veteriner Dergisi\nKuramsal Eğitimbilim Dergisi\nUluslararası Mühendislik Teknolojileri ve Uygulamalı Bilimler Dergisi\nÖĞRENCİ\nKAMPÜS YAŞAMI\nBeslenme ve Sağlık\n\"\u003eDeğişim Programları\n--\u003e\nEngelsiz AKÜ\nKütüphane İmkanları\nÖğrenci Konseyi\nÖğrenci Kulüp ve Toplulukları\nSosyal ve Kültürel Faaliyetler\nSpor Olanakları\nUlaşım\nUzaktan Eğitim İmkanları\nINTERNATIONAL STUDENTS\nUluslararası Öğrenciler Başvuru\nInternational Relations\nErasmus Exchange Program\nDiploma Supplement\nÖĞRENCİ İŞLERİ DAİRE BAŞKANLIĞI\nÖğrenci Kılavuzu\nBarınma İmkanları\nİDARİ\nREKTÖRLÜK BİRİMLERİ\nGenel Sekreterlik\nİç Denetim Birimi\nİDARİ BİRİMLER\nBilgi İşlem Daire Başkanlığı\nİdari ve Mali İşler Daire Başkanlığı\nKütüphane ve Dokümantasyon Daire Başkanlığı\nÖğrenci İşleri Daire Başkanlığı\nPersonel Daire Başkanlığı\nSağlık Kültür ve Spor Daire Başkanlığı\nStrateji Geliştirme Daire Başkanlığı\nYapı İşleri ve Teknik Daire Başkanlığı\nHukuk Müşavirliği\nBasın-Yayın ve Halkla İlişkiler Müdürlüğü\nDöner Sermaye İşletme Müdürlüğü\nEnerji Yönetim Birimi\nKALİTE\nDUYURULAR\n2026 – 2027 Eğitim–Öğretim Yılı BAHAR Yarıyılı Lisansüstü Programlara Öğrenci Alım Şartları ve Kontenjanları\nFen Bilimleri Enstitüsü 2026-2027 Eğitim Öğretim Yılı Bahar Yarıyılı Öğrenci Alım Şartları ve Kontenjanları\nSağlık Bilimleri Enstitüsü 2026-2027 Eğitim Öğretim Yılı Bahar Yarıyılı Öğrenci Alım Şartları ve Kontenjanları\nSosyal Bilimler Enstitüsü 2026-2027 Eğitim Öğretim Yılı Bahar Yarıyılı Öğrenci Alım Şartları ve Kontenjanları\n22 Aralık 2026, Salı 325 kez görüntülendi\n--\u003e\nGüncel Duyurular\nErasmus+ KA131 (Avrupa) Ders Verme ve Personel Eğitimi Başvuruları (2025 Staj Konsorsiyumu Projeleri) Ön Değerlendirme Sonuçları\n2026 – 2027 Eğitim–Öğretim Yılı BAHAR Yarıyılı Lisansüstü Programlara Öğrenci Alım Şartları ve Kontenjanları\nSözleşmeli Personel Alımı 3. Yedek Liste\nEBYS Hakkında Önemli Duyuru\nÇevrimiçi Saha Randevu Sistemi Hizmete Açıldı\nMobil Uygulamamız Yenilendi!\nDuyuru Arşivi",
-                         "zaman":  "2026-12-23T22:06:21",
-                         "ek":  {
-
-                                }
-                     },
                      {
                          "anahtar":  "uni:aku.edu.tr",
                          "url":  "https://haber.aku.edu.tr/2026/12/23/dr-ogretim-uyesi-altay-lisansustu-egitim-ve-akademik-kariyer-sureclerini-anlatti/",
@@ -3822,6 +3763,56 @@
                          "zaman":  "2026-12-29T14:36:55",
                          "ek":  {
                                     "il":  "Rize"
+                                }
+                     },
+                     {
+                         "anahtar":  "kamuilan-sbb",
+                         "url":  "https://kamuilan.sbb.gov.tr/#BD391A13BE802653",
+                         "liste":  "https://kamuilan.sbb.gov.tr/",
+                         "baslik":  "BÜNYAN BELEDİYE BAŞKANLIĞI 2 MEMUR ALACAK ( 8 Şubat - 10 Şubat)",
+                         "baglanti_yazisi":  "BÜNYAN BELEDİYE BAŞKANLIĞI 2 MEMUR ALACAK ( 8 Şubat - 10 Şubat)",
+                         "metin":  "BÜNYAN BELEDİYE BAŞKANLIĞI 2 MEMUR ALACAK ( 8 Şubat - 10 Şubat)",
+                         "zaman":  "2026-12-29T22:01:10",
+                         "ek":  {
+
+                                },
+                         "yalniz_liste":  true,
+                         "kaynak_url":  "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=a1oz2Euzy9IXsY0TRw5gnvWFX5H7ESCcJ3IMOIOkAOiQJHHb4iswHb8iW6k3HrLE6cNZ5lJ7aoTRWt9HP43RDgwCZQ%2byPOG%2bU06xp6cPvpVI4F4LX3w3miRWTMZplJLU"
+                     },
+                     {
+                         "anahtar":  "uni:samsun.edu.tr",
+                         "url":  "https://samsun.edu.tr/ogretim-elemanlarimizdan-patent-basarisi-3/",
+                         "liste":  "https://www.samsun.edu.tr/",
+                         "baslik":  "Öğretim Elemanlarımızdan Patent Başarısı",
+                         "baglanti_yazisi":  "Öğretim Elemanlarımızdan Patent Başarısı Üniversitemiz Mühendislik ve Doğa Bilimleri Fakültesi Öğretim Üyemiz Doç. Dr. Abdülvahap ÇAKMAK ve Teknik Bilimler Meslek Yüksekokulu Öğretim 29 Aralık 2026 Sal",
+                         "metin":  "Üniversitemiz\nYönetim\nRektör\nRektör Yardımcıları\nGenel Sekreter\nRektör Danışmanları\nYönetim Kurulu\nSenato Üyeleri\nGenel\nRektörden\nTarihçe\nMisyon ve Vizyon\nMevzuat\nKurumsal Kimlik\nKurul ve Komisyonlar\nAkademik Teşvik Düzenleme, Denetleme ve İtiraz Komisyonu\nBağımlılıkla Mücadele Komisyonu\nBologna Eşgüdüm Komisyonu\nEğitim Komisyonu\nEtik Kurulu\nHobi Bahçesi Tahsis Komisyonu\nKalite Komisyonu\nKurum İdari Kurulu\nİş Sağlığı ve Güvenliği Kurulu\nMevzuat Komisyonu\nAtık Yönetimi Yürütme Kurulu\nUZEM İzleme ve Koordinasyon Kurulu\n--\u003e\nOfisler\nAraştırma Koordinatörlüğü\nAtık Yönetimi Koordinatörlüğü\nErasmus Ofisi\nFarabi Ofisi\nİş Sağlığı ve Güvenliği Koordinatörlüğü\nKalite Koordinatörlüğü\nKurumsal İletişim Ofisi\nMevlana Koordinatörlüğü\nProje Ofisi\nSürdürülebilirlik Ofisi\nUluslararası İlişkiler Ofisi\nAkademik\nEnstitüler\nLisansüstü Eğitim Enstitüsü\nYüksekokullar\nSivil Havacılık Yüksekokulu\nYabancı Diller Yüksekokulu\nKoordinatörlükler\nMezunlar Koordinatörlüğü\nFakülteler\nBilgisayar ve Bilişim Bilimleri Fakültesi\nİlahiyat Fakültesi\nİnsan ve Toplum Bilimleri Fakültesi\nMimarlık ve Tasarım Fakültesi\nMühendislik ve Doğa Bilimleri Fakültesi\nÖzdemir Bayraktar Havacılık ve Uzay Bilimleri Fakültesi\nSiyasal Bilgiler Fakültesi\nTıp Fakültesi\nMeslek Yüksek Okulları\nKavak Meslek Yüksekokulu\nTeknik Bilimler Meslek Yüksekokulu\nRektörlüğe Bağlı Birimler\nBeden Eğitimi ve Spor Bölümü\nOrtak Dersler Bölümü\nTürk Dili Bölümü\nUygulama ve Araştırma Merkezleri\nDüşünce ve Sanat Çalışmaları\nHavacılık ve Uzay Teknolojileri\nKariyer Geliştirme ve Planlama\nPsikoloji\nSosyal İnovasyon\nSürekli Eğitim\nTasarım, Mimarlık ve Şehir Çalışmaları\nTeknoloji Transfer Ofisi\nTürkçe ve Yabancı Dil Öğretimi\nUzaktan Eğitim\nİdari\nDaire Başkanlıkları\nBilgi İşlem Daire Başkanlığı\nİdari ve Mali İşler Daire Başkanlığı\nKütüphane ve Dokümantasyon Daire Başkanlığı\nÖğrenci İşleri Daire Başkanlığı\nPersonel Daire Başkanlığı\nSağlık, Kültür ve Spor Daire Başkanlığı\nStrateji Geliştirme Daire Başkanlığı\nYapı İşleri ve Teknik Daire Başkanlığı\nGenel\nGenel Sekreterlik\nHukuk Müşavirliği\nMüdürlükler\nDestek Hizmetleri Şube Müdürlüğü\nDöner Sermaye İşletme Müdürlüğü\nKoruma ve Güvenlik Hizmetleri Şube Müdürlüğü\nYazı İşleri ve Arşiv Şube Müdürlüğü\nÖğrenci\nAkademik Takvim\nBilgi Paketi\nUluslararası Öğrenciler\nLisansüstü Eğitim Enstitüsü\nÖğrenci Bilgi Sistemi\nÖğrenci İşleri Daire Başkanlığı\nUçuş Akademisi\nİletişim\nAVESİS\nVARSİS\nEBYS\nVPYS\nE-Posta\nTR EN\nÇeviri tarafından desteklenmektedir\nAnasayfa\nAkademik Başarılar\nÖğretim Elemanlarımızdan Patent Başarısı\nÖğretim Elemanlarımızdan Patent Başarısı\nAkademik Başarılar\n- 29 Aralık 2026 Sal\nÜniversitemiz Mühendislik ve Doğa Bilimleri Fakültesi Öğretim Üyemiz Doç. Dr. Abdülvahap ÇAKMAK ve Teknik Bilimler Meslek Yüksekokulu Öğretim Elemanımız Öğr. Gör. Dr. Ahmet Rasim GİRİŞEN ’in buluş sahibi olduğu “Yay Mekanizmalı Oto LPG Tankı Dolum Ağzı Kapağı” başlıklı patent başvurusu Türk Patent ve Marka Kurumu tarafından tescil edilmiştir. Hocalarımızı tebrik ediyor, başarılarının devamını diliyorum.\nProf. Dr. Mahmut AYDIN\nRektör\nÖğretim Üyemiz Doç. Dr. Abdülvahap Çakmak\u0027tan Patent Başarısı »\nHaberler\nTümünü gör\nÖğretim Üyemiz Doç. Dr. Abdülvahap Çakmak’tan Patent Başarısı\n29 Aralık 2026 Sal\nÖğretim Elemanlarımızdan Patent Başarısı\n16 Aralık 2026 Çar\nTeknoloji Transfer Ofisi Personelimiz Gökhan Çoklar “Patent Vekili” Unvanı Almaya Hak Kazandı\n08 Aralık 2026 Sal\nÖğretim Üyemiz Doç. Dr. Bilal Sungur’dan Patent Başarısı\n04 Aralık 2026 Cum\nÖğretim Üyemiz Doç. Dr. Bilal Sungur’dan Patent Başarısı\n04 Aralık 2026 Cum\nDuyurular\nTümünü gör\n2026 Yılı Akademik Teşvik Ödeneği Başvuru Süreci\n29 Aralık 2026 Sal\nVefat ve Taziye\n24 Aralık 2026 Per\n4/B Sözleşmeli Personel Alım İlanı (24.12.2026 Tarihli ve 33470 Sayılı Resmî Gazete)\n24 Aralık 2026 Per\nVefat ve Taziye\n24 Aralık 2026 Per\nVefat ve Taziye\n21 Aralık 2026 Pts\nBağlantı Kısalt\nDijital Araçlar\nMerhaba\nAramıza Hoşgeldin! 👋\n✕\nDers kayıtları, oryantasyon, kampüs hayatı ve daha fazlası için hemen anında sor. 💬\nCanlı Destek\nBu site çerezleri kullanır. Devam ederek kabul etmiş olursunuz. Daha fazla bilgi\nAnladım!\n--\u003e",
+                         "zaman":  "2026-12-29T22:02:15",
+                         "ek":  {
+                                    "il":  "Samsun"
+                                }
+                     },
+                     {
+                         "anahtar":  "uni:ahievran.edu.tr",
+                         "url":  "https://www.ahievran.edu.tr/arsiv-genel-duyurular/10326-tuam-urun-satis-duyurulari-artik-whatsapp-ta",
+                         "liste":  "https://www.ahievran.edu.tr/",
+                         "baslik":  "TUAM Ürün Satış Duyuruları Artık WhatsApp’ta - Kırşehir Ahi Evran Üniversitesi",
+                         "baglanti_yazisi":  "TUAM Ürün Satış Duyuruları Artık WhatsApp’ta",
+                         "metin":  "EN\nKIRŞEHİR\nAHİ EVRAN ÜNİVERSİTESİ\nAhiliğin İzinde; İlim, Sanat, Ahlâk...\nAnasayfa \u003e\nGenel Duyuru Arşivi\nTUAM Ürün Satış Duyuruları Artık WhatsApp’ta\nKırşehir Ahi Evran Üniversitesi Tarımsal Uygulama ve Araştırma Merkezi (TUAM) satış duyuruları artık WhatsApp üzerinden yapılacaktır.\nTUAM satışlarının gün, saat, fiyat ve güncel stok bilgilerine anında ulaşmak için TUAM Ürün Satış Duyuru Grubu’na katılabilirsiniz.\nGruba Nasıl Katılabilirsiniz?\nBilgisayardan görüntüleyenler için: Aşağıdaki QR kodu telefonunuzun kamerasıyla okutarak gruba anında dahil olabilirsiniz.\nTelefondan görüntüleyenler için: Aşağıdaki bağlantıya tıklayarak doğrudan katılabilirsiniz.\nhttps://chat.whatsapp.com/LdPgVmJo4OdJj3jQjpmSLo?s=sh\u0026p=a\u0026iam=2\nSatış Yeri: Merkez Yerleşke Ziraat Fakültesi TUAM Satış Ofisi\nNot: Bu grup yalnızca satış duyurularının paylaşılması amacıyla oluşturulmuştur.\n29 Aralık 2026 tarihinde yayınlandı. FaLang translation system by Faboba\n© 2026, Kırşehir Ahi Evran Üniversitesi\nGeliştirme Ekibi\nErişilebilirlik Menüsü\n×\nGörünüm Ayarları\n👁️\nYüksek Kontrast\nRenkleri siyah ve sarı olarak ayarlar.\n🔍\nBüyük Metin\nYazı boyutlarını %110 oranında büyütür.\n🔤\nDisleksi Dostu Font\nOkumayı kolaylaştıran özel yazı tipi.\nAyarları Sıfırla",
+                         "zaman":  "2026-12-29T22:04:23",
+                         "ek":  {
+
+                                }
+                     },
+                     {
+                         "anahtar":  "uni:ahievran.edu.tr",
+                         "url":  "https://ahievran.edu.tr/arsiv-genel-duyurular/10326-tuam-urun-satis-duyurulari-artik-whatsapp-ta",
+                         "liste":  "https://www.ahievran.edu.tr/",
+                         "baslik":  "TUAM Ürün Satış Duyuruları Artık WhatsApp’ta - Kırşehir Ahi Evran Üniversitesi",
+                         "baglanti_yazisi":  "TUAM Ürün Satış Duyuruları Artık WhatsApp’ta",
+                         "metin":  "EN\nKIRŞEHİR\nAHİ EVRAN ÜNİVERSİTESİ\nAhiliğin İzinde; İlim, Sanat, Ahlâk...\nAnasayfa \u003e\nGenel Duyuru Arşivi\nTUAM Ürün Satış Duyuruları Artık WhatsApp’ta\nKırşehir Ahi Evran Üniversitesi Tarımsal Uygulama ve Araştırma Merkezi (TUAM) satış duyuruları artık WhatsApp üzerinden yapılacaktır.\nTUAM satışlarının gün, saat, fiyat ve güncel stok bilgilerine anında ulaşmak için TUAM Ürün Satış Duyuru Grubu’na katılabilirsiniz.\nGruba Nasıl Katılabilirsiniz?\nBilgisayardan görüntüleyenler için: Aşağıdaki QR kodu telefonunuzun kamerasıyla okutarak gruba anında dahil olabilirsiniz.\nTelefondan görüntüleyenler için: Aşağıdaki bağlantıya tıklayarak doğrudan katılabilirsiniz.\nhttps://chat.whatsapp.com/LdPgVmJo4OdJj3jQjpmSLo?s=sh\u0026p=a\u0026iam=2\nSatış Yeri: Merkez Yerleşke Ziraat Fakültesi TUAM Satış Ofisi\nNot: Bu grup yalnızca satış duyurularının paylaşılması amacıyla oluşturulmuştur.\n29 Aralık 2026 tarihinde yayınlandı. FaLang translation system by Faboba\n© 2026, Kırşehir Ahi Evran Üniversitesi\nGeliştirme Ekibi\nErişilebilirlik Menüsü\n×\nGörünüm Ayarları\n👁️\nYüksek Kontrast\nRenkleri siyah ve sarı olarak ayarlar.\n🔍\nBüyük Metin\nYazı boyutlarını %110 oranında büyütür.\n🔤\nDisleksi Dostu Font\nOkumayı kolaylaştıran özel yazı tipi.\nAyarları Sıfırla",
+                         "zaman":  "2026-12-29T22:04:26",
+                         "ek":  {
+
                                 }
                      }
                  ]
