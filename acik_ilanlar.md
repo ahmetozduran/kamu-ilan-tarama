@@ -318,7 +318,7 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > iversitesi 1 işletme, matematik, bilgisayar bölgesi (azerbaycan)
 - 2027-01-22 · Ankara · kamu · Hazine ve Maliye Bakanlığı 74 Uzman Yardımcısı Alacak · https://www.memurlar.net/ilan/87400/hazine-ve-maliye-bakanligi-74-uzman-yardimcisi-alacak.html (`ilanlar/2026-12/memurlar-87400.md`)
   > üstri mühendisliği/istatistik: endüstri mühendisliği için; endüstri mühendisliğine giriş, matematik, fizik, malzeme bilimi, olasılık, sayısal analiz, üretim yöntemleri, yöneylem, üretim ve
-  kopyalar: kariyerbankasi `ilanlar/2026-12/kariyerbankasi-490d185fb4dd34ee.md`; isinolsa `ilanlar/2026-12/isinolsa-604a948f18a5e93b.md`
+  kopyalar: kariyerbankasi `ilanlar/2026-12/kariyerbankasi-490d185fb4dd34ee.md`; memurjet `ilanlar/2026-12/memurjet-937145986e855635.md`; isinolsa `ilanlar/2026-12/isinolsa-604a948f18a5e93b.md`
 - tarih yok · Tokat · kamu · 2026-YKS Ek Yerleştirme Duyurusu · https://ogr.gop.edu.tr/duyuruDetay.aspx?d=tr-TR&m=duyuru_detay&mk=36044&id=53008 (`ilanlar/2026-11/uni-gop.edu.tr-2d69018bf2aafc22.md`)
   > 0 1 0 1 1 0 1 3-matematik 3 0 3 18 20 38 10 19 29 9
 - tarih yok · Tokat · kamu · 2026 YKS Yeni Kayıt Duyurusu · https://ogr.gop.edu.tr/duyuruDetay.aspx?d=tr-TR&m=duyuru_detay&mk=36044&id=51840 (`ilanlar/2026-11/uni-gop.edu.tr-cc72799885a08666.md`)
@@ -625,7 +625,7 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
 - tarih yok · Bilecik · akademik · Bilecik Şeyh Edebali Üniversitesi Öğretim Üyesi Alım İlanı · https://www.ilan.gov.tr/ilan/2342016/kamu-akademik-personel-akademik-personel-alimlari-bilecik-seyh-edebali-universitesi-ogretim-uyesi-alim-ilani (`ilanlar/2026-12/ilangovtr-pc-14c8d719637a3c77.md`)
   > lamaları konusunda hakemli dergilerde yayımlanmış makaleleri olmak. 2026/69 fen fakültesi matematik geometri doçent 3 1 doçentliğini matematik alanında almış olmak. lie gruplarında eğri teo
 
-## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (195 ilan)
+## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (196 ilan)
 
 'herhangi bir lisans', 'bölüm ayrımı yapılmaksızın', '4 yıllık lisans', 4001 vb.
 
@@ -711,7 +711,7 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > se mezunu olmak: ortaöğretim (lise ve dengi)" — 94 ilanın 7 tanesinde "lise mezunu olmak: herhangi bir alan" — 94 ilanın 6 tanesinde "lise mezunu olmak: ortaöğretim" — 94 ilanın 3 tanesinde "lise m
 - 2027-01-22 · Ankara · kamu · Hazine ve Maliye Bakanlığı 74 Uzman Yardımcısı Alacak · https://www.memurlar.net/ilan/87400/hazine-ve-maliye-bakanligi-74-uzman-yardimcisi-alacak.html (`ilanlar/2026-12/memurlar-87400.md`)
   > pss p33 bilimler fakültelerinin birinden mezun olmak kpssp23 | kpssp47 kpssp27 | kpss p48 en az dört yıllık lisans eğitimi veren alan-2 | hukuk yükseköğretim o kurumlarının o hukuk kpss pa bölümünden mezu
-  kopyalar: isinolsa `ilanlar/2026-12/isinolsa-604a948f18a5e93b.md`
+  kopyalar: memurjet `ilanlar/2026-12/memurjet-937145986e855635.md`; isinolsa `ilanlar/2026-12/isinolsa-604a948f18a5e93b.md`
 - 2027-01-29 · Rize · kamu · Pazar Belediyesi Zabıta Memuru Alacak! Kadın ve Erkek Adaylar Başvurabilecek · https://www.isinolsa.com/pazar-belediyesi-zabita-memuru-alacak-kadin-ve-erkek-adaylar-basvurabilecek/ (`ilanlar/2026-12/isinolsa-5f79405856add4a0.md`)
   > ezunları başvurabilecek? pazar belediyesi zabıta memuru alımına üniversitelerin aşağıdaki dört yıllık lisans programlarından mezun olan adaylar başvuru yapabilecek: reklam işletme, iktisat, maliye,
 - 2027-01-31 · İstanbul · kamu · Milli Saraylar 10 Memur Alımı Yapacak · https://kariyerbankasi.net/milli-saraylar-10-memur-alimi-yapacak/ (`ilanlar/2026-12/kariyerbankasi-e3430fd2d869a34c.md`)
@@ -1061,8 +1061,10 @@ Tören sonunda öğretim üyelerinin eşliğinde beyaz önlüklerini giyen ve Do
   > murları kanunu'nun 48'inci maddesinde yer alan genel şartları taşımak, 2) üniversitelerin en az dört yıllık lisans eğitimi veren ve yukarıda sınava ilişkin bilgiler kısmında belirtilen bölümlerden birinde
 - tarih yok · Ankara · kamu · Hazine ve Maliye Bakanlığı 74 Uzman Yardımcısı Alacak · https://www.ilan.gov.tr/ilan/2342035/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hazine-ve-maliye-bakanligi-74-uzman-yardimcisi-alacak (`ilanlar/2026-12/ilangovtr-pc-e837bebc573a9d05.md`)
   > ontenjan dağılımı alan kod alan öğrenim (fakülte/bölüm)* adet kpss puan türü alan-1 genel en az dört yıllık lisans eğitimi veren siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakültelerin
+- tarih yok · - · kamu · Sağlık Bakanlığı 16 Bin 857 Lisans Personel Alımı! KPSS Puanları · https://www.isinolsa.com/saglik-bakanligi-16-bin-857-lisans-personel-alimi-kpss-puanlari/ (`ilanlar/2026-12/isinolsa-5684d0f6ef1e7dcd.md`)
+  > eslekte lisansüstü eğitim şartlarına dikkat! klinik psikolog alımında yüksek lisans şartı herhangi bir lisans mezunu başvuru yapabilecek mi? lisans mezunu personel kontenjanı yüzde 121 arttı! sağlık
 
-## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (119 ilan)
+## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (120 ilan)
 
 Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücretli öğretmenlik, SYDV).
 
@@ -1308,8 +1310,10 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
   > aydın karpuzlu sosyal yardımlaşma ve dayanışma vakfı (kamu işçi alımı) aydın · son başvuru: 8 ocak 2027, 17:30 · işkur kurumdışı kamu işçi al
 - 2027-01-05 · Muğla · isci · Muğla Köyceğiz Belediye Personel Ltd.Şti- (kamu işçi alımı) Muğla · Son başvuru: 5 Ocak 2027, 17:30 · İŞKUR Kurumdışı Kamu İşçi Alımı · https://www.iskur.gov.tr/medya/3onebfl5/mu%C4%9Fla-koeyce%C4%9Fiz-belediye-personel-ltd%C5%9Fti-05012026.pdf (`ilanlar/2026-12/iskur-c8ff08d69a8d4eff.md`)
   > 2 48 44 ig tr gi 3 ¥, me hae lyk hab rey bai pvp t. ls meslek adı:beden eğitimi ve spor eğitmeni(2330.01 açık iş sayısı: 1 niteliği (geçici/daimi): belirli süreli deneme süresi: 2 a b
+- 2027-01-04 · Bingöl · isci · Solhan Sosyal Yardımlaşma ve Dayanışma Vakfı Müdürlüğü (kamu işçi alımı) Bingöl · Son başvuru: 4 Ocak 2027, 17:00 · İŞKUR Kurumdışı Kamu İşçi Alımı · https://www.iskur.gov.tr/medya/tujchywu/kurum-di%C5%9Fi-kamu-i%C5%9F%C3%A7i-alimi-ilan-formu.pdf (`ilanlar/2026-12/iskur-edf7f6fc164cd9d4.md`)
+  > solhan sosyal yardımlaşma ve dayanışma vakfı müdürlüğü (kamu işçi alımı) bingöl · son başvuru: 4 ocak 2027, 17:00 · işkur kurumdışı k
 
-## Son başvurusu geçmemiş (814)
+## Son başvurusu geçmemiş (816)
 
 - 2026-12-29 · - · kamu · Türkiye Su Enstitüsü Başkanlığı 1 sözleşmeli personel alacak · ocr:- · https://ilan.memurlar.net/ilan/87086/ (`ilanlar/2026-11/memurlar-87086.md`)
 - 2026-12-29 · İstanbul · kamu · İstanbul Su ve Kanalizasyon İdaresi 5 Müfettiş Yardımcısı Alacak · ocr:- · https://ilan.memurlar.net/ilan/87125/ (`ilanlar/2026-11/memurlar-87125.md`)
@@ -2028,6 +2032,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-01-22 · - · kamu · HAZİNE VE MALİYE BAKANLIĞI 74 HAZİNE VE MALİYE UZMAN YARDIMCISI ALACAK 11 Ocak - 22 Ocak · ocr:- · https://kamuilan.sbb.gov.tr/#7EF1C69F77A1B8AF (`ilanlar/2026-12/kamuilan-sbb-pc-1b8a93fab74bec1a.md`)
 - 2027-01-22 · - · kamu · HAZİNE VE MALİYE BAKANLIĞI 74 HAZİNE VE MALİYE UZMAN YARDIMCISI ALACAK ( 11 Ocak - 22 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#937F793ACF17B4F2 (`ilanlar/2026-12/kamuilan-sbb-pc-2ac4c0a7fc7ccf43.md`)
 - 2027-01-22 · Ankara · kamu · Hazine ve Maliye Bakanlığı 74 Uzman Yardımcısı Alımı 2027 · ocr:- · https://memuralimilanlari.com/ilan/hazine-ve-maliye-bakanligi-74-uzman-yardimcisi-alimi-2027 (`ilanlar/2026-12/memuralimilanlari-pc-806df93166fec076.md`)
+- 2027-01-22 · Ankara · kamu · Hazine ve Maliye Bakanlığı 74 Uzman Yardımcısı Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/hazine-ve-maliye-bakanligi-74-uzman-yardimcisi-alimi (`ilanlar/2026-12/memurjet-937145986e855635.md`)
 - 2027-01-25 · Ordu · kamu · ÇOCUK OYUN GRUBU, OYUN ELEMANLARI, KAUÇUK VE KENT MOBİLYALARI SATIN ALINACAKTIR · ocr:dusuk · https://www.unye.bel.tr/ihale/cocuk-oyun-grubu-oyun-elemanlari-kaucuk-ve-kent-mobilyalari-satin-alinacaktir/ (`ilanlar/2026-12/yerel-belediye-unye.bel.tr-3dcf993a588accbd.md`)
 - 2027-01-25 · - · kamu · Duyurular · ocr:iyi · https://msgsu.edu.tr/genel-duyurular/2027-sozlesme-donemi-erasmusogrenim-ve-doktora-hareketliligibasvuru-duyurusu/ (`ilanlar/2026-12/uni-msgsu.edu.tr-5bcf439917f492cf.md`)
 - 2027-01-25 · - · kamu · Havalimanları İçin KPSS’siz 142 Personel Alımı! 4 İlde İlan Listesi Açıklandı · ocr:- · https://www.isinolsa.com/havalimanlari-personel-alimi-iskur-ilanlari/ (`ilanlar/2026-12/isinolsa-89bd1e29ec6200c3.md`)
@@ -2072,6 +2077,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-02-10 · İzmir · kamu · Dikili Belediye Başkanlığı 3 Memur Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/dikili-belediye-baskanligi-3-memur-alimi (`ilanlar/2026-12/memurjet-2d79a117397121b0.md`)
 - 2027-02-10 · İzmir · kamu · İzmir Dikili Belediyesi 2 mühendis, 1 mimar alacak · ocr:- · https://www.memurlar.net/ilan/87349/i-zmir-dikili-belediyesi-2-muhendis-1-mimar-alacak.html (`ilanlar/2026-12/memurlar-87349.md`)
 - 2027-02-10 · Kayseri · kamu · Kayseri Bünyan Belediyesi 2 memur alacak · ocr:- · https://www.memurlar.net/ilan/87415/kayseri-bunyan-belediyesi-2-memur-alacak.html (`ilanlar/2026-12/memurlar-87415.md`)
+- 2027-02-10 · Kayseri · kamu · Bünyan Belediyesi 2 Memur Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/bunyan-belediyesi-2-memur-alimi (`ilanlar/2026-12/memurjet-01d2fc721b7ffae0.md`)
 - 2027-02-11 · Konya · kamu · Konya Büyükşehir Belediyesi 246 Memur Alımı Yapacak! Başvuru Şartları ve Kontenjanlar · ocr:- · https://kariyerbankasi.net/konya-buyuksehir-belediyesi-246-memur-alimi-yapacak-basvuru-sartlari-ve-kontenjanlar/ (`ilanlar/2026-12/kariyerbankasi-cb2cc9b2c94855d7.md`) · GÜNCELLENDİ
 - 2027-02-11 · Konya · kamu · Konya Büyükşehir Belediyesi 146 Memur Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/konya-buyuksehir-belediyesi-146-memur-alimi (`ilanlar/2026-12/memurjet-d5101dc28e1e2d83.md`)
 - 2027-02-11 · Konya · kamu · KONYA BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI 146 MEMUR ALACAK ( 9 Şubat - 11 Şubat) · ocr:- · https://kamuilan.sbb.gov.tr/#00C408CB9F0E6657 (`ilanlar/2026-12/kamuilan-sbb-pc-41315cf8642bf454.md`)
@@ -2126,7 +2132,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (2420)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (2439)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -4582,3 +4588,22 @@ Ziyaretler, günün anısına çekilen hatıra fotoğraflarıyla tamamlandı. ·
 - 2026-12-29 · - · kamu · 2232-A/B Uluslararası Lider/Genç Araştırmacılar Programları 2026 Yılı Çağrı Duyuruları · https://kku.edu.tr/Anasayfa/Duyuru/Index/40411 (`ilanlar/2026-12/uni-kku.edu.tr-ab9165a19f13193f.md`)
 - 2026-12-29 · - · kamu · Personel Daire BaÅkanlÄ±ÄÄ± · https://personel.nevsehir.edu.tr/tr/60515 (`ilanlar/2026-12/uni-nevsehir.edu.tr-9e1547c1a9ef504a.md`)
 - 2026-12-29 · - · kamu · 2232-A/B Uluslararası Lider/Genç Araştırmacılar Programları 2026 Yılı Çağrı Duyuruları · https://bhi.nku.edu.tr/haberler/2232-ab-uluslararasi-lidergenc-arastirmacilar-programlari-2026-yili-cagri-duyurulari/s/73696 (`ilanlar/2026-12/uni-nku.edu.tr-e985e83ca02ed500.md`)
+- 2026-12-29 · - · kamu · Meslek lisesi mezunuyum marangoz · https://www.memurjet.com/forum/b/wx6cq-meslek-lisesi-mezunuyum-marangoz (`ilanlar/2026-12/memurjet-cb775fe5b80042ca.md`)
+- 2026-12-29 · Hatay · kamu · kimya teknolojisi · https://www.memurjet.com/forum/b/m5vz6-kimya-teknolojisi (`ilanlar/2026-12/memurjet-10b0e88d1ac70202.md`)
+- 2026-12-29 · - · kamu · Paramedik123 · https://www.memurjet.com/forum/b/xsqk4-paramedik123 (`ilanlar/2026-12/memurjet-d081a8dba8ba3200.md`)
+- 2026-12-29 · - · kamu · 2027’de altın mı, gümüş mü kazandıracak? Uzman isim fiyat tahminlerini açıkladı · https://kariyerbankasi.net/2027-de-altin-mi-gumus-mu-kazandiracak-uzman-isim-fiyat-tahminlerini-acikladi/ (`ilanlar/2026-12/kariyerbankasi-c389e29d3ae95082.md`)
+- 2026-12-29 · - · kamu · Sağlık Bakanlığı 29 Bin 61 Personel Alımı Taban KPSS Puanları Kaç Olacak? · https://www.isinolsa.com/saglik-bakanligi-29-bin-61-personel-alimi-taban-kpss-puanlari-kac-olacak/ (`ilanlar/2026-12/isinolsa-140db581dc3e8e35.md`)
+- 2026-12-29 · - · kamu · Memur Lojmanlarına Yüzde 28’e Yakın Zam! 2027 Kira Bedelleri Belli Oldu · https://www.isinolsa.com/memur-lojmanlarina-yuzde-28e-yakin-zam-2027-kira-bedelleri-belli-oldu/ (`ilanlar/2026-12/isinolsa-2312450cc816889b.md`)
+- 2026-12-29 · - · kamu · Sağlık Bakanlığı 29 Bin 61 Personel Alımı Tercih Robotu Yayında! KPSS 2026/3 · https://www.isinolsa.com/saglik-bakanligi-29-bin-61-personel-alimi-tercih-robotu-yayinda-kpss-2026-3/ (`ilanlar/2026-12/isinolsa-cd3d7ef4f0af4eb8.md`)
+- 2026-12-29 · - · kamu · Sağlık Bakanlığı 29 Bin 61 Personel Alımı İlanı Yayımlandı! KPSS 2026/3 Tercih Kılavuzu · https://www.isinolsa.com/saglik-bakanligi-29-bin-61-personel-alimi-ilani-yayimlandi-kpss-2026-3-tercih-kilavuzu/ (`ilanlar/2026-12/isinolsa-145819782827ee97.md`)
+- 2026-12-29 · - · kamu · Memurların 20 ve 30 Günlük Yıllık İzinleri İçin Bakanlığa Başvuru · https://www.isinolsa.com/memurlarin-20-ve-30-gunluk-yillik-izinleri-icin-bakanliga-basvuru/ (`ilanlar/2026-12/isinolsa-fb2de6d8d2ec1e6b.md`)
+- 2026-12-29 · - · kamu · 2027 Memur Lojman Kiraları Belli Oldu: Yüzde 27,8 Artış Yapıldı · https://www.isinolsa.com/2027-memur-lojman-kiralari-belli-oldu-yuzde-278-artis-yapildi/ (`ilanlar/2026-12/isinolsa-c5b95d179c6745ef.md`)
+- 2026-12-29 · - · kamu · Sağlık Bakanlığı 2 Bin 554 Tıbbi Sekreter Alımı! Taban KPSS Puanları Kaç Olacak? · https://www.isinolsa.com/saglik-bakanligi-2-bin-554-tibbi-sekreter-alimi-taban-kpss-puanlari-kac-olacak/ (`ilanlar/2026-12/isinolsa-57ad6c4f07d158d8.md`)
+- 2026-12-29 · - · kamu · Sağlık Bakanlığı 12 Bin 966 Hemşire Alımı! KPSS Şartları ve Atama Puanları · https://www.isinolsa.com/saglik-bakanligi-12-bin-966-hemsire-alimi-kpss-sartlari-ve-atama-puanlari/ (`ilanlar/2026-12/isinolsa-31e4b5512b8553ab.md`)
+- 2026-12-29 · - · kamu · Sağlık Bakanlığı 60, 65, 70 ve 75 KPSS Puanıyla Personel Alımı SEO başlığını kopyala · https://www.isinolsa.com/saglik-bakanligi-60-65-70-ve-75-kpss-puaniyla-personel-alimi-seo-basligini-kopyala/ (`ilanlar/2026-12/isinolsa-4b19f66e95d9da71.md`)
+- 2026-12-29 · - · kamu · Sağlık Bakanlığı 16 Bin 857 Lisans Personel Alımı! KPSS Puanları · https://www.isinolsa.com/saglik-bakanligi-16-bin-857-lisans-personel-alimi-kpss-puanlari/ (`ilanlar/2026-12/isinolsa-5684d0f6ef1e7dcd.md`)
+- 2026-12-29 · - · kamu · Sağlık Bakanlığı 9 Bin 582 Ön Lisans Personel Alımı! KPSS Puanları · https://www.isinolsa.com/saglik-bakanligi-9-bin-582-on-lisans-personel-alimi-kpss-puanlari/ (`ilanlar/2026-12/isinolsa-6b162bb6fb25c976.md`)
+- 2026-12-29 · - · kamu · Sağlık Bakanlığı 2 Bin 622 Lise Mezunu Personel Alımı! KPSS Şartları · https://www.isinolsa.com/saglik-bakanligi-2-bin-622-lise-mezunu-personel-alimi-kpss-sartlari/ (`ilanlar/2026-12/isinolsa-f0d4b6c79d02f297.md`)
+- 2026-12-29 · - · kamu · LİSANSÜSTÜ EĞİTİM ENSTİTÜSÜ 2026-2027 BAHAR DÖNEMİ BAŞVURU İLANI · https://toros.edu.tr/duyurular/lisansustu-egitim-enstitusu-2026-2027-bahar-donemi-basvuru-ilani (`ilanlar/2026-12/uni-toros.edu.tr-d6d8ce2ed2d0f08d.md`)
+- 2026-12-29 · İstanbul · akademik · 2026-2027 Akademik Yılı Bahar Yarıyılı Lisans Programları Arasında Merkezi Yerleştirme Puanıyla Geçiş İlanı · https://www.29mayis.edu.tr/tr/duyuru/2026-2027-akademik-yili-bahar-yariyili-lisans-programlari-arasinda-merkezi-yerlestirme-puaniyla-gecis-ilani (`ilanlar/2026-12/uni-29mayis.edu.tr-0ab6f419dd3af672.md`)
+- 2026-12-29 · Aydın · kamu · Aydın Adnan Menderes Üniversitesi Ana Sayfa · https://haber.adu.edu.tr/haber/tip-fakultesi-ogretim-uyesinin-danismanligindaki-projeye-tubitak-1002-a-destegi-1000182287/ (`ilanlar/2026-12/uni-adu.edu.tr-0b7084ecba04abd1.md`)
