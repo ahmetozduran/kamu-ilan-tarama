@@ -1064,7 +1064,7 @@ Tören sonunda öğretim üyelerinin eşliğinde beyaz önlüklerini giyen ve Do
 - tarih yok · - · kamu · Sağlık Bakanlığı 16 Bin 857 Lisans Personel Alımı! KPSS Puanları · https://www.isinolsa.com/saglik-bakanligi-16-bin-857-lisans-personel-alimi-kpss-puanlari/ (`ilanlar/2026-12/isinolsa-5684d0f6ef1e7dcd.md`)
   > eslekte lisansüstü eğitim şartlarına dikkat! klinik psikolog alımında yüksek lisans şartı herhangi bir lisans mezunu başvuru yapabilecek mi? lisans mezunu personel kontenjanı yüzde 121 arttı! sağlık
 
-## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (120 ilan)
+## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (123 ilan)
 
 Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücretli öğretmenlik, SYDV).
 
@@ -1312,6 +1312,12 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
   > 2 48 44 ig tr gi 3 ¥, me hae lyk hab rey bai pvp t. ls meslek adı:beden eğitimi ve spor eğitmeni(2330.01 açık iş sayısı: 1 niteliği (geçici/daimi): belirli süreli deneme süresi: 2 a b
 - 2027-01-04 · Bingöl · isci · Solhan Sosyal Yardımlaşma ve Dayanışma Vakfı Müdürlüğü (kamu işçi alımı) Bingöl · Son başvuru: 4 Ocak 2027, 17:00 · İŞKUR Kurumdışı Kamu İşçi Alımı · https://www.iskur.gov.tr/medya/tujchywu/kurum-di%C5%9Fi-kamu-i%C5%9F%C3%A7i-alimi-ilan-formu.pdf (`ilanlar/2026-12/iskur-edf7f6fc164cd9d4.md`)
   > solhan sosyal yardımlaşma ve dayanışma vakfı müdürlüğü (kamu işçi alımı) bingöl · son başvuru: 4 ocak 2027, 17:00 · işkur kurumdışı k
+- 2027-01-04 · Aydın · isci · Aydın Bozdoğan Sosyal Yardımlaşma ve Dayanışma Vakfı (kamu işçi alımı) Aydın · Son başvuru: 4 Ocak 2027, 23:59 · İŞKUR Kurumdışı Kamu İşçi Alımı · https://www.iskur.gov.tr/medya/arhpazqn/ayd%C4%B1n-bozdo%C4%9Fan-sosyal-yard%C4%B1mla%C5%9Fma-ve-dayan%C4%B1%C5%9Fma-vakf%C4%B1-04012027.pdf (`ilanlar/2026-12/iskur-14a8a2c9ec4b84c9.md`)
+  > aydın bozdoğan sosyal yardımlaşma ve dayanışma vakfı (kamu işçi alımı) aydın · son başvuru: 4 ocak 2027, 23:59 · işkur kurumdışı kamu işçi al
+- 2027-01-04 · Bolu · isci · Bolu Dörtdivan Sosyal Yardımlaşma ve Dayanışma Vakfı (kamu işçi alımı) Bolu · Son başvuru: 4 Ocak 2027, 17:30 · İŞKUR Kurumdışı Kamu İşçi Alımı · https://www.iskur.gov.tr/medya/yywimz0d/bolu-doertdivan-sosyal-yard%C4%B1mla%C5%9Fma-ve-dayan%C4%B1%C5%9Fma-vakf%C4%B1-04012027.pdf (`ilanlar/2026-12/iskur-01399e5037c7165c.md`)
+  > bolu dörtdivan sosyal yardımlaşma ve dayanışma vakfı (kamu işçi alımı) bolu · son başvuru: 4 ocak 2027, 17:30 · işkur kurumdışı kamu işçi alı
+- 2026-12-30 · Sinop · isci · Sinop Durağan Sosyal Yardımlaşma ve Dayanışma Vakfı (kamu işçi alımı) Sinop · Son başvuru: 30 Aralık 2026, 17:00 · İŞKUR Kurumdışı Kamu İşçi Alımı · https://www.iskur.gov.tr/medya/02zmbgxn/dura%C4%9Fan.pdf (`ilanlar/2026-12/iskur-5def94d1202ab682.md`)
+  > sinop durağan sosyal yardımlaşma ve dayanışma vakfı (kamu işçi alımı) sinop · son başvuru: 30 aralık 2026, 17:00 · işkur kurumdışı kamu işçi
 
 ## Son başvurusu geçmemiş (816)
 
@@ -2132,7 +2138,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (2439)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (2451)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -4607,3 +4613,15 @@ Ziyaretler, günün anısına çekilen hatıra fotoğraflarıyla tamamlandı. ·
 - 2026-12-29 · - · kamu · LİSANSÜSTÜ EĞİTİM ENSTİTÜSÜ 2026-2027 BAHAR DÖNEMİ BAŞVURU İLANI · https://toros.edu.tr/duyurular/lisansustu-egitim-enstitusu-2026-2027-bahar-donemi-basvuru-ilani (`ilanlar/2026-12/uni-toros.edu.tr-d6d8ce2ed2d0f08d.md`)
 - 2026-12-29 · İstanbul · akademik · 2026-2027 Akademik Yılı Bahar Yarıyılı Lisans Programları Arasında Merkezi Yerleştirme Puanıyla Geçiş İlanı · https://www.29mayis.edu.tr/tr/duyuru/2026-2027-akademik-yili-bahar-yariyili-lisans-programlari-arasinda-merkezi-yerlestirme-puaniyla-gecis-ilani (`ilanlar/2026-12/uni-29mayis.edu.tr-0ab6f419dd3af672.md`)
 - 2026-12-29 · Aydın · kamu · Aydın Adnan Menderes Üniversitesi Ana Sayfa · https://haber.adu.edu.tr/haber/tip-fakultesi-ogretim-uyesinin-danismanligindaki-projeye-tubitak-1002-a-destegi-1000182287/ (`ilanlar/2026-12/uni-adu.edu.tr-0b7084ecba04abd1.md`)
+- 2026-12-29 · - · kamu · KPSS-2026/3 TERCİH EKRANI 🟠 SAĞLIK BAKANLIĞI 29 BİN 61 PERSONEL ALIMI 📍 Sağlık Bakanlığı Sözleşmeli Personel alımı tercih tarihleri belli oldu! Sağlık Bakanlığı ortaöğretim, önlisans ve lisans mezunu sözleşmeli personel kadro dağılımı ve kontenjanları · https://www.milliyet.com.tr/galeri/kpss-2026-3-tercih-ekrani-saglik-bakanligi-29-bin-61-personel-alimi-saglik-bakanligi-sozlesmeli-personel-alimi-tercih-7833300 (`ilanlar/2026-12/milliyet-69e62cb7b665b2e4.md`)
+- 2026-12-29 · - · kamu · KPSS 2026/3 SAĞLIK BAKANLIĞI 29 bin 61 personel alımı ÖSYM başvuru ekranı! KPSS 2026/3 Lisans-Ön Lisans ve Ortaöğretim mezunları alım yapılacak meslek grupları · https://uzmanpara.milliyet.com.tr/uzmanpara/kpss-2026-3-saglik-bakanligi-29-bin-61-personel-alimi-osym-basvuru-ekrani-kpss-2026-3-lisans-on-lisans-ve-ortaogretim-mezunlari-alim-7833502 (`ilanlar/2026-12/milliyet-c44e20b44b99b103.md`)
+- 2026-12-29 · Hatay · kamu · Bilişim mezunuyum 83 ort puanım var bilgisayar teknisyenliği gelirmi · https://www.memurjet.com/forum/b/2vvb9-bilisim-mezunuyum-83-ort-puanim-var-bilgisayar-teknisyenligi-gelirmi (`ilanlar/2026-12/memurjet-6e37788ff5684a2b.md`)
+- 2026-12-29 · Hatay · kamu · Atanma elektrik teknisyeni · https://www.memurjet.com/forum/b/escyf-atanma-elektrik-teknisyeni (`ilanlar/2026-12/memurjet-6163fbac7711d71e.md`)
+- 2026-12-29 · Samsun · kamu · Üni alımları · https://www.memurjet.com/forum/b/nsn5e-uni-alimlari (`ilanlar/2026-12/memurjet-51192c20bba3f37c.md`)
+- 2026-12-29 · Bilecik · kamu · Bilecik İl Özel İdaresi bünyesinde boş kadrolara tam zamanlı sözleşmeli personel alınacaktır. · https://www.bilecikozelidare.gov.tr/bilecik-il-ozel-idaresi-bunyesinde-bos-kadrolara-tam-zamanli-sozlesmeli-personel-alinacaktir (`ilanlar/2026-12/yerel-ozelidare-bilecikozelidare.gov.tr-d870e8841599e53a.md`)
+- 2026-12-29 · Samsun · kamu · ETKİNLİKLER · https://aku.edu.tr/etkinlikler/?eid=99994457 (`ilanlar/2026-12/uni-aku.edu.tr-c1555e2c4c10c505.md`)
+- 2026-12-29 · Muş · akademik · 29.12.2026 Tarihli Öğretim Elemanı Alım İlanı · https://www.alparslan.edu.tr/tr/page/announcement/ogretim-elemani-alim-ilani-yayimlanmistir-9937 (`ilanlar/2026-12/uni-alparslan.edu.tr-245e290399655b77.md`)
+- 2026-12-29 · Muş · akademik · 29.12.2026 Tarihli Öğretim Elemanı Alım İlanı · https://alparslan.edu.tr/tr/page/announcement/ogretim-elemani-alim-ilani-yayimlanmistir-9937 (`ilanlar/2026-12/uni-alparslan.edu.tr-4c284b7bc28530f6.md`)
+- 2026-12-29 · Ankara · akademik · ABÜ’de Akademik Personele Yönelik “Eğitimde Kalite” Hizmet İçi Eğitimi Gerçekleştirildi · https://ankarabilim.edu.tr/duyuru/abu-de-akademik-personele-yonelik-egitimde-kalite-hizmet-ici-egitimi-gerceklestirildi (`ilanlar/2026-12/uni-ankarabilim.edu.tr-80967ac8b8231a3a.md`)
+- 2026-12-29 · Ankara · kamu · KPSS - 2026/2 Merkezi Yerleştirme Evrak Teslim Duyurusu · https://www.aybu.edu.tr/aybu/tr/duyuru/29351/KPSS---2026%2F2-Merkezi-Yerle%C5%9Ftirme-Evrak-Teslim-Duyurusu (`ilanlar/2026-12/uni-aybu.edu.tr-0c6cc70561fa6cd0.md`)
+- 2026-12-29 · Ankara · kamu · KPSS - 2026/2 Merkezi Yerleştirme Evrak Teslim Duyurusu · https://aybu.edu.tr/aybu/tr/duyuru/29351/KPSS---2026%2F2-Merkezi-Yerle%C5%9Ftirme-Evrak-Teslim-Duyurusu (`ilanlar/2026-12/uni-aybu.edu.tr-fe0b998b1d187a51.md`)
