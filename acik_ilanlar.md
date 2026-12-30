@@ -4,7 +4,7 @@
 
 Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF dahil) yapılan kelime taramasıdır; başlığa bakılmaz. Her taramada üç ağdaki ilanların HEPSİ tek tek değerlendirilir. Alıntı yalnızca ipucudur (menü/kenar çubuğundan gelebilir); kararı ilan metninden ver. Aynı ilanın başka sitelerdeki kopyaları 'kopyalar' satırında; ilk satır resmî metni en iyi veren kopyadır.
 
-## AĞ 1 — Metninde 'Matematik' geçenler (348 ilan)
+## AĞ 1 — Metninde 'Matematik' geçenler (350 ilan)
 
 İşçi statüsündekiler dahil (belediye şirketi/İŞKUR öğretmen talepleri). '[şart bağlamında]' işaretliler (Matematik, lisans/mezun/kadro/şart sözcüklerinin yanında geçiyor) en üstte.
 
@@ -761,6 +761,10 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > nali yıldırım üniversitesi rektörlüğünden öğretim elemanı alım ilanı - kaynak: ilangovtr-matematik-pc - adres: https://www.ilan.gov.tr/ilan/2344125/kamu-akademik-personel-akademik-personel
 - tarih yok · - · akademik · Fırat Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı · https://www.ilan.gov.tr/ilan/2343923/kamu-akademik-personel-akademik-personel-alimlari-firat%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani (`ilanlar/2026-12/ilangovtr-matematik-pc-04bc3ed6c066c4d5.md`)
   > # fırat üniversitesi rektörlüğünden öğretim üyesi alım ilanı - kaynak: ilangovtr-matematik-pc - adres: https://www.ilan.gov.tr/ilan/2343923/kamu-akademik-personel-akademik-personel
+- tarih yok · Samsun · akademik · Rektör Prof. Dr. Ahmet Demir, Üniversitemizde Göreve Başlayan Akademik Personelle Bir Araya Geldi 30 Aralık 2026, Çarşamba Uşak Üniversitesi Rektörü Prof. Dr. Ahmet Demir, 2026 yılında üniversitede göreve başlayan akademik personelle bir araya gelerek tanıştı. · https://www.usak.edu.tr/Home/Haber/3562/rektor-prof-dr-ahmet-demir--universitemizde-goreve-baslayan-akademik-personelle-bir-araya-geldi (`ilanlar/2026-12/uni-usak.edu.tr-94dfe967505582a2.md`)
+  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
+- tarih yok · Samsun · akademik · Rektör Prof. Dr. Ahmet Demir, Üniversitemizde Göreve Başlayan Akademik Personelle Bir Araya Geldi 30 Aralık 2026, Çarşamba Uşak Üniversitesi Rektörü Prof. Dr. Ahmet Demir, 2026 yılında üniversitede göreve başlayan akademik personelle bir araya gelerek tanıştı. · https://usak.edu.tr/Home/Haber/3562/rektor-prof-dr-ahmet-demir--universitemizde-goreve-baslayan-akademik-personelle-bir-araya-geldi (`ilanlar/2026-12/uni-usak.edu.tr-74dc6e15cc652b3d.md`)
+  > • bölümü tercih eden en yüksek puanlı ilk 10 -yök destekleme bursu: matematik bölümü. öğrenciye
 
 ## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (207 ilan)
 
@@ -1229,7 +1233,7 @@ Tören sonunda öğretim üyelerinin eşliğinde beyaz önlüklerini giyen ve Do
 - tarih yok · Gümüşhane · akademik · Gümüşhane Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı · https://www.ilan.gov.tr/ilan/2343812/kamu-akademik-personel-akademik-personel-alimlari-gumushane-universitesi-rektorlugu-ogretim-uyesi-alim-ilani (`ilanlar/2026-12/ilangovtr-matematik-pc-6b74299158ffac3a.md`)
   > si”nde belirtilen kriterleri taşımaları gerekmektedir. ayrıca adayların fakültelerin veya 4 yıllık yüksekokulların ilgili bölümlerinden mezun olmaları (yurt dışından alınan diplomaların denkliğinin y
 
-## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (120 ilan)
+## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (121 ilan)
 
 Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücretli öğretmenlik, SYDV).
 
@@ -1477,8 +1481,10 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
   > sinop durağan sosyal yardımlaşma ve dayanışma vakfı (kamu işçi alımı) sinop · son başvuru: 30 aralık 2026, 17:00 · işkur kurumdışı kamu işçi
 - 2027-01-04 · Kütahya · isci · Kütahya Altıntaş Sosyal Yardımlaşma ve Dayanışma Vakfı — Proje Koordinatörü (kamu işçi alımı) Kütahya · Son başvuru: 4 Ocak 2027, 17:00 · İŞKUR Kurumdışı Kamu İşçi Alımı · https://www.iskur.gov.tr/medya/dn0bga5l/tarama20261229_14585317_0028.pdf (`ilanlar/2026-12/iskur-94e55c82bbb7ed1d.md`)
   > kütahya altıntaş sosyal yardımlaşma ve dayanışma vakfı — proje koordinatörü (kamu işçi alımı) kütahya · son başvuru: 4 ocak 2027, 17:00 · işkur
+- 2026-12-30 · Sivas · isci · Sivas Kangal Sosyal Yardımlaşma ve Dayanışma Vakfı (kamu işçi alımı) Sivas · Son başvuru: 30 Aralık 2026, 17:00 · İŞKUR Kurumdışı Kamu İşçi Alımı · https://www.iskur.gov.tr/medya/obcnmpzy/sivas-kangal-sosyal-yard%C4%B1mla%C5%9Fma-ve-dayan%C4%B1%C5%9Fma-vakf%C4%B1-04012027.pdf (`ilanlar/2026-12/iskur-f072f93d2f226f82.md`)
+  > sivas kangal sosyal yardımlaşma ve dayanışma vakfı (kamu işçi alımı) sivas · son başvuru: 30 aralık 2026, 17:00 · işkur kurumdışı kamu işçi
 
-## Son başvurusu geçmemiş (1096)
+## Son başvurusu geçmemiş (1098)
 
 - 2026-12-30 · Ankara · akademik · Ankara Akademik Kadro İlanları · ocr:- · https://akademiktr.com/ilan/ankara (`ilanlar/2026-11/akademiktr-bdc2956e0c886fdc.md`)
 - 2026-12-30 · - · kamu · Kültür ve Turizm Bakanlığı 6 sözleşmeli personel alacak · ocr:- · https://ilan.memurlar.net/ilan/87192/ (`ilanlar/2026-12/memurlar-87192.md`)
@@ -2282,6 +2288,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-01-13 · Afyonkarahisar · akademik · AFYONKARAHİSAR SAĞLIK BİLİMLERİ ÜNİVERSİTESİ 4 ÖĞRETİM ELEMANI ALACAK ( 30 Aralık - 13 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#914D393E74C7404C (`ilanlar/2026-12/kamuilan-sbb-pc-3f1abf37cac14578.md`)
 - 2027-01-13 · Afyonkarahisar · akademik · AFYONKARAHİSAR SAĞLIK BİLİMLERİ ÜNİVERSİTESİ 20 ÖĞRETİM ÜYESİ ALACAK ( 30 Aralık - 13 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#954B7C177BE8695D (`ilanlar/2026-12/kamuilan-sbb-pc-7f4d82e3fbd0f99e.md`)
 - 2027-01-13 · - · akademik · MİLLİ SAVUNMA ÜNİVERSİTESİ 9 ÖĞRETİM ELEMANI ALACAK ( 30 Aralık - 13 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#155E181544DCEA7E (`ilanlar/2026-12/kamuilan-sbb-pc-59933e2b1113b2bf.md`)
+- 2027-01-13 · Malatya · kamu · Malatya Turgut Özal Üniversitesi 3 güvenlik görevlisi alacak · ocr:- · https://kariyerbankasi.net/malatya-turgut-ozal-universitesi-3-guvenlik-gorevlisi-alacak/ (`ilanlar/2026-12/kariyerbankasi-5858fd395e7f42f2.md`)
 - 2027-01-14 · Çankırı · kamu · Kuzey Anadolu Kalkınma Ajansı 4 Personel Alacak · ocr:iyi · https://ilan.memurlar.net/ilan/87159/ (`ilanlar/2026-12/memurlar-87159.md`)
 - 2027-01-14 · Çankırı · kamu · Kuzey Anadolu Kalkınma Ajansı 4 Uzman Personel Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/kuzey-anadolu-kalkinma-ajansi-4-uzman-personel-alimi (`ilanlar/2026-12/memurjet-25bda12fabb8450f.md`)
 - 2027-01-14 · Çankırı · kamu · Kuzey Anadolu Kalkınma Ajansı 4 Uzman Personel Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/kuzey-anadolu-kalkinma-ajansi-4-uzman-personel-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-e7c342e8062ebe0e.md`)
@@ -2542,6 +2549,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-02-19 · Kırşehir · kamu · Mucur Belediyesi Lise Mezunu 1 Memur Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/mucur-belediyesi-lise-mezunu-1-memur-alimi (`ilanlar/2026-12/memurjet-de06d70f10cbe784.md`)
 - 2027-02-19 · - · kamu · MUCUR BELEDİYE BAŞKANLIĞI 1 MEMUR ALACAK ( 17 Şubat - 19 Şubat) · ocr:- · https://kamuilan.sbb.gov.tr/#DEBAF444C2F79095 (`ilanlar/2026-12/kamuilan-sbb-pc-eda1b26e9bcca0a9.md`)
 - 2027-02-24 · - · kamu · İÇ ANADOLU BELEDİYELER BİRLİĞİ 1 MEMUR ALACAK ( 22 Şubat - 24 Şubat) · ocr:- · https://kamuilan.sbb.gov.tr/#3B5D421C0D23BD51 (`ilanlar/2026-12/kamuilan-sbb-pc-a7d94e8581625058.md`)
+- 2027-02-24 · Ankara · kamu · İç Anadolu Belediyeler Birliği 1 Psikolog Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/ic-anadolu-belediyeler-birligi-1-psikolog-alimi (`ilanlar/2026-12/memurjet-82cb2dbe579bb8f6.md`)
 - 2027-03-12 · - · kamu · Hazine ve Maliye Bakanlığı  100 Personel Alacak · ocr:- · https://ilan.memurlar.net/ilan/87271/ (`ilanlar/2026-12/memurlar-87271.md`)
 - 2027-03-12 · Ankara · kamu · Hazine ve Maliye Bakanlığı 100 Vergi Müfettiş Yardımcısı Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/hazine-ve-maliye-bakanligi-100-vergi-mufettis-yardimcisi-alimi (`ilanlar/2026-12/memurjet-8d379820f98e6427.md`)
 - 2027-03-12 · - · kamu · Hazine ve Maliye Bakanlığı 100 Vergi Müfettiş Yardımcısı Alımı 2027 · ocr:- · https://memuralimilanlari.com/ilan/hazine-ve-maliye-bakanligi-100-vergi-mufettis-yardimcisi-alimi-2027 (`ilanlar/2026-12/memuralimilanlari-7746239bb88f712d.md`)
@@ -2577,7 +2585,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (2592)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (2609)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -5208,3 +5216,20 @@ PERSONEL DAİRE BAŞKANLIĞI · https://pdb.artvin.edu.tr/tr/duyuru/ogretim-uyes
 - 2026-12-30 · Mardin · kamu · T.C. MARDİN ARTUKLU ÜNİVERSİTESİ - MAÜ-TÖMER Türkçe Yeterlilik Sınav Duyurusu · https://www.artuklu.edu.tr/tr/duyurular/mau-tomer-turkce-yeterlilik-sinav-duyurusu (`ilanlar/2026-12/uni-artuklu.edu.tr-pc-ec6e1f4e9edb2888.md`)
 - 2026-12-30 · Mardin · kamu · T.C. MARDİN ARTUKLU ÜNİVERSİTESİ - MAÜ-TÖMER Türkçe Yeterlilik Sınav Duyurusu · https://artuklu.edu.tr/tr/duyurular/mau-tomer-turkce-yeterlilik-sinav-duyurusu (`ilanlar/2026-12/uni-artuklu.edu.tr-pc-67792010886ab023.md`)
 - 2026-12-30 · - · kamu · 2027 Yılı Güncel Servis Güzergahları Hakkında Duyuru · https://dicle.edu.tr/duyurular/4079 (`ilanlar/2026-12/uni-dicle.edu.tr-pc-76063d51772b07b1.md`)
+- 2026-12-30 · - · kamu · KADROLU VE SÖZLEŞMELİ PERSONEL ALIMI YAPILACAK📍 Ticaret Bakanlığı sözleşmeli ve kadrolu personel alımı ne zaman, şartlar neler? · https://www.milliyet.com.tr/galeri/ticaret-bakanligi-245-personel-alimi-yapacak-ticaret-bakanligi-sozlesmeli-ve-kadrolu-personel-alimi-ne-zaman-sartlar-neler-7834709 (`ilanlar/2026-12/milliyet-39ef3fcef4264503.md`)
+- 2026-12-30 · - · kamu · ÖSYM SAĞLIK BAKANLIĞI TERCİH NASIL YAPILIR? KPSS 2026/3 Sağlık Bakanlığı 29 bin 61 sözleşmeli personel alımı tercih kılavuzu, kontenjanlar ve branş dağılımı · https://uzmanpara.milliyet.com.tr/uzmanpara/osym-saglik-bakanligi-tercih-nasil-yapilir-kpss-2026-3-saglik-bakanligi-29-bin-61-sozlesmeli-personel-alimi-tercih-kilavuzu-7834440 (`ilanlar/2026-12/milliyet-49faf165a90cbd37.md`)
+- 2026-12-30 · Ankara · kamu · T.C. MİLLİ EĞİTİM · https://akademi.meb.gov.tr/www/milli-egitim-akademisi-sozlesmeli-egitim-personeli-sinav-giris-belgeleri-yayimlandi/icerik/313/tr (`ilanlar/2026-12/meb-akademi-5a5ef01a34afe911.md`)
+- 2026-12-30 · Konya · kamu · Yardım edinnnn · https://www.memurjet.com/forum/b/rucws-yardim-edinnnn (`ilanlar/2026-12/memurjet-110799a638f3abe4.md`)
+- 2026-12-30 · - · kamu · KPSS 2026/2’de 68 puanla atama yapıldı! İşte en düşük puanla kapatan 30 kadro · https://kariyerbankasi.net/kpss-2026-2-de-68-puanla-atama-yapildi-iste-en-dusuk-puanla-kapatan-30-kadro/ (`ilanlar/2026-12/kariyerbankasi-5fff0a2486f03b93.md`)
+- 2026-12-30 · - · kamu · Memurlara Seyyanen Zam ve Refah Payı Verilecek mi?  SGK Uzmanından Dikkat Çeken Açıklama · https://kariyerbankasi.net/memurlara-seyyanen-zam-ve-refah-payi-verilecek-mi-sgk-uzmanindan-dikkat-ceken-aciklama/ (`ilanlar/2026-12/kariyerbankasi-4a0a38261ef0698f.md`)
+- 2026-12-30 · - · kamu · İçişleri Bakanlığından 81 il valiliğine Ramazan talimatı · https://kariyerbankasi.net/icisleri-bakanligindan-81-il-valiligine-ramazan-talimati/ (`ilanlar/2026-12/kariyerbankasi-c02b28c4acc0c784.md`)
+- 2026-12-30 · Bursa · kamu · Başkan Vekili Biba: Bursa’nın ara eleman ihtiyacını karşılamak için çalışıyoruz · https://www.bursa.bel.tr/haber/baskan-vekili-biba-bursanin-ara-eleman-ihtiyacini-karsilamak-icin-calisiyoruz (`ilanlar/2026-12/yerel-belediye-bursa.bel.tr-7be9522890e570b6.md`)
+- 2026-12-30 · Artvin · kamu · ARTVİN ÇORUH ÜNİVERSİTESİ PERSONEL DAİRE BAŞKANLIĞI · https://pdb.artvin.edu.tr/tr/duyuru/tumu (`ilanlar/2026-12/uni-artvin.edu.tr-91616e272fe4c350.md`)
+- 2026-12-30 · Artvin · kamu · ARTVİN ÇORUH ÜNİVERSİTESİ PERSONEL DAİRE BAŞKANLIĞI · https://pdb.artvin.edu.tr/tr/duyuru/ogretim-elemani-ilani-62 (`ilanlar/2026-12/uni-artvin.edu.tr-4fa7f4425caad08e.md`)
+- 2026-12-30 · Artvin · kamu · ARTVİN ÇORUH ÜNİVERSİTESİ PERSONEL DAİRE BAŞKANLIĞI · https://pdb.artvin.edu.tr/tr/duyuru/ogretim-uyesi-ilani-52 (`ilanlar/2026-12/uni-artvin.edu.tr-fed410cf86cf047e.md`)
+- 2026-12-30 · Samsun · akademik · Rektör Prof. Dr. Ahmet Demir, Üniversitemizde Göreve Başlayan Akademik Personelle Bir Araya Geldi 30 Aralık 2026, Çarşamba Uşak Üniversitesi Rektörü Prof. Dr. Ahmet Demir, 2026 yılında üniversitede göreve başlayan akademik personelle bir araya gelerek tanıştı. · https://www.usak.edu.tr/Home/Haber/3562/rektor-prof-dr-ahmet-demir--universitemizde-goreve-baslayan-akademik-personelle-bir-araya-geldi (`ilanlar/2026-12/uni-usak.edu.tr-94dfe967505582a2.md`)
+- 2026-12-30 · Samsun · akademik · Rektör Prof. Dr. Ahmet Demir, Üniversitemizde Göreve Başlayan Akademik Personelle Bir Araya Geldi 30 Aralık 2026, Çarşamba Uşak Üniversitesi Rektörü Prof. Dr. Ahmet Demir, 2026 yılında üniversitede göreve başlayan akademik personelle bir araya gelerek tanıştı. · https://usak.edu.tr/Home/Haber/3562/rektor-prof-dr-ahmet-demir--universitemizde-goreve-baslayan-akademik-personelle-bir-araya-geldi (`ilanlar/2026-12/uni-usak.edu.tr-74dc6e15cc652b3d.md`)
+- 2026-12-30 · - · akademik · Öğretim Elemanı Kadro İlanı · https://www.yildiz.edu.tr/universite/ytu-duyurular/ogretim-elemani-kadro-ilani-22 (`ilanlar/2026-12/uni-yildiz.edu.tr-4a0c45675a0c1e59.md`)
+- 2026-12-30 · - · akademik · Öğretim Elemanı Kadro İlanı · https://yildiz.edu.tr/universite/ytu-duyurular/ogretim-elemani-kadro-ilani-22 (`ilanlar/2026-12/uni-yildiz.edu.tr-9122e9e89babb769.md`)
+- 2026-12-30 · Muş · kamu · Muş Alparslan Üniversitesi Profesyonel Teknik Personel Alım İlanı · https://www.alparslan.edu.tr/tr/page/announcement/mus-alparslan-universitesi-profesyonel-teknik-personel-alim-ilani-9944 (`ilanlar/2026-12/uni-alparslan.edu.tr-8fbbc95cd0fe953e.md`)
+- 2026-12-30 · Muş · kamu · Muş Alparslan Üniversitesi Profesyonel Teknik Personel Alım İlanı · https://alparslan.edu.tr/tr/page/announcement/mus-alparslan-universitesi-profesyonel-teknik-personel-alim-ilani-9944 (`ilanlar/2026-12/uni-alparslan.edu.tr-2bca33055845de97.md`)
