@@ -1401,7 +1401,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2026-12-30 · Sinop · isci · Sinop Durağan Sosyal Yardımlaşma ve Dayanışma Vakfı (kamu işçi alımı) Sinop · Son başvuru: 30 Aralık 2026, 17:00 · İŞKUR Kurumdışı Kamu İşçi Alımı · https://www.iskur.gov.tr/medya/02zmbgxn/dura%C4%9Fan.pdf (`ilanlar/2026-12/iskur-5def94d1202ab682.md`)
   > sinop durağan sosyal yardımlaşma ve dayanışma vakfı (kamu işçi alımı) sinop · son başvuru: 30 aralık 2026, 17:00 · işkur kurumdışı kamu işçi
 
-## Son başvurusu geçmemiş (930)
+## Son başvurusu geçmemiş (931)
 
 - 2026-12-30 · Ankara · akademik · Ankara Akademik Kadro İlanları · ocr:- · https://akademiktr.com/ilan/ankara (`ilanlar/2026-11/akademiktr-bdc2956e0c886fdc.md`)
 - 2026-12-30 · - · kamu · Kültür ve Turizm Bakanlığı 6 sözleşmeli personel alacak · ocr:- · https://ilan.memurlar.net/ilan/87192/ (`ilanlar/2026-12/memurlar-87192.md`)
@@ -2101,6 +2101,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-01-13 · Kırşehir · akademik · Kırşehir Ahi Evran Üniversitesi 3 Öğretim Görevlisi Alım İlanı 2027 · ocr:iyi · https://www.isinolsa.com/pdf-ilan/kirsehir-ahi-evran-universitesi-3-ogretim-gorevlisi-alim-ilani-2027/ (`ilanlar/2026-12/isinolsa-570d42f7640bbe7e.md`)
 - 2027-01-13 · Afyonkarahisar · akademik · Afyon Kocatepe Üniversitesi 12 Öğretim Elemanı Alım İlanı 2026 · ocr:iyi · https://www.isinolsa.com/pdf-ilan/afyon-kocatepe-universitesi-12-ogretim-elemani-alim-ilani-2026/ (`ilanlar/2026-12/isinolsa-f4e639a036429f26.md`)
 - 2027-01-13 · Afyonkarahisar · akademik · Afyon Kocatepe Üniversitesi 12 Öğretim Üyesi Alım İlanı 2026 · ocr:iyi · https://www.isinolsa.com/pdf-ilan/afyon-kocatepe-universitesi-12-ogretim-uyesi-alim-ilani-2026/ (`ilanlar/2026-12/isinolsa-9921c8c7ff9d634b.md`)
+- 2027-01-13 · Samsun · kamu · Duyurular · ocr:iyi · https://www.ksbu.edu.tr/defaultx/duyuru/10811/ogretim-gorevlisi-alim-ilani-hk (`ilanlar/2026-12/uni-ksbu.edu.tr-b524b3d94d019f26.md`)
 - 2027-01-14 · Çankırı · kamu · Kuzey Anadolu Kalkınma Ajansı 4 Personel Alacak · ocr:iyi · https://ilan.memurlar.net/ilan/87159/ (`ilanlar/2026-12/memurlar-87159.md`)
 - 2027-01-14 · Çankırı · kamu · Kuzey Anadolu Kalkınma Ajansı 4 Uzman Personel Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/kuzey-anadolu-kalkinma-ajansi-4-uzman-personel-alimi (`ilanlar/2026-12/memurjet-25bda12fabb8450f.md`)
 - 2027-01-14 · Çankırı · kamu · Kuzey Anadolu Kalkınma Ajansı 4 Uzman Personel Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/kuzey-anadolu-kalkinma-ajansi-4-uzman-personel-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-e7c342e8062ebe0e.md`)
@@ -2334,7 +2335,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (2471)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (2478)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -4841,3 +4842,10 @@ Ziyaretler, günün anısına çekilen hatıra fotoğraflarıyla tamamlandı. ·
 - 2026-12-30 · Düzce · akademik · Düzce Üniversitesi 10 Öğretim Üyesi Alımı · https://www.isinolsa.com/pdf-ilan/duzce-universitesi-10-ogretim-uyesi-alimi/ (`ilanlar/2026-12/isinolsa-e4a5602c7cd2e310.md`)
 - 2026-12-30 · Afyonkarahisar · akademik · Afyon Kocatepe Üniversitesi 35 Öğretim Üyesi Alım İlanı 2026 · https://www.isinolsa.com/pdf-ilan/afyon-kocatepe-universitesi-35-ogretim-uyesi-alim-ilani-2026/ (`ilanlar/2026-12/isinolsa-ce6d928fe95393ba.md`)
 - 2026-12-30 · - · kamu · Sağlık Bakanlığı KPSS 2026/3 İle 29 Bin 61 Personel Alımı Duyurusu Resmi Gazetede Yayımlandı! · https://www.isinolsa.com/saglik-bakanligi-kpss-2026-3-ile-29-bin-61-personel-alimi-duyurusu-resmi-gazetede-yayimlandi/ (`ilanlar/2026-12/isinolsa-f108829fc3f8f5ac.md`)
+- 2026-12-30 · - · kamu · Ticaret Bakanlığından Restoranlarda Servis ve Kuver Ücreti Açıklaması · https://kariyerbankasi.net/ticaret-bakanligindan-restoranlarda-servis-ve-kuver-ucreti-aciklamasi/ (`ilanlar/2026-12/kariyerbankasi-a3a585c6a3935807.md`)
+- 2026-12-30 · Giresun · akademik · Önemli 30 Aralık 2026 Tarihli Öğretim Elemanı Alım İlanı · https://pdb.giresun.edu.tr/tr/news-detail/30-aralik-2026-tarihli-ogretim-elemani-alim-ilani/10807 (`ilanlar/2026-12/uni-giresun.edu.tr-f625f959f343a443.md`)
+- 2026-12-30 · Samsun · kamu · Duyurular · https://www.ksbu.edu.tr/defaultx/duyuru/10810/ogretim-uyesi-alim-ilani-hk (`ilanlar/2026-12/uni-ksbu.edu.tr-1737da688680dd45.md`)
+- 2026-12-30 · Samsun · kamu · Duyurular · https://ksbu.edu.tr/defaultx/duyuru/10811/ogretim-gorevlisi-alim-ilani-hk (`ilanlar/2026-12/uni-ksbu.edu.tr-72fe91e7d24791ce.md`)
+- 2026-12-30 · Samsun · kamu · Duyurular · https://ksbu.edu.tr/defaultx/duyuru/10810/ogretim-uyesi-alim-ilani-hk (`ilanlar/2026-12/uni-ksbu.edu.tr-a6adb12f59010010.md`)
+- 2026-12-30 · Samsun · kamu · Personel Daire Başkanlığı · https://pdb.ksbu.edu.tr/defaultx/duyuru/10812/ogretim-gorevlisi-alim-ilani-hk (`ilanlar/2026-12/uni-ksbu.edu.tr-0d500fd1aafe3a09.md`)
+- 2026-12-30 · Samsun · kamu · Personel Daire Başkanlığı · https://pdb.ksbu.edu.tr/defaultx/duyuru/10809/ogretim-uyesi-alim-ilani-hk (`ilanlar/2026-12/uni-ksbu.edu.tr-81c435dc8a4ded02.md`)
