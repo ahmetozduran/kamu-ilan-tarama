@@ -1233,7 +1233,7 @@ Tören sonunda öğretim üyelerinin eşliğinde beyaz önlüklerini giyen ve Do
 - tarih yok · Gümüşhane · akademik · Gümüşhane Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı · https://www.ilan.gov.tr/ilan/2343812/kamu-akademik-personel-akademik-personel-alimlari-gumushane-universitesi-rektorlugu-ogretim-uyesi-alim-ilani (`ilanlar/2026-12/ilangovtr-matematik-pc-6b74299158ffac3a.md`)
   > si”nde belirtilen kriterleri taşımaları gerekmektedir. ayrıca adayların fakültelerin veya 4 yıllık yüksekokulların ilgili bölümlerinden mezun olmaları (yurt dışından alınan diplomaların denkliğinin y
 
-## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (121 ilan)
+## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (122 ilan)
 
 Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücretli öğretmenlik, SYDV).
 
@@ -1483,6 +1483,8 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
   > kütahya altıntaş sosyal yardımlaşma ve dayanışma vakfı — proje koordinatörü (kamu işçi alımı) kütahya · son başvuru: 4 ocak 2027, 17:00 · işkur
 - 2026-12-30 · Sivas · isci · Sivas Kangal Sosyal Yardımlaşma ve Dayanışma Vakfı (kamu işçi alımı) Sivas · Son başvuru: 30 Aralık 2026, 17:00 · İŞKUR Kurumdışı Kamu İşçi Alımı · https://www.iskur.gov.tr/medya/obcnmpzy/sivas-kangal-sosyal-yard%C4%B1mla%C5%9Fma-ve-dayan%C4%B1%C5%9Fma-vakf%C4%B1-04012027.pdf (`ilanlar/2026-12/iskur-f072f93d2f226f82.md`)
   > sivas kangal sosyal yardımlaşma ve dayanışma vakfı (kamu işçi alımı) sivas · son başvuru: 30 aralık 2026, 17:00 · işkur kurumdışı kamu işçi
+- 2027-01-08 · Aydın · isci · Aydın Didim Didper Per. Hiz. Turz. İnş. Tem. Gıda San.Ve Tic. A.Ş. (kamu işçi alımı) Aydın · Son başvuru: 8 Ocak 2027, 23:59 · İŞKUR Kurumdışı Kamu İşçi Alımı · https://www.iskur.gov.tr/medya/pzqovsbn/ayd%C4%B1n-didim-didper-per-hiz-turz-in%C5%9F-tem-g%C4%B1da-sanve-tic-a%C5%9F-08012027.pdf (`ilanlar/2026-12/iskur-97776b6b89168d0d.md`)
+  > - askerliğini yapmış olmak.(erkek adaylar için) 6- üniversitelerin okul önces i öğretmenliği veya çocuk gelişimi boltlrnıeriıxlerı rııezıın olmak. tarih:3l.1,2.20
 
 ## Son başvurusu geçmemiş (1098)
 
@@ -2585,7 +2587,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (2609)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (2612)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -5233,3 +5235,6 @@ PERSONEL DAİRE BAŞKANLIĞI · https://pdb.artvin.edu.tr/tr/duyuru/ogretim-uyes
 - 2026-12-30 · - · akademik · Öğretim Elemanı Kadro İlanı · https://yildiz.edu.tr/universite/ytu-duyurular/ogretim-elemani-kadro-ilani-22 (`ilanlar/2026-12/uni-yildiz.edu.tr-9122e9e89babb769.md`)
 - 2026-12-30 · Muş · kamu · Muş Alparslan Üniversitesi Profesyonel Teknik Personel Alım İlanı · https://www.alparslan.edu.tr/tr/page/announcement/mus-alparslan-universitesi-profesyonel-teknik-personel-alim-ilani-9944 (`ilanlar/2026-12/uni-alparslan.edu.tr-8fbbc95cd0fe953e.md`)
 - 2026-12-30 · Muş · kamu · Muş Alparslan Üniversitesi Profesyonel Teknik Personel Alım İlanı · https://alparslan.edu.tr/tr/page/announcement/mus-alparslan-universitesi-profesyonel-teknik-personel-alim-ilani-9944 (`ilanlar/2026-12/uni-alparslan.edu.tr-2bca33055845de97.md`)
+- 2026-12-30 · Ankara · kamu · T.C. MİLLİ EĞİTİM · https://akademi.meb.gov.tr/www/milli-egitim-akademisi-sozlesmeli-egitim-personeli-sinav-uygulama-kilavuzu-yayimlandi-sinava-katilmaya-hak-kazanan-adaylar-aciklandi/icerik/308/tr (`ilanlar/2026-12/meb-akademi-eadbf8381fea6ea3.md`)
+- 2026-12-30 · Kırklareli · kamu · YENİ İTFAİYE ARACIMIZ KIRKLARELİ’MİZE HAYIRLI UĞURLU OLSUN · https://www.kirklareli.bel.tr/duyurular/yeni-itfaiye-aracimiz-kirklarelimize-hayirli-ugurlu-olsun (`ilanlar/2026-12/yerel-belediye-kirklareli.bel.tr-a1c34416f4bad10b.md`)
+- 2026-12-30 · - · kamu · Ege Ajans · https://egeajans.ege.edu.tr/index.php/2026/12/30/dr-ogretim-uyesi-yildirim-keskinoglu-almanyada-iklim-odakli-tarim-arastirmasina-kabul-edildi/ (`ilanlar/2026-12/uni-ege.edu.tr-e4b18d872ece5170.md`)
