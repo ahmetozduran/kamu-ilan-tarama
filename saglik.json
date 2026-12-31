@@ -1,7 +1,7 @@
 {
- "zaman": "2026-12-31T20:36:45+00:00",
- "sure_dk": 50.1,
- "acik_ilan": 1714,
+ "zaman": "2026-12-31T22:03:05+00:00",
+ "sure_dk": 45.6,
+ "acik_ilan": 1715,
  "memurlar": "güncel: en yeni ilan 87577, sonrası henüz yayımlanmamış",
  "pc_son_okuma_gun": 0,
  "token_bitis": "2027-11-26T21:00:00",
@@ -9,7 +9,7 @@
   {
    "kod": "ordu-siteler",
    "seviye": "bilgi",
-   "mesaj": "GitHub'dan açılmayan Ordu siteleri (bilgisayar okuyucusuna devredildi): catalpinar.bel.tr, golkoy.bel.tr, gurgentepe.bel.tr, persembe.bel.tr, ulubey.meb.gov.tr",
+   "mesaj": "GitHub'dan açılmayan Ordu siteleri (bilgisayar okuyucusuna devredildi): ulubey.meb.gov.tr",
    "bildir": false
   }
  ]
