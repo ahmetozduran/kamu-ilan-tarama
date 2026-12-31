@@ -4,7 +4,7 @@
 
 Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF dahil) yapılan kelime taramasıdır; başlığa bakılmaz. Her taramada üç ağdaki ilanların HEPSİ tek tek değerlendirilir. Alıntı yalnızca ipucudur (menü/kenar çubuğundan gelebilir); kararı ilan metninden ver. Aynı ilanın başka sitelerdeki kopyaları 'kopyalar' satırında; ilk satır resmî metni en iyi veren kopyadır.
 
-## AĞ 1 — Metninde 'Matematik' geçenler (434 ilan)
+## AĞ 1 — Metninde 'Matematik' geçenler (439 ilan)
 
 İşçi statüsündekiler dahil (belediye şirketi/İŞKUR öğretmen talepleri). '[şart bağlamında]' işaretliler (Matematik, lisans/mezun/kadro/şart sözcüklerinin yanında geçiyor) en üstte.
 
@@ -27,6 +27,8 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > [şart bağlamında] s puanı olmayanların başvuru puanı kaç olacak? hangi bölüm mezunları başvuru yapabilecek? matematik, fizik ve istatistik mezunlarına da başvuru hakkı başvuru için hangi şartlar aranacak? sa
 - 2027-01-05 · - · akademik · Gebze Teknik Üniversitesi 5 Öğretim Üyesi Alımı 2026 · https://memuralimilanlari.com/ilan/gebze-teknik-universitesi-5-ogretim-uyesi-alimi-2026-2 (`ilanlar/2026-12/memuralimilanlari-3e119d12b93e68c1.md`)
   > [şart bağlamında] bilimler fakültesi (fizik / atom ve molekül fiziği): 1 profesör temel bilimler fakültesi (matematik / matematiğin temelleri ve lojik): 1 doktor öğretim üyesi başvuru şartları genel şartlar
+- 2027-01-05 · İstanbul · isci · Sarbel Organizasyon Temizlik Spor Hiz. İnş. Gıda San. ve Tic. A.Ş. — Matematik Öğretmeni (kamu işçi alımı) İstanbul · Son başvuru: 5 Ocak 2027, 23:59 · İŞKUR Kurumdışı Kamu İşçi Alımı · https://www.iskur.gov.tr/medya/t30bzpaf/kurum-d%C4%B1%C5%9F%C4%B1-kamu-i%C5%9F%C3%A7i-al%C4%B1m%C4%B1_ek_kurum-di%C5%9Fi-kamu-i%C5%9F%C3%A7i-alim-formu-matematik-oe%C4%9Fretmeni.pdf (`ilanlar/2026-12/iskur-c3ad1a9749004bd8.md`)
+  > [şart bağlamında] %b1-kamu-i%c5%9f%c3%a7i-al%c4%b1m%c4%b1_ek_kurum-di%c5%9fi-kamu-i%c5%9f%c3%a7i-alim-formu-matematik-oe%c4%9fretmeni.pdf ek-1 kurum dışı kamu işçi alımı ilan formu kurum bilgileri kurum adı
 - 2027-01-06 · - · kamu · Sağlık Bakanlığı 9 Sözleşmeli Bilişim Personeli Alacak · https://ilan.memurlar.net/ilan/87272/ (`ilanlar/2026-12/memurlar-87272.md`) · GÜNCELLENDİ 2026-12-16T23:23
   > [şart bağlamında] ri fakültelerinin, bilgisayar ve teknoloji üzerine eğitim veren bölümleri ile istatistik, matematik ve fizik bölümlerinden ya da bunlara denkliği yükseköğretim kurulunca kabul edilmiş yurt
   kopyalar: memuralimilanlari `ilanlar/2026-12/memuralimilanlari-9a23a698e6fed79a.md`; memurjet `ilanlar/2026-12/memurjet-f15d0feb0868db84.md`
@@ -967,6 +969,14 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > makina mühendisliği 9 mühendislik ve doğa bilimleri fakültesi matematik 4 mühendislik ve doğa bilimleri fakültesi mekatronik
 - tarih yok · - · akademik · 2026 YILI AKADEMİK TEŞVİK ÖDENEĞİ SÜREÇ TAKVİMİ Önemli duyuru · https://www.deu.edu.tr/deu_duyurular/2026-yili-akademik-tesvik-odenegi-surec-takvimi/ (`ilanlar/2026-12/uni-deu.edu.tr-69cdaaa24dcd0185.md`)
   > zla bir defa puanlama yapılır.) * a1 alanları: eğitim bilimleri, fen bilimleri ve matematik, mühendislik, sağlık bilimleri, ziraat, orman ve su ürünleri **
+- tarih yok · - · akademik · 31 Aralık Perşembe ÖĞRETİM ÜYESİ ALIMI İLANI 8 Saat Önce 03 · https://www.kafkas.edu.tr/kau/tr/duyuru2/ogRETiM-uYESi-ALiMi-iLANi-29586 (`ilanlar/2026-12/uni-kafkas.edu.tr-4e3fdcca3bb92d2a.md`)
+  > 2018-2022 stratejik planı fen-edebiyat fakültesinin fizik, kimya, biyoloji ve matematik bölümlerinin öğrenci alamaması, myo’lunun bazı bölümlerine öğrenci tercihinin olmaması, e
+- tarih yok · - · kamu · X. Uluslararası Sosyal ve Ekonomik Araştırmalar Öğrenci Kongresi Duyurusu · https://kku.edu.tr/Anasayfa/Duyuru/Index/40434 (`ilanlar/2026-12/uni-kku.edu.tr-4ea133bced581509.md`)
+  > orman endüstri mühendisleri günü" 25 ara ürdün zarqa üniversitesi "10. uluslararası arap matematik ve hesaplama konferansı" 23 ara ulusal yeni medya ve iletişim sempozyumu 23 ara ıcaeh 202
+- tarih yok · - · akademik · 31 Aralık 2026 Tarihli Üniversitemiz Öğretim Üyesi İlanı · https://kku.edu.tr/Anasayfa/Duyuru/Index/40431 (`ilanlar/2026-12/uni-kku.edu.tr-5c69ebd0f822d01d.md`)
+  > orman endüstri mühendisleri günü" 25 ara ürdün zarqa üniversitesi "10. uluslararası arap matematik ve hesaplama konferansı" 23 ara ulusal yeni medya ve iletişim sempozyumu 23 ara ıcaeh 202
+- tarih yok · - · akademik · 31 Aralık 2026 Tarihli Üniversitemiz Araştırma Görevlisi Alım İlanı · https://kku.edu.tr/Anasayfa/Duyuru/Index/40430 (`ilanlar/2026-12/uni-kku.edu.tr-ceeae91ec51fdb6a.md`)
+  > orman endüstri mühendisleri günü" 25 ara ürdün zarqa üniversitesi "10. uluslararası arap matematik ve hesaplama konferansı" 23 ara ulusal yeni medya ve iletişim sempozyumu 23 ara ıcaeh 202
 
 ## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (227 ilan)
 
@@ -1487,7 +1497,7 @@ Tören sonunda öğretim üyelerinin eşliğinde beyaz önlüklerini giyen ve Do
 - tarih yok · Samsun · kamu · Günün Yemeği · https://www.omu.edu.tr/tr/icerik/duyuru/2027-yili-sira-tahsisli-lojman-basvuru-ilani (`ilanlar/2026-12/uni-omu.edu.tr-a6f9e8b1ac0ec8ac.md`)
   > i ders kayıt tarihinden önce sisteme tanımlanacaktır.) l muafiyet başvurusu daha önce herhangi bir yükseköğretim kurumunda alıp başarılı olduğu dersleri bulunan öğrencilerin müfredatlarında var olan i
 
-## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (119 ilan)
+## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (122 ilan)
 
 Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücretli öğretmenlik, SYDV).
 
@@ -1731,6 +1741,12 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
   > gülnar sosyal yardımlaşma ve dayanışma vakfı — temizlik görevlisi (kamu işçi alımı) mersin · son başvuru: 11 ocak 2027, 23:59 · işkur
 - 2027-01-05 · Amasya · isci · Amasya Göynücek Sosyal Yardımlaşma ve Dayanışma Vakfı (kamu işçi alımı) Amasya · Son başvuru: 5 Ocak 2027, 17:00 · İŞKUR Kurumdışı Kamu İşçi Alımı · https://www.iskur.gov.tr/medya/aybhfq15/goeynuecek-sosyal-yard%C4%B1mla%C5%9Fma-ve-yan%C4%B1%C5%9Fma-vakf%C4%B1-05012027.pdf (`ilanlar/2026-12/iskur-22c33743af3a8c29.md`)
   > amasya göynücek sosyal yardımlaşma ve dayanışma vakfı (kamu işçi alımı) amasya · son başvuru: 5 ocak 2027, 17:00 · işkur kurumdışı kamu işçi a
+- 2027-01-05 · İstanbul · isci · Sarbel Organizasyon Temizlik Spor Hiz. İnş. Gıda San. ve Tic. A.Ş. — Matematik Öğretmeni (kamu işçi alımı) İstanbul · Son başvuru: 5 Ocak 2027, 23:59 · İŞKUR Kurumdışı Kamu İşçi Alımı · https://www.iskur.gov.tr/medya/t30bzpaf/kurum-d%C4%B1%C5%9F%C4%B1-kamu-i%C5%9F%C3%A7i-al%C4%B1m%C4%B1_ek_kurum-di%C5%9Fi-kamu-i%C5%9F%C3%A7i-alim-formu-matematik-oe%C4%9Fretmeni.pdf (`ilanlar/2026-12/iskur-c3ad1a9749004bd8.md`)
+  > sarbel organizasyon temizlik spor hiz. inş. gıda san. ve tic. a.ş. — matematik öğretmeni (kamu işçi alımı) istanbul · son başvuru: 5 ocak 2027, 23:59 · işkur kurumdışı kamu işçi
+- 2027-01-07 · Isparta · isci · Isparta Aksu Sosyal Yardımlaşma ve Dayanışma Vakfı Başkanlığı — Temizlik Görevlisi Kadın (kamu işçi alımı) Isparta · Son başvuru: 7 Ocak 2027, 17:30 · İŞKUR Kurumdışı Kamu İşçi Alımı · https://www.iskur.gov.tr/medya/rrankqgf/isparta-aksu-sosyal-yard%C4%B1mla%C5%9Fma-ve-dayan%C4%B1%C5%9Fma-vakf%C4%B1-ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1-07012027.pdf (`ilanlar/2026-12/iskur-85cba93a99f9cd6b.md`)
+  > ısparta aksu sosyal yardımlaşma ve dayanışma vakfı başkanlığı — temizlik görevlisi kadın (kamu işçi alımı) ısparta · son başvuru: 7 ocak 20
+- 2027-01-08 · Burdur · isci · Burdur Bucak SYDV (kamu işçi alımı) Burdur · Son başvuru: 8 Ocak 2027, 23:59 · İŞKUR Kurumdışı Kamu İşçi Alımı · https://www.iskur.gov.tr/medya/gqiibibb/burdur-bucak-sydv-08012026.pdf (`ilanlar/2026-12/iskur-05981b96d27243d7.md`)
+  > burdur bucak sydv (kamu işçi alımı) burdur · son başvuru: 8 ocak 2027, 23:59 · işkur kurumdışı kamu işçi al
 
 ## Son başvurusu geçmemiş (1690)
 
@@ -3425,7 +3441,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (2808)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (2815)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -6272,3 +6288,10 @@ PERSONEL DAİRE BAŞKANLIĞI · https://pdb.artvin.edu.tr/tr/duyuru/ogretim-uyes
 - 2026-12-31 · - · kamu · Kamuoyu Duyurusu (Bilgi Güvenliği Olayı Hakkında) · https://www.gedik.edu.tr/duyurular/kamuoyu-duyurusu-bilgi-guvenligi-olayi-hakkinda (`ilanlar/2026-12/uni-gedik.edu.tr-7b27607a083e95ba.md`)
 - 2026-12-31 · - · akademik · Araştırma Görevlisi ve Öğretim Görevlisi Alım İlanı · https://gsu.edu.tr/tr/guncel/duyuru/arastirma-gorevlisi-ve-ogretim-gorevlisi-alim-ilani/919be160 (`ilanlar/2026-12/uni-gsu.edu.tr-1e358f70c245308c.md`)
 - 2026-12-31 · - · kamu · Galatasaray Üniversitesi · https://personel.gsu.edu.tr/tr/duyurular/arastirma-gorevlisi-ve-ogretim-gorevlisi-alim-ilani/919be160 (`ilanlar/2026-12/uni-gsu.edu.tr-ca1539f35434fd68.md`)
+- 2026-12-31 · Aksaray · kamu · 07.12.2026 Valimiz Sn. Murat Duru’dan İl Özel İdaresi Personeline Başarı Belgesi · https://www.aksarayozelidare.gov.tr/valimiz-sn-murat-durudan-il-ozel-idaresi-personeline-basari-belgesi (`ilanlar/2026-12/yerel-ozelidare-aksarayozelidare.gov.tr-0232aea0c67880ca.md`)
+- 2026-12-31 · - · akademik · 31 Aralık Perşembe ÖĞRETİM ÜYESİ ALIMI İLANI 8 Saat Önce 03 · https://www.kafkas.edu.tr/kau/tr/duyuru2/ogRETiM-uYESi-ALiMi-iLANi-29586 (`ilanlar/2026-12/uni-kafkas.edu.tr-4e3fdcca3bb92d2a.md`)
+- 2026-12-31 · - · akademik · 31 Aralık Perşembe ÖĞRETİM ÜYESİ ALIMI İLANI 8 Saat Önce 03 · https://kafkas.edu.tr/kau/tr/duyuru2/ogRETiM-uYESi-ALiMi-iLANi-29586 (`ilanlar/2026-12/uni-kafkas.edu.tr-be6285945ed9e5da.md`)
+- 2026-12-31 · Kilis · akademik · Kilis 7 Aralık Üniversitesi Öğretim Üyesi Alımı (2026/02) , Öğretim Görevlisi Alımı (2026/01) Duyurusu · https://personel.kilis.edu.tr/tr/announcements-detail/1876 (`ilanlar/2026-12/uni-kilis.edu.tr-191ec1a5a29d9ea3.md`)
+- 2026-12-31 · - · kamu · X. Uluslararası Sosyal ve Ekonomik Araştırmalar Öğrenci Kongresi Duyurusu · https://kku.edu.tr/Anasayfa/Duyuru/Index/40434 (`ilanlar/2026-12/uni-kku.edu.tr-4ea133bced581509.md`)
+- 2026-12-31 · - · akademik · 31 Aralık 2026 Tarihli Üniversitemiz Öğretim Üyesi İlanı · https://kku.edu.tr/Anasayfa/Duyuru/Index/40431 (`ilanlar/2026-12/uni-kku.edu.tr-5c69ebd0f822d01d.md`)
+- 2026-12-31 · - · akademik · 31 Aralık 2026 Tarihli Üniversitemiz Araştırma Görevlisi Alım İlanı · https://kku.edu.tr/Anasayfa/Duyuru/Index/40430 (`ilanlar/2026-12/uni-kku.edu.tr-ceeae91ec51fdb6a.md`)
