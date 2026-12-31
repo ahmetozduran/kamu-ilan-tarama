@@ -1,0 +1,402 @@
+# Kastamonu Üniversitesi Öğretim Görevlisi Alım İlanı
+
+- kaynak: ilangovtr-matematik-pc
+- adres: https://www.ilan.gov.tr/ilan/2345430/kamu-akademik-personel-akademik-personel-alimlari-kastamonu-universitesi-ogretim-gorevlisi-alim-ilani
+- alındı: 2026-12-31T12:38:55+00:00
+- bilgisayardan: 2026-12-31T14:33:07
+- liste: https://www.ilan.gov.tr/ilan/tum-ilanlar?q=Matematik
+- il: Kastamonu
+- tur: akademik
+
+## Metin
+
+Yardım
+Ana Sayfa
+Tüm İlanlar
+Kamu-Akademik Personel
+Akademik Personel Alımları
+Araştırma Görevlisi & Öğretim Görevlisi & Uzman
+Kastamonu Üniversitesi Öğretim Görevlisi Alım İlanı
+İlan Metni | Tam Ekran
+Kastamonu Üniversitesi Rektörlüğünden
+Üniversitemizin aşağıda yazılı birimlerine 657 sayılı Kanun, 2547 sayılı Kanun, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği ile Üniversitemiz Öğretim Üyeliğine Yükseltilme ve Atanma Esasları Yönergesi ve Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’in ilgili hükümleri gereğince öğretim elemanı alınacaktır.
+Müracaat Takvimi
+Müracaat Tarihi
+31.12.2026
+Son Müracaat Tarihi
+15.01.2027
+Sınav Takvimi (Öğretim Üyesi Dışındaki Öğretim Elemanı Kadroları İçin)
+Ön Değerlendirme İlan Tarihi
+21.01.2027
+Giriş Sınavı Tarihi
+26.01.2027
+Nihai Değerlendirme İlan Tarihi
+29.01.2027
+Sonuçların İlan Edileceği İnternet Sitesi
+https://www.kastamonu.edu.tr/index.php/tr/
+ÖĞRETİM ÜYESİ KADROLARI
+İlan No
+Birim
+Bölüm
+Ana Bilim Dalı/Ana Sanat Dalı/Program
+Ünvan
+Derece
+Adet
+2026-ÖÜ5-1
+Çatalzeytin Meslek Yüksekokulu
+Terapi ve Rehabilitasyon
+Engelli Bakımı ve Rehabilitasyon
+Doktor Öğretim Üyesi
+3
+1
+İlan Şartı: Engellilerde egzersiz ve aerobik güç uygulamaları üzerine çalışmış olup Web of Science (SCI-E) kapsamındaki Q1 düzeyi dergilerde alanıyla ilgili bilimsel makalesi olmak. Yükseköğretim kurumlarında en az 3 (üç) yıl ders vermiş olmak.
+2026-ÖÜ5-2
+Çatalzeytin Meslek Yüksekokulu
+Terapi ve Rehabilitasyon
+Engelli Bakımı ve Rehabilitasyon
+Doktor Öğretim Üyesi
+3
+1
+İlan Şartı: Alzheimer hastalığı ve hafif bilişsel bozukluk üzerine çalışmış olup Web of Science (SCI-E) kapsamındaki Q1, Q2 veya Q3 düzeyi dergilerde alanıyla ilgili en az 5 (beş) adet bilimsel makalesi olmak. Yükseköğretim kurumlarında en az 3 (üç) yıl ders vermiş olmak.
+2026-ÖÜ5-3
+Çatalzeytin Meslek Yüksekokulu
+Terapi ve Rehabilitasyon
+Fizyoterapi
+Doktor Öğretim Üyesi
+3
+1
+İlan Şartı: Engelli bakımı ve fizyoterapi üzerine çalışmış olup Web of Science (SCI-E) kapsamındaki Q1, Q2 veya Q3 düzeyi dergilerde alanıyla ilgili en az 5 (beş) adet bilimsel makalesi olmak. Yükseköğretim kurumlarında en az 3 (üç) yıl ders vermiş olmak.
+2026-ÖÜ5-4
+Diş Hekimliği Fakültesi
+Klinik Bilimler
+Ağız, Diş ve Çene Radyolojisi
+Doktor Öğretim Üyesi
+3
+1
+İlan Şartı: İlgili alanda uzmanlık eğitimi almış olup dental radyografilerde fraktal analiz ve dental implant tespiti üzerine çalışmış olmak.
+2026-ÖÜ5-5
+Diş Hekimliği Fakültesi
+Klinik Bilimler
+Diş Hastalıkları ve Tedavisi
+Doktor Öğretim Üyesi
+1
+1
+İlan Şartı: Uzmanlığını Restoratif Diş Tedavisi alanında almış olup beyaz nokta lezyonları, laminate veneer restorasyonları ve yaşam alışkanlıklarının diş çürüğü ile ilişkisi üzerine çalışmış olmak. Alanında en az 5 (beş) adet bilimsel çalışma yapmış olmak.
+2026-ÖÜ5-6
+Diş Hekimliği Fakültesi
+Klinik Bilimler
+Endodonti
+Doktor Öğretim Üyesi
+3
+1
+İlan Şartı: İlgili alanda uzmanlık eğitimi almış olup alanında bilgisayar destekli tasarım/üretim ve derin öğrenme uygulamaları üzerine çalışmış olmak. Yükseköğretim kurumları tarafından desteklenen bilimsel araştırma projesinde görev almış olmak.
+2026-ÖÜ5-7
+Diş Hekimliği Fakültesi
+Klinik Bilimler
+Ortodonti
+Doktor Öğretim Üyesi
+4
+1
+İlan Şartı: İlgili alanda uzmanlık eğitimi almış olup şeffaf plaklardan mikroplastik salınımı üzerine çalışmış olmak. Alanında en az 3 (üç) adet bilimsel çalışma yapmış olmak.
+2026-ÖÜ5-8
+Diş Hekimliği Fakültesi
+Klinik Bilimler
+Pedodonti
+Doktor Öğretim Üyesi
+3
+1
+İlan Şartı: İlgili alanda uzmanlık eğitimi almış olup kalp hastalığı olan ve süpernümerer dişe sahip çocuklar üzerine çalışmış olmak. Web of Science (SCI-E) kapsamındaki dergilerde Q1 düzeyi dergilerde alanıyla ilgili bilimsel makalesi olup ilgili alanda yükseköğretim kurumları tarafından desteklenen bilimsel araştırma projesinde görev almış olmak.
+2026-ÖÜ5-9
+Diş Hekimliği Fakültesi
+Klinik Bilimler
+Periodontoloji
+Doktor Öğretim Üyesi
+3
+1
+İlan Şartı: İlgili alanda uzmanlık eğitimi almış olup ampirik periodontitiste eser elementlerin oksidatif stres ve kemik metabolizması üzerine çalışmış olmak. Diş hekimliği eğitimi ve davranış bilimleri alanında özgün bilimsel makalesi olmak.
+2026-ÖÜ5-10
+Diş Hekimliği Fakültesi
+Klinik Bilimler
+Periodontoloji
+Doktor Öğretim Üyesi
+3
+1
+İlan Şartı: İlgili alanda uzmanlık eğitimi almış olup periodontal patojenler ile nörodejeneratif hastalıkların ilişkisi ve peri-implant hastalıklar üzerine çalışmış olmak.
+2026-ÖÜ5-11
+Diş Hekimliği Fakültesi
+Klinik Bilimler
+Protetik Diş Tedavisi
+Doktor Öğretim Üyesi
+1
+1
+İlan Şartı: İlgili alanda uzmanlık eğitimi almış olup dental reçinelerde doldurucu partikül dağılımı ve dental renk skalası üzerine çalışmış olmak. Web of Science (SCI-E) kapsamındaki Q1 düzeyi dergilerde alanıyla ilgili en az 2 (iki) adet bilimsel makalesi olmak.
+2026-ÖÜ5-12
+Eğitim Fakültesi
+Türkçe ve Sosyal Bilimler Eğitimi
+Türkçe Eğitimi
+Doktor Öğretim Üyesi
+5
+1
+İlan Şartı: Lisans ve lisansüstü eğitimlerini ilgili alanda yapmış olup dinleme stratejileri ve kültürlerarası etkileşim üzerine çalışmış olmak. TR Dizin kapsamında taranan dergilerde yayımlanmış en az 4 (dört) adet bilimsel makalesi olmak. AB Çerçeve Programları veya TÜBİTAK projelerinde yürütücü/danışman/araştırmacı olarak görev yapmış/yapıyor olmak. Yükseköğretim kurumlarında en az 3 (üç) yıl ders vermiş olmak.
+2026-ÖÜ5-13
+Eğitim Fakültesi
+Eğitim Bilimleri
+Rehberlik ve Psikolojik Danışmanlık
+Doktor Öğretim Üyesi
+1
+1
+İlan Şartı: Lisans ve lisansüstü eğitimlerini ilgili alanda yapmış olup işitme yetersizliği ve üstün yetenekli öğrenciler üzerine çalışmış olmak. Web of Science (SCI-E) kapsamındaki dergilerde alanıyla ilgili bilimsel makalesi olmak. Avrupa Birliği ve diğer kamu kurumları tarafından desteklenen projelerde yürütücü/danışman/araştırmacı olarak görev yapmış/yapıyor olmak. Yükseköğretim kurumlarında en az 3 (üç) yıl ders vermiş olmak.
+2026-ÖÜ5-14
+Güzel Sanatlar ve Tasarım Fakültesi
+Grafik Tasarımı
+Grafik Tasarımı
+Doktor Öğretim Üyesi
+3
+1
+İlan Şartı: Lisans ve sanatta yeterlik eğitimini Grafik alanında tamamlamış olup tipografik enstalasyon üzerine çalışmış olmak. Özgün sanatsal çalışmalarıyla sergi yapmış olup yükseköğretim kurumlarında en az 3 (üç) yıl ders vermiş olmak.
+2026-ÖÜ5-15
+İhsangazi Meslek Yüksekokulu
+Veterinerlik
+Laborant ve Veteriner Sağlık
+Doçent
+1
+1
+İlan Şartı: Doçentliğini Biyoloji alanında almış olup iç ortam hava kalitesi ile hayvancılık işletmelerinin hava mikrobiyolojisi üzerine çalışmış olmak. Web of Science (SCI-E) kapsamındaki Q1 düzeyi dergilerde alanıyla ilgili en az 5 (beş) adet bilimsel makalesi olmak.
+2026-ÖÜ5-16
+İletişim Fakültesi
+Halkla İlişkiler ve Reklamcılık
+Reklamcılık ve Tanıtım
+Doktor Öğretim Üyesi
+3
+1
+İlan Şartı: Lisans ve lisansüstü eğitimlerini iletişim alanında yapmış olup ahlaki panik ile sosyal medyanın beyin göçüne etkisi üzerine çalışmış olmak. TR Dizin kapsamında taranan dergilerde alanıyla ilgili en az 4 (dört) adet bilimsel makalesi olmak. Uluslararası kurum veya kuruluşlar tarafından desteklenen bilimsel araştırma projelerinde ve TÜBİTAK projelerinde yürütücü/danışman/araştırmacı olarak görev yapmış/yapıyor olmak. Yükseköğretim kurumlarında ders vermiş olmak.
+2026-ÖÜ5-17
+İnsan ve Toplum Bilimleri Fakültesi
+Felsefe
+Felsefe Tarihi
+Doçent
+1
+1
+İlan Şartı: Doçentliğini Felsefe alanında almış olup bilim tarihi ve Osmanlı’da matematiksel düşüncenin gelişimi üzerine çalışmış olmak.
+2026-ÖÜ5-18
+İnsan ve Toplum Bilimleri Fakültesi
+Felsefe
+Sistematik Felsefe ve Mantık
+Doçent
+1
+1
+İlan Şartı: Doçentliğini Felsefe alanında almış olup matematik tarihi ve felsefesi üzerine çalışmış olmak.
+2026-ÖÜ5-19
+İnsan ve Toplum Bilimleri Fakültesi
+Psikoloji
+Klinik Psikoloji
+Doktor Öğretim Üyesi
+3
+1
+İlan Şartı: Lisans eğitimini Psikoloji alanında, lisansüstü eğitimlerini Klinik Psikoloji alanında tamamlamış olmak. Psiko-onkoloji ve sosyal medya bağımlılığı üzerine çalışmış olup Web of Science (SSCI) kapsamındaki Q1 veya Q2 düzeyi dergilerde alanıyla ilgili en az 5 (beş) adet bilimsel makalesi olmak. AB Çerçeve Programları projelerinde veya TÜBİTAK projelerinde yürütücü/danışman/araştırmacı olarak görev yapmış/yapıyor olup yükseköğretim kurumlarında ders vermiş olmak.
+2026-ÖÜ5-20
+Kastamonu Meslek Yüksekokulu
+Elektrik ve Enerji
+Elektrik
+Doktor Öğretim Üyesi
+1
+1
+İlan Şartı: Yarı iletken veya optoelektronik malzeme ile devre elemanları üzerine çalışmış olup Web of Science (SCI-E) kapsamındaki dergilerde alanıyla ilgili en az 2 (iki) adet bilimsel makalesi olmak. Yükseköğretim kurumlarında alanında en az 3 (üç) yıl ders vermiş olmak.
+2026-ÖÜ5-21
+Mühendislik ve Mimarlık Fakültesi
+Peyzaj Mimarlığı
+Bitki Materyali ve Yetiştiriciliği
+Doktor Öğretim Üyesi
+3
+1
+İlan Şartı: Lisans ve lisansüstü eğitimlerini Peyzaj Mimarlığı alanında almış olup iklim değişikliği ve bitki besin maddeleri üzerine çalışmış olmak. Web of Science (SCI-E) kapsamındaki Q1 veya Q2 düzeyi dergilerde alanıyla ilgili en az 5 (beş) adet bilimsel makalesi olmak. AB Çerçeve Programları projelerinde veya TÜBİTAK projelerinde yürütücü/danışman/araştırmacı olarak görev yapmış/yapıyor olmak.
+2026-ÖÜ5-22
+Mühendislik ve Mimarlık Fakültesi
+Peyzaj Mimarlığı
+Peyzaj Teknikleri
+Doçent
+1
+1
+İlan Şartı: Doçentliğini Peyzaj Mimarlığı alanında almış olup peyzaj planlama ve peyzaj onarımı üzerine çalışmış olmak. Web of Science (SCI-E) kapsamındaki Q1, Q2 veya Q3 düzeyi dergilerde alanıyla ilgili en az 2 (iki) adet bilimsel makalesi olmak. AB Çerçeve Programları projelerinde veya TÜBİTAK projelerinde yürütücü/danışman/araştırmacı olarak görev yapmış/yapıyor olup yükseköğretim kurumlarında en az 3 (üç) yıl ders vermiş olmak.
+2026-ÖÜ5-23
+Mühendislik ve Mimarlık Fakültesi
+Elektrik-Elektronik Mühendisliği
+Telekomünikasyon
+Profesör
+1
+1
+İlan Şartı: Doçentliğini Elektrik-Elektronik Mühendisliği alanında almış olup iyonosferin uzaktan algılanması ve deprem ön kestirme üzerine çalışmış olmak.
+2026-ÖÜ5-24
+Sağlık Bilimleri Fakültesi
+Beslenme ve Diyetetik
+Beslenme ve Diyetetik
+Doktor Öğretim Üyesi
+3
+1
+İlan Şartı: Lisans ve lisansüstü eğitimlerini ilgili alanda yapmış olup bitkisel nootropikler ve gıdalarda patulin üzerine çalışmış olmak. Web of Science (SSCI, SCI-E, ESCI) kapsamında en az 2 (iki) tanesi Q1 düzeyi dergilerde olmak üzere 3 (üç) adet bilimsel makalesi olup yükseköğretim kurumlarında ders vermiş olmak.
+2026-ÖÜ5-25
+Sağlık Bilimleri Fakültesi
+Beslenme ve Diyetetik
+Beslenme ve Diyetetik
+Doktor Öğretim Üyesi
+3
+1
+İlan Şartı: Lisans ve lisansüstü eğitimlerini ilgili alanda yapmış olup emzirme öz yeterliliği ve bitkisel nootropikler üzerine çalışmış olmak. Web of Science (SCI-E) kapsamındaki Q1 düzeyi dergilerde en az 3 (üç) adet bilimsel makalesi olup TÜSEB ve TÜBİTAK ARDEB projelerinde yürütücü/araştırmacı olarak görev yapmış/yapıyor olmak. Yükseköğretim kurumlarında ders vermiş olmak.
+2026-ÖÜ5-26
+Sağlık Bilimleri Fakültesi
+Beslenme ve Diyetetik
+Beslenme ve Diyetetik
+Doktor Öğretim Üyesi
+3
+1
+İlan Şartı: Lisans ve lisansüstü eğitimlerini ilgili alanda yapmış olup emzirme özyeterliliği ile gıdalarda patulin üzerine çalışmış olmak. Web of Science (SCI-E) kapsamında en az 2 (iki) tanesi Q1 düzeyi dergilerde olmak üzere 3 (üç) adet bilimsel makalesi olup TÜSEB ve TÜBİTAK ARDEB projelerinde yürütücü/araştırmacı olarak görev yapmış/yapıyor olmak.
+2026-ÖÜ5-27
+Sağlık Bilimleri Fakültesi
+Ebelik
+Ebelik
+Doktor Öğretim Üyesi
+5
+1
+İlan Şartı: Doktorasını Kadın Sağlığı ve Hastalıkları Hemşireliği alanında yapmış olup travmatik doğum ve doğum sonu dönemde ruhsal sağlık üzerine çalışmış olmak. Web of Science (SCI-E) kapsamındaki Q1, Q2 veya Q3 düzeyi dergilerde yayımlanmış en az 3 (üç) adet bilimsel makalesi olmak. Yükseköğretim kurumlarında ders vermiş olmak.
+2026-ÖÜ5-28
+Spor Bilimleri Fakültesi
+Spor Yöneticiliği
+Spor Yöneticiliği
+Doçent
+2
+1
+İlan Şartı: Spor yönetimi ve sporda yapay zekâ üzerine çalışmış olup Web of Science (SCI-E, SSCI, ESCI) kapsamındaki dergilerde yayımlanmış en az 3 (üç) adet bilimsel makalesi olmak. Yükseköğretim kurumlarında en az 2 (iki) yıl ders vermiş olmak.
+2026-ÖÜ5-29
+Tıp Fakültesi
+Cerrahi Tıp Bilimleri
+Kadın Hastalıkları ve Doğum
+Doktor Öğretim Üyesi
+3
+1
+İlan Şartı: İlgili alanda uzmanlık eğitimi almış olup kronik hastalığı olan kadınlarda üreme sağlığı ve kontraseptif danışmanlık üzerine çalışmış olmak.
+2026-ÖÜ5-30
+Tıp Fakültesi
+Dahili Tıp Bilimleri
+Adli Tıp
+Doktor Öğretim Üyesi
+4
+1
+İlan Şartı: İlgili alanda uzmanlık eğitimi almış olup uygulamalı adli tıp ve hukuk ilişkisi üzerine çalışmış olmak. Alanıyla ilgili en az 2 (iki) bilimsel çalışmaya sahip olmak.
+2026-ÖÜ5-31
+Tıp Fakültesi
+Dahili Tıp Bilimleri
+Deri ve Zührevi Hastalıklar
+Doktor Öğretim Üyesi
+4
+1
+İlan Şartı: İlgili alanda uzmanlık eğitimi almış olmak.
+2026-ÖÜ5-32
+Tıp Fakültesi
+Dahili Tıp Bilimleri
+Göğüs Hastalıkları
+Doktor Öğretim Üyesi
+4
+1
+İlan Şartı: İlgili alanda uzmanlık eğitimi almış olmak.
+2026-ÖÜ5-33
+Tıp Fakültesi
+Dahili Tıp Bilimleri
+Kardiyoloji
+Doktor Öğretim Üyesi
+3
+1
+İlan Şartı: İlgili alanda uzmanlık eğitimi almış olup Behçet Sendromu ve benzeri romatizmal hastalıklarda kardiyak tutulum üzerine çalışmış olmak.
+2026-ÖÜ5-34
+Tıp Fakültesi
+Dahili Tıp Bilimleri
+Ruh Sağlığı ve Hastalıkları
+Doktor Öğretim Üyesi
+4
+1
+İlan Şartı: İlgili alanda uzmanlık eğitimi almış olup uyku ile ilişkili bozukluklar üzerine çalışmış olmak. Bilişsel davranışçı terapi eğitimi almış olmak.
+2026-ÖÜ5-35
+Tıp Fakültesi
+Temel Tıp Bilimleri
+Tıbbi Biyokimya
+Doktor Öğretim Üyesi
+4
+1
+İlan Şartı: İlgili alanda uzmanlık eğitimi almış olup immünoanaliz yöntemleri üzerine çalışmış olmak.
+2026-ÖÜ5-36
+Tosya Meslek Yüksekokulu
+Elektrik ve Enerji
+Elektrik
+Doktor Öğretim Üyesi
+5
+1
+İlan Şartı: Lisans ve lisansüstü eğitimlerini Elektrik-Elektronik Mühendisliği alanında yapmış olup optimizasyon üzerine çalışmış olmak. Web of Science (SCI-E) kapsamındaki dergilerde yayımlanmış en az 2 (iki) adet bilimsel makalesi olup yükseköğretim kurumlarında en az 3 (üç) yıl ders vermiş olmak.
+2026-ÖÜ5-37
+Veteriner Fakültesi
+Klinik Bilimler
+Veterinerlik İç Hastalıkları
+Doktor Öğretim Üyesi
+5
+1
+İlan Şartı: Doktorasını Veteriner İç Hastalıkları alanında yapmış olup metabolizma hastalıkları ve klinik biyobelirteçler üzerine çalışmış olmak. Web of Science (SCI-E) kapsamındaki dergilerde alanıyla ilgili yayımlanmış en az 5 (beş) adet bilimsel makalesi olup en az 3 (üç) adet TÜBİTAK projesinde yürütücü/danışman/araştırmacı olarak görev yapmış/yapıyor olmak.
+ÖĞRETİM ÜYESİ DIŞINDAKİ ÖĞRETİM ELEMANI KADROLARI
+İlan No
+Birim
+Bölüm
+Ana Bilim/Ana Sanat Dalı/ Program
+Ünvan
+Derece
+Adet
+ALES Puanı
+Yabancı Dil Puanı
+2026-ÖE2-1
+Daday Nafi ve Ümit Çeri Meslek Yüksekokulu
+Gıda İşleme
+Un ve Unlu Mamuller Teknolojisi
+Öğretim Görevlisi (Ders Vermekle Görevli)
+6
+1
+SÖZ-70
+-
+İlan Şartı: Lisans ve tezli yüksek lisans eğitimini Gastronomi ve Mutfak Sanatları alanında yapmış olup mutfak kültüründe unlu mamuller üzerine çalışmış olmak. Alanında en az 2 (iki) adet bilimsel çalışma yapmış olup lisans mezuniyeti sonrası alanında belgelendirmek kaydıyla en az 1 (bir) yıl tecrübeye sahip olmak. Alanında MEB onaylı usta öğreticilik belgesine sahip olmak.
+2026-ÖE2-2
+Yabancı Diller Yüksekokulu
+Yabancı Diller
+Yabancı Diller
+Öğretim Görevlisi (Ders Vermekle Görevli)
+5
+1
+SÖZ/SAY/EA-70
+Almanca-85
+İlan Şartı: Almanca Öğretmenliği, Almanca Mütercim ve Tercümanlık veya Alman Dili ve Edebiyatı lisans mezunu olmak. Bu alanların birinde tezli yüksek lisans yapmış olup alanıyla ilgili TR Dizin kapsamındaki dergilerde bilimsel makaleye sahip olmak.
+Müracaata İlişkin Bilgiler
+- Adaylar müracaatlarını Üniversite Bilgi Yönetim Sistemi üzerinden (ubys.kastamonu.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris?sistemgiristip=1) elektronik ortamda yapacaklardır.
+Genel ve Özel Şartlar
+1- 657 sayılı Devlet Memurları Kanunu’nun 48’inci maddesinde belirtilen şartları taşımak esastır.
+2- Diplomalarını yabancı ülkelerden alanlar için Yükseköğretim Kurulu Başkanlığı veya Üniversitelerarası Kurul Başkanlığınca onaylanmış olması gerekmektedir.
+3- Öğretim Görevlisi adaylarının ALES’ten en az 70, Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olması gerekir. ALES puanlarının geçerlilik süresi sınav sonuçlarının açıklandığı tarihten itibaren 5 (beş) yıldır. Adaylarda, yabancı dille eğitim ve öğretim yapılan programlardaki öğretim görevlisi kadrolarına yapılacak atamalarda atama yapılacak programın eğitim dilinde; bilim alanı yabancı dille ilgili kadrolara yapılacak öğretim görevlisi atamaları ile 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 5 inci maddesinin birinci fıkrasının (ı) bendi uyarınca zorunlu yabancı dil dersini vermek üzere öğretim görevlisi kadrolarına yapılacak atamalarda ilgili dilde; yükseköğretim kurumlarının uluslararası ilişkiler ile yabancı dille ilgili uygulamalı birimlerinde istihdam edilecek öğretim görevlisi atamalarında, en az bir dilde Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az (Değişik ibare:RG-18/5/2021-31485) 85 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puana sahip olma şartı aranır.
+4- Öğretim Görevlisi kadrosuna başvuracak adaylarda en az tezli yüksek lisans derecesine sahip olmak veya lisans ve yüksek lisans derecesini birlikte veren programlardan mezun olmak şartı aranır.
+5- Öğretim Görevlisi adaylarının transkriptleri ön değerlendirme ve nihai değerlendirme safhasında aşağıdaki esaslara göre değerlendirilecektir:
+a. Transkriptlerde sadece dörtlük not sistemi olması halinde Yükseköğretim Kurulunun eşdeğerlik tablosu kullanılacaktır.
+b. Transkriptlerde sadece yüzlük not sistemi olması halinde yüzlük not kullanılacaktır.
+c. Transkriptlerde sadece beşlik not sistemi olması halinde Yükseköğretim Kurulunun eşdeğerlik tablosu kullanılacaktır.
+d. Transkriptte hem dörtlük hem yüzlük not sistemi olması halinde adayın mezun olduğu dönemde üniversitenin resmi not sistemi dörtlükse Yükseköğretim Kurulunun eşdeğerlik tablosu kullanılacaktır.
+e. Transkriptte hem beşlik hem yüzlük not sistemi olması halinde adayın mezun olduğu dönemde üniversitenin resmi not sistemi beşlikse Yükseköğretim Kurulunun eşdeğerlik tablosu kullanılacaktır.
+Müracaatlarda Talep Edilen Evrak
+Sisteme Yüklenecek Belgeler (https://pdb.kastamonu.edu.tr/index.php/mevzuat/akademik-ilan-mueracaatlarinda-talep-edilen-evrak)
+Öğretim Üyesi Kadroları İçin
+1- KYS-FRM-056 Öğretim Üyesi Müracaat Dilekçesi
+2- Özgeçmiş (YÖKSİS formatında)
+3- “Kurum Dışı personel için” Son altı ay içerisinde çekilmiş 1 (bir) adet fotoğraf
+4- “Kurum Dışı personel için” Nüfus Cüzdanı Fotokopisi
+5- “Kurum Dışı erkek adaylar için” Askerlik Durum Belgesi (*) (Askerlik hizmetini yerine getirenlerin terhis belgesini eklemesi gerekmektedir.)
+6- “Kurum Dışı personel için” Adli Sicil Belgesi (*)
+7- Yabancı Dil Belgesi
+8- Tecrübe Belgesi (İlan edilen kadroya bağlı olarak-Çalışılan yerlerden alınan ıslak veya elektronik imzalı tecrübe belgesi)
+9- “Kurum Dışı personel (Açıktan veya yeniden atanacaklar) için” Kamu hastanelerinden alınmış sağlık kurulu raporu (Atanmadan önce ilgili birime teslim edeceklerdir.) (Ruh Sağlığı ve Hastalıkları Uzmanı Hekimlerince verilmesi kaydıyla heyet raporlarında görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmadığına dair karar raporda yer almalıdır.)
+10- Lisans, yüksek lisans, doktora/sanatta yeterlik/uzmanlık belgesi, doçentlik belgesi (*)
+11- KYS-FRM-812 Akademik Yükseltilme ve Atanma Müracaat Formu (Profesör ve Doçent) (ıslak imzalı taranmış hali)
+12- KYS-FRM-(267-278) Profesör Kadrosu için Akademik Yükseltilme ve Atanma Müracaat Formu (ıslak imzalı taranmış hali)
+13- KYS-FRM-043 Akademik Yükseltilme ve Atanma Müracaat Formu (Dr. Öğr. Üyesi) (ıslak imzalı taranmış hali)
+14- “Kurum Dışı personel için” HİTAP Hizmet Dökümü (*) (Halen başka bir kamu kurumunda çalışmakta olanlar ile herhangi bir kamu kurumundan ayrılmış olanlardan istenmektedir.)
+15- “Kurum Dışı personel için” Yerleşim Yeri Belgesi (İkametgâh) (*)
+16- “Kurum Dışı personel için” KVK-FR0
