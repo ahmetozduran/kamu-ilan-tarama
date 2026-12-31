@@ -1523,7 +1523,7 @@ Tören sonunda öğretim üyelerinin eşliğinde beyaz önlüklerini giyen ve Do
 - tarih yok · - · akademik · Munzur Üniversitesi Öğretim Görevlisi Alım İlanı · https://www.ilan.gov.tr/ilan/2345936/kamu-akademik-personel-akademik-personel-alimlari-munzur-universitesi-ogretim-gorevlisi-alim-ilani (`ilanlar/2026-12/ilangovtr-ogretmen-pc-e37d413655bbf3ca.md`)
   > a koordinatörlüğünde görev yapacak öğretim görevlisi (uygulamalı birim) 1 6 mühendisliğin herhangi bir alanında lisans mezunu olup, nanoteknoloji ve ileri malzemeler alanında tezli yüksek lisans ya
 
-## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (122 ilan)
+## AĞ 3 — Başlığında/girişinde öğretmen, eğitmen, usta öğretici ya da SYDV geçenler (123 ilan)
 
 Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücretli öğretmenlik, SYDV).
 
@@ -1773,6 +1773,8 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
   > ısparta aksu sosyal yardımlaşma ve dayanışma vakfı başkanlığı — temizlik görevlisi kadın (kamu işçi alımı) ısparta · son başvuru: 7 ocak 20
 - 2027-01-08 · Burdur · isci · Burdur Bucak SYDV (kamu işçi alımı) Burdur · Son başvuru: 8 Ocak 2027, 23:59 · İŞKUR Kurumdışı Kamu İşçi Alımı · https://www.iskur.gov.tr/medya/gqiibibb/burdur-bucak-sydv-08012026.pdf (`ilanlar/2026-12/iskur-05981b96d27243d7.md`)
   > burdur bucak sydv (kamu işçi alımı) burdur · son başvuru: 8 ocak 2027, 23:59 · işkur kurumdışı kamu işçi al
+- 2027-01-08 · Denizli · isci · Denizli Bozkurt SYDV — Temizlik personeli (kamu işçi alımı) Denizli · Son başvuru: 8 Ocak 2027 · İŞKUR Kurumdışı Kamu İşçi Alımı · https://www.iskur.gov.tr/medya/uodgmz3d/denizli-bozkurt-sydv.pdf (`ilanlar/2026-12/iskur-3631ca9722b015f5.md`)
+  > denizli bozkurt sydv — temizlik personeli (kamu işçi alımı) denizli · son başvuru: 8 ocak 2027 · işkur kurumdı
 
 ## Son başvurusu geçmemiş (1715)
 
