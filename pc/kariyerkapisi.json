@@ -1,5 +1,5 @@
 {
-    "zaman":  "2026-12-31T14:30:06",
+    "zaman":  "2026-12-31T22:00:07",
     "bilgisayar":  "LOGIX",
     "surum":  3,
     "token_bitis":  "2027-11-26T21:00:00",
@@ -11,23 +11,6 @@
                                         }
                   },
     "kariyerkapisi_ilanlar":  [
-                                  {
-                                      "guid":  "0c36199b-a675-4ed5-b418-7df9decea6fa",
-                                      "kurumAdi":  "TARIM VE ORMAN BAKANLIĞI",
-                                      "birimAdi":  "PERSONEL GENEL MÜDÜRLÜĞÜ/YETENEK YÖNETİMİ VE EĞİTİM DAİRE BAŞKANLIĞI",
-                                      "ilanBaslik":  "TARIM VE ORMAN BAKANLIĞI - TARIM VE ORMAN UZMAN YARDIMCILIĞI YARIŞMA SINAV İLANI",
-                                      "ilanTipi":  1,
-                                      "ilanTuru":  "A Grubu Memur (Kariyer Meslek)",
-                                      "sonDurumu":  "Aktif",
-                                      "basTarih":  "2026-12-14T09:00:00",
-                                      "bitTarih":  "2026-12-31T17:00:00",
-                                      "onay":  1,
-                                      "onayAciklama":  "",
-                                      "onayDate":  "2026-12-07T10:42:24.98",
-                                      "logo_Path":  "b9638ed1-17b7-4508-9f6e-34a7bda0bab2.png",
-                                      "basvuruLinki":  "",
-                                      "closestIlanStartDate":  "2027-01-04T00:01:00"
-                                  },
                                   {
                                       "guid":  "378b8c4b-4957-4880-98fb-008725c4f164",
                                       "kurumAdi":  "NÜKLEER DÜZENLEME KURUMU BAŞKANLIĞI",
@@ -841,6 +824,23 @@
                                       "onayAciklama":  null,
                                       "onayDate":  "2026-12-25T13:30:52.17",
                                       "logo_Path":  "d4c65294-29d3-4092-97b8-33998f4f4076.png",
+                                      "basvuruLinki":  "",
+                                      "closestIlanStartDate":  "2027-01-04T00:01:00"
+                                  },
+                                  {
+                                      "guid":  "78105b9d-f548-4dde-bf4d-d7e591f7a8d2",
+                                      "kurumAdi":  "GÜNEY EGE KALKINMA AJANSI (GEKA)",
+                                      "birimAdi":  "KURUMSAL HİZMETLER BİRİMİ",
+                                      "ilanBaslik":  "GÜNEY EGE KALKINMA AJANSI (GEKA) - GÜNEY EGE KALKINMA AJANSI (GEKA) - PERSONEL ALIM İLANI (3 UZMAN PERSONEL)",
+                                      "ilanTipi":  1,
+                                      "ilanTuru":  "Sözleşmeli Personel İlanları",
+                                      "sonDurumu":  "Aktif",
+                                      "basTarih":  "2027-02-01T00:00:00",
+                                      "bitTarih":  "2027-02-15T23:59:00",
+                                      "onay":  1,
+                                      "onayAciklama":  "KPSS Puanlarını güncelleyelim.",
+                                      "onayDate":  "2026-12-31T16:33:46.607",
+                                      "logo_Path":  "1db63020-d0f5-482b-b136-31fee9b9576e.png",
                                       "basvuruLinki":  "",
                                       "closestIlanStartDate":  "2027-01-04T00:01:00"
                                   },
