@@ -3354,7 +3354,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (2798)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (2800)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -6190,3 +6190,5 @@ PERSONEL DAİRE BAŞKANLIĞI · https://pdb.artvin.edu.tr/tr/duyuru/ogretim-uyes
 - 2027-01-01 · Siirt · akademik · Üniversitemiz Çeşitli Birimlerine Öğretim Üyesi ve Öğretim Elemanı Alınacaktır. · https://pdb.siirt.edu.tr/tr/icerik/universitemiz-cesitli-birimlerine-ogretim-uyesi-ve-ogretim-elemani-alinacaktir-3 (`ilanlar/2027-01/uni-siirt.edu.tr-pc-a01dadf5e01e0b46.md`)
 - 2027-01-01 · - · akademik · Öğretim Elemanı İlanı · https://personel.tarsus.edu.tr/tr/news-detail/ogretim-elemani-ilani/18944 (`ilanlar/2027-01/uni-tarsus.edu.tr-pc-e41c13e816ddf1fa.md`)
 - 2027-01-01 · Çorum · kamu · Hemodiyaliz seansında atılan suyun geri kazanılması hedefleniyor · https://hitit.edu.tr/tr/hitit/hemodiyaliz-seansinda-atilan-suyun-geri-kazanilmasi-hedefleniyor (`ilanlar/2027-01/uni-hitit.edu.tr-74bf78d097b419b2.md`)
+- 2027-01-01 · - · kamu · ortaöğretim mezunu · https://www.memurjet.com/forum/b/7rrs7-ortaogretim-mezunu (`ilanlar/2027-01/memurjet-0c6afb68e14db701.md`)
+- 2027-01-01 · - · kamu · İşsizlikkk · https://www.memurjet.com/forum/b/v73v8-issizlikkk (`ilanlar/2027-01/memurjet-de7e374feddd7356.md`)
