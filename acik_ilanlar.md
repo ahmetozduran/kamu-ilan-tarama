@@ -4,7 +4,7 @@
 
 Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF dahil) yapılan kelime taramasıdır; başlığa bakılmaz. Her taramada üç ağdaki ilanların HEPSİ tek tek değerlendirilir. Alıntı yalnızca ipucudur (menü/kenar çubuğundan gelebilir); kararı ilan metninden ver. Aynı ilanın başka sitelerdeki kopyaları 'kopyalar' satırında; ilk satır resmî metni en iyi veren kopyadır.
 
-## AĞ 1 — Metninde 'Matematik' geçenler (439 ilan)
+## AĞ 1 — Metninde 'Matematik' geçenler (440 ilan)
 
 İşçi statüsündekiler dahil (belediye şirketi/İŞKUR öğretmen talepleri). '[şart bağlamında]' işaretliler (Matematik, lisans/mezun/kadro/şart sözcüklerinin yanında geçiyor) en üstte.
 
@@ -975,6 +975,8 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > ıl ders verme tecrübesine sahip olmak. profesör cebir ve sayılar teorisi 1 1 doçentliğini matematik alanında almış olup, ötelenmiş özel sayı dizileri ve genelleştirilmiş özel polinomlar üze
 - tarih yok · - · akademik · Mimar Sinan Güzel Sanatlar Üniversitesi Öğretim Üyesi Alım İlanı · https://www.ilan.gov.tr/ilan/2345953/kamu-akademik-personel-akademik-personel-alimlari-mimar-sinan-guzel-sanatlar-universitesi-ogretim-uyesi-alim-ilani (`ilanlar/2026-12/ilangovtr-matematik-pc-43219968971430a4.md`)
   > # mimar sinan güzel sanatlar üniversitesi öğretim üyesi alım ilanı - kaynak: ilangovtr-matematik-pc - adres: https://www.ilan.gov.tr/ilan/2345953/kamu-akademik-personel-akademik-personel
+- tarih yok · - · akademik · Akademik Personel Alım İlanı · https://w3.sdu.edu.tr/duyuru/14385/akademik-personel-alim-ilani (`ilanlar/2027-01/uni-sdu.edu.tr-4a3341ddb5ba3546.md`)
+  > ve otomasyon topluluğu 127. üniversiteli aktif gençlik topluluğu 82. matematik topluluğu 128. üniversiteli fenerbahçeliler topluluğu 83.
 
 ## AĞ 2 — Metninde bölüm şartsız lisans ifadesi geçenler (219 ilan)
 
@@ -3342,7 +3344,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (2783)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (2786)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -6163,3 +6165,6 @@ PERSONEL DAİRE BAŞKANLIĞI · https://pdb.artvin.edu.tr/tr/duyuru/ogretim-uyes
 - 2027-01-01 · Mardin · akademik · T.C. MARDİN ARTUKLU ÜNİVERSİTESİ - 31.12.2026 Tarihli ve 33477 Sayılı Resmi Gazete Öğretim Üyesi Alım İlanı (Prof.Dr., Doç.Dr., Dr.Öğr.Üyesi) (31.12.2026-14.01.2027) · https://artuklu.edu.tr/tr/duyurular/31122026-tarihli-ve-33477-sayili-resmi-gazete-ogretim-uyesi-alim-ilani-profdr-docdr-drogruyesi-31122026-14012027 (`ilanlar/2027-01/uni-artuklu.edu.tr-pc-8375804dbe8f4ea9.md`)
 - 2027-01-01 · Mardin · akademik · T.C. MARDİN ARTUKLU ÜNİVERSİTESİ - 31.12.2026 Tarihli ve 33477 Sayılı Resmi Gazete Öğretim Elemanı Alım İlanı (Arş.Gör.,Öğr.Gör.) (31.12.2026/14.01.2027) · https://artuklu.edu.tr/tr/duyurular/31122026-tarihli-ve-33477-sayili-resmi-gazete-ogretim-elemani-alim-ilani-arsgorogrgor-3112202614012027 (`ilanlar/2027-01/uni-artuklu.edu.tr-pc-517d5d5ad57f232e.md`)
 - 2027-01-01 · - · kamu · İİBF 26-27 Güz Yarıyılı Final Sınav Programı Duyurulması Hk. (Güncel) · https://avrasya.edu.tr/2026/12/iibf-26-27-guz-yariyili-final-sinav-programi-duyurulmasi-hk/ (`ilanlar/2027-01/uni-avrasya.edu.tr-pc-01a46e14dd8614a5.md`)
+- 2027-01-01 · Antalya · kamu · Antalya Büyükşehir Belediyesi 100 Memur Alımı Yapacak · https://kariyerbankasi.net/antalya-buyuksehir-belediyesi-100-memur-alimi-yapacak/ (`ilanlar/2027-01/kariyerbankasi-bb9f9af0b006fe67.md`)
+- 2027-01-01 · Ankara · kamu · İç Anadolu Belediyeler Birliği 1 Psikolog Alımı 2027 · https://www.isinolsa.com/pdf-ilan/ic-anadolu-belediyeler-birligi-1-psikolog-alimi-2027/ (`ilanlar/2027-01/isinolsa-49f13b9eadf3c78e.md`)
+- 2027-01-01 · - · akademik · Akademik Personel Alım İlanı · https://w3.sdu.edu.tr/duyuru/14385/akademik-personel-alim-ilani (`ilanlar/2027-01/uni-sdu.edu.tr-4a3341ddb5ba3546.md`)
