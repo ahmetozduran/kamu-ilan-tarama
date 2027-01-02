@@ -3335,7 +3335,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (2784)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (2785)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -6159,3 +6159,4 @@ PERSONEL DAİRE BAŞKANLIĞI · https://pdb.artvin.edu.tr/tr/duyuru/ogretim-uyes
 - 2027-01-02 · - · akademik · Öğretim Elemanı İlanı · https://pdb.dicle.edu.tr/duyurular/4107?lang=tr (`ilanlar/2027-01/uni-dicle.edu.tr-pc-341ea3fbf0b9f21f.md`)
 - 2027-01-02 · Ankara · kamu · Sağlık Bakanlığı 590 Ağız ve Diş Sağlığı Teknikeri Alımı Yapıyor · https://kariyerbankasi.net/saglik-bakanligi-590-agiz-ve-dis-sagligi-teknikeri-alimi-yapiyor/ (`ilanlar/2027-01/kariyerbankasi-bf537bb44aeae496.md`)
 - 2027-01-02 · - · akademik · Dr. Öğretim Üyesi Suna Özcan'ın Makalesi SSCI Kapsamında Q1 Diliminde Yer Alan Journal of Speech, Language, and Hearing Research'te Yayımlandı · https://www.29mayis.edu.tr/tr/haber/dr-ogretim-uyesi-suna-ozcanin-makalesi-ssci-kapsaminda-q1-diliminde-yer-alan-journal-of-speech-language-and-hearing-researchte-yayimlandi (`ilanlar/2027-01/uni-29mayis.edu.tr-3d1a875cf7a51437.md`)
+- 2027-01-02 · - · kamu · Ortaogretım adalet mezunuyum. Kpssden 65 aldım. Ehlıyetım yok. · https://www.memurjet.com/forum/b/3a7hw-ortaogretim-adalet-mezunuyum-kpssden-65-aldim-ehliyetim-yok (`ilanlar/2027-01/memurjet-ca7adceadc5a5cfb.md`)
