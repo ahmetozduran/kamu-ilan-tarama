@@ -4,7 +4,7 @@
 
 Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF dahil) yapılan kelime taramasıdır; başlığa bakılmaz. Her taramada üç ağdaki ilanların HEPSİ tek tek değerlendirilir. Alıntı yalnızca ipucudur (menü/kenar çubuğundan gelebilir); kararı ilan metninden ver. Aynı ilanın başka sitelerdeki kopyaları 'kopyalar' satırında; ilk satır resmî metni en iyi veren kopyadır.
 
-## AĞ 1 — Metninde 'Matematik' geçenler (435 ilan)
+## AĞ 1 — Metninde 'Matematik' geçenler (436 ilan)
 
 İşçi statüsündekiler dahil (belediye şirketi/İŞKUR öğretmen talepleri). '[şart bağlamında]' işaretliler (Matematik, lisans/mezun/kadro/şart sözcüklerinin yanında geçiyor) en üstte.
 
@@ -442,6 +442,8 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > [şart bağlamında] halkla ilişkiler ve dijital kültür konularında yayınları bulunmak. fen edebiyat fakültesi matematik analiz ve fonksiyonlar teorisi doçent 1 1 doçent unvanını matematik alanında almış olmak.
 - tarih yok · Trabzon · akademik · Trabzon Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı · https://www.ilan.gov.tr/ilan/2345930/kamu-akademik-personel-akademik-personel-alimlari-trabzon-universitesi-rektorlugu-ogretim-uyesi-alim-ilani (`ilanlar/2026-12/ilangovtr-matematik-pc-ad35a84af42eb1a7.md`)
   > [şart bağlamında] ller ve hayvan motifleri üzerine çalışmalar yapmış olmak 202612130 fatih eğitim fakültesi matematik ve fen bilimleri eğitimi fen bilgisi eğitimi 1 3 dr. öğr. üyesi fatih eğitim fakültesi fe
+- tarih yok · - · isci · BOTAŞ 152 Daimi İşçi Alımı Yapacak! Kadro ve Şartlar? Başvurular Belli Oldu · https://www.isinolsa.com/botas-152-daimi-isci-alimi-yapacak-kadro-ve-sartlar-basvurular-belli-oldu/ (`ilanlar/2027-01/isinolsa-0dda455f4b5e6ceb.md`)
+  > [şart bağlamında] n: 1 ziraat: 1 uzman yardımcılığı kadrolarında hukuk, iktisat, işletme, maliye, sbf/iibf, matematik ve istatistik mezunları arandı. büro görevlisi kadroları adalet ile muhasebe ve vergi uyg
 - 2027-01-04 · Zonguldak · akademik · Zonguldak Bülent Ecevit Üniversitesi 95 Öğretim Üyesi Alımı 2026 · https://memuralimilanlari.com/ilan/zonguldak-bulent-ecevit-universitesi-95-ogretim-uyesi-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-7d9e0c9e647a6da0.md`)
   > l simülasyon çalışmaları yapmış olmak. matematik bilim alanında doçent ünvanı almış olmak. kınetik denklemler için ters problemler üzerine
 - 2027-01-04 · Zonguldak · akademik · 20 Aralık 2026 Tarihli Öğretim Üyesi Alım İlanı · https://www.beun.edu.tr/tr/announcements/20-aralik-2026-tarihli-ogretim-uyesi-alim-i-lani-7QDZDAEXB3 (`ilanlar/2026-12/uni-beun.edu.tr-027ab5cefbea4dcb.md`)
@@ -3328,7 +3330,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (2766)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (2767)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -6132,3 +6134,4 @@ PERSONEL DAİRE BAŞKANLIĞI · https://pdb.artvin.edu.tr/tr/duyuru/ogretim-uyes
 - 2027-01-01 · - · kamu · ortaöğretim mezunu · https://www.memurjet.com/forum/b/7rrs7-ortaogretim-mezunu (`ilanlar/2027-01/memurjet-0c6afb68e14db701.md`)
 - 2027-01-01 · - · kamu · İşsizlikkk · https://www.memurjet.com/forum/b/v73v8-issizlikkk (`ilanlar/2027-01/memurjet-de7e374feddd7356.md`)
 - 2027-01-01 · Aydın · akademik · 30 ARALIK ÖĞRETİM ÜYESİ VE ÖĞRETİM ELEMANI İLANI · https://www.harran.edu.tr/Duyurular/ogretim-uyesi-ve-ogretim-elemani-ilani-4874 (`ilanlar/2027-01/uni-harran.edu.tr-869e6c13cdecf81a.md`)
+- 2027-01-02 · - · kamu · Ev ve Arsa Satışında Güvenli Ödeme Zorunlu Oldu! 600 TL İşlem Bedeli Alınacak · https://www.isinolsa.com/ev-ve-arsa-satisinda-guvenli-odeme-zorunlu-oldu-600-tl-islem-bedeli-alinacak/ (`ilanlar/2027-01/isinolsa-f386d5d1b88906d2.md`)
