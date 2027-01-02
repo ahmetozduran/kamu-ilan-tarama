@@ -4,7 +4,7 @@
 
 Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF dahil) yapılan kelime taramasıdır; başlığa bakılmaz. Her taramada üç ağdaki ilanların HEPSİ tek tek değerlendirilir. Alıntı yalnızca ipucudur (menü/kenar çubuğundan gelebilir); kararı ilan metninden ver. Aynı ilanın başka sitelerdeki kopyaları 'kopyalar' satırında; ilk satır resmî metni en iyi veren kopyadır.
 
-## AĞ 1 — Metninde 'Matematik' geçenler (436 ilan)
+## AĞ 1 — Metninde 'Matematik' geçenler (437 ilan)
 
 İşçi statüsündekiler dahil (belediye şirketi/İŞKUR öğretmen talepleri). '[şart bağlamında]' işaretliler (Matematik, lisans/mezun/kadro/şart sözcüklerinin yanında geçiyor) en üstte.
 
@@ -442,6 +442,8 @@ Aşağıdaki üç AĞ, açık ya da tarihsiz her ilanın tam metninde (OCR/PDF d
   > [şart bağlamında] halkla ilişkiler ve dijital kültür konularında yayınları bulunmak. fen edebiyat fakültesi matematik analiz ve fonksiyonlar teorisi doçent 1 1 doçent unvanını matematik alanında almış olmak.
 - tarih yok · Trabzon · akademik · Trabzon Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı · https://www.ilan.gov.tr/ilan/2345930/kamu-akademik-personel-akademik-personel-alimlari-trabzon-universitesi-rektorlugu-ogretim-uyesi-alim-ilani (`ilanlar/2026-12/ilangovtr-matematik-pc-ad35a84af42eb1a7.md`)
   > [şart bağlamında] ller ve hayvan motifleri üzerine çalışmalar yapmış olmak 202612130 fatih eğitim fakültesi matematik ve fen bilimleri eğitimi fen bilgisi eğitimi 1 3 dr. öğr. üyesi fatih eğitim fakültesi fe
+- tarih yok · Yalova · akademik · 31.12.2026 31 Aralık 2026 tarihli ve 33477 sayılı Resmî Gazete'de yayımlanan öğretim üyesi alım ilanımızın 11 ilan numaralı kadrosuna ilişkin düzeltme ilanı, aynı tarihli ve 33477 sayılı (6. Mükerrer) Resmî Gazete'de yayımlanmıştır. · https://personel.yalova.edu.tr/Page/Duyuru/31-aralik-2026-tarihli-ve-33477-sayili-resmi-gazetede-yayimlanan-ogretim-uyesi-alim-ilanimizin-11-ilan-numarali-kadrosuna-iliskin-duzeltme-ilani-ayni-tarihli-ve-33477-sayili-6-mukerrer-resmi-gazetede-yayimlanmistir (`ilanlar/2027-01/uni-yalova.edu.tr-6c5ded0f259f5a83.md`)
+  > [şart bağlamında] endis, yüksek mimar, mimar, jeolog, hidrojeolog, hidrolog, jeofizikçi, fizikçi, kimyager, matematikçi, istatistikçi, yöneylemci (hareket araştırmacısı), matematiksel iktisatcı, ekonomici ve
 - tarih yok · - · isci · BOTAŞ 152 Daimi İşçi Alımı Yapacak! Kadro ve Şartlar? Başvurular Belli Oldu · https://www.isinolsa.com/botas-152-daimi-isci-alimi-yapacak-kadro-ve-sartlar-basvurular-belli-oldu/ (`ilanlar/2027-01/isinolsa-0dda455f4b5e6ceb.md`)
   > [şart bağlamında] n: 1 ziraat: 1 uzman yardımcılığı kadrolarında hukuk, iktisat, işletme, maliye, sbf/iibf, matematik ve istatistik mezunları arandı. büro görevlisi kadroları adalet ile muhasebe ve vergi uyg
 - 2027-01-04 · Zonguldak · akademik · Zonguldak Bülent Ecevit Üniversitesi 95 Öğretim Üyesi Alımı 2026 · https://memuralimilanlari.com/ilan/zonguldak-bulent-ecevit-universitesi-95-ogretim-uyesi-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-7d9e0c9e647a6da0.md`)
@@ -1672,7 +1674,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-01-08 · Denizli · isci · Denizli Bozkurt SYDV — Temizlik personeli (kamu işçi alımı) Denizli · Son başvuru: 8 Ocak 2027 · İŞKUR Kurumdışı Kamu İşçi Alımı · https://www.iskur.gov.tr/medya/uodgmz3d/denizli-bozkurt-sydv.pdf (`ilanlar/2026-12/iskur-3631ca9722b015f5.md`)
   > denizli bozkurt sydv — temizlik personeli (kamu işçi alımı) denizli · son başvuru: 8 ocak 2027 · işkur kurumdı
 
-## Son başvurusu geçmemiş (1655)
+## Son başvurusu geçmemiş (1656)
 
 - 2027-01-02 · - · akademik · Kadir Has Üniversitesi Öğretim Üyesi Alım İlanı · ocr:- · https://www.ilan.gov.tr/ilan/2330586/kamu-akademik-personel-akademik-personel-alimlari-kadir-has-universitesi-ogretim-uyesi-alim-ilani (`ilanlar/2026-12/ilangovtr-pc-0cc204636430b5e3.md`)
 - 2027-01-02 · İstanbul · kamu · Kadir Has Üniversitesi 1 Ekonomi Bölümü Profesör Alım İlanı 2027 · ocr:iyi · https://www.isinolsa.com/pdf-ilan/kadir-has-universitesi-1-ekonomi-bolumu-profesor-alim-ilani-2027/ (`ilanlar/2026-12/isinolsa-13ebe4f3ecf14cc0.md`)
@@ -1827,6 +1829,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-01-06 · Ordu · kamu · DHMİ 52 ARFF Memuru Alacak · ocr:- · https://www.memurlar.net/ilan/87370/dhmi-52-arff-memuru-alacak.html (`ilanlar/2026-12/memurlar-87370.md`)
 - 2027-01-06 · Ordu · kamu · DHMİ 30 Hava Trafik Kontrolörü Alacak · ocr:- · https://www.memurlar.net/ilan/87371/dhmi-30-hava-trafik-kontroloru-alacak.html (`ilanlar/2026-12/memurlar-87371.md`)
 - 2027-01-06 · - · akademik · SAĞLIK BİLİMLERİ ÜNİVERSİTESİ ÖĞRETİM ÜYESİ ALIMI İPTAL İLANI ( 29 Aralık - 6 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#4DEB2CD97EC33787 (`ilanlar/2026-12/kamuilan-sbb-pc-15a6c60f9d682f0b.md`)
+- 2027-01-06 · - · kamu · DHMİ 82 Personel Alımı Başvuruları Sürüyor · ocr:- · https://kariyerbankasi.net/dhmi-82-personel-alimi-basvurulari-suruyor/ (`ilanlar/2027-01/kariyerbankasi-8906792b63e2c589.md`)
 - 2027-01-07 · Ordu · akademik · Necmettin Erbakan Üniversitesi 22 Öğretim Üyesi Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/necmettin-erbakan-universitesi-22-ogretim-uyesi-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-c781adec1e873807.md`)
 - 2027-01-07 · Konya · akademik · Necmettin Erbakan Üniversitesi 22 Öğretim Üyesi Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/necmettin-erbakan-universitesi-22-ogretim-uyesi-alimi (`ilanlar/2026-12/memurjet-a7a83683f94f486b.md`)
 - 2027-01-07 · - · akademik · NECMETTİN ERBAKAN ÜNİVERSİTESİ 22 ÖĞRETİM ÜYESİ ALACAK ( 23 Aralık - 7 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#D5C5536AEE399334 (`ilanlar/2026-12/kamuilan-sbb-pc-9e33c2048b38fe79.md`)
@@ -3330,7 +3333,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (2767)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (2769)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -6135,3 +6138,5 @@ PERSONEL DAİRE BAŞKANLIĞI · https://pdb.artvin.edu.tr/tr/duyuru/ogretim-uyes
 - 2027-01-01 · - · kamu · İşsizlikkk · https://www.memurjet.com/forum/b/v73v8-issizlikkk (`ilanlar/2027-01/memurjet-de7e374feddd7356.md`)
 - 2027-01-01 · Aydın · akademik · 30 ARALIK ÖĞRETİM ÜYESİ VE ÖĞRETİM ELEMANI İLANI · https://www.harran.edu.tr/Duyurular/ogretim-uyesi-ve-ogretim-elemani-ilani-4874 (`ilanlar/2027-01/uni-harran.edu.tr-869e6c13cdecf81a.md`)
 - 2027-01-02 · - · kamu · Ev ve Arsa Satışında Güvenli Ödeme Zorunlu Oldu! 600 TL İşlem Bedeli Alınacak · https://www.isinolsa.com/ev-ve-arsa-satisinda-guvenli-odeme-zorunlu-oldu-600-tl-islem-bedeli-alinacak/ (`ilanlar/2027-01/isinolsa-f386d5d1b88906d2.md`)
+- 2027-01-02 · Trabzon · kamu · KADIN YAŞAM VE İSTİHDAM MERKEZİ’NDE YENİ DÖNEM BAŞLIYOR · https://www.trabzon.bel.tr/Web/Icerik/kadin-yasam-ve-istihdam-merkezi-nde-yeni-donem-basliyor (`ilanlar/2027-01/yerel-belediye-trabzon.bel.tr-145e0d70c6d28cf6.md`)
+- 2027-01-02 · Yalova · akademik · 31.12.2026 31 Aralık 2026 tarihli ve 33477 sayılı Resmî Gazete'de yayımlanan öğretim üyesi alım ilanımızın 11 ilan numaralı kadrosuna ilişkin düzeltme ilanı, aynı tarihli ve 33477 sayılı (6. Mükerrer) Resmî Gazete'de yayımlanmıştır. · https://personel.yalova.edu.tr/Page/Duyuru/31-aralik-2026-tarihli-ve-33477-sayili-resmi-gazetede-yayimlanan-ogretim-uyesi-alim-ilanimizin-11-ilan-numarali-kadrosuna-iliskin-duzeltme-ilani-ayni-tarihli-ve-33477-sayili-6-mukerrer-resmi-gazetede-yayimlanmistir (`ilanlar/2027-01/uni-yalova.edu.tr-6c5ded0f259f5a83.md`)
