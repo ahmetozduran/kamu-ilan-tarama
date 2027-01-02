@@ -1674,7 +1674,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-01-08 · Denizli · isci · Denizli Bozkurt SYDV — Temizlik personeli (kamu işçi alımı) Denizli · Son başvuru: 8 Ocak 2027 · İŞKUR Kurumdışı Kamu İşçi Alımı · https://www.iskur.gov.tr/medya/uodgmz3d/denizli-bozkurt-sydv.pdf (`ilanlar/2026-12/iskur-3631ca9722b015f5.md`)
   > denizli bozkurt sydv — temizlik personeli (kamu işçi alımı) denizli · son başvuru: 8 ocak 2027 · işkur kurumdı
 
-## Son başvurusu geçmemiş (1657)
+## Son başvurusu geçmemiş (1658)
 
 - 2027-01-02 · - · akademik · Kadir Has Üniversitesi Öğretim Üyesi Alım İlanı · ocr:- · https://www.ilan.gov.tr/ilan/2330586/kamu-akademik-personel-akademik-personel-alimlari-kadir-has-universitesi-ogretim-uyesi-alim-ilani (`ilanlar/2026-12/ilangovtr-pc-0cc204636430b5e3.md`)
 - 2027-01-02 · İstanbul · kamu · Kadir Has Üniversitesi 1 Ekonomi Bölümü Profesör Alım İlanı 2027 · ocr:iyi · https://www.isinolsa.com/pdf-ilan/kadir-has-universitesi-1-ekonomi-bolumu-profesor-alim-ilani-2027/ (`ilanlar/2026-12/isinolsa-13ebe4f3ecf14cc0.md`)
@@ -3015,6 +3015,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2027-01-17 · - · kamu · EMNİYET GENEL MÜDÜRLÜĞÜ 5 MÜTERCİM ALACAK ( 9 Ocak - 17 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#B381820832FB2A8C (`ilanlar/2026-12/kamuilan-sbb-pc-7200ba439d0b3f3e.md`)
 - 2027-01-17 · - · kamu · EMNİYET GENEL MÜDÜRLÜĞÜ 5 PSİKOLOG ALACAK ( 9 Ocak - 17 Ocak) · ocr:- · https://kamuilan.sbb.gov.tr/#E0EBB4F08C3D5714 (`ilanlar/2026-12/kamuilan-sbb-pc-54691fec817843bb.md`)
 - 2027-01-17 · Adana · kamu · Emniyet Genel Müdürlüğü 38 Personel Alımı · ocr:- · https://www.memurjet.com/is-ilanlari/emniyet-genel-mudurlugu-38-personel-alimi (`ilanlar/2026-12/memurjet-0d92e06fde2ab3ab.md`)
+- 2027-01-17 · - · kamu · EGM 33 Kadrolu Personel Alacak: İşte Şartlar ve Kontenjanlar · ocr:- · https://kariyerbankasi.net/egm-33-kadrolu-personel-alacak-iste-sartlar-ve-kontenjanlar/ (`ilanlar/2027-01/kariyerbankasi-8ed7b7fb6f78e256.md`)
 - 2027-01-18 · Ordu · akademik · Gebze Teknik Üniversitesi 8 Öğretim Elemanı Alımı 2026 · ocr:iyi · https://memuralimilanlari.com/ilan/gebze-teknik-universitesi-8-ogretim-elemani-alimi-2026 (`ilanlar/2026-12/memuralimilanlari-86d7a3c2992e6fd3.md`) · GÜNCELLENDİ
 - 2027-01-18 · Ordu · akademik · Gebze Teknik Üniversitesi Öğretim Elemanı ve Öğretim Üyesi Alım İlanı · ocr:- · https://akademiktr.com/ilan/gebze-teknik-universitesi-ogretim-elemani-ve-ogretim-uyesi-alim-ilani-5 (`ilanlar/2026-12/akademiktr-e0d62ea941ceb937.md`)
 - 2027-01-18 · - · akademik · Gebze Teknik Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı · ocr:- · https://www.ilan.gov.tr/ilan/2340378/kamu-akademik-personel-akademik-personel-alimlari-gebze-teknik-universitesi-rektorlugu-ogretim-elemani-alim-ilani (`ilanlar/2026-12/ilangovtr-matematik-pc-ee47d65e8978183a.md`)
@@ -3334,7 +3335,7 @@ Akademik olmayan; işçi statüsündekiler dahil (belediye kursları, HEM, ücre
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Zabıt Kâtipliği Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-zabit-k-tibi-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-202535e6-f485-414e-a477-7bd164896437.md`)
 - 2028-12-08 · - · kamu · ADALET BAKANLIĞI - Sözleşmeli Mübaşir Sözlü Sınavına İlişkin Duyuru · ocr:- · https://carsamba.adalet.gov.tr/sozlesmeli-mubasir-alimi-sinav-sonuc-ilani (`ilanlar/2026-12/kariyerkapisi-pc-3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9.md`)
 
-## Son başvuru tarihi okunamadı, son 60 günde alınmış (2782)
+## Son başvuru tarihi okunamadı, son 60 günde alınmış (2784)
 
 - 2026-11-27 · İstanbul · kamu · Merkez Bankası 30 personel alacak · https://ilan.memurlar.net/ilan/86320/ (`ilanlar/2026-11/memurlar-86320.md`)
 - 2026-11-27 · - · kamu · İÇİŞLERİ BAKANLIĞI 1170 PERSONEL ALIMI BAŞVURULARI NE ZAMAN, NASIL YAPILIR? KPSS ŞARTI KAÇ? 1170 PERSONEL ALIMI BAŞLADI MI? · https://www.posta.com.tr/galeri/icisleri-bakanligi-1170-personel-alimi-basvurulari-ne-zaman-nasil-yapilir-kpss-sarti-kac-1170-personel-alimi-basladi-mi-3068444 (`ilanlar/2026-11/posta-c5987108cfc488b2.md`)
@@ -6156,3 +6157,5 @@ PERSONEL DAİRE BAŞKANLIĞI · https://pdb.artvin.edu.tr/tr/duyuru/ogretim-uyes
 - 2027-01-02 · - · akademik · Öğretim Elemanı İlanı · https://dicle.edu.tr/duyurular/4111 (`ilanlar/2027-01/uni-dicle.edu.tr-pc-e868a2e3700fbe16.md`)
 - 2027-01-02 · - · akademik · Öğretim Üyesi İlanı · https://pdb.dicle.edu.tr/duyurular/4108?lang=tr (`ilanlar/2027-01/uni-dicle.edu.tr-pc-c9fc8937b2e78a2a.md`)
 - 2027-01-02 · - · akademik · Öğretim Elemanı İlanı · https://pdb.dicle.edu.tr/duyurular/4107?lang=tr (`ilanlar/2027-01/uni-dicle.edu.tr-pc-341ea3fbf0b9f21f.md`)
+- 2027-01-02 · Ankara · kamu · Sağlık Bakanlığı 590 Ağız ve Diş Sağlığı Teknikeri Alımı Yapıyor · https://kariyerbankasi.net/saglik-bakanligi-590-agiz-ve-dis-sagligi-teknikeri-alimi-yapiyor/ (`ilanlar/2027-01/kariyerbankasi-bf537bb44aeae496.md`)
+- 2027-01-02 · - · akademik · Dr. Öğretim Üyesi Suna Özcan'ın Makalesi SSCI Kapsamında Q1 Diliminde Yer Alan Journal of Speech, Language, and Hearing Research'te Yayımlandı · https://www.29mayis.edu.tr/tr/haber/dr-ogretim-uyesi-suna-ozcanin-makalesi-ssci-kapsaminda-q1-diliminde-yer-alan-journal-of-speech-language-and-hearing-researchte-yayimlandi (`ilanlar/2027-01/uni-29mayis.edu.tr-3d1a875cf7a51437.md`)

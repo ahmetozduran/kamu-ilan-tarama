@@ -1,11 +1,17 @@
 {
- "zaman": "2027-01-02T12:51:06+00:00",
- "sure_dk": 39.9,
- "acik_ilan": 1657,
+ "zaman": "2027-01-02T16:03:35+00:00",
+ "sure_dk": 46.2,
+ "acik_ilan": 1658,
  "memurlar": "güncel: en yeni ilan 87578, sonrası henüz yayımlanmamış",
  "pc_son_okuma_gun": 0,
  "token_bitis": "2027-11-26T21:00:00",
  "uyarilar": [
+  {
+   "kod": "memurlar-durgun",
+   "seviye": "yuksek",
+   "mesaj": "memurlar.net'te 38 saattir yeni ilan numarası bulunamadı (son: 87578); site yapısı değişmiş olabilir, tara.py denetlenmeli.",
+   "bildir": true
+  },
   {
    "kod": "ordu-siteler",
    "seviye": "bilgi",
